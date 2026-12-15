@@ -1,7 +1,7 @@
 {
   "project": "Sakae-Anime (Motion & Cinema Specialist)",
   "schema_version": "sakae-anime-lock-2026-12-11-v1",
-  "verified_at_utc": "2026-12-11T19:18:00+00:00",
+  "verified_at_utc": "2026-12-15T23:09:11Z",
   "base_model": {
     "hf_repo": "Qwen/Qwen4-35B-A3B",
     "local_mlx_path": "/Users/billyribeiro/models/qwen4-35b-a3b",
@@ -61,7 +61,7 @@
     "stage_b_source": "real_onpolicy_failures_from_sft_anchor_only",
     "stage_b_length_ratio_bounds": [
       0.65,
-      1.50
+      1.5
     ]
   },
   "inventiveness_and_diversity_policy": {
@@ -88,11 +88,23 @@
   "responsive_viewport_policy": {
     "mobile_first_css": true,
     "require_responsive_instructions_in_every_prompt": true,
-    "primary_enterprise_desktop": [1440, 900],
+    "primary_enterprise_desktop": [
+      1440,
+      900
+    ],
     "verified_viewports": {
-      "mobile": [390, 844],
-      "tablet": [768, 1024],
-      "enterprise_desktop": [1440, 900]
+      "mobile": [
+        390,
+        844
+      ],
+      "tablet": [
+        768,
+        1024
+      ],
+      "enterprise_desktop": [
+        1440,
+        900
+      ]
     },
     "min_touch_tap_target_px": 44,
     "require_hover_pointer_media_guard": true,
@@ -106,9 +118,22 @@
     "toolchain_cli": "vp",
     "toolchain_version": "1.10.0",
     "lockfile": "pnpm-lock.yaml",
-    "allowed_cli": ["pnpm", "vp"],
-    "forbidden_cli": ["npm", "npx", "yarn", "bun"],
-    "forbidden_lockfiles": ["package-lock.json", "yarn.lock", "bun.lock", "bun.lockb"],
+    "allowed_cli": [
+      "pnpm",
+      "vp"
+    ],
+    "forbidden_cli": [
+      "npm",
+      "npx",
+      "yarn",
+      "bun"
+    ],
+    "forbidden_lockfiles": [
+      "package-lock.json",
+      "yarn.lock",
+      "bun.lock",
+      "bun.lockb"
+    ],
     "verify_commands": [
       "pnpm install",
       "pnpm exec svelte-kit sync",
@@ -119,8 +144,8 @@
     ]
   },
   "pnpm_pinned_versions_2026_12_11": {
-    "svelte": "5.60.2",
-    "@sveltejs/kit": "3.5.2",
+    "svelte": "5.61.0",
+    "@sveltejs/kit": "3.5.3",
     "@sveltejs/vite-plugin-svelte": "7.3.3",
     "@sveltejs/adapter-static": "4.0.1",
     "@sveltejs/adapter-node": "6.0.7",
@@ -215,7 +240,7 @@
     "require_vp_build_pass": true,
     "require_svelte_autofixer_zero_issues": true,
     "require_nonzero_motion_delta": true,
-    "min_webgl_canvas_host_ratio": 0.60,
+    "min_webgl_canvas_host_ratio": 0.6,
     "max_console_errors": 0,
     "max_page_errors": 0,
     "max_webgl_errors": 0,
@@ -228,8 +253,8 @@
   },
   "ship_gates": {
     "frozen_cinema_benchmark_prompts": 30,
-    "min_technical_pass_rate": 0.80,
-    "min_blind_visual_win_rate_vs_base": 0.80,
+    "min_technical_pass_rate": 0.8,
+    "min_blind_visual_win_rate_vs_base": 0.8,
     "max_cross_seed_dinov2_similarity": 0.78,
     "max_fin_length_rate": 0.02
   }

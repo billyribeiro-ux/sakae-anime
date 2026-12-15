@@ -1,0 +1,421 @@
+﻿ID,Industry,Wave,Sections,Concept,What the visitor can do,Starting art direction
+FIN-01,Finance,1,8,Cash calendar,Move a late invoice and export both forecasts,Paper ledger
+FIN-02,Finance,1,5,Neighborhood bank,Match a community project to its funding timeline,Match cut
+FIN-03,Finance,1,7,Card controls,Set a travel limit and preview a sample purchase,Field notebook
+FIN-04,Finance,1,6,Payments lab,Trace a mock checkout through to settlement,Timing tower
+FIN-05,Finance,1,8,First apartment,Divide moving costs between roommates,Revision desk
+MOT-01,Motorsport,1,8,Night endurance,Compare two pit windows and replay the finish,Timing tower
+MOT-02,Motorsport,1,5,Rally notebook,Mark pace notes on a stage recording,Contact sheet
+MOT-03,Motorsport,1,7,Pit crew school,Sequence a tire change against the clock,Plan to volume
+MOT-04,Motorsport,1,6,Hill climb,Compare two lines around a hairpin,Field notebook
+MOT-05,Motorsport,1,8,Karting league,Build a first race weekend,Window light
+AUT-01,Automotive,1,8,Cabin atelier,Build and save a seating and trim combination,Material study
+AUT-02,Automotive,1,5,City electric,Preview a week of fictional charging stops,Route atlas
+AUT-03,Automotive,1,7,Coachbuilder,Follow a body panel from sketch to paint,Revision desk
+AUT-04,Automotive,1,6,Family wagon,Fit a weekend packing list into the trunk,Timing tower
+AUT-05,Automotive,1,8,Restoration garage,Compare three eras of interior restoration,Field notebook
+ARC-01,Architecture,1,8,Courtyard house,Choose a plan and inspect afternoon light,Plan to volume
+ARC-02,Architecture,1,5,Adaptive reuse,Peel back layers of a converted mill,Paper ledger
+ARC-03,Architecture,1,7,Public library,Map quiet and collaborative zones,Optical bench
+ARC-04,Architecture,1,6,Timber school,Trace a beam through the structure,Field notebook
+ARC-05,Architecture,1,8,Urban infill,Compare three street elevations,Track line
+FAS-01,Luxury fashion,1,8,Runway atelier,Save a complete look for a fitting,Moving silhouette
+FAS-02,Luxury fashion,1,5,Silk archive,Trace a scarf print from sketch to drape,Plan to volume
+FAS-03,Luxury fashion,1,7,Tailoring salon,Compare lapel and shoulder shapes,Material study
+FAS-04,Luxury fashion,1,6,Leather house,Inspect stitch and hardware pairings,Timing tower
+FAS-05,Luxury fashion,1,8,Resort capsule,Pack looks for three evenings,Paper ledger
+HOS-01,Hospitality,1,8,Island inn,Choose a room and save a weekend itinerary,Window light
+HOS-02,Hospitality,1,5,City hotel,Compare skyline views by floor,Revision desk
+HOS-03,Hospitality,1,7,Forest cabins,Select a cabin by walking distance,Track line
+HOS-04,Hospitality,1,6,Desert camp,Plan a sunrise excursion,Field notebook
+HOS-05,Hospitality,1,8,Mountain lodge,Explore rooms by season,Optical bench
+MUS-01,Musicians and drummers,1,8,Drum room,Isolate the kick and save a practice loop,Live score
+MUS-02,Musicians and drummers,1,5,Session drummer,Compare drum parts across three takes,Route atlas
+MUS-03,Musicians and drummers,1,7,Tour diary,Follow a kit across venues,Moving silhouette
+MUS-04,Musicians and drummers,1,6,Percussion atlas,Build a layered hand percussion pattern,Color wash
+MUS-05,Musicians and drummers,1,8,Jazz brushes,Compare textures on snare and cymbal,Material study
+FIL-01,Film and entertainment,1,8,Director’s notebook,Compare a storyboard with the finished sequence,Match cut
+FIL-02,Film and entertainment,1,5,Film festival,Build a screening schedule,Revision desk
+FIL-03,Film and entertainment,1,7,Documentary atlas,Trace interviews by location,Orbit trace
+FIL-04,Film and entertainment,1,6,Animation studio,Explore a scene from blocking to lighting,Prismatic pieces
+FIL-05,Film and entertainment,1,8,Sound stage,Layer footsteps and room tone,Track line
+TEC-01,Technology,1,8,Design review,Resolve a comment through two revisions,Revision desk
+TEC-02,Technology,1,5,Cloud platform,Compare fictional workload profiles,Route atlas
+TEC-03,Technology,1,7,Robotics studio,Arrange a virtual sorting sequence,Material study
+TEC-04,Technology,1,6,Language app,Build a pronunciation practice deck,Orbit trace
+TEC-05,Technology,1,8,Mapping tools,Compose layers into a custom atlas,Room study
+AER-01,Aerospace,1,8,Earth observatory,Choose an orbital pass and compare seasonal imagery,Orbit trace
+AER-02,Aerospace,1,5,Civil aviation museum,Trace the history of a passenger cabin,Paper ledger
+AER-03,Aerospace,1,7,Airline fleet,Compare cabin plans across aircraft,Track line
+AER-04,Aerospace,1,6,Glider club,Explore recorded flight paths,Material study
+AER-05,Aerospace,1,8,Planetarium,Build a night sky program,Color wash
+GAM-01,Gaming,1,8,Prism orchard,Solve a rotating tile puzzle and share the result,Prismatic pieces
+GAM-02,Gaming,1,5,Cloud courier,Chart a delivery route among floating islands,Plan to volume
+GAM-03,Gaming,1,7,Lantern garden,Grow a path by arranging light,Room study
+GAM-04,Gaming,1,6,Rhythm ferry,Match a beat to move a boat,Orbit trace
+GAM-05,Gaming,1,8,Paper city,Fold streets to connect two neighborhoods,Material study
+SPO-01,Sports and athletes,1,8,Track season,Compare race splits and save a finish card,Track line
+SPO-02,Sports and athletes,1,5,Basketball court,Replay an original passing pattern,Revision desk
+SPO-03,Sports and athletes,1,7,Football club,Build a matchday route for supporters,Window light
+SPO-04,Sports and athletes,1,6,Surf journal,Compare waves from an invitational,Material study
+SPO-05,Sports and athletes,1,8,Climbing hall,Trace routes by hold color,Layered collage
+PHO-01,Photography,1,8,Photo desk,Edit a contact sheet into a printable sequence,Contact sheet
+PHO-02,Photography,1,5,Street diary,Retrace a walk by camera position,Track line
+PHO-03,Photography,1,7,Portrait room,Compare studio lighting arrangements,Prismatic pieces
+PHO-04,Photography,1,6,Landscape archive,Match viewpoints across seasons,Orbit trace
+PHO-05,Photography,1,8,Darkroom guide,Explore a simulated exposure strip,Revision desk
+BEA-01,Beauty and cosmetics,1,8,Pigment library,Compare finishes and save a color palette,Color wash
+BEA-02,Beauty and cosmetics,1,5,Fragrance house,Compose a scent profile from notes,Room study
+BEA-03,Beauty and cosmetics,1,7,Hair studio,Collect silhouettes for a salon visit,Layered collage
+BEA-04,Beauty and cosmetics,1,6,Nail lacquer,Build a five-color manicure board,Material study
+BEA-05,Beauty and cosmetics,1,8,Soap maker,Trace ingredients to a batch story,Window light
+FOO-01,Food and restaurants,1,8,Seasonal table,Build a menu around a harvest ingredient,Field notebook
+FOO-02,Food and restaurants,1,5,Sourdough bakery,Compare crumb textures by loaf,Plan to volume
+FOO-03,Food and restaurants,1,7,Coffee roaster,Map a tasting flight by origin,Contact sheet
+FOO-04,Food and restaurants,1,6,Tea house,Arrange a tea ceremony sequence,Timing tower
+FOO-05,Food and restaurants,1,8,Neighborhood bistro,Plan a sample table reservation,Prismatic pieces
+TRA-01,Travel and exploration,1,8,Slow rail,Sequence stopovers and export a rail itinerary,Route atlas
+TRA-02,Travel and exploration,1,5,Island crossing,Compare ferry arrival stories,Room study
+TRA-03,Travel and exploration,1,7,Mountain journal,Follow a photographer across elevations,Optical bench
+TRA-04,Travel and exploration,1,6,City guide,Build a rainy day itinerary,Gallery hang
+TRA-05,Travel and exploration,1,8,National park,Compare seasonal viewpoints,Layered collage
+INT-01,Furniture and interiors,1,8,Small apartment,Arrange furniture and save a floor plan,Room study
+INT-02,Furniture and interiors,1,5,Chair workshop,Compare joints in an exploded view,Plan to volume
+INT-03,Furniture and interiors,1,7,Lighting brand,Preview a pendant at different heights,Prismatic pieces
+INT-04,Furniture and interiors,1,6,Kitchen studio,Assemble a modular cabinet wall,Optical bench
+INT-05,Furniture and interiors,1,8,Office landscape,Compare team desk configurations,Moving silhouette
+JEW-01,Watches and jewelry,1,8,Watchmaker,Inspect a movement and save a custom watch,Optical bench
+JEW-02,Watches and jewelry,1,5,Stone archive,Compare cuts under rotating light,Revision desk
+JEW-03,Watches and jewelry,1,7,Ring atelier,Pair a setting with a band,Layered collage
+JEW-04,Watches and jewelry,1,6,Vintage chronographs,Explore dial layouts by decade,Prismatic pieces
+JEW-05,Watches and jewelry,1,8,Silver studio,Trace a piece from wire to final polish,Timing tower
+ART-01,Art and museums,1,8,Museum after hours,Curate a miniature exhibition around one motif,Gallery hang
+ART-02,Art and museums,1,5,Sculpture park,Map a walk by material,Track line
+ART-03,Art and museums,1,7,Contemporary gallery,Compare installation views by room,Moving silhouette
+ART-04,Art and museums,1,6,Print workshop,Layer a three-color poster,Optical bench
+ART-05,Art and museums,1,8,Artist archive,Trace a recurring symbol across decades,Prismatic pieces
+AGE-01,Creative agencies,1,8,Brand practice,Compare creative routes and draft a client inquiry,Layered collage
+AGE-02,Creative agencies,1,5,Motion studio,Build a reel around a chosen technique,Room study
+AGE-03,Creative agencies,1,7,Spatial design,Explore a pop-up from plan to opening,Color wash
+AGE-04,Creative agencies,1,6,Type foundry,Test lettering on different surfaces,Prismatic pieces
+AGE-05,Creative agencies,1,8,Digital product studio,Trace a task through prototype revisions,Match cut
+SUS-01,Sustainability,1,8,River restoration,Choose a habitat project and save a field day,Field notebook
+SUS-02,Sustainability,1,5,Circular design,Follow a reclaimed material across products,Color wash
+SUS-03,Sustainability,1,7,Solar cooperative,Explore a fictional neighborhood energy balance,Contact sheet
+SUS-04,Sustainability,1,6,Community garden,Plan a shared plot by season,Track line
+SUS-05,Sustainability,1,8,Urban trees,Compare canopy shade across streets,Prismatic pieces
+FIN-06,Finance,2,6,Freelance ledger,Match receipts to client work,Route atlas
+FIN-07,Finance,2,8,Family allowance,Build a weekly chores and savings board,Material study
+FIN-08,Finance,2,5,Cooperative treasury,Review a member vote on reserve use,Orbit trace
+FIN-09,Finance,2,7,Market history,Annotate a fictional market cycle,Room study
+FIN-10,Finance,2,7,Currency desk,Compare two simulated cross-border transfers,Plan to volume
+MOT-06,Motorsport,2,6,Historic paddock,Trace the lineage of a restored racer,Room study
+MOT-07,Motorsport,2,8,Electric championship,Allocate a lap energy budget,Match cut
+MOT-08,Motorsport,2,5,Circuit walk,Choose a grandstand by corner view,Gallery hang
+MOT-09,Motorsport,2,7,Race engineer,Overlay two telemetry traces,Orbit trace
+MOT-10,Motorsport,2,7,Wet qualifying,Select a replay by rainfall intensity,Paper ledger
+AUT-06,Automotive,2,6,Convertible coast,Choose a scenic demo route,Match cut
+AUT-07,Automotive,2,8,Fleet studio,Assemble a mixed delivery fleet,Paper ledger
+AUT-08,Automotive,2,5,Classic market,Inspect the provenance of a collector car,Color wash
+AUT-09,Automotive,2,7,Concept lab,Morph between three roof silhouettes,Live score
+AUT-10,Automotive,2,7,Van conversion,Arrange sleeping and workspace modules,Layered collage
+ARC-06,Architecture,2,6,Museum wing,Plot an accessible exhibition route,Revision desk
+ARC-07,Architecture,2,8,Transit hall,Follow a commuter through the building,Window light
+ARC-08,Architecture,2,5,Modular housing,Combine units around a shared core,Material study
+ARC-09,Architecture,2,7,Waterfront plan,Explore public space at changing tides,Layered collage
+ARC-10,Architecture,2,7,Architect portfolio,Shortlist projects by site constraint,Room study
+FAS-06,Luxury fashion,2,6,Vintage couture,Explore garment provenance by era,Layered collage
+FAS-07,Luxury fashion,2,8,Footwear studio,Choose a finish and sole combination,Gallery hang
+FAS-08,Luxury fashion,2,5,Knitwear diary,Zoom from silhouette to individual stitch,Optical bench
+FAS-09,Luxury fashion,2,7,Bridal suite,Prepare a private appointment board,Room study
+FAS-10,Luxury fashion,2,7,Fashion film,Branch between two styling stories,Route atlas
+HOS-06,Hospitality,2,6,Urban spa,Sequence a day of treatments,Paper ledger
+HOS-07,Hospitality,2,8,Farm stay,Match a visit to harvest activities,Plan to volume
+HOS-08,Hospitality,2,5,Coastal retreat,Build a quiet day by the sea,Live score
+HOS-09,Hospitality,2,7,Heritage hotel,Explore a guest book by decade,Orbit trace
+HOS-10,Hospitality,2,7,Hostel collective,Find a shared activity by interest,Contact sheet
+MUS-06,Musicians and drummers,2,6,Independent artist,Assemble a listening path through an album,Track line
+MUS-07,Musicians and drummers,2,8,String quartet,Follow a motive across instruments,Paper ledger
+MUS-08,Musicians and drummers,2,5,Synth studio,Shape and recall a sound patch,Orbit trace
+MUS-09,Musicians and drummers,2,7,Jazz label,Trace musicians across recording sessions,Gallery hang
+MUS-10,Musicians and drummers,2,7,Festival lineup,Resolve overlapping performances,Match cut
+FIL-06,Film and entertainment,2,6,Costume department,Follow a character through costume changes,Contact sheet
+FIL-07,Film and entertainment,2,8,Film restoration,Compare a damaged print with a repaired frame,Color wash
+FIL-08,Film and entertainment,2,5,Casting archive,Explore roles by ensemble overlap,Field notebook
+FIL-09,Film and entertainment,2,7,Short film anthology,Choose an ending by viewpoint,Route atlas
+FIL-10,Film and entertainment,2,7,Cinema club,Program a double feature,Room study
+TEC-06,Technology,2,6,Audio hardware,Route microphones through a virtual mixer,Plan to volume
+TEC-07,Technology,2,8,Font software,Test variable font axes in a poster,Prismatic pieces
+TEC-08,Technology,2,5,Creative coding,Remix a particle sketch,Optical bench
+TEC-09,Technology,2,7,Accessibility tools,Compare high contrast interface treatments,Moving silhouette
+TEC-10,Technology,2,7,Research library,Cluster reading notes by topic,Track line
+AER-06,Aerospace,2,6,Lunar exhibit,Trace a sample from collection to museum,Moving silhouette
+AER-07,Aerospace,2,8,Space telescope,Blend three observation bands,Route atlas
+AER-08,Aerospace,2,5,Balloon festival,Follow an illustrated dawn ascent,Live score
+AER-09,Aerospace,2,7,Astronaut diary,Explore a day in orbit,Optical bench
+AER-10,Aerospace,2,7,Airport design,Map a passenger journey through a terminal,Revision desk
+GAM-06,Gaming,2,6,Sound maze,Find a path using directional tones,Route atlas
+GAM-07,Gaming,2,8,Alpine builder,Balance a village on a hillside,Revision desk
+GAM-08,Gaming,2,5,Museum mystery,Order clues into a timeline,Timing tower
+GAM-09,Gaming,2,7,Orbit weaver,Draw a repeating orbital pattern,Field notebook
+GAM-10,Gaming,2,7,Midnight bakery,Sequence orders before sunrise,Match cut
+SPO-06,Sports and athletes,2,6,Cycling tour,Explore elevation across stages,Room study
+SPO-07,Sports and athletes,2,8,Rowing crew,Synchronize an animated eight,Color wash
+SPO-08,Sports and athletes,2,5,Tennis archive,Compare fictional rally patterns,Prismatic pieces
+SPO-09,Sports and athletes,2,7,Gymnastics studio,Scrub a floor routine by element,Match cut
+SPO-10,Sports and athletes,2,7,Community pool,Build a weekly lane schedule,Moving silhouette
+PHO-06,Photography,2,6,Wedding studio,Choose a sample album sequence,Match cut
+PHO-07,Photography,2,8,Underwater portfolio,Filter frames by depth and hue,Live score
+PHO-08,Photography,2,5,Architecture lens,Compare perspective corrections,Window light
+PHO-09,Photography,2,7,Fashion campaign,Select companion frames for a spread,Moving silhouette
+PHO-10,Photography,2,7,Aerial survey,Match a detail to a wider landscape,Plan to volume
+BEA-06,Beauty and cosmetics,2,6,Makeup artist,Rebuild a stage look from layers,Revision desk
+BEA-07,Beauty and cosmetics,2,8,Refill station,Explore reusable container sizes,Track line
+BEA-08,Beauty and cosmetics,2,5,Brush workshop,Pair brush shapes with sample strokes,Field notebook
+BEA-09,Beauty and cosmetics,2,7,Lip color atlas,Compare a shade under three lights,Optical bench
+BEA-10,Beauty and cosmetics,2,7,Packaging studio,Customize a gift sleeve,Paper ledger
+FOO-06,Food and restaurants,2,6,Ice cream parlor,Pair scoops with toppings,Layered collage
+FOO-07,Food and restaurants,2,8,Pizza workshop,Compose a half-and-half pizza,Revision desk
+FOO-08,Food and restaurants,2,5,Fish market,Trace a fictional morning delivery,Optical bench
+FOO-09,Food and restaurants,2,7,Dumpling guide,Fold an illustrated dumpling,Live score
+FOO-10,Food and restaurants,2,7,Chocolate maker,Compare tasting notes across origins,Route atlas
+TRA-06,Travel and exploration,2,6,Coast road,Choose overlooks for a photo drive,Paper ledger
+TRA-07,Travel and exploration,2,8,Cycling holiday,Select a tour by landscape,Timing tower
+TRA-08,Travel and exploration,2,5,Museum weekend,Plan visits around opening hours,Material study
+TRA-09,Travel and exploration,2,7,Desert archive,Explore stories by recorded location,Plan to volume
+TRA-10,Travel and exploration,2,7,Harbor town,Trace a day of local markets,Moving silhouette
+INT-06,Furniture and interiors,2,6,Rug atelier,Scale a weave against a sofa,Track line
+INT-07,Furniture and interiors,2,8,Ceramics house,Compose a table setting,Gallery hang
+INT-08,Furniture and interiors,2,5,Outdoor studio,Arrange a terrace for guests,Window light
+INT-09,Furniture and interiors,2,7,Children’s room,Preview a desk as the room changes,Contact sheet
+INT-10,Furniture and interiors,2,7,Shelving system,Fit books into a modular wall,Layered collage
+JEW-06,Watches and jewelry,2,6,Engraving house,Preview a monogram on metal,Contact sheet
+JEW-07,Watches and jewelry,2,8,Bracelet collection,Arrange charms into a personal sequence,Plan to volume
+JEW-08,Watches and jewelry,2,5,Pocket watch museum,Follow an inscription through an archive,Field notebook
+JEW-09,Watches and jewelry,2,7,Pearl strand,Build a graduated pattern,Window light
+JEW-10,Watches and jewelry,2,7,Gem photography,Inspect facets at increasing magnification,Room study
+ART-06,Art and museums,2,6,Conservation lab,Reveal illustrated restoration layers,Plan to volume
+ART-07,Art and museums,2,8,Public murals,Explore a neighborhood by artist,Room study
+ART-08,Art and museums,2,5,Sound installation,Arrange a spatial listening route,Orbit trace
+ART-09,Art and museums,2,7,Design biennial,Build a pavilion shortlist,Material study
+ART-10,Art and museums,2,7,Textile museum,Inspect warp and weft at scale,Route atlas
+AGE-06,Creative agencies,2,6,Film production,Match a director to a storyboard,Moving silhouette
+AGE-07,Creative agencies,2,8,Illustration agency,Shortlist artists by medium,Timing tower
+AGE-08,Creative agencies,2,5,Sound identity,Compare sonic signatures in context,Gallery hang
+AGE-09,Creative agencies,2,7,Exhibition studio,Plan a visitor path through a stand,Route atlas
+AGE-10,Creative agencies,2,7,Packaging design,Preview shelf presence at three scales,Contact sheet
+SUS-06,Sustainability,2,6,Reusable packaging,Trace a container through return cycles,Orbit trace
+SUS-07,Sustainability,2,8,Wetland journal,Compare seasonal field recordings,Revision desk
+SUS-08,Sustainability,2,5,Local repair,Find a repair workshop by object,Match cut
+SUS-09,Sustainability,2,7,Textile reuse,Route fabric offcuts into new patterns,Live score
+SUS-10,Sustainability,2,7,Marine observatory,Explore sample shoreline survey records,Window light
+FIN-11,Finance,3,7,Subscription audit,Sort recurring charges by renewal date,Prismatic pieces
+FIN-12,Finance,3,6,Merchant terminal,Reconcile an end-of-day register,Optical bench
+FIN-13,Finance,3,8,Retirement stories,Compare fictional household timelines,Moving silhouette
+FIN-14,Finance,3,5,Community grants,Allocate a fixed pool among local projects,Track line
+FIN-15,Finance,3,6,Household goals,Stage a shared savings milestone,Gallery hang
+MOT-11,Motorsport,3,7,Team radio,Sync radio calls with track positions,Track line
+MOT-12,Motorsport,3,6,Desert rally,Plot a checkpoint sequence,Material study
+MOT-13,Motorsport,3,8,Driver academy,Compare training sessions,Color wash
+MOT-14,Motorsport,3,5,Season almanac,Follow a constructor through the calendar,Moving silhouette
+MOT-15,Motorsport,3,6,Moto paddock,Explore rider lean angles by sector,Route atlas
+AUT-11,Automotive,3,7,Service journal,Create a vehicle history timeline,Contact sheet
+AUT-12,Automotive,3,6,Color archive,View paint finishes in changing light,Window light
+AUT-13,Automotive,3,8,Roadster rental,Compare weekend itineraries,Gallery hang
+AUT-14,Automotive,3,5,Accessible mobility,Explore cabin access configurations,Track line
+AUT-15,Automotive,3,6,Design museum,Pin a decade of dashboard design,Moving silhouette
+ARC-11,Architecture,3,7,Passive pavilion,Compare seasonal shading studies,Color wash
+ARC-12,Architecture,3,6,Landscape practice,Stage a garden over ten years,Prismatic pieces
+ARC-13,Architecture,3,8,Historic theater,Toggle original and restored details,Match cut
+ARC-14,Architecture,3,5,Civic competition,Examine anonymous proposal boards,Moving silhouette
+ARC-15,Architecture,3,6,Mountain shelter,Test three approaches to the entrance,Timing tower
+FAS-11,Luxury fashion,3,7,Denim workshop,Compare a range of washes,Field notebook
+FAS-12,Luxury fashion,3,6,Limited release,Build a collection reminder,Color wash
+FAS-13,Luxury fashion,3,8,Textile laboratory,Layer woven patterns on a model form,Contact sheet
+FAS-14,Luxury fashion,3,5,Wardrobe journal,Style one piece five ways,Track line
+FAS-15,Luxury fashion,3,6,Heritage trench,Follow the evolution of a cut,Prismatic pieces
+HOS-11,Hospitality,3,7,Design resort,Save a room’s furniture sources,Route atlas
+HOS-12,Hospitality,3,6,Conference venue,Arrange a sample banquet layout,Gallery hang
+HOS-13,Hospitality,3,8,Family resort,Build a multigenerational schedule,Timing tower
+HOS-14,Hospitality,3,5,Rail hotel,Compare overnight compartments,Moving silhouette
+HOS-15,Hospitality,3,6,Floating suites,Trace a guest route from pier to room,Match cut
+MUS-11,Musicians and drummers,3,7,Composer portfolio,Score a short sequence with alternate cues,Room study
+MUS-12,Musicians and drummers,3,6,Record store,Arrange a virtual crate,Window light
+MUS-13,Musicians and drummers,3,8,Choir archive,Follow a vocal part through a passage,Field notebook
+MUS-14,Musicians and drummers,3,5,Producer desk,Compare mixes with matched playback levels,Plan to volume
+MUS-15,Musicians and drummers,3,6,Guitar maker,Pair a body shape with a finish,Contact sheet
+FIL-11,Film and entertainment,3,7,Theater season,Compare sight lines for two productions,Optical bench
+FIL-12,Film and entertainment,3,6,Production design,Walk through a miniature set,Gallery hang
+FIL-13,Film and entertainment,3,8,Color suite,Grade a scene for different moods,Layered collage
+FIL-14,Film and entertainment,3,5,Independent premiere,Collect a local screening pass,Paper ledger
+FIL-15,Film and entertainment,3,6,Title studio,Recompose a kinetic opening credit,Timing tower
+TEC-11,Technology,3,7,Team calendar,Find a shared meeting across time zones,Gallery hang
+TEC-12,Technology,3,6,Video editor,Trim clips into a ten-second reel,Window light
+TEC-13,Technology,3,8,Smart home,Compose a lighting scene for a room,Contact sheet
+TEC-14,Technology,3,5,Data notebook,Turn a sample table into an annotated chart,Layered collage
+TEC-15,Technology,3,6,Maker hardware,Compare modular sensor layouts,Live score
+AER-11,Aerospace,3,7,Weather satellite,Play a cloud sequence across hemispheres,Layered collage
+AER-12,Aerospace,3,6,Aviation archive,Compare historical route maps,Prismatic pieces
+AER-13,Aerospace,3,8,Microgravity lab,Explore a simulated floating sculpture,Timing tower
+AER-14,Aerospace,3,5,Aircraft interiors,Choose a lighting scheme for a long flight,Contact sheet
+AER-15,Aerospace,3,6,Solar observatory,Trace an event across archived frames,Plan to volume
+GAM-11,Gaming,3,7,Coral keeper,Assemble a reef from modular forms,Paper ledger
+GAM-12,Gaming,3,6,Railway puzzle,Set switches for a station arrival,Color wash
+GAM-13,Gaming,3,8,Moss library,Sort magical books by visual clues,Live score
+GAM-14,Gaming,3,5,Tiny orchestra,Conduct an ensemble with simple gestures,Layered collage
+GAM-15,Gaming,3,6,Wind garden,Place fans to guide seeds,Contact sheet
+SPO-11,Sports and athletes,3,7,Skate park,Assemble a camera line through the park,Timing tower
+SPO-12,Sports and athletes,3,6,Sailing regatta,Replay recorded positions around a buoy,Gallery hang
+SPO-13,Sports and athletes,3,8,Snowboard park,Choose a camera angle on a run,Route atlas
+SPO-14,Sports and athletes,3,5,Baseball stadium,Compare seats by field view,Contact sheet
+SPO-15,Sports and athletes,3,6,Para sport festival,Filter events by access features,Orbit trace
+PHO-11,Photography,3,7,Analog camera club,Pair grain and contrast treatments,Material study
+PHO-12,Photography,3,6,Print shop,Preview paper and border combinations,Timing tower
+PHO-13,Photography,3,8,Wildlife journal,Assemble a field observation log,Paper ledger
+PHO-14,Photography,3,5,Photo grant,Review a fictional submission sequence,Layered collage
+PHO-15,Photography,3,6,Night exposure,Blend a city light trail,Gallery hang
+BEA-11,Beauty and cosmetics,3,7,Beauty editorial,Collect looks from a seasonal issue,Plan to volume
+BEA-12,Beauty and cosmetics,3,6,Spa boutique,Arrange a gift collection,Live score
+BEA-13,Beauty and cosmetics,3,8,Botanical scents,Map a fragrance to its garden,Orbit trace
+BEA-14,Beauty and cosmetics,3,5,Backstage journal,Follow a look from sketch to runway,Contact sheet
+BEA-15,Beauty and cosmetics,3,6,Mirror studio,Explore warm and cool vanity lighting,Route atlas
+FOO-11,Food and restaurants,3,7,Supper club,Match a menu to a guest chef,Moving silhouette
+FOO-12,Food and restaurants,3,6,Cookbook studio,Scale an ingredient list for a group,Color wash
+FOO-13,Food and restaurants,3,8,Urban market,Plan a route through vendor stalls,Material study
+FOO-14,Food and restaurants,3,5,Orchard press,Compare seasonal juice blends,Track line
+FOO-15,Food and restaurants,3,6,Street food trail,Build a neighborhood tasting walk,Paper ledger
+TRA-11,Travel and exploration,3,7,Accessible travel,Filter a sample guide by access needs,Window light
+TRA-12,Travel and exploration,3,6,Northern lights,Explore a night sky photo calendar,Live score
+TRA-13,Travel and exploration,3,8,River cruise,Sequence excursions along the route,Match cut
+TRA-14,Travel and exploration,3,5,Backpacking memoir,Follow a trip through postcards,Revision desk
+TRA-15,Travel and exploration,3,6,Language travel,Collect phrases by neighborhood,Orbit trace
+INT-11,Furniture and interiors,3,7,Vintage showroom,Trace a design through its restorations,Live score
+INT-12,Furniture and interiors,3,6,Bathroom gallery,Pair stone and metal finishes,Color wash
+INT-13,Furniture and interiors,3,8,Textile library,Save fabric samples by color family,Paper ledger
+INT-14,Furniture and interiors,3,5,Home audio,Explore listening positions in a lounge,Match cut
+INT-15,Furniture and interiors,3,6,Work chair,Compare adjustment ranges,Field notebook
+JEW-11,Watches and jewelry,3,7,Time zone watch,Set a second city on a sample dial,Match cut
+JEW-12,Watches and jewelry,3,6,Jewelry repair,Explore a restoration record,Gallery hang
+JEW-13,Watches and jewelry,3,8,Brooch gallery,Compare silhouettes on three fabrics,Orbit trace
+JEW-14,Watches and jewelry,3,5,Wedding bands,Design a complementary pair,Paper ledger
+JEW-15,Watches and jewelry,3,6,Dive watch archive,Trace bezel design through generations,Track line
+ART-11,Art and museums,3,7,Digital exhibition,Compose a generative wall work,Revision desk
+ART-12,Art and museums,3,6,Community arts,Choose a local workshop,Timing tower
+ART-13,Art and museums,3,8,Curator’s journal,Pair two works across centuries,Field notebook
+ART-14,Art and museums,3,5,Ceramics museum,Rotate a vessel to inspect its signature,Match cut
+ART-15,Art and museums,3,6,Children’s gallery,Find hidden shapes in original illustrations,Paper ledger
+AGE-11,Creative agencies,3,7,Research consultancy,Explore a fictional interview synthesis,Orbit trace
+AGE-12,Creative agencies,3,6,Editorial studio,Sequence a magazine cover system,Live score
+AGE-13,Creative agencies,3,8,Social campaign,Adapt a composition across formats,Plan to volume
+AGE-14,Creative agencies,3,5,Event producers,Assemble a show running order,Paper ledger
+AGE-15,Creative agencies,3,6,Photography collective,Save a treatment for a sample brief,Optical bench
+SUS-11,Sustainability,3,7,Food rescue,Match a sample surplus to collection windows,Moving silhouette
+SUS-12,Sustainability,3,6,Wind farm diary,Explore a turbine through maintenance seasons,Plan to volume
+SUS-13,Sustainability,3,8,Bicycle network,Compare illustrative neighborhood routes,Material study
+SUS-14,Sustainability,3,5,Wildlife corridor,Join habitat patches on a sample map,Timing tower
+SUS-15,Sustainability,3,6,Materials passport,Inspect a building component’s reuse history,Paper ledger
+FIN-16,Finance,4,5,Insurance explorer,Compare exclusions in sample policies,Window light
+FIN-17,Finance,4,7,Expense approvals,Route a staff expense through a mock review,Contact sheet
+FIN-18,Finance,4,6,Invoice design,Build a reusable billing document,Layered collage
+FIN-19,Finance,4,8,Credit union tour,Find a branch event by language,Live score
+FIN-20,Finance,4,5,Annual report,Trace one expenditure from summary to source,Color wash
+MOT-16,Motorsport,4,5,Sim league,Seed a virtual starting grid,Live score
+MOT-17,Motorsport,4,7,Track marshals,Explore a race day through staff portraits,Optical bench
+MOT-18,Motorsport,4,6,Livery archive,Compare a team’s changing colors,Revision desk
+MOT-19,Motorsport,4,8,Photo finish,Scrub a finish-line camera strip,Layered collage
+MOT-20,Motorsport,4,5,Race poster shop,Print a personalized event card,Prismatic pieces
+AUT-16,Automotive,4,5,Audio cabin,Compare listening positions,Optical bench
+AUT-17,Automotive,4,7,Compact pickup,Arrange workday cargo by task,Prismatic pieces
+AUT-18,Automotive,4,6,Driving school,Choose a lesson format and time,Plan to volume
+AUT-19,Automotive,4,8,Vintage electric,Explore a conversion through layered cutaways,Room study
+AUT-20,Automotive,4,5,Local showroom,Save a test drive brief,Orbit trace
+ARC-16,Architecture,4,5,Office retrofit,Explore occupancy patterns by hour,Gallery hang
+ARC-17,Architecture,4,7,Facade workshop,Build a repeating screen pattern,Route atlas
+ARC-18,Architecture,4,6,Campus expansion,Compare phased construction plans,Contact sheet
+ARC-19,Architecture,4,8,Concrete archive,Pair formwork with its cast surface,Orbit trace
+ARC-20,Architecture,4,5,Open house,Assemble a studio visit itinerary,Live score
+FAS-16,Luxury fashion,4,5,Bag configurator,Choose strap length and lining,Orbit trace
+FAS-17,Luxury fashion,4,7,Menswear editorial,Build a day-to-night outfit,Revision desk
+FAS-18,Luxury fashion,4,6,Repair studio,Select a repair for a sample garment,Match cut
+FAS-19,Luxury fashion,4,8,Fragrance and fashion,Pair a scent story with a look,Live score
+FAS-20,Luxury fashion,4,5,Archive auction,Track a fictional runway lot,Window light
+HOS-16,Hospitality,4,5,Artists’ residency,Plan a studio stay,Prismatic pieces
+HOS-17,Hospitality,4,7,Winter chalet,Compare group sleeping arrangements,Color wash
+HOS-18,Hospitality,4,6,Winery guesthouse,Explore a cellar visit calendar,Room study
+HOS-19,Hospitality,4,8,Wellness lodge,Choose a screen-free weekend program,Layered collage
+HOS-20,Hospitality,4,5,Hotel concierge,Curate a neighborhood walk,Material study
+MUS-16,Musicians and drummers,4,5,Piano recital,Annotate a concert program,Timing tower
+MUS-17,Musicians and drummers,4,7,Music video,Choose a camera for the chorus,Prismatic pieces
+MUS-18,Musicians and drummers,4,6,Orchestra hall,Explore sound from different seats,Layered collage
+MUS-19,Musicians and drummers,4,8,Vinyl pressing,Follow a master recording to test pressing,Revision desk
+MUS-20,Musicians and drummers,4,5,Fan club,Build a setlist and export a poster,Optical bench
+FIL-16,Film and entertainment,4,5,Stop motion workshop,Scrub a puppet performance frame by frame,Material study
+FIL-17,Film and entertainment,4,7,Radio drama,Follow a story through sound cues,Plan to volume
+FIL-18,Film and entertainment,4,6,Location library,Shortlist exteriors by time of day,Moving silhouette
+FIL-19,Film and entertainment,4,8,Dance company,Trace stage formations across a performance,Window light
+FIL-20,Film and entertainment,4,5,Film journal,Collect essays linked by a recurring motif,Live score
+TEC-16,Technology,4,5,Developer platform,Test sample responses in a local playground,Color wash
+TEC-17,Technology,4,7,Digital archive,Restore the order of scanned documents,Paper ledger
+TEC-18,Technology,4,6,Remote workspace,Assign a handoff across three cities,Match cut
+TEC-19,Technology,4,8,Photo organizer,Find a set by color and framing,Field notebook
+TEC-20,Technology,4,5,Product changelog,Replay a feature through successive versions,Timing tower
+AER-16,Aerospace,4,5,Flight photography,Match aerial photographs to landscapes,Field notebook
+AER-17,Aerospace,4,7,Space habitat,Arrange a crew recreation area,Window light
+AER-18,Aerospace,4,6,Constellation guide,Identify seasonal patterns in a star field,Room study
+AER-19,Aerospace,4,8,Research aircraft,Follow a fictional climate survey,Match cut
+AER-20,Aerospace,4,5,Airship history,Reconstruct a passenger voyage from tickets,Gallery hang
+GAM-16,Gaming,4,5,Skybound league,Build a fictional team roster,Window light
+GAM-17,Gaming,4,7,Tidal chess,Explore a board that changes with the tide,Gallery hang
+GAM-18,Gaming,4,6,Clock shop,Synchronize a row of swinging pendulums,Track line
+GAM-19,Gaming,4,8,Doodle race,Draw a track and replay a marble run,Moving silhouette
+GAM-20,Gaming,4,5,Indie arcade,Curate a local multiplayer night,Optical bench
+SPO-16,Sports and athletes,4,5,Hockey season,Map a team’s away itinerary,Live score
+SPO-17,Sports and athletes,4,7,Beach volleyball,Explore court coverage by rally,Plan to volume
+SPO-18,Sports and athletes,4,6,Trail running,Pin photographs along a course,Paper ledger
+SPO-19,Sports and athletes,4,8,Fencing photography,Explore a sequence of athlete portraits,Optical bench
+SPO-20,Sports and athletes,4,5,Community athletics,Choose a volunteer shift for a meet,Field notebook
+PHO-16,Photography,4,5,Family archive,Restore dates on a sample contact sheet,Optical bench
+PHO-17,Photography,4,7,Food photographer,Compose a tabletop scene,Room study
+PHO-18,Photography,4,6,Sports photographer,Select the decisive frame in a burst,Route atlas
+PHO-19,Photography,4,8,Travel zine,Arrange a two-page city spread,Field notebook
+PHO-20,Photography,4,5,Museum imaging,Inspect a print at archival scale,Color wash
+BEA-16,Beauty and cosmetics,4,5,Textured hair stories,Discover artist portfolios by style,Gallery hang
+BEA-17,Beauty and cosmetics,4,7,Mineral color,Blend a digital powder gradient,Timing tower
+BEA-18,Beauty and cosmetics,4,6,Perfume archive,Trace a recurring note by decade,Moving silhouette
+BEA-19,Beauty and cosmetics,4,8,Salon collective,Match a portfolio to an open appointment,Match cut
+BEA-20,Beauty and cosmetics,4,5,Cosmetic case,Arrange travel items by dimensions,Prismatic pieces
+FOO-16,Food and restaurants,4,5,Test kitchen,Annotate a dish through prototype rounds,Orbit trace
+FOO-17,Food and restaurants,4,7,Olive estate,Trace a harvest through the press,Gallery hang
+FOO-18,Food and restaurants,4,6,School lunch,Arrange a colorful lunch tray,Match cut
+FOO-19,Food and restaurants,4,8,Ceremonial dining,Explore the meaning of a festive table,Room study
+FOO-20,Food and restaurants,4,5,Community kitchen,Plan a shared cooking shift,Window light
+TRA-16,Travel and exploration,4,5,Cultural exchange,Match hosts to fictional workshop interests,Prismatic pieces
+TRA-17,Travel and exploration,4,7,Geology trail,Pin formations on a terrain model,Track line
+TRA-18,Travel and exploration,4,6,Bookshop tour,Assemble a literary walk,Contact sheet
+TRA-19,Travel and exploration,4,8,Festival calendar,Find events along a chosen journey,Color wash
+TRA-20,Travel and exploration,4,5,Travel journal,Turn a route into a printable keepsake,Field notebook
+INT-16,Furniture and interiors,4,5,Wood studio,Follow a plank into a finished table,Timing tower
+INT-17,Furniture and interiors,4,7,Home gallery,Arrange frames at scale,Revision desk
+INT-18,Furniture and interiors,4,6,Retail interiors,Route visitors around a display,Route atlas
+INT-19,Furniture and interiors,4,8,Hotel lobby,Preview seating clusters at different hours,Material study
+INT-20,Furniture and interiors,4,5,Interior practice,Assemble a room-by-room design brief,Orbit trace
+JEW-16,Watches and jewelry,4,5,Earring boutique,Compose an asymmetric set,Material study
+JEW-17,Watches and jewelry,4,7,Enamel workshop,Fill a digital cloisonné pattern,Color wash
+JEW-18,Watches and jewelry,4,6,Collector journal,Catalog a fictional collection,Moving silhouette
+JEW-19,Watches and jewelry,4,8,Chain workshop,Compare links in motion,Route atlas
+JEW-20,Watches and jewelry,4,5,Private viewing,Select pieces for an appointment,Live score
+ART-16,Art and museums,4,5,Photography exhibition,Listen to oral histories beside portraits,Color wash
+ART-17,Art and museums,4,7,Architecture exhibition,Explore a model through cutaways,Live score
+ART-18,Art and museums,4,6,Art book fair,Build a reading list by publisher,Layered collage
+ART-19,Art and museums,4,8,Museum membership,Compare sample visitor programs,Contact sheet
+ART-20,Art and museums,4,5,Open studios,Plan a studio crawl by district,Window light
+AGE-16,Creative agencies,4,5,Animation house,Scrub an animatic beside its final cut,Field notebook
+AGE-17,Creative agencies,4,7,Strategy studio,Build a positioning workshop agenda,Track line
+AGE-18,Creative agencies,4,6,Design partnership,Explore work by collaborator,Revision desk
+AGE-19,Creative agencies,4,8,Local creative network,Assemble a team by discipline,Window light
+AGE-20,Creative agencies,4,5,Independent practice,Scope a launch in phases,Material study
+SUS-16,Sustainability,4,5,Rain garden,Explore a simulated rainfall sequence,Layered collage
+SUS-17,Sustainability,4,7,Compost collective,Arrange a fictional collection calendar,Gallery hang
+SUS-18,Sustainability,4,6,Clean transport,Compare a fleet transition timeline,Optical bench
+SUS-19,Sustainability,4,8,Seed library,Curate a seasonal seed exchange,Room study
+SUS-20,Sustainability,4,5,Impact journal,Trace a sample metric to its assumptions,Route atlas

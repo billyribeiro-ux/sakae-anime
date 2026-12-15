@@ -1,0 +1,482 @@
+FIN|Finance|Small studio owners|An invoice date moves through the cash calendar and reappears on the exported plan.
+Studio cash calendar|Open invoices|Recurring costs|Payment dates|Delay simulator|Balance timeline|Scenario comparison|Export plan
+Cash calendar/Move a late invoice and export both forecasts
+Neighborhood bank/Match a community project to its funding timeline
+Card controls/Set a travel limit and preview a sample purchase
+Payments lab/Trace a mock checkout through to settlement
+First apartment/Divide moving costs between roommates
+Freelance ledger/Match receipts to client work
+Family allowance/Build a weekly chores and savings board
+Cooperative treasury/Review a member vote on reserve use
+Market history/Annotate a fictional market cycle
+Currency desk/Compare two simulated cross-border transfers
+Subscription audit/Sort recurring charges by renewal date
+Merchant terminal/Reconcile an end-of-day register
+Retirement stories/Compare fictional household timelines
+Community grants/Allocate a fixed pool among local projects
+Household goals/Stage a shared savings milestone
+Insurance explorer/Compare exclusions in sample policies
+Expense approvals/Route a staff expense through a mock review
+Invoice design/Build a reusable billing document
+Credit union tour/Find a branch event by language
+Annual report/Trace one expenditure from summary to source
+
+MOT|Motorsport|Endurance racing fans|The highlighted circuit sector becomes a timing strip, a pit window and the selected replay.
+Night grid|Circuit sectors|Driver rotation|Tire stint|Pit window|Rival strategy|Finish order|Replay the call
+Night endurance/Compare two pit windows and replay the finish
+Rally notebook/Mark pace notes on a stage recording
+Pit crew school/Sequence a tire change against the clock
+Hill climb/Compare two lines around a hairpin
+Karting league/Build a first race weekend
+Historic paddock/Trace the lineage of a restored racer
+Electric championship/Allocate a lap energy budget
+Circuit walk/Choose a grandstand by corner view
+Race engineer/Overlay two telemetry traces
+Wet qualifying/Select a replay by rainfall intensity
+Team radio/Sync radio calls with track positions
+Desert rally/Plot a checkpoint sequence
+Driver academy/Compare training sessions
+Season almanac/Follow a constructor through the calendar
+Moto paddock/Explore rider lean angles by sector
+Sim league/Seed a virtual starting grid
+Track marshals/Explore a race day through staff portraits
+Livery archive/Compare a team’s changing colors
+Photo finish/Scrub a finish-line camera strip
+Race poster shop/Print a personalized event card
+
+AUT|Automotive|Drivers comparing vehicle interiors|A strip of upholstery stays in view as the cabin rotates and becomes the sample on the build sheet.
+Cabin reveal|Driving context|Seat geometry|Material library|Day and night|Storage test|Trim comparison|Save build sheet
+Cabin atelier/Build and save a seating and trim combination
+City electric/Preview a week of fictional charging stops
+Coachbuilder/Follow a body panel from sketch to paint
+Family wagon/Fit a weekend packing list into the trunk
+Restoration garage/Compare three eras of interior restoration
+Convertible coast/Choose a scenic demo route
+Fleet studio/Assemble a mixed delivery fleet
+Classic market/Inspect the provenance of a collector car
+Concept lab/Morph between three roof silhouettes
+Van conversion/Arrange sleeping and workspace modules
+Service journal/Create a vehicle history timeline
+Color archive/View paint finishes in changing light
+Roadster rental/Compare weekend itineraries
+Accessible mobility/Explore cabin access configurations
+Design museum/Pin a decade of dashboard design
+Audio cabin/Compare listening positions
+Compact pickup/Arrange workday cargo by task
+Driving school/Choose a lesson format and time
+Vintage electric/Explore a conversion through layered cutaways
+Local showroom/Save a test drive brief
+
+ARC|Architecture|Clients commissioning a home|A courtyard outline from the site plan stays fixed as floor plans rise and daylight moves across the walls.
+Courtyard portrait|Site limits|Client brief|Plan options|Section cut|Sun study|Material detail|Download selected plan
+Courtyard house/Choose a plan and inspect afternoon light
+Adaptive reuse/Peel back layers of a converted mill
+Public library/Map quiet and collaborative zones
+Timber school/Trace a beam through the structure
+Urban infill/Compare three street elevations
+Museum wing/Plot an accessible exhibition route
+Transit hall/Follow a commuter through the building
+Modular housing/Combine units around a shared core
+Waterfront plan/Explore public space at changing tides
+Architect portfolio/Shortlist projects by site constraint
+Passive pavilion/Compare seasonal shading studies
+Landscape practice/Stage a garden over ten years
+Historic theater/Toggle original and restored details
+Civic competition/Examine anonymous proposal boards
+Mountain shelter/Test three approaches to the entrance
+Office retrofit/Explore occupancy patterns by hour
+Facade workshop/Build a repeating screen pattern
+Campus expansion/Compare phased construction plans
+Concrete archive/Pair formwork with its cast surface
+Open house/Assemble a studio visit itinerary
+
+FAS|Luxury fashion|Visitors shopping a runway collection|A seam from the runway look becomes the guide for fabric close-ups, fit and the saved outfit.
+Runway opening|Collection story|Look selector|Pattern cutting|Cloth detail|Fit guide|Styling options|Save fitting
+Runway atelier/Save a complete look for a fitting
+Silk archive/Trace a scarf print from sketch to drape
+Tailoring salon/Compare lapel and shoulder shapes
+Leather house/Inspect stitch and hardware pairings
+Resort capsule/Pack looks for three evenings
+Vintage couture/Explore garment provenance by era
+Footwear studio/Choose a finish and sole combination
+Knitwear diary/Zoom from silhouette to individual stitch
+Bridal suite/Prepare a private appointment board
+Fashion film/Branch between two styling stories
+Denim workshop/Compare a range of washes
+Limited release/Build a collection reminder
+Textile laboratory/Layer woven patterns on a model form
+Wardrobe journal/Style one piece five ways
+Heritage trench/Follow the evolution of a cut
+Bag configurator/Choose strap length and lining
+Menswear editorial/Build a day-to-night outfit
+Repair studio/Select a repair for a sample garment
+Fragrance and fashion/Pair a scent story with a look
+Archive auction/Track a fictional runway lot
+
+HOS|Hospitality|Guests planning a restorative weekend|The room selected on a floor map determines the view, morning light and final itinerary.
+Arrival by water|Property map|Room choice|Window view|Bath ritual|Supper menu|Weekend dates|Save stay
+Island inn/Choose a room and save a weekend itinerary
+City hotel/Compare skyline views by floor
+Forest cabins/Select a cabin by walking distance
+Desert camp/Plan a sunrise excursion
+Mountain lodge/Explore rooms by season
+Urban spa/Sequence a day of treatments
+Farm stay/Match a visit to harvest activities
+Coastal retreat/Build a quiet day by the sea
+Heritage hotel/Explore a guest book by decade
+Hostel collective/Find a shared activity by interest
+Design resort/Save a room’s furniture sources
+Conference venue/Arrange a sample banquet layout
+Family resort/Build a multigenerational schedule
+Rail hotel/Compare overnight compartments
+Floating suites/Trace a guest route from pier to room
+Artists’ residency/Plan a studio stay
+Winter chalet/Compare group sleeping arrangements
+Winery guesthouse/Explore a cellar visit calendar
+Wellness lodge/Choose a screen-free weekend program
+Hotel concierge/Curate a neighborhood walk
+
+MUS|Musicians and drummers|Fans learning a drummer’s signature groove|The same four beats travel from a live take through isolated stems and into a playable practice loop.
+Live take|Artist portrait|Kit map|Isolated stems|Groove breakdown|Tempo control|Stage version|Save practice loop
+Drum room/Isolate the kick and save a practice loop
+Session drummer/Compare drum parts across three takes
+Tour diary/Follow a kit across venues
+Percussion atlas/Build a layered hand percussion pattern
+Jazz brushes/Compare textures on snare and cymbal
+Independent artist/Assemble a listening path through an album
+String quartet/Follow a motive across instruments
+Synth studio/Shape and recall a sound patch
+Jazz label/Trace musicians across recording sessions
+Festival lineup/Resolve overlapping performances
+Composer portfolio/Score a short sequence with alternate cues
+Record store/Arrange a virtual crate
+Choir archive/Follow a vocal part through a passage
+Producer desk/Compare mixes with matched playback levels
+Guitar maker/Pair a body shape with a finish
+Piano recital/Annotate a concert program
+Music video/Choose a camera for the chorus
+Orchestra hall/Explore sound from different seats
+Vinyl pressing/Follow a master recording to test pressing
+Fan club/Build a setlist and export a poster
+
+FIL|Film and entertainment|Film fans exploring how a sequence was made|One camera move links a storyboard panel, a set plan and the final shot at the same timecode.
+Opening shot|Story premise|Location scout|Storyboard|Set construction|Lighting test|Final cut|Save breakdown
+Director’s notebook/Compare a storyboard with the finished sequence
+Film festival/Build a screening schedule
+Documentary atlas/Trace interviews by location
+Animation studio/Explore a scene from blocking to lighting
+Sound stage/Layer footsteps and room tone
+Costume department/Follow a character through costume changes
+Film restoration/Compare a damaged print with a repaired frame
+Casting archive/Explore roles by ensemble overlap
+Short film anthology/Choose an ending by viewpoint
+Cinema club/Program a double feature
+Theater season/Compare sight lines for two productions
+Production design/Walk through a miniature set
+Color suite/Grade a scene for different moods
+Independent premiere/Collect a local screening pass
+Title studio/Recompose a kinetic opening credit
+Stop motion workshop/Scrub a puppet performance frame by frame
+Radio drama/Follow a story through sound cues
+Location library/Shortlist exteriors by time of day
+Dance company/Trace stage formations across a performance
+Film journal/Collect essays linked by a recurring motif
+
+TEC|Technology|Design leads evaluating a collaboration tool|An open comment remains attached to its object through revisions and becomes the final handoff note.
+Design conflict|Team context|Import sample|Place comments|Branch revision|Compare versions|Approve changes|Export handoff
+Design review/Resolve a comment through two revisions
+Cloud platform/Compare fictional workload profiles
+Robotics studio/Arrange a virtual sorting sequence
+Language app/Build a pronunciation practice deck
+Mapping tools/Compose layers into a custom atlas
+Audio hardware/Route microphones through a virtual mixer
+Font software/Test variable font axes in a poster
+Creative coding/Remix a particle sketch
+Accessibility tools/Compare high contrast interface treatments
+Research library/Cluster reading notes by topic
+Team calendar/Find a shared meeting across time zones
+Video editor/Trim clips into a ten-second reel
+Smart home/Compose a lighting scene for a room
+Data notebook/Turn a sample table into an annotated chart
+Maker hardware/Compare modular sensor layouts
+Developer platform/Test sample responses in a local playground
+Digital archive/Restore the order of scanned documents
+Remote workspace/Assign a handoff across three cities
+Photo organizer/Find a set by color and framing
+Product changelog/Replay a feature through successive versions
+
+AER|Aerospace|Visitors exploring an Earth observation mission|A single orbital arc becomes a pass timeline and then the scan line of the selected image.
+Earthrise|Mission purpose|Satellite anatomy|Orbit viewer|Observation window|Image reveal|Season comparison|Save observation
+Earth observatory/Choose an orbital pass and compare seasonal imagery
+Civil aviation museum/Trace the history of a passenger cabin
+Airline fleet/Compare cabin plans across aircraft
+Glider club/Explore recorded flight paths
+Planetarium/Build a night sky program
+Lunar exhibit/Trace a sample from collection to museum
+Space telescope/Blend three observation bands
+Balloon festival/Follow an illustrated dawn ascent
+Astronaut diary/Explore a day in orbit
+Airport design/Map a passenger journey through a terminal
+Weather satellite/Play a cloud sequence across hemispheres
+Aviation archive/Compare historical route maps
+Microgravity lab/Explore a simulated floating sculpture
+Aircraft interiors/Choose a lighting scheme for a long flight
+Solar observatory/Trace an event across archived frames
+Flight photography/Match aerial photographs to landscapes
+Space habitat/Arrange a crew recreation area
+Constellation guide/Identify seasonal patterns in a star field
+Research aircraft/Follow a fictional climate survey
+Airship history/Reconstruct a passenger voyage from tickets
+
+GAM|Gaming|Players curious about an original puzzle game|A wheel of colored tiles becomes the map, then the playable level and finally a shareable solution.
+Puzzle invitation|World map|Rule discovery|Guided move|Practice board|Full puzzle|Solution replay|Share puzzle
+Prism orchard/Solve a rotating tile puzzle and share the result
+Cloud courier/Chart a delivery route among floating islands
+Lantern garden/Grow a path by arranging light
+Rhythm ferry/Match a beat to move a boat
+Paper city/Fold streets to connect two neighborhoods
+Sound maze/Find a path using directional tones
+Alpine builder/Balance a village on a hillside
+Museum mystery/Order clues into a timeline
+Orbit weaver/Draw a repeating orbital pattern
+Midnight bakery/Sequence orders before sunrise
+Coral keeper/Assemble a reef from modular forms
+Railway puzzle/Set switches for a station arrival
+Moss library/Sort magical books by visual clues
+Tiny orchestra/Conduct an ensemble with simple gestures
+Wind garden/Place fans to guide seeds
+Skybound league/Build a fictional team roster
+Tidal chess/Explore a board that changes with the tide
+Clock shop/Synchronize a row of swinging pendulums
+Doodle race/Draw a track and replay a marble run
+Indie arcade/Curate a local multiplayer night
+
+SPO|Sports and athletes|Supporters studying a runner’s season|A runner’s lane curves into a season graph and straightens back into the selected finish replay.
+Starting blocks|Runner profile|Training calendar|Race selection|Split comparison|Form study|Finish replay|Save race card
+Track season/Compare race splits and save a finish card
+Basketball court/Replay an original passing pattern
+Football club/Build a matchday route for supporters
+Surf journal/Compare waves from an invitational
+Climbing hall/Trace routes by hold color
+Cycling tour/Explore elevation across stages
+Rowing crew/Synchronize an animated eight
+Tennis archive/Compare fictional rally patterns
+Gymnastics studio/Scrub a floor routine by element
+Community pool/Build a weekly lane schedule
+Skate park/Assemble a camera line through the park
+Sailing regatta/Replay recorded positions around a buoy
+Snowboard park/Choose a camera angle on a run
+Baseball stadium/Compare seats by field view
+Para sport festival/Filter events by access features
+Hockey season/Map a team’s away itinerary
+Beach volleyball/Explore court coverage by rally
+Trail running/Pin photographs along a course
+Fencing photography/Explore a sequence of athlete portraits
+Community athletics/Choose a volunteer shift for a meet
+
+PHO|Photography|Editors assembling a photo essay|One selected frame travels from the contact sheet into the crop editor and the final printed spread.
+Cover image|Assignment notes|Contact sheet|Select frames|Crop and scale|Pair images|Proof sequence|Export layout
+Photo desk/Edit a contact sheet into a printable sequence
+Street diary/Retrace a walk by camera position
+Portrait room/Compare studio lighting arrangements
+Landscape archive/Match viewpoints across seasons
+Darkroom guide/Explore a simulated exposure strip
+Wedding studio/Choose a sample album sequence
+Underwater portfolio/Filter frames by depth and hue
+Architecture lens/Compare perspective corrections
+Fashion campaign/Select companion frames for a spread
+Aerial survey/Match a detail to a wider landscape
+Analog camera club/Pair grain and contrast treatments
+Print shop/Preview paper and border combinations
+Wildlife journal/Assemble a field observation log
+Photo grant/Review a fictional submission sequence
+Night exposure/Blend a city light trail
+Family archive/Restore dates on a sample contact sheet
+Food photographer/Compose a tabletop scene
+Sports photographer/Select the decisive frame in a burst
+Travel zine/Arrange a two-page city spread
+Museum imaging/Inspect a print at archival scale
+
+BEA|Beauty and cosmetics|Shoppers choosing a color collection|A pigment dot expands into a texture study and reappears as the marker for each saved swatch.
+Color portrait|Pigment origins|Texture study|Swatch library|Lighting switch|Finish comparison|Palette assembly|Save palette
+Pigment library/Compare finishes and save a color palette
+Fragrance house/Compose a scent profile from notes
+Hair studio/Collect silhouettes for a salon visit
+Nail lacquer/Build a five-color manicure board
+Soap maker/Trace ingredients to a batch story
+Makeup artist/Rebuild a stage look from layers
+Refill station/Explore reusable container sizes
+Brush workshop/Pair brush shapes with sample strokes
+Lip color atlas/Compare a shade under three lights
+Packaging studio/Customize a gift sleeve
+Beauty editorial/Collect looks from a seasonal issue
+Spa boutique/Arrange a gift collection
+Botanical scents/Map a fragrance to its garden
+Backstage journal/Follow a look from sketch to runway
+Mirror studio/Explore warm and cool vanity lighting
+Textured hair stories/Discover artist portfolios by style
+Mineral color/Blend a digital powder gradient
+Perfume archive/Trace a recurring note by decade
+Salon collective/Match a portfolio to an open appointment
+Cosmetic case/Arrange travel items by dimensions
+
+FOO|Food and restaurants|Diners planning a shared meal|The selected harvest item stays highlighted through the kitchen, menu and final table card.
+Kitchen opening|Farm map|Harvest calendar|Ingredient choice|Chef technique|Dish pairing|Table selection|Save menu
+Seasonal table/Build a menu around a harvest ingredient
+Sourdough bakery/Compare crumb textures by loaf
+Coffee roaster/Map a tasting flight by origin
+Tea house/Arrange a tea ceremony sequence
+Neighborhood bistro/Plan a sample table reservation
+Ice cream parlor/Pair scoops with toppings
+Pizza workshop/Compose a half-and-half pizza
+Fish market/Trace a fictional morning delivery
+Dumpling guide/Fold an illustrated dumpling
+Chocolate maker/Compare tasting notes across origins
+Supper club/Match a menu to a guest chef
+Cookbook studio/Scale an ingredient list for a group
+Urban market/Plan a route through vendor stalls
+Orchard press/Compare seasonal juice blends
+Street food trail/Build a neighborhood tasting walk
+Test kitchen/Annotate a dish through prototype rounds
+Olive estate/Trace a harvest through the press
+School lunch/Arrange a colorful lunch tray
+Ceremonial dining/Explore the meaning of a festive table
+Community kitchen/Plan a shared cooking shift
+
+TRA|Travel and exploration|Rail travelers choosing a slow route|The route line unfolds into a timetable and returns as the spine of a saved trip.
+Departure hall|Route atlas|Stop selection|Timetable|Window views|Local walks|Overnight stops|Save itinerary
+Slow rail/Sequence stopovers and export a rail itinerary
+Island crossing/Compare ferry arrival stories
+Mountain journal/Follow a photographer across elevations
+City guide/Build a rainy day itinerary
+National park/Compare seasonal viewpoints
+Coast road/Choose overlooks for a photo drive
+Cycling holiday/Select a tour by landscape
+Museum weekend/Plan visits around opening hours
+Desert archive/Explore stories by recorded location
+Harbor town/Trace a day of local markets
+Accessible travel/Filter a sample guide by access needs
+Northern lights/Explore a night sky photo calendar
+River cruise/Sequence excursions along the route
+Backpacking memoir/Follow a trip through postcards
+Language travel/Collect phrases by neighborhood
+Cultural exchange/Match hosts to fictional workshop interests
+Geology trail/Pin formations on a terrain model
+Bookshop tour/Assemble a literary walk
+Festival calendar/Find events along a chosen journey
+Travel journal/Turn a route into a printable keepsake
+
+INT|Furniture and interiors|Residents designing a compact room|A floor grid rises into a furnished room and flattens into a dimensioned layout.
+Empty room|Daily routine|Room dimensions|Furniture placement|Lighting moods|Fabric swatches|Walkthrough|Export floor plan
+Small apartment/Arrange furniture and save a floor plan
+Chair workshop/Compare joints in an exploded view
+Lighting brand/Preview a pendant at different heights
+Kitchen studio/Assemble a modular cabinet wall
+Office landscape/Compare team desk configurations
+Rug atelier/Scale a weave against a sofa
+Ceramics house/Compose a table setting
+Outdoor studio/Arrange a terrace for guests
+Children’s room/Preview a desk as the room changes
+Shelving system/Fit books into a modular wall
+Vintage showroom/Trace a design through its restorations
+Bathroom gallery/Pair stone and metal finishes
+Textile library/Save fabric samples by color family
+Home audio/Explore listening positions in a lounge
+Work chair/Compare adjustment ranges
+Wood studio/Follow a plank into a finished table
+Home gallery/Arrange frames at scale
+Retail interiors/Route visitors around a display
+Hotel lobby/Preview seating clusters at different hours
+Interior practice/Assemble a room-by-room design brief
+
+JEW|Watches and jewelry|Collectors commissioning a mechanical watch|A sweeping hand points to the active part, then marks each choice on the commission sketch.
+Dial reveal|Design lineage|Movement layers|Escapement study|Dial selection|Strap pairing|Wrist preview|Save commission
+Watchmaker/Inspect a movement and save a custom watch
+Stone archive/Compare cuts under rotating light
+Ring atelier/Pair a setting with a band
+Vintage chronographs/Explore dial layouts by decade
+Silver studio/Trace a piece from wire to final polish
+Engraving house/Preview a monogram on metal
+Bracelet collection/Arrange charms into a personal sequence
+Pocket watch museum/Follow an inscription through an archive
+Pearl strand/Build a graduated pattern
+Gem photography/Inspect facets at increasing magnification
+Time zone watch/Set a second city on a sample dial
+Jewelry repair/Explore a restoration record
+Brooch gallery/Compare silhouettes on three fabrics
+Wedding bands/Design a complementary pair
+Dive watch archive/Trace bezel design through generations
+Earring boutique/Compose an asymmetric set
+Enamel workshop/Fill a digital cloisonné pattern
+Collector journal/Catalog a fictional collection
+Chain workshop/Compare links in motion
+Private viewing/Select pieces for an appointment
+
+ART|Art and museums|Visitors curating a small personal exhibition|A motif cropped from a work guides the next room selection and returns on the visitor’s gallery card.
+Opening work|Artist context|Detail lens|Motif trail|Related works|Room map|Personal hang|Save gallery card
+Museum after hours/Curate a miniature exhibition around one motif
+Sculpture park/Map a walk by material
+Contemporary gallery/Compare installation views by room
+Print workshop/Layer a three-color poster
+Artist archive/Trace a recurring symbol across decades
+Conservation lab/Reveal illustrated restoration layers
+Public murals/Explore a neighborhood by artist
+Sound installation/Arrange a spatial listening route
+Design biennial/Build a pavilion shortlist
+Textile museum/Inspect warp and weft at scale
+Digital exhibition/Compose a generative wall work
+Community arts/Choose a local workshop
+Curator’s journal/Pair two works across centuries
+Ceramics museum/Rotate a vessel to inspect its signature
+Children’s gallery/Find hidden shapes in original illustrations
+Photography exhibition/Listen to oral histories beside portraits
+Architecture exhibition/Explore a model through cutaways
+Art book fair/Build a reading list by publisher
+Museum membership/Compare sample visitor programs
+Open studios/Plan a studio crawl by district
+
+AGE|Creative agencies|Brand teams looking for a creative partner|An annotated client request follows the work through rejected drafts, the final campaign and a new brief.
+Campaign reveal|Client question|Audience research|Concept routes|Prototype|Channel rollout|Results review|Draft inquiry
+Brand practice/Compare creative routes and draft a client inquiry
+Motion studio/Build a reel around a chosen technique
+Spatial design/Explore a pop-up from plan to opening
+Type foundry/Test lettering on different surfaces
+Digital product studio/Trace a task through prototype revisions
+Film production/Match a director to a storyboard
+Illustration agency/Shortlist artists by medium
+Sound identity/Compare sonic signatures in context
+Exhibition studio/Plan a visitor path through a stand
+Packaging design/Preview shelf presence at three scales
+Research consultancy/Explore a fictional interview synthesis
+Editorial studio/Sequence a magazine cover system
+Social campaign/Adapt a composition across formats
+Event producers/Assemble a show running order
+Photography collective/Save a treatment for a sample brief
+Animation house/Scrub an animatic beside its final cut
+Strategy studio/Build a positioning workshop agenda
+Design partnership/Explore work by collaborator
+Local creative network/Assemble a team by discipline
+Independent practice/Scope a launch in phases
+
+SUS|Sustainability|Residents choosing a restoration project|A boundary on the watershed map becomes the edge of a field photograph and returns on the volunteer plan.
+River portrait|Watershed map|Baseline observations|Restoration options|Seasonal effects|Field evidence|Volunteer calendar|Save field day
+River restoration/Choose a habitat project and save a field day
+Circular design/Follow a reclaimed material across products
+Solar cooperative/Explore a fictional neighborhood energy balance
+Community garden/Plan a shared plot by season
+Urban trees/Compare canopy shade across streets
+Reusable packaging/Trace a container through return cycles
+Wetland journal/Compare seasonal field recordings
+Local repair/Find a repair workshop by object
+Textile reuse/Route fabric offcuts into new patterns
+Marine observatory/Explore sample shoreline survey records
+Food rescue/Match a sample surplus to collection windows
+Wind farm diary/Explore a turbine through maintenance seasons
+Bicycle network/Compare illustrative neighborhood routes
+Wildlife corridor/Join habitat patches on a sample map
+Materials passport/Inspect a building component’s reuse history
+Rain garden/Explore a simulated rainfall sequence
+Compost collective/Arrange a fictional collection calendar
+Clean transport/Compare a fleet transition timeline
+Seed library/Curate a seasonal seed exchange
+Impact journal/Trace a sample metric to its assumptions
