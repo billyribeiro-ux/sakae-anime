@@ -1,0 +1,18 @@
+{
+  "id": "SFT-01-O1012",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Ink",
+  "collection": "type",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "brand": "Ink Novalith",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo",
+    "gsap"
+  ],
+  "prompt": "Build a living variable type study of Ink. Successive impressions drift out of register. Give it a button to bleed and reverse the physical effect. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Use the visual behavior of Ink as a mechanism. Cycle the moving type over 3.21s toward rotate(-16deg) scale(.83), then transition to rotate(25deg) skewX(-15deg) on demand. Stack the figure at 390×844 and recompose at 1440×900. Disable loops for reduced motion and release all animations on removal."
+}

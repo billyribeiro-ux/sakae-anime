@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O031",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Nightjar Studio",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "repair_archetype": "responsive_overflow",
+  "broken_snippet_summary": "Chromium 390×844: scrollWidth=444, button height=26px",
+  "prompt": "User — The Nightjar Studio proof for “Spectra” needs a repair. Keep a prism splitting into glass ribbons as the focal point of this film negative.\n<section style=\"width:100vw;padding-inline:27px\"><button style=\"height:26px\">Switch proof</button></section>\nAssistant — Can you share the first diagnostic or measurement?\nUser — Chromium 390×844: scrollWidth=444, button height=26px\nRestore a stable phone composition and a touch-safe switch. No scroll masking. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "Content-box padding adds to the full viewport width. The fixed button height also fails the 44px minimum. Use flexible tracks and intrinsic padding.\nNightjar Studio frames a prism splitting into glass ribbons through nested cubic wave fronts, with a 6s ease-in-out movement toward rotate(-18deg). The paper and ink share a scoped OKLCH mix.\n390×844 stacks the composition, 768×1024 widens the art and 1440×900 uses left specimen with a right-hand key. Reduced motion holds the still. The reported failure only covers the supplied probe.\nUnmount removes the CSS animation and native listeners with their elements."
+}

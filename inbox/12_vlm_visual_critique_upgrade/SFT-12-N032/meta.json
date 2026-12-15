@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N032",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "gemini-neon",
+  "brand": "Kino Lichtspiel",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Dead static hero fold leaving 45% empty black void on 1440x900 desktop",
+    "Abrupt un-choreographed projector list lacking rotary-shutter kinetic feedback",
+    "Unaligned foot-lambert luminance and lamp-hour ratios missing tabular-nums"
+  ],
+  "prompt": "Audit the rendered screenshot of Kino Lichtspiel's Zurich 70mm/35mm projection booth maintenance console. Diagnose the 45% empty black void above the fold, static un-choreographed projector specs, and unaligned lamp-hour figures. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH 35mm cinema noir styling, Fraunces + JetBrains Mono tabular readouts, kinetic rotary-shutter SVG diagram, 54px booth selector tabs, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP shutter rotation, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: Nearly half of the 1440x900 hero fold is dead black space, projector data loads statically, and foot-lambert/hour metrics lack tabular alignment. (b) Metaphor & OKLCH/Typography Upgrade: Pair the projection manifesto directly with a live rotating 180-degree shutter diagram on deep noir graphite (oklch(0.11 0.008 260)) with safelight amber accents (oklch(0.78 0.16 70)) and Fraunces display type. (c) Responsive & Reduced-Motion Architecture: Mobile-first 54px booth tabs and shutter monitor stack cleanly at 390x844 and split 2-column at 1200px+ with 0px overflow; prefers-reduced-motion halts the shutter rotation. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

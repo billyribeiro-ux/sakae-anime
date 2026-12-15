@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O1004",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Thud",
+  "collection": "type",
+  "teacher_model": "openai",
+  "visual_world": "kinetic_brutalism",
+  "brand": "Thud Novalith",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/unbounded"
+  ],
+  "prompt": "Build a living variable type study of Thud. Concrete letters strike a shock absorber. Give it a button to crush and reverse the physical effect. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Use the visual behavior of Thud as a mechanism. Cycle the moving type over 2.69s toward translateY(93px) scaleY(.61), then transition to scaleX(.7) scaleY(1.58) translateY(-42px) on demand. Stack the figure at 390×844 and recompose at 1440×900. Disable loops for reduced motion and release all animations on removal."
+}

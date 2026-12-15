@@ -1,0 +1,12 @@
+{
+  "id": "SFT-03-O001",
+  "department": "03_glsl_shaders_image_planes",
+  "tier": "T3",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "openai",
+  "brand": "Stillwell Film Laboratory",
+  "requires_webgl": true,
+  "libraries": ["svelte", "three", "gsap"],
+  "prompt": "Design Black Dailies for Stillwell Film Laboratory, an optical test plate where separate pools of liquid silver coalesce in simulated darkroom light. Pair a full liquid-metaball viewport with editorial darkroom notes, a live exposure control and a freeze control. Build offline in Svelte 5.61.0 with one Three.js WebGL2 canvas and one GSAP ticker. Use compact raymarched smooth-min SDFs, procedural reflections, Fresnel and RGB dispersion. Build mobile-first at 390×844, 768×1024 and 1440×900, with 0px horizontal overflow, CLS ≤ 0.05, 44×44px touch controls, an @media (hover: hover) and (pointer: fine) guard, 100dvh framing, clamp() type and scoped OKLCH CSS. Provide an accessible poster, a settled reduced-motion frame, a viewport-adaptive GPU budget with DPR ≤ 2, context recovery and deterministic unmount.",
+  "think": "Metaphor: drops of darkroom silver close a narrow neck under tungsten inspection bars. Math: polynomial smooth-min joins the moving spheres, central differences recover their normal, a fourth-power grazing response and offset reflection samples reveal the edge, and exposure eases with power3.out. Responsive: stack at 390×844, then use a two-column optical bench at 768×1024 and 1440×900; reduce backing resolution and draw once at the settled time under reduced motion, with a gradient poster for context loss. Teardown: disconnect both observers, abort listeners, remove the GSAP ticker callback, kill its exposure tween, dispose plane and shader, and release the renderer and context."
+}

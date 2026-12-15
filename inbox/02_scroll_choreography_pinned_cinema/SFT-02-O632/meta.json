@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O632",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T3",
+  "title": "Plum Snow",
+  "collection": "expeditions",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "brand": "Plum Snow Reserve",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/cormorant-garamond"
+  ],
+  "prompt": "Make a three-position scroll expedition through Plum Snow, with handmade silhouettes of a flowering plum in winter. Name the stops Old branch, Petal and Snow cloud. Support stepping and returning without a wheel. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Frame a flowering plum in winter as a moving diorama. Scroll advances a camera with a 45% push. Shift the sky and foreground in opposition and let the closest details drift on an independent ease. Use a central crop at 390×844 and a wide scene at 1440×900."
+}

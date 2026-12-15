@@ -1,0 +1,18 @@
+{
+  "id": "SFT-11-O512",
+  "department": "11_cross_domain_experimental_mashups",
+  "collection": "sound",
+  "title": "Coda",
+  "brand": "Coda Woodcut",
+  "tier": "T2",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "Web Audio"
+  ],
+  "prompt": "Create “Coda” in Svelte 5.61.0. Animate dancing mallets as a playable instrument with pitch adjustment and a silent preview. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Visualize dancing mallets with a slow oscillation and superimposed analyser energy. Shape the eight notes at 187 ms intervals using a 21 ms onset and exponential decay. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

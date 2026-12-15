@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N006",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "gemini-neon",
+  "brand": "Baukunst & Söhne",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis"],
+  "prompt": "Build a structural engineering monograph for Baukunst & Söhne featuring scroll-scrubbed mechanical brass-drum odometers (scroll.counter-odometer-scrub) tracking cantilever span, tendon load, and UHPC strength across three Alpine concrete crossings. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker + Lenis + ScrollTrigger sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: A cast-concrete and brushed-brass structural load-cell console where mechanical digit wheels roll smoothly to register span, tendon kilonewtons, and concrete MPa across bridge monographs. (b) Kinematics & Math: One gsap.ticker loop drives Lenis and ScrollTrigger; scrub progress interpolates span (184->312m), load (42800->78950kN), and strength (85->108MPa) while each wheel translates vertically by -digit*10%. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the editorial header and brass console with 44px controls; tablet reveals a 3-column milestone ledger; desktop frames a 100dvh 2-column architectural spread; prefers-reduced-motion disables wheel transitions for instant values. (d) Deterministic Teardown: {@attach} cleanup removes gsap.ticker callback and updateRoot, reverts GSAP context, kills and disables ScrollTrigger, destroys Lenis, and sleeps gsap.ticker."
+}

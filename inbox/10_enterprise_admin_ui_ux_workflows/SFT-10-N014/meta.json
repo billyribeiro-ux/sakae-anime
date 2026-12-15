@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N014",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "kinetic_brutalism",
+  "teacher_model": "gemini-neon",
+  "brand": "NetzWerk 50Hz",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build a regional 380kV grid substation load-balancing desk for NetzWerk 50Hz in a kinetic brutalism visual world. Use stark industrial slate-white, brutal 2px charcoal structural frames, high-voltage electric lime and fault crimson accents, Unbounded + Archivo + JetBrains Mono typography, a sticky 60px topbar with Cmd+K palette, a live d3-shape 50.00Hz grid frequency deviation trace with GSAP-animated phase-load meters and oscilloscope sweep, filterable substation bays with guarded View Transitions, and an @starting-style tie-breaker control drawer. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A brutalist 380kV European grid dispatch wall with 2px iron framing, electric-lime nominal status blocks, and live 50.00 Hz frequency telemetry. (b) Kinematics & Math: d3-scale and d3-shape trace real-time mHz grid frequency deviation while a scoped GSAP context drives rhythmic 3-phase transformer load bars, a 50Hz oscilloscope cursor, and breaker sync strobes. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks substation bays and frequency telemetry with 44px controls; desktop reveals a heavy two-column grid-control desk; prefers-reduced-motion settles ambient motion. (d) Deterministic Teardown: {@attach} cleanup unregisters keydown listeners, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

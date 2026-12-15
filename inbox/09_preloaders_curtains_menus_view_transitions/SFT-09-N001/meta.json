@@ -1,0 +1,12 @@
+{
+  "id": "SFT-09-N001",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "gemini-neon",
+  "brand": "Atelier Cellule",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "ogl"],
+  "prompt": "Build an archival 35mm optical printer showcase for Atelier Cellule featuring a procedural OGL film-burn shader transition (transition.film-burn) with FBM halogen flare, amber edge-fog, and GSAP-tweened reel splice controls. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, static fallback, and full WebGL + RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Parisian optical printer gate where switching between archival nitrate reels ignites an organic amber halogen film-burn across the frame. (b) Kinematics & Math: One gsap.ticker loop drives a ResizeObserver-sized OGL FBM noise shader while GSAP timelines tween uBurn from 0.12 to 1.25 and back during reel switches. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the editorial header and projector gate with 44px reel buttons; desktop frames a 100dvh 2-column darkroom; prefers-reduced-motion hides WebGL and switches chapters instantaneously. (d) Deterministic Teardown: {@attach} cleanup disconnects ResizeObserver, removes gsap.ticker, disposes OGL program and geometry, invokes WEBGL_lose_context, reverts GSAP context, clears globalTimeline, and sleeps gsap.ticker."
+}

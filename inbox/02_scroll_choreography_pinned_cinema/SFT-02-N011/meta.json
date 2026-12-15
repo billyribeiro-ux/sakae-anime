@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N011",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "gemini-neon",
+  "brand": "Pellicule 70",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis"],
+  "prompt": "Build a 70mm nitrate film vault showcase for Pellicule 70 featuring scroll-velocity skew kinematics (scroll.velocity-skew) that elastically shear contact-sheet plates proportionally to Lenis scroll velocity via GSAP quickTo. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker + Lenis + ScrollTrigger sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: A Lyon 70mm film transfer vault where large-format contact strips shear elastically with scroll momentum like high-inertia intermittent film pull-down. (b) Kinematics & Math: One gsap.ticker loop drives Lenis and ScrollTrigger; Lenis velocity is mapped and clamped to [-10deg, +10deg] and fed into gsap.quickTo(..., 'skewY', { duration: 0.35, ease: 'power3.out' }). (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the hero and contact strips with 44px controls; desktop frames a 100dvh 2-column vault; prefers-reduced-motion locks skew to 0deg. (d) Deterministic Teardown: {@attach} cleanup removes gsap.ticker, reverts GSAP context, kills and disables ScrollTrigger with syncInterval disabled, destroys Lenis, and sleeps gsap.ticker."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N012",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "gemini-neon",
+  "brand": "BahnZeit",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis"],
+  "prompt": "Build a Swiss railway timetable press showcase for BahnZeit featuring scroll-accelerated Canvas2D speed lines (scroll.speed-lines) synced to Lenis scroll velocity alongside high-contrast clock-face corridor schedules. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker + Lenis + ScrollTrigger sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: A Bernese Swiss railway timetable monograph where crisp horizontal slipstream speed lines race across an engineered paper grid as trains enter Alpine base tunnels. (b) Kinematics & Math: One gsap.ticker loop drives Lenis and a DPR-clamped Canvas2D renderer updating 48 velocity streaks whose length and velocity scale with decayed Lenis scroll velocity. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the timetable hero and speed canvas with 44px controls; tablet unlocks a 3-column clock-face schedule; desktop frames a 100dvh 2-column spread; prefers-reduced-motion hides the animated canvas. (d) Deterministic Teardown: {@attach} cleanup removes gsap.ticker and resize/visibility listeners, reverts GSAP context, kills and disables ScrollTrigger with syncInterval disabled, destroys Lenis, and sleeps gsap.ticker."
+}

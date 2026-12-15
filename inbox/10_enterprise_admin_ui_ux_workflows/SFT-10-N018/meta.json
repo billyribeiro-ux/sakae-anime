@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N018",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "gemini-neon",
+  "brand": "Sylva Ledger",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build a satellite LiDAR carbon forest verification MRV ledger for Sylva Ledger in an organic botanical fluid visual world. Use living moss-parchment light surfaces, soft sage cards, deep cedar-pine ink, canopy emerald accents, Fraunces + Plus Jakarta Sans + JetBrains Mono typography, a sticky 60px topbar with Cmd+K palette, a live d3-shape biomass carbon-sequestration area curve with GSAP-animated canopy density meters and LiDAR pass sweep, filterable forest parcels with guarded View Transitions, and an @starting-style MRV registry minting drawer. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A sunlit botanical forestry MRV registry printed on moss-tinted parchment where satellite LiDAR canopy scans verify real carbon sequestration parcels. (b) Kinematics & Math: d3-scale and d3-shape plot annual biomass tCO2e accrual while a scoped GSAP context gently animates canopy-density bars, a LiDAR orbital pass sweep, and sensor-mesh heartbeats. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks forest parcels and biomass telemetry with 44px controls; desktop reveals a two-column MRV audit workspace; prefers-reduced-motion freezes ambient loops. (d) Deterministic Teardown: {@attach} cleanup unregisters keydown listeners, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-07-O614",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Hill bell",
+  "brand": "Hill bell Outpost",
+  "collection": "trails",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "prompt": "Design “Hill bell” for Hill bell Outpost. Explore three imagined sound walk sites and their field notes. Move a symbol to each site and toggle an adjustable range circle. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Hill bell is an interactive natural history plate about sound walk. Place a chime on a triangulated color map. Use direct plot selection and reveal the active site in a high-contrast beacon. Ease in the illustration with a gentle cubic rise. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave transitions and animation lifetimes to the owning DOM elements."
+}

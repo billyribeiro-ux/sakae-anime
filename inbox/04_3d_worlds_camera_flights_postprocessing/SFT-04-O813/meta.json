@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O813",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "title": "Chord bridge",
+  "brand": "Chordbridge Vector Signal",
+  "collection": "robotics",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "museum_warm_alabaster",
+  "libraries": [
+    "svelte",
+    "@fontsource/cormorant-garamond",
+    "three"
+  ],
+  "prompt": "Create “Chord bridge” for Chordbridge Vector Signal. Depict a suspended roadway bending into a tensile arch. Provide a “Tilt view” toggle. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Tie each cross brace to a parabola and rock its road deck about the long axis. At 390×844, place the subject and control within one viewport. At 1440×900, use a side-by-side composition. Approach the selected state with 1 − exp(−7Δt) and settle immediately for reduced motion. Cancel the frame, disconnect both observers, abort listeners and release the WebGL resources."
+}

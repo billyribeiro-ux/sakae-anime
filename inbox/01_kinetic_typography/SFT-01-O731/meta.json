@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O731",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "After Image",
+  "collection": "playbills",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "After Image Editions",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Art direct a typographic concert bill for After Image, film with live score at Palace Screen. Make the print feel like a springing baseline, at 94 beats per minute. Include a programme with the two pieces A city remembers and Last exposure. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Use a springing baseline as the movement score. Three beats at 94 BPM define the alternate phase with half beat offsets. Design the fixed physical bill in SVG before stretching it between a portrait 390×844 sheet and a 1440×900 marquee. Pause animations for reduced motion and cancel on removal."
+}

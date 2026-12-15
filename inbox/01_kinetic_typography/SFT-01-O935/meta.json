@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O935",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Tin Foil",
+  "collection": "printshop",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Tin Foil at Nightfall",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Design a motion print for Tin Foil on Silver laminate. Build tight SVG type, cobalt and frost layers and an accessible button for the print notes. A folded sheet casts a second blue shadow. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Simulate fresh ink with moving separations. Move display lettering by scaleX(.73) translateX(-42px) and pivot a plate using skewY(22deg). Stack a slim masthead above the 390×844 sheet and reset the imposition at 1440×900. CSS-only loops release on removal and stop for reduced motion."
+}

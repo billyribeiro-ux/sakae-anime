@@ -1,0 +1,12 @@
+{
+  "id": "SFT-09-N008",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "gemini-neon",
+  "brand": "Botanica Velour",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "ogl"],
+  "prompt": "Build a botanical extract house showcase for Botanica Velour featuring an OGL domain-warped liquid ink-bleed curtain preloader and transition (preloader.liquid-ink-bleed) with feathered pigment fronts. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, static fallback, and full WebGL + RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Grasse botanical tincture atelier where viscous chlorophyll and resin ink bleed organically across damp fibers to unveil each extract. (b) Kinematics & Math: One gsap.ticker loop drives a ResizeObserver-sized OGL 4-octave FBM domain-warped ink shader while GSAP tweens uReveal across radial capillary thresholds. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the header and ink vessel with 44px controls; desktop frames a 100dvh 2-column spread; prefers-reduced-motion hides WebGL for static extract swaps. (d) Deterministic Teardown: {@attach} cleanup disconnects ResizeObserver, removes gsap.ticker, disposes OGL program and geometry, invokes WEBGL_lose_context, reverts GSAP context, clears globalTimeline, and sleeps gsap.ticker."
+}

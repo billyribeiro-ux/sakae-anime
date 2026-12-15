@@ -1,0 +1,17 @@
+{
+  "id": "SFT-06-O913",
+  "department": "06_svg_architectural_morph",
+  "collection": "puppets",
+  "title": "Flamingo",
+  "brand": "Flamingo Pavilion",
+  "tier": "T2",
+  "visual_world": "museum_warm_alabaster",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader"
+  ],
+  "prompt": "Create “Flamingo” in Svelte 5.61.0. Stage a jointed shadow puppet. A dancer in pink balances on one leg. Give the audience a control labeled “Bow”. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Let the silhouette breathe in the spotlight. Rotate the cutouts on registered pins with a slow sine-like ease, offset the second movement and use a spring curve for the reveal. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

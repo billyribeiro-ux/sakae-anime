@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O1457",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "collection": "scrolls",
+  "title": "Wave press",
+  "brand": "Wave press Studio",
+  "tier": "T2",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Create “Wave press” in Svelte 5.61.0. Build an interactive rotating screen. A wave of cobalt ink opens around a central pin. Pin the drawing and let scrolling unfold its elements. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "A wave of cobalt ink opens around a central pin. Layer a constant-speed Web Animations rotation with a clamped scroll fraction applied at the hinge of each blade. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

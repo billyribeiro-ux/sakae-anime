@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O925",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Twin Key",
+  "brand": "Twin Key Pavilion",
+  "collection": "tickets",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Build Twin Key for the Midnight Fair. Assign one of twelve numbered lockers, show a claim check, then release it. Prevent issuing occupied numbers. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Twin Key takes the form of a locker counter exhibit. Link each key to its numbered door. Swap the grid for a detachable graphic key upon confirming. Enter via scaleY(.57) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1fr 1.6fr columns at 1440×900."
+}

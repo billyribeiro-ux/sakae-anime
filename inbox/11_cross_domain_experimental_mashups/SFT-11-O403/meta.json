@@ -1,0 +1,17 @@
+{
+  "id": "SFT-11-O403",
+  "department": "11_cross_domain_experimental_mashups",
+  "collection": "audio",
+  "title": "Vellum",
+  "brand": "Vellum Editions",
+  "tier": "T3",
+  "visual_world": "museum_warm_alabaster",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Create “Vellum” in Svelte 5.61.0. Make a folding vellum fan respond to a user-activated Web Audio score. Offer a silent preview, an adjustable pulse and a stop control. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Shape a folding vellum fan with FFT magnitudes over a timed eight-note pattern. A short exponential attack and release smooth each voice. Close the audio context, clear scheduling and disconnect observation on exit. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-09-O1215",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "title": "Index Key",
+  "brand": "Index Key Atlas Series",
+  "collection": "dataart",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/inter",
+    "d3-shape"
+  ],
+  "prompt": "Build Index Key for the dataart collection. Convert synthetic price springs readings to a layered print. Isolate groups, adjust the mapping and resample. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Index Key takes the form of a price springs exhibit. Build 8 paths with D3 curveBumpY from 14 phase-shifted samples. Sweep the selected traces into view. Enter via scaleY(.57) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.67fr minmax(318px,1fr) columns at 1440×900."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N020",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "iridescent_chromatic_light",
+  "teacher_model": "gemini-neon",
+  "brand": "SpectraGlass Murano",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Generic AI SaaS rainbow pill buttons and blurry symmetric glassmorphic cards cheapening architectural glazing craft",
+    "Unreadable white wavelength specs laid over bright cyan/amber gradients without a deep-basalt badge scrim",
+    "Unaligned transmission percentages and millimeter laminate gauges missing tabular-nums"
+  ],
+  "prompt": "Audit the rendered screenshot of SpectraGlass Murano's Venetian dichroic glazing dossier. Diagnose the generic SaaS rainbow pill clichés, blurry symmetric cards, unscrimmed gradient labels, and unaligned optical specs. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH graphite and iridescent spectral plates, Syne + JetBrains Mono tabular metrics, sharp 0px architectural borders, 54px touch tabs, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP caustic sweep, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The prior glazing page uses stock SaaS rainbow pills, soft 24px glass cards, and un-scrimmed gradient captions that erode architectural precision. (b) Metaphor & OKLCH/Typography Upgrade: Reframe the catalog as a Murano optical specification sheet on deep graphite (oklch(0.1 0.014 272)) with sharp 0px dichroic sample plates, protective dark caption pills, Syne Variable headings, and tabular JetBrains Mono transmission specs. (c) Responsive & Reduced-Motion Architecture: Mobile-first 54px pane tabs and 3-column optical metric strip fit 390x844 at 0px overflow and split 2-column at 1200px+; prefers-reduced-motion hides the caustic sweep. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-06-O1204",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "title": "Furnace",
+  "collection": "distortion",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "Furnace Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Create a living SVG print for Furnace. Brass ribbons drift in the heat. Simulate an ink bath with an feDisplacementMap filter and a stir control. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Flow a drawn plate toward rotate(-27deg) through two octaves of noise at .063 .006. Mix the G and R channels. Increase displacement from 31 to 94 on request. Frame at 390×844 and widen at 1440×900. Stop motion by media preference or removal."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-11-O616",
+  "department": "11_cross_domain_experimental_mashups",
+  "collection": "elevation",
+  "title": "Crust",
+  "brand": "Crust Woodcut",
+  "tier": "T2",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/syne"
+  ],
+  "prompt": "Create “Crust” in Svelte 5.61.0. Make a moving relief map. A dark ring with a second rim. Add an interactive pitch control. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Build the relief as 48 projected cross sections. Elevation compresses as the view rotates towards the vertical. Size the stage by its short edge and clamp integration steps at 65 ms. Suspend the loop when hidden. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

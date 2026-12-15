@@ -1,0 +1,17 @@
+{
+  "id": "SFT-11-O1024",
+  "department": "11_cross_domain_experimental_mashups",
+  "title": "Relay",
+  "brand": "Relay Imaginary Works",
+  "collection": "impossible",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "prompt": "Build Relay for Beyond Reality. Make an instrument of circuit weaving. Pick a material, assign it to a circuit, reverse the order and restore the composition. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Relay takes the form of a circuit weaving exhibit. Map six discrete choices into a composition of modular marks. Interpolate color and geometry as the materials change. Enter via scale(.62) rotate(-12deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1fr 1.55fr columns at 1440×900."
+}

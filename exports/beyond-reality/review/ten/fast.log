@@ -1,0 +1,77 @@
+2026-12-14 12:52:57.575 python3[93330:25987023] 2026-12-14 12:52:57.575270 [W:onnxruntime:Default, telemetry_1ds.cc:613 operator()] Failed to persist telemetry device ID; using an in-memory identifier
+12:52:57 4372
+12:53:26 {'desktop': 0.9808005094528198, 'phone': 0.9742931723594666} 3557 pairs Counter({'studio': 423, 'type': 259, 'product': 167, 'spatial': 160})
+12:53:36 4590
+12:53:48 {'desktop': 0.9808005094528198, 'phone': 0.9742931723594666} 3548 pairs Counter({'studio': 423, 'type': 282, 'product': 159, 'spatial': 156})
+12:53:58 4739
+12:54:05 {'desktop': 0.9808005094528198, 'phone': 0.9742931723594666} 3681 pairs Counter({'studio': 423, 'type': 294, 'product': 196, 'spatial': 156})
+12:54:15 4828
+12:54:19 {'desktop': 0.9808005094528198, 'phone': 0.9742931723594666} 3784 pairs Counter({'studio': 423, 'type': 305, 'product': 217, 'spatial': 156})
+12:54:29 4896
+12:54:32 {'desktop': 0.9808005094528198, 'phone': 0.9742931723594666} 3853 pairs Counter({'studio': 423, 'type': 311, 'product': 234, 'spatial': 157})
+12:54:43 4986
+12:54:47 {'desktop': 0.9808005094528198, 'phone': 0.9780398011207581} 3999 pairs Counter({'studio': 423, 'type': 322, 'product': 263, 'spatial': 157})
+12:54:58 5064
+12:55:03 {'desktop': 0.9808005094528198, 'phone': 0.9780398011207581} 4078 pairs Counter({'studio': 423, 'type': 316, 'product': 297, 'spatial': 157})
+12:55:14 5145
+12:55:37 {'desktop': 0.9734082221984863, 'phone': 0.9780398011207581} 1994 pairs Counter({'type': 262, 'product': 237, 'spatial': 157, 'studio': 86})
+12:55:47 5194
+12:55:52 {'desktop': 0.9734082221984863, 'phone': 0.9780398011207581} 2029 pairs Counter({'product': 264, 'type': 263, 'spatial': 130, 'studio': 86})
+12:56:02 5194
+12:56:07 {'desktop': 0.9734082221984863, 'phone': 0.9780398011207581} 1504 pairs Counter({'product': 264, 'type': 208, 'studio': 86, 'spatial': 33})
+12:56:18 5194
+12:56:18 {'desktop': 0.9734082221984863, 'phone': 0.9780398011207581} 1504 pairs Counter({'product': 264, 'type': 208, 'studio': 86, 'spatial': 33})
+12:56:28 5194
+12:56:33 {'desktop': 0.9734082221984863, 'phone': 0.9780398011207581} 1352 pairs Counter({'product': 264, 'type': 208, 'studio': 29, 'spatial': 6})
+12:56:43 5194
+12:56:44 {'desktop': 0.9734082221984863, 'phone': 0.9780398011207581} 1349 pairs Counter({'product': 264, 'type': 208, 'studio': 29, 'spatial': 3})
+12:56:54 5194
+12:56:55 {'desktop': 0.9734082221984863, 'phone': 0.9780398011207581} 1322 pairs Counter({'product': 264, 'type': 208, 'studio': 13, 'spatial': 3})
+12:57:06 5196
+12:57:15 {'desktop': 0.93028324842453, 'phone': 0.940231442451477} 726 pairs Counter({'type': 208, 'product': 78, 'studio': 10, 'spatial': 2})
+12:57:26 5196
+12:57:26 {'desktop': 0.93028324842453, 'phone': 0.940231442451477} 721 pairs Counter({'type': 208, 'product': 78, 'studio': 6, 'spatial': 1})
+12:57:37 5196
+12:57:37 {'desktop': 0.93028324842453, 'phone': 0.9258080720901489} 188 pairs Counter({'product': 78, 'type': 28, 'studio': 6, 'spatial': 1})
+12:57:47 5198
+12:57:50 {'desktop': 0.9133106470108032, 'phone': 0.9258080720901489} 124 pairs Counter({'product': 37, 'type': 28, 'studio': 3})
+12:58:01 5198
+12:58:01 {'desktop': 0.9133106470108032, 'phone': 0.9258080720901489} 120 pairs Counter({'product': 37, 'type': 28, 'studio': 3})
+12:58:17 5198
+12:58:19 {'desktop': 0.9133106470108032, 'phone': 0.9258080720901489} 120 pairs Counter({'product': 37, 'type': 28, 'studio': 3})
+12:58:34 5198
+12:58:39 {'desktop': 0.9133106470108032, 'phone': 0.9258080720901489} 120 pairs Counter({'product': 37, 'type': 28, 'studio': 3})
+12:58:55 5199
+12:58:59 {'desktop': 0.9114876389503479, 'phone': 0.9258080720901489} 87 pairs Counter({'type': 28, 'product': 19, 'studio': 3})
+12:59:09 5199
+12:59:11 {'desktop': 0.9114876389503479, 'phone': 0.9258080720901489} 86 pairs Counter({'type': 28, 'product': 19, 'studio': 1})
+12:59:21 5199
+12:59:22 {'desktop': 0.9114876389503479, 'phone': 0.9258080720901489} 85 pairs Counter({'type': 28, 'product': 19, 'studio': 1})
+12:59:32 5199
+12:59:33 {'desktop': 0.9114876389503479, 'phone': 0.9258080720901489} 84 pairs Counter({'type': 28, 'product': 19})
+12:59:43 5200
+12:59:44 {'desktop': 0.9114876389503479, 'phone': 0.9258080720901489} 77 pairs Counter({'type': 28, 'product': 11})
+12:59:54 5200
+12:59:56 {'desktop': 0.8956904411315918, 'phone': 0.8926045894622803} 22 pairs Counter({'product': 9, 'type': 1})
+13:00:06 5200
+13:00:07 {'desktop': 0.9269907474517822, 'phone': 0.8926045894622803} 20 pairs Counter({'product': 8, 'type': 1})
+13:00:17 5200
+13:00:17 {'desktop': 0.9053991436958313, 'phone': 0.8914459347724915} 18 pairs Counter({'product': 8, 'type': 1})
+13:00:28 5200
+13:00:28 {'desktop': 0.9142706394195557, 'phone': 0.8910941481590271} 18 pairs Counter({'product': 7, 'type': 1})
+13:00:38 5200
+13:00:39 {'desktop': 0.9104840755462646, 'phone': 0.907326877117157} 8 pairs Counter({'product': 5})
+13:00:49 5200
+13:00:50 {'desktop': 0.8960160613059998, 'phone': 0.869331419467926} 6 pairs Counter({'product': 2})
+13:01:00 5200
+13:01:00 {'desktop': 0.8649498820304871, 'phone': 0.8499702215194702} 3 pairs Counter({'product': 2})
+13:01:11 5200
+13:01:11 {'desktop': 0.878326416015625, 'phone': 0.8499702215194702} 1 pairs Counter({'product': 1})
+13:01:30 5200
+13:01:31 {'desktop': 0.878326416015625, 'phone': 0.8499702215194702} 1 pairs Counter({'product': 1})
+13:01:47 5200
+13:01:48 {'desktop': 0.8499413132667542, 'phone': 0.8499702215194702} 0 pairs Counter()
+13:02:16 5200
+13:02:17 {'desktop': 0.8499413132667542, 'phone': 0.8499702215194702} 0 pairs Counter()
+13:02:47 5200
+13:02:52 {'desktop': 0.8499413132667542, 'phone': 0.8499702215194702} 0 pairs Counter()

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-08-O633",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Pearl fog",
+  "brand": "Pearl fog Outpost",
+  "collection": "habitats",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk",
+    "open-simplex-noise"
+  ],
+  "prompt": "Design “Pearl fog” for Pearl fog Outpost. Imagine cloud droplets using a repeatable noise field with independent wavelength and amplitude and a fresh seed button. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Pearl fog is an interactive natural history plate about cloud droplets. Size mist droplets using the absolute field value. Sample seeded 2D simplex noise. Reuse the noise function until the seed changes. Ease in the illustration with a gentle cubic rise. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave transitions and animation lifetimes to the owning DOM elements."
+}

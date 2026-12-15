@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N021",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "gemini-neon",
+  "brand": "Druckerei Limmat",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Dead static hero fold leaving 45% empty white void above the fold on 1440x900 desktop",
+    "Abrupt un-choreographed page load with zero ink-density scan or pointer registration feedback",
+    "Unaligned ΔE color-drift and LPI screen ruling metrics missing tabular-nums"
+  ],
+  "prompt": "Audit the rendered screenshot of Druckerei Limmat's Zurich offset lithography calibration portal. Diagnose the 45% empty hero void, abrupt static load, and unaligned ink-density specs. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH Swiss editorial print styling, Archivo + JetBrains Mono tabular densitometer readouts, interactive ink-plate selector with pointer-responsive registration crosshair, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44x44px tap targets, GSAP scan motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: Nearly half the desktop hero fold is empty paper void, elements load statically without registration motion, and ΔE/LPI metrics lack tabular alignment. (b) Metaphor & OKLCH/Typography Upgrade: Pair the Swiss headline directly with an offset ink proof bed on warm stock (oklch(0.965 0.006 90)) with vermilion, cobalt, and dense carbon ink plates, pointer-tracked registration target, and tabular densitometer cells. (c) Responsive & Reduced-Motion Architecture: Mobile-first 58px plate selectors and 3-column density strip keep 0px overflow on 390x844 and split 2-column at 1200px+; prefers-reduced-motion locks the scan bar and pointer shift. (d) Deterministic Teardown: Attachment cleanup removes pointermove, reverts GSAP, and sleeps gsap.ticker with zero leaked RAFs."
+}

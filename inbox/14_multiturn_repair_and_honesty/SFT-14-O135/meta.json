@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O135",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Silvered Atelier",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "strict_types",
+  "broken_snippet_summary": "TS2769: No overload matches this call.",
+  "prompt": "User — “Orbit” broke in our edition archive at Silvered Atelier. Here is the isolated case.\nexport interface Cue2 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue2[] = [{id:1,label:\"Edition archive\",amount:0}];\nrows.filter((label: string) => label.length > 0);\nAssistant — Which error does strict type checking report first?\nUser — TS2769: No overload matches this call.\nDefine a strict cue contract in a companion module and key the visible list by ID. Compose a miniature solar system. Let me step between three editions with wraparound. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The predicate receives objects. Export Cue2 in the companion file and key the display by id.\nOrbit stages a miniature solar system against OKLCH paper. Integrate orbital angle more slowly on each outer ellipse. Follow one enlarged detail.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses the print on the right. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

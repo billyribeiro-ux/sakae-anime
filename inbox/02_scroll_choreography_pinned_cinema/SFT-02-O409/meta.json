@@ -1,0 +1,18 @@
+{
+  "id": "SFT-02-O409",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "title": "Orbit",
+  "collection": "scroll",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Orbit Journal",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono",
+    "gsap"
+  ],
+  "prompt": "Build a sticky scroll story for Orbit Journal about a trajectory plotted from a curved horizon to a distant satellite. Sequence “Launch pad”, “Gravity turn” and “Coast” with GSAP ScrollTrigger. Include a progress line and a button that advances chapters or returns to the opening. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Layer a trajectory plotted from a curved horizon to a distant satellite. Scrub a GSAP scene from the sticky start to the final page, easing the foreground in the second half. Preserve a static plate and legible chapters for reduced motion. Stack the title and drawing at 390×844, allowing a wider stage at 1440×900. Release the trigger and its scoped timeline, then retire the ticker if idle."
+}

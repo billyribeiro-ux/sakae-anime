@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N040",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "iridescent_chromatic_light",
+  "teacher_model": "gemini-neon",
+  "brand": "Prismatik Optics Jena",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Muddy low-contrast dark palette (2.6:1 muted lavender coating specs on dark indigo failing WCAG AA)",
+    "Invisible hairline dividers vanishing between passband, reflectance, and vacuum layer cells",
+    "Unscrimmed coating labels colliding with bright iridescent sample gradients"
+  ],
+  "prompt": "Audit the rendered screenshot of Prismatik Optics Jena's thin-film anti-reflective coating studio. Diagnose the muddy 2.6:1 lavender-on-indigo contrast, vanishing hairline dividers, and unscrimmed gradient labels. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH graphite and iridescent thin-film styling (15.2:1 pearl-white text contrast), Syne + JetBrains Mono tabular specs, scrimmed sheen sample plate, 54px touch tabs, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP glint motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The prior coating catalog fails contrast at 2.6:1 lavender-on-indigo, loses its hairline dividers, and overlays unscrimmed text onto bright spectral gradients. (b) Metaphor & OKLCH/Typography Upgrade: Re-architect the lab sheet on deep graphite (oklch(0.1 0.015 275)) with crisp pearl ink (oklch(0.97 0.006 265)), 28%-opacity crisp dividers, protective 90%-opacity sheen caption pills, Syne headings, and tabular reflectance cells. (c) Responsive & Reduced-Motion Architecture: Mobile-first 54px stack tabs and 3-column metrics hold 0px overflow at 390x844 and split 2-column at 1200px+; prefers-reduced-motion hides the glint sweep. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N013",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "museum_warm_alabaster",
+  "teacher_model": "gemini-neon",
+  "brand": "Palazzo Gesso",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis"],
+  "prompt": "Build an architectural plaster cast gallery for Palazzo Gesso featuring a scroll-driven optical tilt-shift focal plane (scroll.tilt-shift) with sweeping Scheimpflug blur bands and perspective-pitched cast reliefs. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker + Lenis + ScrollTrigger sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: A Florentine gipsoteca viewed through a large-format bellows camera whose tilt-shift focal plane sweeps across classical plaster pediments and capitals. (b) Kinematics & Math: One gsap.ticker loop drives Lenis and ScrollTrigger; a reactive CSS custom property --focus-y drives opposing backdrop-filter blur bands while ScrollTrigger scrubs rotateX (+11deg to -7deg) across cast cards. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the editorial header and tilt-shift stage with 44px controls; desktop frames a 100dvh 2-column gallery spread; prefers-reduced-motion locks perspective pitch static. (d) Deterministic Teardown: {@attach} cleanup removes gsap.ticker, reverts GSAP context, kills and disables ScrollTrigger with syncInterval disabled, destroys Lenis, and sleeps gsap.ticker."
+}

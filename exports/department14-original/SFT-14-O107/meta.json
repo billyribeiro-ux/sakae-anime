@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O107",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "brand": "Ash Reed Foundry",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "@sveltejs/kit"
+  ],
+  "repair_archetype": "kit_3_imports",
+  "broken_snippet_summary": "Node package resolution in harness: MODULE_NOT_FOUND — Cannot find module '$lib/mode.js'",
+  "prompt": "Designer — In Ash Reed Foundry’s contour plotter, Ripple shows a suspended stack of contour lines. Keep the pitch slider, live percentage and a reversible view of all 74 elements. This is the failing extract.\nimport { mode } from \"$lib/mode.js\";\n// old config: import { defineConfig } from \"vite\";\nDeveloper — Which part fails before the artwork appears or responds?\nDesigner — Node package resolution in harness: MODULE_NOT_FOUND — Cannot find module '$lib/mode.js'\nPort this to Kit 3 with the current URL selecting the second side when mode=2. Include any missing local data. Explain the config boundary. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The old alias has no module in this harness. Provide the named data in #lib/candidate with an explicit extension. Keep defineConfig from vite-plus in vite.config.ts and tests under vite-plus/test. No host config changes are included.\nRipple draws 74 elements using layered cubic contours around a baseline. The pitch input updates geometry in local state. A 6s ease-in-out rocks the complete assembly.\nAt 390×844 the controls sit below the plate. At 768×1024 the drawing grows to 51dvh. At 1440×900 the controls sit on the right. Reduced motion leaves the slider usable. The probe covers the supplied fragment only.\nUnmount removes the CSS animation and native listeners with their elements."
+}

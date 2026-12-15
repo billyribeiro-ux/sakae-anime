@@ -1,0 +1,17 @@
+{
+  "id": "SFT-05-O424",
+  "department": "05_gpu_particles_fluids_canvas",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "kinetic_brutalism",
+  "title": "Feedback",
+  "brand": "Feedback Systems",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/unbounded"
+  ],
+  "collection": "gpu",
+  "prompt": "Build “Feedback” for Feedback Systems. Frame two oscillating corners with rippled edges beneath the caption “Square current”. Propagate disturbances using a damped wave equation with two time levels. Let a touch disturb the surface. Include a keyboard-accessible “Make waves” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "Propagate a pressure disturbance from all four edges of a square. Apply the same drive phase to the corners to reveal interference at the center. Reserve space for the footer at 390×844 and allow a wider composition at 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Delete the wave textures, framebuffers and linked program, then release the context."
+}

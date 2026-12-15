@@ -1,0 +1,22 @@
+{
+  "id": "SFT-03-O401",
+  "department": "03_glsl_shaders_image_planes",
+  "collection": "media",
+  "title": "Perigee",
+  "brand": "Perigee Editions",
+  "tier": "T2",
+  "visual_world": "aerospace_telemetry_hud",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Create “Perigee” in Svelte 5.61.0. Build an offline film deck for Earth from orbit using the supplied silent NASA clip in plate.ts. Support seeking, pause and three playback rates. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Treat the clip as a film transport. Bind the playhead in seconds, cycle through half, double and normal speed and release visibility and motion listeners on removal. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion.",
+  "media": {
+    "source": "https://commons.wikimedia.org/wiki/File:Earth-solar-array-timelapse.webm",
+    "credit": "NASA",
+    "clip": "7 seconds from 00:01, silent VP9 transcode"
+  }
+}

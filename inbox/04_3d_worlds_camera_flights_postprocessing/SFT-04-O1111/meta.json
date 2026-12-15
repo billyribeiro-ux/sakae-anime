@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O1111",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "title": "Ibis",
+  "brand": "Ibis Oceanics",
+  "collection": "shoals",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "35mm_cinema_noir",
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "three"
+  ],
+  "prompt": "I want a poster in motion for Ibis Oceanics. Stage a sunset curtain of distant orange birds and name it “Ibis”. Let visitors adjust “Orbit” with a slider and see the result as a percentage. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Form a flock along a moving horizon with displaced depth layers and banking wings. Batch matching body parts into independent instance buffers and update their local transforms around each root. Stack the controls and stage within 390×844 and use an edge-to-edge stage at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

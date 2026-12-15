@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N045",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "gemini-neon",
+  "brand": "Ferrofluid Labs Delft",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Muddy low-contrast dark palette (2.5:1 grey-on-slate actuator telemetry failing WCAG AA)",
+    "Invisible hairline borders collapsing between micrometer stroke and millitesla flux cells",
+    "Weak active actuator mode indicator lacking clear contrast and focus rings"
+  ],
+  "prompt": "Audit the rendered screenshot of Ferrofluid Labs Delft's magnetic liquid-mirror console. Diagnose the muddy 2.5:1 grey-on-slate telemetry contrast, invisible hairline borders, and weak active mode indicator. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH liquid-chrome dark-field styling (15.1:1 pearl-white contrast), Space Grotesk + JetBrains Mono tabular actuator specs, pulsing SVG magnetic coil rings, 54px touch tabs, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP coil motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The prior adaptive-optics UI drops to 2.5:1 grey-on-slate contrast, loses cell hairlines, and fails to distinguish active actuator modes. (b) Metaphor & OKLCH/Typography Upgrade: Re-architect the bench on deep graphite (oklch(0.1 0.012 255)) with 15.1:1 pearl ink, 28%-opacity structural dividers, glacial chrome accents (oklch(0.85 0.08 228)), and pulsing SVG coil rings. (c) Responsive & Reduced-Motion Architecture: Mobile-first 54px mode tabs and 3-column actuator metrics hold 0px overflow at 390x844 and split 2-column at 1200px+; prefers-reduced-motion halts coil pulses. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

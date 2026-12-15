@@ -1,0 +1,17 @@
+{
+  "id": "SFT-11-O1022",
+  "department": "11_cross_domain_experimental_mashups",
+  "title": "River Score",
+  "brand": "River Score Imaginary Works",
+  "collection": "impossible",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Build River Score for Beyond Reality. Make an instrument of painted sound. Pick a material, assign it to a stroke, reverse the order and restore the composition. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "River Score takes the form of a painted sound exhibit. Map six discrete choices into a composition of modular marks. Interpolate color and geometry as the materials change. Enter via translateX(-32px) scale(.85) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.5fr 1fr columns at 1440×900."
+}

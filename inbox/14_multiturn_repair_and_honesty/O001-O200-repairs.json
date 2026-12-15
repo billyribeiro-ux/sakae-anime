@@ -1,0 +1,1202 @@
+{
+  "SFT-14-O001": {
+    "code": "<script>\n export let title = 'After Rain';\n let reel = $state(0);\n $: frame = reel + 1;\n</script>\n<h1>{title}</h1><slot />\n<button on:click={() => reel = 1 - reel}>{frame}</button>",
+    "error": "legacy_export_invalid Cannot use `export let` in runes mode — use `$props()` instead",
+    "cause": "A legacy exported heading conflicts with runes mode. Read heading and optional byline from typed props.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O002": {
+    "code": "<script>let channel = $derived.by(() => 2,[])</script>",
+    "error": "rune_invalid_arguments_length — `$derived.by` must be called with exactly one argument",
+    "cause": "A derived callback has no dependency-array argument. Keep channel writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O003": {
+    "code": "const saved = document.querySelector(\"canvas\");\ngsap.to(saved,{scale:1.4,duration:3,repeat:-1});\nfunction dispose(){ saved.remove() }",
+    "error": "saved tweens retained after removal=1",
+    "cause": "The global timeline still holds a tween on a detached canvas. Scope the entrance to a GSAP context and revert it during teardown.",
+    "tool": "Chromium with GSAP"
+  },
+  "SFT-14-O004": {
+    "code": "<section style=\"width:100%;border-inline:7px solid\"><button style=\"min-width:36px;height:26px\">Motif library</button></section>",
+    "error": "query width=84.890625px, height=26px, overflow=14px",
+    "cause": "The section uses width:100%;border-inline:7px solid against a 390px viewport. Its control is only 26px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O005": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, offset;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=5.;\n        float d=r + .09*sin(k*a+t+6.*r);\n        float u=.5+.5*cos(17.*d-t);\n        vec3 dye=mix(vec3(0.082,0.349,0.404),vec3(0.282,0.859,0.937),u);\n        vec3 foil=mix(dye,vec3(1.000,0.635,0.506),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,r);\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:8: 'control' : undeclared identifier",
+    "cause": "The control uniform name disagrees with its use. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O006": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-lens\"></i>Lens selector</button>",
+    "error": "lens width=95.296875px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O007": {
+    "code": "import { offsetSpec } from \"$lib/candidate/offsetSpec7.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(offsetSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/offsetSpec7.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local offset specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O008": {
+    "code": "export interface Cue15 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue15[] = [{id:1,label:\"Collection desk\",amount:0}];\nrows.sort((a,b)=>a.label<b.label);",
+    "error": "TS2345: Argument of type '(a: Cue15, b: Cue15) => boolean' is not assignable to parameter of type '(a: Cue15, b: Cue15) => number'.",
+    "cause": "Sort comparators return numbers. Export Cue15 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O009": {
+    "code": "<span role=\"button\" onclick=\"void 0\">Session log</span>",
+    "error": "draft tab target=BODY, aria-hidden=null, visible label=\"Session log\"",
+    "cause": "A role alone does not put a span in the tab order. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O010": {
+    "code": "<img src=\"/act-type.tif\" alt=\"Type\">",
+    "error": "ENOENT — static/act-type.tif is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O011": {
+    "code": "<script>let edition = $state(1,2)</script>",
+    "error": "rune_invalid_arguments_length — `$state` must be called with zero or one arguments",
+    "cause": "State takes a single initial value. Keep edition writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O012": {
+    "code": "let id; function drawProjection(){ id=requestAnimationFrame(drawProjection) }\ndrawProjection(); drawProjection();\nfunction dispose(){cancelAnimationFrame(id)}",
+    "error": "drawProjection after dispose, one simulated frame: 1 fired and 1 pending",
+    "cause": "The second loop overwrites the first frame handle. Let the attachment own a single pending frame.",
+    "tool": "Deterministic RAF queue in Chromium"
+  },
+  "SFT-14-O013": {
+    "code": "<section style=\"width:135vw\"><button style=\"min-width:36px;height:25px\">Optical alignment</button></section>",
+    "error": "angle width=119px, height=25px, overflow=137px",
+    "cause": "The section uses width:135vw against a 390px viewport. Its control is only 25px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O014": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.q,p.x+.00001),r=length(p),k=6.;\n        float d=length(p+vec2(.17*sin(4.*p.y+t),.13*cos(5.*p.x-t)));\n        float u=.5+.5*cos(19.*d-t);\n        vec3 dye=mix(vec3(0.271,0.286,0.063),vec3(0.792,1.000,0.165),u);\n        vec3 foil=mix(dye,vec3(0.988,0.325,0.173),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,max(abs(p.x),abs(p.y)));\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:9: 'q' : vector field selection out of range",
+    "cause": "The swizzle requests a lane outside vec2. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O015": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-cues\"></i>Field recorder</button>",
+    "error": "cues width=98.234375px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O016": {
+    "code": "import { startSpec } from \"$lib/candidate/startSpec16.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(startSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/startSpec16.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local start specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O017": {
+    "code": "export interface Cue14 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue14[] = [{id:1,label:\"Material study\",amount:0}];\nrows[0].amount && rows[0].grain;",
+    "error": "TS2339: Property 'grain' does not exist on type 'Cue14'.",
+    "cause": "Grain belongs to local controls. Export Cue14 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O018": {
+    "code": "<div onclick=\"void 0\">Framing guide</div>",
+    "error": "crop tab target=BODY, aria-hidden=null, visible label=\"Framing guide\"",
+    "cause": "A clickable div has no default keyboard behavior. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O019": {
+    "code": "<img src=\"/mix-mirage.svg\" alt=\"Mirage\">",
+    "error": "ENOENT — static/mix-mirage.svg is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O020": {
+    "code": "<script>import { writable } from \"svelte/store\"; const approved = writable(0); let heading = $state(\"Interlace\"); $: print = $approved;</script><slot/>{print}",
+    "error": "legacy_reactive_statement_invalid — `$:` is not allowed in runes mode, use `$derived` or `$effect` instead",
+    "cause": "Subscribing to a store does not make a reactive statement legal in runes mode. Keep the control state local and derive the response.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O021": {
+    "code": "let id; function drawSeparation(){ id=requestAnimationFrame(drawSeparation) }\ndrawSeparation();\nfunction dispose(){cancelAnimationFrame(id+1)}",
+    "error": "drawSeparation after dispose, one simulated frame: 1 fired and 1 pending",
+    "cause": "The disposer cancels a different frame ID. Let the attachment own a single pending frame.",
+    "tool": "Deterministic RAF queue in Chromium"
+  },
+  "SFT-14-O022": {
+    "code": "<section style=\"margin-left:34px;width:100vw\"><button style=\"min-width:36px;height:24px\">Viewing room</button></section>",
+    "error": "saved width=96.515625px, height=24px, overflow=34px",
+    "cause": "The section uses margin-left:34px;width:100vw against a 390px viewport. Its control is only 24px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O023": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=7.;\n        float d=abs(p.y+.24*sin(k*p.x*.48+t))+.3*abs(p.x);\n        float u=.5+.5*cos(21.*d-t);\n        vec3 dye=mix(vec3(0.231,0.286,0.275),vec3(0.541,0.639,0.584),u);\n        vec3 foil=mix(dye,vec3(0.780,0.576,0.412),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        vec2 mask=1.-smoothstep(.81,.827,length(vec2(p.x,p.y+.13*sin(5.*p.x+t))));\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:15: '=' : dimension mismatch",
+    "cause": "The smooth mask is scalar. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O024": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-expanded\"></i>Process notes</button>",
+    "error": "expanded width=100.46875px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O025": {
+    "code": "import { lensSpec } from \"$lib/candidate/lensSpec25.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(lensSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/lensSpec25.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local lens specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O026": {
+    "code": "export interface Cue13 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue13[] = [{id:1,label:\"Registration press\",amount:0}];\nrows[0].id += 1;",
+    "error": "TS2540: Cannot assign to 'id' because it is a read-only property.",
+    "cause": "A stable key cannot be mutated. Export Cue13 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O027": {
+    "code": "<div role=\"dialog\" aria-label=\"Collection desk\"><span>Confirm</span></div>",
+    "error": "selected tab target=BODY, aria-hidden=null, visible label=\"Confirm\"",
+    "cause": "The improvised dialog offers no keyboard target. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O028": {
+    "code": "<img src=\"/draft-tempo.jpg\" alt=\"Tempo\">",
+    "error": "ENOENT — static/draft-tempo.jpg is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O029": {
+    "code": "<script>let act = $state(0);</script>{#snippet byline()}Chapter player{/snippet}{@render byline()}<slot/>",
+    "error": "slot_snippet_conflict — Cannot use `<slot>` syntax and `{@render ...}` tags in the same component. Migrate towards `{@render ...}` tags completely",
+    "cause": "Slot content and a render tag use incompatible projection models. Use an optional typed snippet with a local fallback.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O030": {
+    "code": "<script>let $exposure = $derived(0)</script>",
+    "error": "dollar_prefix_invalid — The $ prefix is reserved, and cannot be used for variables and imports",
+    "cause": "The dollar prefix reserves the binding for the compiler. Keep exposure writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O031": {
+    "code": "<section style=\"width:100vw;padding-inline:18px\"><button style=\"min-width:36px;height:23px\">Projection booth</button></section>",
+    "error": "paused width=112.34375px, height=23px, overflow=36px",
+    "cause": "The section uses width:100vw;padding-inline:18px against a 390px viewport. Its control is only 23px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O032": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=angle(p.y,p.x+.00001),r=length(p),k=8.;\n        float d=max(abs(p.x),abs(p.y))+.04*sin(k*a-t);\n        float u=.5+.5*cos(23.*d-t);\n        vec3 dye=mix(vec3(0.467,0.094,0.055),vec3(0.984,0.953,0.808),u);\n        vec3 foil=mix(dye,vec3(0.110,0.078,0.161),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,abs(p.y)*.8+abs(p.x)*.64);\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:9: 'angle' : no matching overloaded function found",
+    "cause": "The polar angle helper is undefined. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O033": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-rate\"></i>Motion score</button>",
+    "error": "rate width=92.3125px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O034": {
+    "code": "import { cuesSpec } from \"$lib/candidate/cuesSpec34.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(cuesSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/cuesSpec34.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local cues specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O035": {
+    "code": "export interface Cue12 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue12[] = [{id:1,label:\"Sequence editor\",amount:0}];\nconst frame: number = rows.find(r=>r.id===1)?.amount;",
+    "error": "TS2322: Type 'number | undefined' is not assignable to type 'number'.",
+    "cause": "Lookup can return undefined. Export Cue12 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O036": {
+    "code": "<button><svg aria-hidden=\"true\"><title>Material study</title></svg></button>",
+    "error": "grain tab target=BUTTON, aria-hidden=null, visible label=\"\"",
+    "cause": "All of the label content sits inside a hidden graphic. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O037": {
+    "code": "<img src=\"/crop-halo.webp\" alt=\"Halo\">",
+    "error": "ENOENT — static/crop-halo.webp is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O038": {
+    "code": "<script>let mix = $state(0);</script><button onclick={() => mix += 1} on:click={() => {}}>Playback mixer</button><slot/>",
+    "error": "mixed_event_handler_syntaxes — Mixing old (on:click) and new syntaxes for event handling is not allowed. Use only the onclick syntax",
+    "cause": "Two event syntaxes compete on the same button. Give each action one native event property.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O039": {
+    "code": "<script>let approved = $effect.pre()</script>",
+    "error": "effect_invalid_placement — `$effect()` can only be used as an expression statement",
+    "cause": "A pre-effect must be a standalone call with a callback. Keep approved writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O040": {
+    "code": "const edition = document.querySelector(\"canvas\");\ngsap.to(edition,{opacity:0,duration:3,repeat:-1});\nfunction dispose(){ edition.remove() }",
+    "error": "edition tweens retained after removal=1",
+    "cause": "The global timeline still holds a tween on a detached canvas. Scope the entrance to a GSAP context and revert it during teardown.",
+    "tool": "Chromium with GSAP"
+  },
+  "SFT-14-O041": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec3 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=9.;\n        float d=r+.03*sin(k*a+12.*r-t)+.08*cos(3.*a+t);\n        float u=.5+.5*cos(25.*d-t);\n        vec3 dye=mix(vec3(0.408,0.141,0.224),vec3(0.933,0.310,0.141),u);\n        vec3 foil=mix(dye,vec3(1.000,0.933,0.671),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,length(vec2(p.x*.8,p.y)));\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:7: '=' : dimension mismatch",
+    "cause": "The normalized screen position is a two-vector. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O042": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-query\"></i>Motif library</button>",
+    "error": "query width=84.890625px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O043": {
+    "code": "import { expandedSpec } from \"$lib/candidate/expandedSpec43.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(expandedSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/expandedSpec43.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local expanded specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O044": {
+    "code": "export interface Cue11 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue11[] = [{id:1,label:\"Lens selector\",amount:0}];\nrows.map(row => row.amount.trim());",
+    "error": "TS2339: Property 'trim' does not exist on type 'number'.",
+    "cause": "The amount has no text methods. Export Cue11 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O045": {
+    "code": "<button aria-hidden=\"true\">Registration press</button>",
+    "error": "offset tab target=BUTTON, aria-hidden=true, visible label=\"Registration press\"",
+    "cause": "A focusable control is hidden from the accessibility tree. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O046": {
+    "code": "<img src=\"/selected-voice.avif\" alt=\"Voice\">",
+    "error": "ENOENT — static/selected-voice.avif is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O047": {
+    "code": "<script>let draft = $state(0); $: label = \"Twilight \" + draft;</script>{label}<slot/><button on:click={() => draft += 1}>Session log</button>",
+    "error": "legacy_reactive_statement_invalid — `$:` is not allowed in runes mode, use `$derived` or `$effect` instead",
+    "cause": "The reactive label uses a legacy statement in a runes component. Derive the display from local state.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O048": {
+    "code": "<script>let act = $state(0)</script><button {act === 0}>Next act</button>",
+    "error": "expected_token — Expected token }",
+    "cause": "Attribute shorthand accepts an identifier. Keep act writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O049": {
+    "code": "let id; function drawExposure(){ id=requestAnimationFrame(drawExposure) }\ndrawExposure(); drawExposure();\nfunction dispose(){cancelAnimationFrame(id)}",
+    "error": "drawExposure after dispose, one simulated frame: 1 fired and 1 pending",
+    "cause": "The second loop overwrites the first frame handle. Let the attachment own a single pending frame.",
+    "tool": "Deterministic RAF queue in Chromium"
+  },
+  "SFT-14-O050": {
+    "code": "<section style=\"display:grid;grid-template-columns:repeat(2,239px)\"><button style=\"min-width:36px;height:22px\">Separation studio</button></section>",
+    "error": "channel width=239px, height=22px, overflow=0px",
+    "cause": "The section uses display:grid;grid-template-columns:repeat(2,239px) against a 390px viewport. Its control is only 22px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O051": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-angle\"></i>Optical alignment</button>",
+    "error": "angle width=119px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O052": {
+    "code": "import { rateSpec } from \"$lib/candidate/rateSpec52.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(rateSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/rateSpec52.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local rate specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O053": {
+    "code": "export interface Cue10 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue10[] = [{id:1,label:\"Field recorder\",amount:0}];\nrows.push(2);",
+    "error": "TS2345: Argument of type 'number' is not assignable to parameter of type 'Cue10'.",
+    "cause": "A cue is a complete record. Export Cue10 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O054": {
+    "code": "<span role=\"button\" onclick=\"void 0\">Sequence editor</span>",
+    "error": "start tab target=BODY, aria-hidden=null, visible label=\"Sequence editor\"",
+    "cause": "A role alone does not put a span in the tab order. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O055": {
+    "code": "<img src=\"/grain-quake.png\" alt=\"Quake\">",
+    "error": "ENOENT — static/grain-quake.png is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O056": {
+    "code": "<script>export let heading = \"Contour\"; let crop = $state(0);</script><slot/><button on:click={() => crop += 1}>Framing guide</button>",
+    "error": "legacy_export_invalid — Cannot use `export let` in runes mode — use `$props()` instead",
+    "cause": "A legacy exported heading conflicts with runes mode. Read heading and optional byline from typed props.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O057": {
+    "code": "<script>let mix = $state.fiction(1)</script>",
+    "error": "rune_invalid_name — `$state.fiction` is not a valid rune",
+    "cause": "The state property does not exist. Keep mix writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O058": {
+    "code": "let id; function drawProof(){ id=requestAnimationFrame(drawProof) }\ndrawProof();\nfunction dispose(){id=0}",
+    "error": "drawProof after dispose, one simulated frame: 1 fired and 1 pending",
+    "cause": "Clearing a number leaves its callback scheduled. Let the attachment own a single pending frame.",
+    "tool": "Deterministic RAF queue in Chromium"
+  },
+  "SFT-14-O059": {
+    "code": "<section style=\"min-width:558px\"><button style=\"min-width:36px;height:21px\">Edition archive</button></section>",
+    "error": "edition width=103.4375px, height=21px, overflow=168px",
+    "cause": "The section uses min-width:558px against a 390px viewport. Its control is only 21px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O060": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=10.;\n        float d=length(vec2(p.x+.36*sin(p.y*3.+t),p.y));\n        float u=.5+.5*cos(27.*d-t);\n        vec3 dye=mix(vec3(0.235,0.129,0.537),vec3(0.600,0.294,0.867),u);\n        vec3 foil=mix(dye,vec3(1.000,0.392,0.573),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,length(p)+.08*cos(7.*a+t));\n        color=vec3(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:16: 'constructor' : too many arguments",
+    "cause": "The output constructor receives too many components. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O061": {
+    "code": "import { querySpec } from \"$lib/candidate/querySpec61.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(querySpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/querySpec61.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local query specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O062": {
+    "code": "export interface Cue9 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue9[] = [{id:1,label:\"Process notes\",amount:0}];\nconst note: Cue9 = {...rows[0], description:\"Note\"};",
+    "error": "TS2353: Object literal may only specify known properties, and 'description' does not exist in type 'Cue9'.",
+    "cause": "The record has no description field. Export Cue9 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O063": {
+    "code": "<div onclick=\"void 0\">Lens selector</div>",
+    "error": "lens tab target=BODY, aria-hidden=null, visible label=\"Lens selector\"",
+    "cause": "A clickable div has no default keyboard behavior. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O064": {
+    "code": "<img src=\"/offset-zenith.tif\" alt=\"Zenith\">",
+    "error": "ENOENT — static/offset-zenith.tif is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O065": {
+    "code": "<script>import { writable } from \"svelte/store\"; const selected = writable(0); let heading = $state(\"Pivot\"); $: print = $selected;</script><slot/>{print}",
+    "error": "legacy_reactive_statement_invalid — `$:` is not allowed in runes mode, use `$derived` or `$effect` instead",
+    "cause": "Subscribing to a store does not make a reactive statement legal in runes mode. Keep the control state local and derive the response.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O066": {
+    "code": "<script>const draft=$props.id(1)</script>",
+    "error": "rune_invalid_arguments — `$props.id` cannot be called with arguments",
+    "cause": "A component ID takes no argument. Keep draft writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O067": {
+    "code": "const act = new Lenis({autoRaf:true});\nconst camera = ScrollTrigger.create({trigger:\"canvas\", id:\"Balance\"});\nfunction dispose(){ document.querySelector(\"canvas\").remove() }",
+    "error": "ScrollTrigger Balance retained=true, Lenis on root=true",
+    "cause": "Removing the target leaves the scroll trigger and Lenis alive. Replace the trigger with Lenis progress on the drawing clock and destroy the controller.",
+    "tool": "Chromium with GSAP"
+  },
+  "SFT-14-O068": {
+    "code": "<section style=\"width:490px\"><button style=\"min-width:36px;height:20px\">Exposure desk</button></section>",
+    "error": "exposure width=104.1875px, height=20px, overflow=100px",
+    "cause": "The section uses width:490px against a 390px viewport. Its control is only 20px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O069": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xxw-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=11.;\n        float d=r+.15*sin(4.*a-9.*r+t)*cos(k*a+t);\n        float u=.5+.5*cos(29.*d-t);\n        vec3 dye=mix(vec3(0.090,0.380,0.600),vec3(0.365,0.922,0.949),u);\n        vec3 foil=mix(dye,vec3(1.000,0.522,0.259),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,abs(length(p)-.55)*2.4);\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:7: '-' : wrong operand types - no operation '-' exists that takes a left-hand operand of type 'highp 3-component vector of float' and a right operand of type 'uniform highp 2-component vector of float' (or there is no acceptable conversion)",
+    "cause": "The coordinate swizzle yields three components. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O070": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-saved\"></i>Viewing room</button>",
+    "error": "saved width=96.515625px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O071": {
+    "code": "export interface Cue8 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue8[] = [{id:1,label:\"Motion score\",amount:0}];\nimport type { Speed } from \"./speeds.js\";",
+    "error": "TS2307: Cannot find module './speeds.js' or its corresponding type declarations.",
+    "cause": "The speed type import points to a missing file. Export Cue8 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O072": {
+    "code": "<div role=\"dialog\" aria-label=\"Field recorder\"><span>Confirm</span></div>",
+    "error": "cues tab target=BODY, aria-hidden=null, visible label=\"Confirm\"",
+    "cause": "The improvised dialog offers no keyboard target. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O073": {
+    "code": "<img src=\"/start-thicket.svg\" alt=\"Thicket\">",
+    "error": "ENOENT — static/start-thicket.svg is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O074": {
+    "code": "<script>let grain = $state(0);</script>{#snippet byline()}Material study{/snippet}{@render byline()}<slot/>",
+    "error": "slot_snippet_conflict — Cannot use `<slot>` syntax and `{@render ...}` tags in the same component. Migrate towards `{@render ...}` tags completely",
+    "cause": "Slot content and a render tag use incompatible projection models. Use an optional typed snippet with a local fallback.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O075": {
+    "code": "<script>let crop=$derived()</script>",
+    "error": "rune_invalid_arguments_length — `$derived` must be called with exactly one argument",
+    "cause": "A derived crop index needs an expression. Keep crop writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O076": {
+    "code": "let id; function drawPlayback(){ id=requestAnimationFrame(drawPlayback) }\ndrawPlayback();\nfunction dispose(){id=0}",
+    "error": "drawPlayback after dispose, one simulated frame: 1 fired and 1 pending",
+    "cause": "Clearing a number leaves its callback scheduled. Let the attachment own a single pending frame.",
+    "tool": "Deterministic RAF queue in Chromium"
+  },
+  "SFT-14-O077": {
+    "code": "<section style=\"width:100vw;padding-inline:34px\"><button style=\"min-width:36px;height:39px\">Proof review</button></section>",
+    "error": "approved width=90.09375px, height=39px, overflow=68px",
+    "cause": "The section uses width:100vw;padding-inline:34px against a 390px viewport. Its control is only 39px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O078": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform vec3 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=12.;\n        float d=abs(length(p+vec2(.14*cos(t),0.))-.42)+.06*sin(a*k);\n        float u=.5+.5*cos(31.*d-t);\n        vec3 dye=mix(vec3(0.137,0.459,0.518),vec3(0.404,0.867,0.686),u);\n        vec3 foil=mix(dye,vec3(0.961,0.918,0.525),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,length(vec2(abs(p.x)-.37,p.y))*1.65);\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:7: '-' : wrong operand types - no operation '-' exists that takes a left-hand operand of type 'highp 2-component vector of float' and a right operand of type 'uniform highp 3-component vector of float' (or there is no acceptable conversion)",
+    "cause": "The resolution vector has a third component. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O079": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-paused\"></i>Projection booth</button>",
+    "error": "paused width=112.34375px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O080": {
+    "code": "import { angleSpec } from \"$lib/candidate/angleSpec80.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(angleSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/angleSpec80.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local angle specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O081": {
+    "code": "<button><svg aria-hidden=\"true\"><title>Process notes</title></svg></button>",
+    "error": "expanded tab target=BUTTON, aria-hidden=null, visible label=\"\"",
+    "cause": "All of the label content sits inside a hidden graphic. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O082": {
+    "code": "<img src=\"/lens-subway.jpg\" alt=\"Subway\">",
+    "error": "ENOENT — static/lens-subway.jpg is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O083": {
+    "code": "<script>let offset = $state(0);</script><button onclick={() => offset += 1} on:click={() => {}}>Registration press</button><slot/>",
+    "error": "mixed_event_handler_syntaxes — Mixing old (on:click) and new syntaxes for event handling is not allowed. Use only the onclick syntax",
+    "cause": "Two event syntaxes compete on the same button. Give each action one native event property.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O084": {
+    "code": "<script>let {selected} = $props(); let {label} = $props()</script>",
+    "error": "props_duplicate — Cannot use `$props()` more than once",
+    "cause": "The component declares props twice. Keep selected writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O085": {
+    "code": "const draft = document.querySelector(\"canvas\");\ngsap.to(draft,{rotationY:180,duration:3,repeat:-1});\nfunction dispose(){ draft.remove() }",
+    "error": "draft tweens retained after removal=1",
+    "cause": "The global timeline still holds a tween on a detached canvas. Scope the entrance to a GSAP context and revert it during teardown.",
+    "tool": "Chromium with GSAP"
+  },
+  "SFT-14-O086": {
+    "code": "<section style=\"display:grid;grid-template-columns:repeat(2,351px)\"><button style=\"min-width:36px;height:38px\">Chapter player</button></section>",
+    "error": "act width=351px, height=38px, overflow=0px",
+    "cause": "The section uses display:grid;grid-template-columns:repeat(2,351px) against a 390px viewport. Its control is only 38px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O087": {
+    "code": "#version 300 es\n      \n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=13.;\n        float d=sqrt(abs(p.x*p.y))+.1*sin(k*r-t);\n        float u=.5+.5*cos(33.*d-t);\n        vec3 dye=mix(vec3(0.525,0.314,0.259),vec3(0.969,0.365,0.275),u);\n        vec3 foil=mix(dye,vec3(0.863,0.843,0.725),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,abs(p.y+sin(p.x*4.+t)*.31)*1.6);\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:3: '' : No precision specified for (float)",
+    "cause": "The fragment lacks a float precision declaration. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O088": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-channel\"></i>Separation studio</button>",
+    "error": "channel width=119.75px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O089": {
+    "code": "import { savedSpec } from \"$lib/candidate/savedSpec89.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(savedSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/savedSpec89.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local saved specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O090": {
+    "code": "export interface Cue7 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue7[] = [{id:1,label:\"Motif library\",amount:0}];\nrows.map(row => row.label.toFixed(1));",
+    "error": "TS2551: Property 'toFixed' does not exist on type 'string'. Did you mean 'fixed'?",
+    "cause": "Labels are text. Export Cue7 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O091": {
+    "code": "<img src=\"/cues-north.webp\" alt=\"North\">",
+    "error": "ENOENT — static/cues-north.webp is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O092": {
+    "code": "<script>let start = $state(0); $: label = \"Pitcher \" + start;</script>{label}<slot/><button on:click={() => start += 1}>Sequence editor</button>",
+    "error": "legacy_reactive_statement_invalid — `$:` is not allowed in runes mode, use `$derived` or `$effect` instead",
+    "cause": "The reactive label uses a legacy statement in a runes component. Derive the display from local state.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O093": {
+    "code": "<script>let grain = $bindable(false)</script>",
+    "error": "bindable_invalid_location — `$bindable()` can only be used inside a `$props()` declaration",
+    "cause": "Bindable is only valid as a prop default. Keep grain writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O094": {
+    "code": "let id; function drawFraming(){ id=requestAnimationFrame(drawFraming) }\ndrawFraming(); drawFraming();\nfunction dispose(){cancelAnimationFrame(id)}",
+    "error": "drawFraming after dispose, one simulated frame: 1 fired and 1 pending",
+    "cause": "The second loop overwrites the first frame handle. Let the attachment own a single pending frame.",
+    "tool": "Deterministic RAF queue in Chromium"
+  },
+  "SFT-14-O095": {
+    "code": "<section style=\"min-width:686px\"><button style=\"min-width:36px;height:37px\">Playback mixer</button></section>",
+    "error": "mix width=106.375px, height=37px, overflow=296px",
+    "cause": "The section uses min-width:686px against a 390px viewport. Its control is only 37px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O096": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=14.;\n        float r=length(p+.19*vec2(cos(k*p.y*.4+t),sin(k*p.x*.4+t)));\n        float u=.5+.5*cos(35.*d-t);\n        vec3 dye=mix(vec3(0.443,0.278,0.243),vec3(0.812,0.596,0.392),u);\n        vec3 foil=mix(dye,vec3(0.945,0.827,0.659),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,max(abs(p.x+p.y),abs(p.y-p.x))*.77);\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:10: 'r' : redefinition",
+    "cause": "The local radius is redeclared. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O097": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-edition\"></i>Edition archive</button>",
+    "error": "edition width=103.4375px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O098": {
+    "code": "import { pausedSpec } from \"$lib/candidate/pausedSpec98.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(pausedSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/pausedSpec98.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local paused specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O099": {
+    "code": "export interface Cue6 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue6[] = [{id:1,label:\"Optical alignment\",amount:0}];\nrows.push({id:2,label:\"Turn\",amount:\"45deg\"});",
+    "error": "TS2322: Type 'string' is not assignable to type 'number'.",
+    "cause": "The angle must be numeric. Export Cue6 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O100": {
+    "code": "<button aria-hidden=\"true\">Motion score</button>",
+    "error": "rate tab target=BUTTON, aria-hidden=true, visible label=\"Motion score\"",
+    "cause": "A focusable control is hidden from the accessibility tree. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O101": {
+    "code": "<script>export let heading = \"River\"; let lens = $state(0);</script><slot/><button on:click={() => lens += 1}>Lens selector</button>",
+    "error": "legacy_export_invalid — Cannot use `export let` in runes mode — use `$props()` instead",
+    "cause": "A legacy exported heading conflicts with runes mode. Read heading and optional byline from typed props.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O102": {
+    "code": "<script>function set(){ return $state(1) } let offset=set()</script>",
+    "error": "state_invalid_placement — `$state(...)` can only be used as a variable declaration initializer, a class field declaration, or the first assignment to a class field at the top level of the constructor.",
+    "cause": "State needs a valid declaration site. Keep offset writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O103": {
+    "code": "const selected = document.querySelector(\"canvas\");\ngsap.to(selected,{y:90,duration:3,repeat:-1});\nfunction dispose(){ selected.remove() }",
+    "error": "selected tweens retained after removal=1",
+    "cause": "The global timeline still holds a tween on a detached canvas. Scope the entrance to a GSAP context and revert it during teardown.",
+    "tool": "Chromium with GSAP"
+  },
+  "SFT-14-O104": {
+    "code": "<section style=\"width:618px\"><button style=\"min-width:36px;height:36px\">Session log</button></section>",
+    "error": "draft width=84.921875px, height=36px, overflow=228px",
+    "cause": "The section uses width:618px against a 390px viewport. Its control is only 36px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O105": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform ivec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=15.;\n        float d=r+.17*sin(2.*a+t+5.*r);\n        float u=.5+.5*cos(37.*d-t);\n        vec3 dye=mix(vec3(0.047,0.090,0.184),vec3(0.408,0.467,0.635),u);\n        vec3 foil=mix(dye,vec3(1.000,1.000,1.000),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,abs(p.x+.46*sin(4.*p.y+t))*2.4+abs(p.y)*.62);\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:7: '-' : wrong operand types - no operation '-' exists that takes a left-hand operand of type 'highp 2-component vector of float' and a right operand of type 'uniform mediump 2-component vector of int' (or there is no acceptable conversion)",
+    "cause": "The resolution is integer in a floating-point expression. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O106": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-exposure\"></i>Exposure desk</button>",
+    "error": "exposure width=104.1875px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O107": {
+    "code": "import { channelSpec } from \"$lib/candidate/channelSpec107.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(channelSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/channelSpec107.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local channel specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O108": {
+    "code": "export interface Cue5 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue5[] = [{id:1,label:\"Viewing room\",amount:0}];\nrows[0].selected = true;",
+    "error": "TS2339: Property 'selected' does not exist on type 'Cue5'.",
+    "cause": "Selection is UI state outside the record. Export Cue5 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O109": {
+    "code": "<span role=\"button\" onclick=\"void 0\">Motif library</span>",
+    "error": "query tab target=BODY, aria-hidden=null, visible label=\"Motif library\"",
+    "cause": "A role alone does not put a span in the tab order. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O110": {
+    "code": "<img src=\"/expanded-ginkgo.avif\" alt=\"Ginkgo\">",
+    "error": "ENOENT — static/expanded-ginkgo.avif is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O111": {
+    "code": "<script>let start = $derived.by()</script>",
+    "error": "rune_invalid_arguments_length — `$derived.by` must be called with exactly one argument",
+    "cause": "A derived callback must be supplied. Keep start writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O112": {
+    "code": "let id; function drawMaterial(){ id=requestAnimationFrame(drawMaterial) }\ndrawMaterial();\nfunction dispose(){id=0}",
+    "error": "drawMaterial after dispose, one simulated frame: 1 fired and 1 pending",
+    "cause": "Clearing a number leaves its callback scheduled. Let the attachment own a single pending frame.",
+    "tool": "Deterministic RAF queue in Chromium"
+  },
+  "SFT-14-O113": {
+    "code": "<section style=\"width:100vw;transform:translateX(27px)\"><button style=\"min-width:36px;height:35px\">Framing guide</button></section>",
+    "error": "crop width=101.21875px, height=35px, overflow=27px",
+    "cause": "The section uses width:100vw;transform:translateX(27px) against a 390px viewport. Its control is only 35px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O114": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=16.;\n        float d=max(abs(p.x+.14*cos(t)),abs(p.y+.1*sin(k*p.x)));\n        float u=.5+.5*cos(39.*d-t);\n        vec3 dye=mix(vec3(0.455,0.133,0.086),vec3(0.992,0.278,0.161),u);\n        vec3 foil=mix(dye,vec3(0.863,0.792,0.729),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,max(abs(p.x),abs(p.y)));\n        gl_FragColor=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:16: 'gl_FragColor' : undeclared identifier",
+    "cause": "The legacy output is invalid in GLSL ES 3.00. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O115": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-approved\"></i>Proof review</button>",
+    "error": "approved width=90.09375px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O116": {
+    "code": "import { editionSpec } from \"$lib/candidate/editionSpec116.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(editionSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/editionSpec116.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local edition specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O117": {
+    "code": "export interface Cue4 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue4[] = [{id:1,label:\"Projection booth\",amount:0}];\nrows.push({id:2, label:\"Paused\"});",
+    "error": "TS2741: Property 'amount' is missing in type '{ id: number; label: string; }' but required in type 'Cue4'.",
+    "cause": "The record lacks its amount. Export Cue4 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O118": {
+    "code": "<div onclick=\"void 0\">Optical alignment</div>",
+    "error": "angle tab target=BODY, aria-hidden=null, visible label=\"Optical alignment\"",
+    "cause": "A clickable div has no default keyboard behavior. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O119": {
+    "code": "<img src=\"/rate-cabinet.png\" alt=\"Cabinet\">",
+    "error": "ENOENT — static/rate-cabinet.png is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O120": {
+    "code": "<script>import { writable } from \"svelte/store\"; const cues = writable(0); let heading = $state(\"Shift\"); $: print = $cues;</script><slot/>{print}",
+    "error": "legacy_reactive_statement_invalid — `$:` is not allowed in runes mode, use `$derived` or `$effect` instead",
+    "cause": "Subscribing to a store does not make a reactive statement legal in runes mode. Keep the control state local and derive the response.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O121": {
+    "code": "const offset = document.querySelector(\"canvas\");\ngsap.to(offset,{x:36,duration:3,repeat:-1});\nfunction dispose(){ offset.remove() }",
+    "error": "offset tweens retained after removal=1",
+    "cause": "The global timeline still holds a tween on a detached canvas. Scope the entrance to a GSAP context and revert it during teardown.",
+    "tool": "Chromium with GSAP"
+  },
+  "SFT-14-O122": {
+    "code": "<section style=\"width:100%;border-inline:15px solid\"><button style=\"min-width:36px;height:34px\">Collection desk</button></section>",
+    "error": "selected width=106.40625px, height=34px, overflow=30px",
+    "cause": "The section uses width:100%;border-inline:15px solid against a 390px viewport. Its control is only 34px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O123": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control.y;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=17.;\n        float d=r+.11*cos(k*a+t)*sin(6.*r-t);\n        float u=.5+.5*cos(41.*d-t);\n        vec3 dye=mix(vec3(0.318,0.353,0.475),vec3(0.737,0.349,0.271),u);\n        vec3 foil=mix(dye,vec3(0.918,0.835,0.698),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,length(vec2(p.x,p.y+.13*sin(5.*p.x+t))));\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:8: 'y' :  field selection requires structure, vector, or interface block on left hand side",
+    "cause": "A scalar uniform has no second lane. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O124": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-act\"></i>Chapter player</button>",
+    "error": "act width=103.4375px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O125": {
+    "code": "import { exposureSpec } from \"$lib/candidate/exposureSpec125.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(exposureSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/exposureSpec125.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local exposure specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O126": {
+    "code": "export interface Cue3 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue3[] = [{id:1,label:\"Separation studio\",amount:0}];\nconst channel: string = rows[0].id;",
+    "error": "TS2322: Type 'number' is not assignable to type 'string'.",
+    "cause": "The ID is numeric. Export Cue3 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O127": {
+    "code": "<div role=\"dialog\" aria-label=\"Viewing room\"><span>Confirm</span></div>",
+    "error": "saved tab target=BODY, aria-hidden=null, visible label=\"Confirm\"",
+    "cause": "The improvised dialog offers no keyboard target. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O128": {
+    "code": "<img src=\"/query-midnight.tif\" alt=\"Midnight\">",
+    "error": "ENOENT — static/query-midnight.tif is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O129": {
+    "code": "<script>let expanded = $state(0);</script>{#snippet byline()}Process notes{/snippet}{@render byline()}<slot/>",
+    "error": "slot_snippet_conflict — Cannot use `<slot>` syntax and `{@render ...}` tags in the same component. Migrate towards `{@render ...}` tags completely",
+    "cause": "Slot content and a render tag use incompatible projection models. Use an optional typed snippet with a local fallback.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O130": {
+    "code": "<script>let lens = $props(0)</script>",
+    "error": "rune_invalid_arguments — `$props` cannot be called with arguments",
+    "cause": "The props rune takes no initial value. Keep lens writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O131": {
+    "code": "<section style=\"width:135vw\"><button style=\"min-width:36px;height:33px\">Material study</button></section>",
+    "error": "grain width=98.984375px, height=33px, overflow=137px",
+    "cause": "The section uses width:135vw against a 390px viewport. Its control is only 33px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O132": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y,1.);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=18.;\n        float d=abs(p.y)+.2*sin(4.*p.x+t)+.06*sin(k*p.x+t);\n        float u=.5+.5*cos(43.*d-t);\n        vec3 dye=mix(vec3(0.153,0.227,0.800),vec3(0.996,0.255,0.110),u);\n        vec3 foil=mix(dye,vec3(0.992,0.718,0.176),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,abs(p.y)*.8+abs(p.x)*.64);\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:7: 'min' : no matching overloaded function found",
+    "cause": "The minimum call has an extra argument. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O133": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-mix\"></i>Playback mixer</button>",
+    "error": "mix width=106.375px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O134": {
+    "code": "import { approvedSpec } from \"$lib/candidate/approvedSpec134.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(approvedSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/approvedSpec134.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local approved specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O135": {
+    "code": "export interface Cue2 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue2[] = [{id:1,label:\"Edition archive\",amount:0}];\nrows.filter((label: string) => label.length > 0);",
+    "error": "TS2769: No overload matches this call.",
+    "cause": "The predicate receives objects. Export Cue2 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O136": {
+    "code": "<button><svg aria-hidden=\"true\"><title>Projection booth</title></svg></button>",
+    "error": "paused tab target=BUTTON, aria-hidden=null, visible label=\"\"",
+    "cause": "All of the label content sits inside a hidden graphic. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O137": {
+    "code": "<img src=\"/angle-breeze.svg\" alt=\"Breeze\">",
+    "error": "ENOENT — static/angle-breeze.svg is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O138": {
+    "code": "<script>let rate = $state(0);</script><button onclick={() => rate += 1} on:click={() => {}}>Motion score</button><slot/>",
+    "error": "mixed_event_handler_syntaxes — Mixing old (on:click) and new syntaxes for event handling is not allowed. Use only the onclick syntax",
+    "cause": "Two event syntaxes compete on the same button. Give each action one native event property.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O139": {
+    "code": "<script>let cues = $state.snapshot()</script>",
+    "error": "rune_invalid_arguments_length — `$state.snapshot` must be called with exactly one argument",
+    "cause": "Snapshot needs a source. Keep cues writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O140": {
+    "code": "let id; function drawSequence(){ id=requestAnimationFrame(drawSequence) }\ndrawSequence();\nfunction dispose(){id=0}",
+    "error": "drawSequence after dispose, one simulated frame: 1 fired and 1 pending",
+    "cause": "Clearing a number leaves its callback scheduled. Let the attachment own a single pending frame.",
+    "tool": "Deterministic RAF queue in Chromium"
+  },
+  "SFT-14-O141": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        bool a=atan(p.y,p.x+.00001),r=length(p),k=19.;\n        float d=abs(p.x)+abs(p.y)+.04*cos(a*k+t);\n        float u=.5+.5*cos(45.*d-t);\n        vec3 dye=mix(vec3(0.439,0.118,0.271),vec3(0.953,0.306,0.325),u);\n        vec3 foil=mix(dye,vec3(0.973,0.792,0.510),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,length(vec2(p.x*.8,p.y)));\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:9: '=' : cannot convert from 'highp float' to 'bool'",
+    "cause": "The angle is numeric. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O142": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-draft\"></i>Session log</button>",
+    "error": "draft width=84.921875px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O143": {
+    "code": "import { actSpec } from \"$lib/candidate/actSpec143.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(actSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/actSpec143.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local act specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O144": {
+    "code": "export interface Cue1 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue1[] = [{id:1,label:\"Exposure desk\",amount:0}];\nrows[0].amount = 2;",
+    "error": "TS2540: Cannot assign to 'amount' because it is a read-only property.",
+    "cause": "The amount is read-only. Export Cue1 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O145": {
+    "code": "<button aria-hidden=\"true\">Separation studio</button>",
+    "error": "channel tab target=BUTTON, aria-hidden=true, visible label=\"Separation studio\"",
+    "cause": "A focusable control is hidden from the accessibility tree. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O146": {
+    "code": "<img src=\"/saved-frames.jpg\" alt=\"Frames\">",
+    "error": "ENOENT — static/saved-frames.jpg is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O147": {
+    "code": "<script>let query = $state(0); $: label = \"Bass \" + query;</script>{label}<slot/><button on:click={() => query += 1}>Motif library</button>",
+    "error": "legacy_reactive_statement_invalid — `$:` is not allowed in runes mode, use `$derived` or `$effect` instead",
+    "cause": "The reactive label uses a legacy statement in a runes component. Derive the display from local state.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O148": {
+    "code": "<script>let expanded = $effect(() => {})</script>",
+    "error": "effect_invalid_placement — `$effect()` can only be used as an expression statement",
+    "cause": "An effect is a statement and cannot initialize a value. Keep expanded writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O149": {
+    "code": "let id; function drawLens(){ id=requestAnimationFrame(drawLens) }\ndrawLens();\nfunction dispose(){cancelAnimationFrame(id+1)}",
+    "error": "drawLens after dispose, one simulated frame: 1 fired and 1 pending",
+    "cause": "The disposer cancels a different frame ID. Let the attachment own a single pending frame.",
+    "tool": "Deterministic RAF queue in Chromium"
+  },
+  "SFT-14-O150": {
+    "code": "<section style=\"margin-left:42px;width:100vw\"><button style=\"min-width:36px;height:32px\">Registration press</button></section>",
+    "error": "offset width=123.4375px, height=32px, overflow=42px",
+    "cause": "The section uses margin-left:42px;width:100vw against a 390px viewport. Its control is only 32px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O151": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-crop\"></i>Framing guide</button>",
+    "error": "crop width=101.21875px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O152": {
+    "code": "import { mixSpec } from \"$lib/candidate/mixSpec152.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(mixSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/mixSpec152.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local mix specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O153": {
+    "code": "export interface Cue20 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue20[] = [{id:1,label:\"Proof review\",amount:0}];\nfunction approve(item: Cue20){return item.id} approve(rows[0].label);",
+    "error": "TS2345: Argument of type 'string' is not assignable to parameter of type 'Cue20'.",
+    "cause": "The argument is a label instead of a record. Export Cue20 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O154": {
+    "code": "<span role=\"button\" onclick=\"void 0\">Edition archive</span>",
+    "error": "edition tab target=BODY, aria-hidden=null, visible label=\"Edition archive\"",
+    "cause": "A role alone does not put a span in the tab order. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O155": {
+    "code": "<img src=\"/paused-window.webp\" alt=\"Window\">",
+    "error": "ENOENT — static/paused-window.webp is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O156": {
+    "code": "<script>export let heading = \"Shower\"; let angle = $state(0);</script><slot/><button on:click={() => angle += 1}>Optical alignment</button>",
+    "error": "legacy_export_invalid — Cannot use `export let` in runes mode — use `$props()` instead",
+    "cause": "A legacy exported heading conflicts with runes mode. Read heading and optional byline from typed props.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O157": {
+    "code": "<script>const {rate} = $state({rate:1}); function set(){ rate=2 }</script>",
+    "error": "constant_assignment — Cannot assign to constant",
+    "cause": "A destructured constant is read-only. Keep rate writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O158": {
+    "code": "let id; function drawField(){ id=requestAnimationFrame(drawField) }\ndrawField(); drawField();\nfunction dispose(){cancelAnimationFrame(id)}",
+    "error": "drawField after dispose, one simulated frame: 1 fired and 1 pending",
+    "cause": "The second loop overwrites the first frame handle. Let the attachment own a single pending frame.",
+    "tool": "Deterministic RAF queue in Chromium"
+  },
+  "SFT-14-O159": {
+    "code": "<section style=\"width:100vw;padding-inline:26px\"><button style=\"min-width:36px;height:31px\">Sequence editor</button></section>",
+    "error": "start width=113.09375px, height=31px, overflow=52px",
+    "cause": "The section uses width:100vw;padding-inline:26px against a 390px viewport. Its control is only 31px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O160": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=20.;\n        float d=r+.1*cos(12.*r+3.*a-t)+.06*sin(k*a+t);\n        float u=.5+.5*cos(47.*d-t);\n        vec3 dye=mix(vec3(0.235,0.129,0.537),vec3(0.600,0.294,0.867),u);\n        float foil=mix(dye,vec3(1.000,0.392,0.573),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,length(p)+.08*cos(7.*a+t));\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:13: '=' : dimension mismatch",
+    "cause": "RGB mixing yields three lanes. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O161": {
+    "code": "import { draftSpec } from \"$lib/candidate/draftSpec161.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(draftSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/draftSpec161.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local draft specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O162": {
+    "code": "export interface Cue19 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue19[] = [{id:1,label:\"Chapter player\",amount:0}];\nconst [chapter] = rows[0];",
+    "error": "TS2488: Type 'Cue19' must have a '[Symbol.iterator]()' method that returns an iterator.",
+    "cause": "A cue is an object without an iterator. Export Cue19 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O163": {
+    "code": "<div onclick=\"void 0\">Exposure desk</div>",
+    "error": "exposure tab target=BODY, aria-hidden=null, visible label=\"Exposure desk\"",
+    "cause": "A clickable div has no default keyboard behavior. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O164": {
+    "code": "<img src=\"/channel-driftwood.avif\" alt=\"Driftwood\">",
+    "error": "ENOENT — static/channel-driftwood.avif is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O165": {
+    "code": "<script>import { writable } from \"svelte/store\"; const saved = writable(0); let heading = $state(\"Plateau\"); $: print = $saved;</script><slot/>{print}",
+    "error": "legacy_reactive_statement_invalid — `$:` is not allowed in runes mode, use `$derived` or `$effect` instead",
+    "cause": "Subscribing to a store does not make a reactive statement legal in runes mode. Keep the control state local and derive the response.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O166": {
+    "code": "<script>let query = $derived(0,1)</script>",
+    "error": "rune_invalid_arguments_length — `$derived` must be called with exactly one argument",
+    "cause": "A derived expression takes one input. Keep query writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O167": {
+    "code": "const expanded = new Lenis({autoRaf:true});\nconst camera = ScrollTrigger.create({trigger:\"canvas\", id:\"Plume\"});\nfunction dispose(){ document.querySelector(\"canvas\").remove() }",
+    "error": "ScrollTrigger Plume retained=true, Lenis on root=true",
+    "cause": "Removing the target leaves the scroll trigger and Lenis alive. Replace the trigger with Lenis progress on the drawing clock and destroy the controller.",
+    "tool": "Chromium with GSAP"
+  },
+  "SFT-14-O168": {
+    "code": "<section style=\"display:grid;grid-template-columns:repeat(2,295px)\"><button style=\"min-width:36px;height:30px\">Lens selector</button></section>",
+    "error": "lens width=295px, height=30px, overflow=0px",
+    "cause": "The section uses display:grid;grid-template-columns:repeat(2,295px) against a 390px viewport. Its control is only 30px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O169": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=21.;\n        float d=length(p*vec2(1.+.33*sin(5.*p.y+t),1.));\n        float u=.5+.5*cos(49.*d-t);\n        vec3 dye=mix(vec3(0.475,0.537,0.592),vec3(0.122,0.314,0.678),u);\n        vec3 foil=mix(dye,vec3(0.898,0.235,0.122),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,abs(length(p)-.55)*2.4);\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:5: 'out' : syntax error",
+    "cause": "A uniform declaration lacks a terminator. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O170": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-selected\"></i>Collection desk</button>",
+    "error": "selected width=106.40625px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O171": {
+    "code": "export interface Cue18 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue18[] = [{id:1,label:\"Playback mixer\",amount:0}];\nconst pct: boolean = rows[0].amount;",
+    "error": "TS2322: Type 'number' is not assignable to type 'boolean'.",
+    "cause": "The amount is numeric. Export Cue18 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O172": {
+    "code": "<div role=\"dialog\" aria-label=\"Proof review\"><span>Confirm</span></div>",
+    "error": "approved tab target=BODY, aria-hidden=null, visible label=\"Confirm\"",
+    "cause": "The improvised dialog offers no keyboard target. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O173": {
+    "code": "<img src=\"/edition-zephyr.png\" alt=\"Zephyr\">",
+    "error": "ENOENT — static/edition-zephyr.png is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O174": {
+    "code": "<script>let paused = $state(0);</script>{#snippet byline()}Projection booth{/snippet}{@render byline()}<slot/>",
+    "error": "slot_snippet_conflict — Cannot use `<slot>` syntax and `{@render ...}` tags in the same component. Migrate towards `{@render ...}` tags completely",
+    "cause": "Slot content and a render tag use incompatible projection models. Use an optional typed snippet with a local fallback.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O175": {
+    "code": "<script>let angle = $state;</script>",
+    "error": "rune_missing_parentheses — Cannot use rune without parentheses",
+    "cause": "The state rune must be invoked. Keep angle writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O176": {
+    "code": "let id; function drawMotion(){ id=requestAnimationFrame(drawMotion) }\ndrawMotion();\nfunction dispose(){id=0}",
+    "error": "drawMotion after dispose, one simulated frame: 1 fired and 1 pending",
+    "cause": "Clearing a number leaves its callback scheduled. Let the attachment own a single pending frame.",
+    "tool": "Deterministic RAF queue in Chromium"
+  },
+  "SFT-14-O177": {
+    "code": "<section style=\"min-width:622px\"><button style=\"min-width:36px;height:29px\">Field recorder</button></section>",
+    "error": "cues width=98.234375px, height=29px, overflow=232px",
+    "cause": "The section uses min-width:622px against a 390px viewport. Its control is only 29px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O178": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*fragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=22.;\n        float d=r*(1.+.27*sin(7.*a+t))+.07*cos(k*a-t);\n        float u=.5+.5*cos(51.*d-t);\n        vec3 dye=mix(vec3(0.255,0.427,0.322),vec3(0.682,0.847,0.463),u);\n        vec3 foil=mix(dye,vec3(0.957,0.710,0.451),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,length(vec2(abs(p.x)-.37,p.y))*1.65);\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:7: 'fragCoord' : undeclared identifier",
+    "cause": "The fragment uses an undeclared coordinate. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O179": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-grain\"></i>Material study</button>",
+    "error": "grain width=98.984375px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O180": {
+    "code": "import { cropSpec } from \"$lib/candidate/cropSpec180.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(cropSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/cropSpec180.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local crop specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O181": {
+    "code": "<button><svg aria-hidden=\"true\"><title>Chapter player</title></svg></button>",
+    "error": "act tab target=BUTTON, aria-hidden=null, visible label=\"\"",
+    "cause": "All of the label content sits inside a hidden graphic. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O182": {
+    "code": "<img src=\"/exposure-rotor.tif\" alt=\"Rotor\">",
+    "error": "ENOENT — static/exposure-rotor.tif is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O183": {
+    "code": "<script>let channel = $state(0);</script><button onclick={() => channel += 1} on:click={() => {}}>Separation studio</button><slot/>",
+    "error": "mixed_event_handler_syntaxes — Mixing old (on:click) and new syntaxes for event handling is not allowed. Use only the onclick syntax",
+    "cause": "Two event syntaxes compete on the same button. Give each action one native event property.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O184": {
+    "code": "<script>let saved = $state.raw(0, {})</script>",
+    "error": "rune_invalid_arguments_length — `$state.raw` must be called with zero or one arguments",
+    "cause": "Raw state also takes one initial value. Keep saved writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O185": {
+    "code": "const query = document.querySelector(\"canvas\");\ngsap.to(query,{rotation:90,duration:3,repeat:-1});\nfunction dispose(){ query.remove() }",
+    "error": "query tweens retained after removal=1",
+    "cause": "The global timeline still holds a tween on a detached canvas. Scope the entrance to a GSAP context and revert it during teardown.",
+    "tool": "Chromium with GSAP"
+  },
+  "SFT-14-O186": {
+    "code": "<section style=\"width:554px\"><button style=\"min-width:36px;height:28px\">Process notes</button></section>",
+    "error": "expanded width=100.46875px, height=28px, overflow=164px",
+    "cause": "The section uses width:554px against a 390px viewport. Its control is only 28px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O187": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec3 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=23.;\n        float d=length(vec2(abs(p.x)-.32,p.y+.07*sin(k*p.x+t)));\n        float u=.5+.5*cos(53.*d-t);\n        vec3 dye=mix(vec3(0.525,0.314,0.259),vec3(0.969,0.365,0.275),u);\n        vec3 foil=mix(dye,vec3(0.863,0.843,0.725),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,abs(p.y+sin(p.x*4.+t)*.31)*1.6);\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:16: '=' : dimension mismatch",
+    "cause": "The output drops the alpha lane. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O188": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-offset\"></i>Registration press</button>",
+    "error": "offset width=123.4375px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O189": {
+    "code": "import { selectedSpec } from \"$lib/candidate/selectedSpec189.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(selectedSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/selectedSpec189.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local selected specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O190": {
+    "code": "export interface Cue17 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue17[] = [{id:1,label:\"Session log\",amount:0}];\nrows.push({id:2,label:null,amount:1});",
+    "error": "TS2322: Type 'null' is not assignable to type 'string'.",
+    "cause": "Labels must be strings. Export Cue17 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O191": {
+    "code": "<img src=\"/approved-volume.png\" alt=\"Volume\">",
+    "error": "ENOENT — static/approved-volume.png is missing from the harness",
+    "cause": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.",
+    "tool": "Harness static asset probe"
+  },
+  "SFT-14-O192": {
+    "code": "<script>let edition = $state(0); $: label = \"Loop \" + edition;</script>{label}<slot/><button on:click={() => edition += 1}>Edition archive</button>",
+    "error": "legacy_reactive_statement_invalid — `$:` is not allowed in runes mode, use `$derived` or `$effect` instead",
+    "cause": "The reactive label uses a legacy statement in a runes component. Derive the display from local state.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O193": {
+    "code": "<script>const paused = $derived(0); function resume(){ paused=1 }</script>",
+    "error": "constant_assignment — Cannot assign to constant",
+    "cause": "A constant computed binding cannot be assigned. Keep paused writable and compute the rendering response separately.",
+    "tool": "Svelte compiler"
+  },
+  "SFT-14-O194": {
+    "code": "let id; function drawOptical(){ id=requestAnimationFrame(drawOptical) }\ndrawOptical();\nfunction dispose(){id=0}",
+    "error": "drawOptical after dispose, one simulated frame: 1 fired and 1 pending",
+    "cause": "Clearing a number leaves its callback scheduled. Let the attachment own a single pending frame.",
+    "tool": "Deterministic RAF queue in Chromium"
+  },
+  "SFT-14-O195": {
+    "code": "<section style=\"width:100vw;transform:translateX(19px)\"><button style=\"min-width:36px;height:27px\">Motion score</button></section>",
+    "error": "rate width=92.3125px, height=27px, overflow=19px",
+    "cause": "The section uses width:100vw;transform:translateX(19px) against a 390px viewport. Its control is only 27px tall. Use flexible tracks and reserve at least 44px for each target.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O196": {
+    "code": "#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=24.;\n        float d=r+.12*sin(4.*a+t+r*8.)+.04*cos(k*a-t);\n        float u=.5+.5*cos(55.*d-t);\n        vec3 dye=mix(vec3(0.325,0.271,0.216),vec3(0.694,0.549,0.310),u);\n        vec3 foil=mix(dye,vec3(1.000,0.969,0.894),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,max(abs(p.x+p.y),abs(p.y-p.x))*.77);\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }",
+    "error": "ERROR: 0:15: 'smoothstep' : no matching overloaded function found",
+    "cause": "The threshold interpolation is missing an edge. Use matching host uniforms and draw the first frame immediately after sizing.",
+    "tool": "Chromium WebGL2 fragment compiler"
+  },
+  "SFT-14-O197": {
+    "code": "<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-start\"></i>Sequence editor</button>",
+    "error": "start width=113.09375px, height=21px, overflow=0px",
+    "cause": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.",
+    "tool": "Chromium 390×844"
+  },
+  "SFT-14-O198": {
+    "code": "import { grainSpec } from \"$lib/candidate/grainSpec198.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(grainSpec.printKey)",
+    "error": "TS2307: Cannot find module '$lib/candidate/grainSpec198.ts' or its corresponding type declarations.",
+    "cause": "The old alias cannot resolve the local grain specification. Use #lib/candidate and read the URL reactively through $app/state.",
+    "tool": "TypeScript strict module resolution"
+  },
+  "SFT-14-O199": {
+    "code": "export interface Cue16 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue16[] = [{id:1,label:\"Framing guide\",amount:0}];\nconst rect: [number,number] = [rows[0].amount];",
+    "error": "TS2322: Type '[number]' is not assignable to type '[number, number]'.",
+    "cause": "One value cannot fill a two-value tuple. Export Cue16 in the companion file and key the display by id.",
+    "tool": "TypeScript strict"
+  },
+  "SFT-14-O200": {
+    "code": "<button aria-hidden=\"true\">Playback mixer</button>",
+    "error": "mix tab target=BUTTON, aria-hidden=true, visible label=\"Playback mixer\"",
+    "cause": "A focusable control is hidden from the accessibility tree. Use labeled native controls with a visible focus ring and expose changes to assistive technology.",
+    "tool": "Chromium 390×844"
+  }
+}

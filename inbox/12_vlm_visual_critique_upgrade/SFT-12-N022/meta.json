@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N022",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "gemini-neon",
+  "brand": "Cinematheque Belvedere",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Cluttered 10-column 35mm print traffic table overflowing 390x844 mobile and burying screening times",
+    "Buried CLEAR BOOTH and HOLD PRINT projectionist actions missing keyboard focus rings",
+    "Weak monochrome print-condition badges failing to differentiate ARCHIVAL A, INSPECT, and HOLD reels"
+  ],
+  "prompt": "Audit the rendered screenshot of Cinematheque Belvedere's Vienna 35mm repertory print traffic ledger. Diagnose the 10-column table overflow on 390x844 mobile, buried projection booth clearance actions, missing focus rings, and weak condition badges. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH 35mm noir styling, Fraunces + JetBrains Mono tabular timestamps, top-level 48px booth clearance controls, rotating SVG film reel emblem, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The prior repertory admin table forces 10 columns across mobile, hides booth clearance toggles, omits focus rings, and renders print grades in flat grey. (b) Metaphor & OKLCH/Typography Upgrade: Re-engineer the console as a Vienna 35mm projection booth traffic board on deep noir graphite (oklch(0.11 0.008 260)) with semantic emerald/amber/crimson print-grade tags, Fraunces titling, and a kinetic rotating film reel SVG. (c) Responsive & Reduced-Motion Architecture: Top-level 48px CLEAR/HOLD buttons and 4-field stacked rows hold 0px overflow at 390x844, expanding at 768px and 1200px+ to a split ledger and condition inspector; prefers-reduced-motion halts the reel spin. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

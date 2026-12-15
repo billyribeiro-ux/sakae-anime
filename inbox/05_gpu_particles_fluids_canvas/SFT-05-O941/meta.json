@@ -1,0 +1,18 @@
+{
+  "id": "SFT-05-O941",
+  "department": "05_gpu_particles_fluids_canvas",
+  "title": "Solstice",
+  "brand": "Solstice Sky Collective",
+  "collection": "fireworks",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "35mm_cinema_noir",
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "ogl"
+  ],
+  "prompt": "Compose “Solstice” for Solstice Sky Collective at the Midnight Fair. Show a burnt black sun with an irregular rim of dancing incandescent filaments. Let visitors adjust “Flare” with a slider and see the result as a percentage. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Warp angle in sine and cosine space for a seamless corona. Modulate strand extinction with a second frequency. Stack the controls and stage within 390×844 and use an edge-to-edge stage at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

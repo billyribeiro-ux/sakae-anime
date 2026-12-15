@@ -1,0 +1,140 @@
+{
+  "id": "SFT-03-O1309",
+  "department": "03_glsl_shaders_image_planes",
+  "tier": "T3",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "pass": true,
+  "verified_at_utc": "2026-12-13T23:14:31.905Z",
+  "source_sha256": "5a742abc031bc37973e06a08a63361416c54157a36d0cda77c332ce9b57fc6b7",
+  "source_files": [
+    "CandidateScene.svelte"
+  ],
+  "renders_dir": "renders",
+  "failures": [],
+  "gates": {
+    "staticScan": {
+      "pass": true,
+      "leaks": []
+    },
+    "svelteKitSync": {
+      "ok": true,
+      "stderr": ""
+    },
+    "vpCheck": {
+      "ok": true,
+      "stderr": "note: You are running `vp check` as a Vite+ built-in command. If you meant to run the check npm script, use `vpr check` instead."
+    },
+    "tscNoEmit": {
+      "ok": true,
+      "stderr": ""
+    },
+    "vpBuild": {
+      "ok": true,
+      "stderr": "note: You are running `vp build` as a Vite+ built-in command. If you meant to run the build npm script, use `vpr build` instead.\n6:13:50 PM [vite-plugin-svelte] src/lib/scenes/SFT-10-Q002.svelte:206:33 This reference only captures the initial value of `i`. Did you mean to reference it inside a `$derived(...)` instead?\nhttps://svelte.dev/e/state_referenced_locally\n204:         {/each}\n205:         {#each locked as story, i (story.id)}\n206:           {const b = spreadBlock(i, story.words)}\n                                       ^\n207:           <g class=\"block\">\n208:             <rect x={b.x} y="
+    },
+    "chromium": [
+      {
+        "viewport": "390x844",
+        "name": "mobile",
+        "reducedMotion": "no-preference",
+        "consoleErrors": [],
+        "pageErrors": [],
+        "overflowPx": 0,
+        "cls": 0,
+        "webglContexts": 1,
+        "webglErrors": [],
+        "canvases": [
+          {
+            "width": 390,
+            "height": 844,
+            "hostRatio": 1
+          }
+        ],
+        "smallTapTargets": [],
+        "bodyTextLen": 88,
+        "motionDeltaDetected": null,
+        "canvasPixelAudit": null,
+        "unmountLeakAudit": null
+      },
+      {
+        "viewport": "768x1024",
+        "name": "tablet",
+        "reducedMotion": "no-preference",
+        "consoleErrors": [],
+        "pageErrors": [],
+        "overflowPx": 0,
+        "cls": 0.0003,
+        "webglContexts": 1,
+        "webglErrors": [],
+        "canvases": [
+          {
+            "width": 768,
+            "height": 1024,
+            "hostRatio": 1
+          }
+        ],
+        "smallTapTargets": [],
+        "bodyTextLen": 88,
+        "motionDeltaDetected": null,
+        "canvasPixelAudit": null,
+        "unmountLeakAudit": null
+      },
+      {
+        "viewport": "1440x900",
+        "name": "enterprise_desktop",
+        "reducedMotion": "no-preference",
+        "consoleErrors": [],
+        "pageErrors": [],
+        "overflowPx": 0,
+        "cls": 0.0014,
+        "webglContexts": 1,
+        "webglErrors": [],
+        "canvases": [
+          {
+            "width": 1440,
+            "height": 900,
+            "hostRatio": 1
+          }
+        ],
+        "smallTapTargets": [],
+        "bodyTextLen": 88,
+        "motionDeltaDetected": true,
+        "canvasPixelAudit": {
+          "visibleInViewport": true,
+          "nonFlat": true,
+          "stdDev": 46.36,
+          "distinctBuckets": 143
+        },
+        "unmountLeakAudit": {
+          "rafTicksAfterUnmount": 0,
+          "activeRafsAfterUnmount": 0
+        }
+      },
+      {
+        "viewport": "1440x900",
+        "name": "reduced_motion",
+        "reducedMotion": "reduce",
+        "consoleErrors": [],
+        "pageErrors": [],
+        "overflowPx": 0,
+        "cls": 0.0014,
+        "webglContexts": 1,
+        "webglErrors": [],
+        "canvases": [
+          {
+            "width": 1440,
+            "height": 900,
+            "hostRatio": 1
+          }
+        ],
+        "smallTapTargets": [],
+        "bodyTextLen": 88,
+        "motionDeltaDetected": null,
+        "canvasPixelAudit": null,
+        "unmountLeakAudit": null
+      }
+    ]
+  }
+}

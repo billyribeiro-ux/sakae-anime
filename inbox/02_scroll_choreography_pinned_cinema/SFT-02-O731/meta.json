@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O731",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "title": "Concrete Mix",
+  "collection": "workshops",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "Concrete Mix Makers",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Invent a scroll assembly workshop on architectural casting titled Concrete Mix. Use three named steps, Shutter, Pour and Release. Swing in the last piece and add a button for direct progression. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Treat the architectural casting drawing as a pair of transparent overlays. Close a -57 degree gap with the cubic smoothstep polynomial. The master and finishing pass oppose one another until registration. Keep each layer legible in the 390×844 sheet and reframe the studio for 1440×900."
+}

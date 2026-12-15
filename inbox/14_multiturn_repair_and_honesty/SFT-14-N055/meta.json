@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-N055",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T3",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "gemini-neon",
+  "brand": "Welle Prisma",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "repair_archetype": "webgl_shader_compile_and_uniform_sync",
+  "broken_snippet_summary": "Missing precision highp float in Welle Prisma GLSL ES 3.00 fragment shader plus unbounded DPR and missing ResizeObserver uniform sync.",
+  "prompt": "User — Our Welle Prisma (architectural_concrete_brass) GLSL ES 3.00 shader compiles to a blank canvas:\n```glsl\n#version 300 es\nin vec2 vUv;\nout vec4 fragColor;\nvoid main() { fragColor = vec4(vUv, 0.4, 1.0); }\n```\nAssistant — Please paste the GLSL log and responsive/accessibility requirements.\nUser — `ERROR: No precision specified for (float)`, stretched DPR > 2, and stale `uResolution` on resize. Repair Welle Prisma with explicit `precision highp float;`, `Math.min(dpr, 2)`, `ResizeObserver` uniform sync, `prefers-reduced-motion: reduce` settled static frame, accessible OKLCH poster fallback, deterministic teardown, and Svelte 5.61.0 + Vite+ (`vp 1.10.0`) across 390×844 → 768×1024 → 1440×900.",
+  "think": "This architectural concrete brass (reversed rail-first) repair composes Welle Prisma around a iridescent oil-film interference over obsidian, balancing Bricolage Grotesque hierarchy with dark low-glare OKLCH tone.\n(a) Exact root causes: In Welle Prisma, missing GLSL ES 3.00 precision qualifiers, uncapped device pixel ratios, stale canvas dimensions, and unsynchronized uniforms cause black frames or shader compile failures.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Repaired with explicit `precision highp float`, `math.min(dpr, 2)`, `resizeobserver` viewport sync, reactive `$effect` uniform mirroring, reduced-motion static render, and an accessible oklch fallback poster, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a vertical editorial flow at 390×844 transitioning to an asymmetric dual-pane grid at 768×1024 and 1440×900 with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: verification covers this standalone scene only; upstream server endpoints and external APIs were not executed.\n(d) Deterministic Teardown: The `{@attach}` cleanup flips the disposal flag, cancels any pending raf handle, disconnects `resizeobserver`, removes pointer and visibility listeners, deletes vbo/program/shaders, and invokes `webgl_lose_context`."
+}

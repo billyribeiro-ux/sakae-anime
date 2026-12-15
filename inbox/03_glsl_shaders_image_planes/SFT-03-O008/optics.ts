@@ -1,0 +1,77 @@
+export const fragment = `
+uniform vec2 uSize, uMouse;
+uniform vec4 uPlate;
+uniform float uTime, uProgress, uHover, uVelocity;
+const vec3 charcoal=vec3(0.065,0.190,0.115);
+const vec3 flare=vec3(0.720,1.000,0.470);
+const vec3 prism=vec3(0.476,0.508,0.970);
+float grain(vec2 p){return fract(sin(dot(p,vec2(12.9898,78.233)))*43758.5453)-.5;}
+float s(float x){return sin(5.*x+uTime*.56);}
+
+float join(float a,float b,float k){
+  float h=max(k-abs(a-b),0.)/k;
+  return min(a,b)-h*h*k*.25;
+}
+float bead(vec3 p,vec3 centre,float radius){return length(p-centre)-radius;}
+mat2 turn(float a){float c=cos(a),s=sin(a);return mat2(c,-s,s,c);}
+float distanceField(vec3 p){
+  float t=uTime;
+  p.xy = turn(0.114)*p.xy;
+  
+    vec3 top=p-vec3(.11,.07,.04);
+    top.x-=.20*sin(top.y*4.+t);
+    float d=bead(top*vec3(1.11,.74,1.2),vec3(0),.44);
+    for(int j=0;j<4;j++){
+      float a=float(j)*1.63+t*.8;
+      d=join(d,bead(p,vec3(.52*cos(a),.56*sin(a),.02+.06*cos(a*2.)),.12),.15);
+    }
+    return d;
+    
+}
+vec3 room(vec3 r){
+  float strip=exp(-(10.+uHover*2.)*abs(r.y+0.535*r.x-.29+uMouse.x*.23));
+  float bar=exp(-18.*abs(r.x-.68+.21*r.y+uMouse.y*.24));
+  float key=pow(max(dot(r,normalize(vec3(-.61,.47,.64))),0.),19.0);
+  return charcoal + flare*(strip*0.69+bar*.45+key*.56)
+    + prism*.19*exp(-11.*abs(r.y+.81*r.x+.46));
+}
+vec3 art(vec2 uv){
+  vec3 origin=vec3(0,0,3.1);
+  vec3 ray=normalize(vec3(uv,-2.35));
+  float stroke=exp(-14.*abs(uv.y-0.485*uv.x+s(uv.x)*.06+uVelocity*.12));
+  float paper=grain(gl_FragCoord.xy);
+  vec3 color=charcoal*(.48+.8*exp(-.83*dot(uv,uv)))+flare*(.07+stroke*.16+paper*.028);
+  float along = dot(origin,ray);
+  float sphere = along*along-dot(origin,origin)+1.64;
+  if(sphere<=0.) return color;
+  float travel = -along-sqrt(sphere);
+  float limit = -along+sqrt(sphere);
+  float d = 1.;
+  for(int i=0;i<44;i++){
+    d=distanceField(origin+ray*travel);
+    if(d<.0018||travel>limit) break;
+    travel+=d*0.77;
+  }
+  if(d<.0035&&travel<limit){
+    vec3 p=origin+ray*travel;
+    vec2 e=vec2(.003,0);
+    vec3 n=normalize(vec3(distanceField(p+e.xyy)-distanceField(p-e.xyy),
+      distanceField(p+e.yxy)-distanceField(p-e.yxy),distanceField(p+e.yyx)-distanceField(p-e.yyx)));
+    vec3 reflected=reflect(ray,n);
+    float f=pow(1.-max(dot(-ray,n),0.),4.);
+    float dispersion=.022+uProgress*.084;
+    vec3 glint=vec3(room(reflected+vec3(dispersion,0,0)).r,
+      room(reflected).g,room(reflected-vec3(dispersion,0,0)).b);
+    color=glint*(.64+uProgress*.82)+f*mix(flare,prism,.48);
+  }
+  return color;
+}
+
+void main(){
+  vec2 uv=(2.*gl_FragCoord.xy-uSize)/min(uSize.x,uSize.y);
+  vec3 color=art(uv);
+  color*=1.04-.18*smoothstep(.26,1.86,length(uv));
+  color+=grain(gl_FragCoord.xy)*.042;
+  gl_FragColor=vec4(pow(max(color,0.),vec3(.92)),1.);
+}
+`;

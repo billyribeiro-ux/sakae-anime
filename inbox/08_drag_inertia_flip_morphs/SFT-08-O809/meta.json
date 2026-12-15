@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O809",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Tea bot",
+  "brand": "Tea bot Continuum",
+  "collection": "automata",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "prompt": "Design “Tea bot” for Tea bot Continuum. Drive an articulated tea server in two dimensions. Drag its endpoint or adjust both axes. Invert the elbow configuration. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Tea bot frames tea server as a speculative desktop instrument. Hang a tiny cup beneath an articulated tray. Solve equal-link inverse kinematics from a normalized aim vector and a perpendicular offset. Bring the display up with a brief cubic easing curve. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave transitions and animation lifetimes to the owning DOM elements."
+}

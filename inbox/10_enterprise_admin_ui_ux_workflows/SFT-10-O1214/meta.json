@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O1214",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Grid Pilot",
+  "brand": "Grid Pilot Transit Co",
+  "collection": "dispatchui",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "prompt": "Build Grid Pilot for the dispatchui collection. Transfer work to the next run in relay tests. Select a local job and reset. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Grid Pilot takes the form of a relay tests exhibit. Keep four indexed records reactive and change only the selected entries. Preserve the initial array for full rollback. Enter via scaleY(.57) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.67fr minmax(318px,1fr) columns at 1440×900."
+}

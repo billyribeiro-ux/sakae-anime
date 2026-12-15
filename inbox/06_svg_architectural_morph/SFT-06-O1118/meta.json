@@ -1,0 +1,17 @@
+{
+  "id": "SFT-06-O1118",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "title": "Frog Choir",
+  "collection": "masks",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Frog Choir Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Illustrate Frog Choir as a moving world inside a shaped SVG mask. The pond swells as a pair of eyes rises. Let the reader enlarge and restore the cutout. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Cut a window over a moving plate. Send its interior toward translateY(-49px), keeping the rim independent so it opens smoothly. Stack the illustration and text at 390×844, spread them at 1440×900. CSS pauses for reduced motion and detaches with the SVG."
+}

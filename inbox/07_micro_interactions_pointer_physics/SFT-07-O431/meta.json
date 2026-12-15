@@ -1,0 +1,18 @@
+{
+  "id": "SFT-07-O431",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Traces",
+  "brand": "Ribbon Cafe",
+  "collection": "physics",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "motion"
+  ],
+  "prompt": "Design “Traces” for Ribbon Cafe. Show a travelling brush stroke as a large pressable surface. Transfer pointer displacement into a spring with Motion. Give click and keyboard users a way to reverse the impulse. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Turn a travelling brush stroke into a physical resonator. Use stiffness 89 and damping 9 on a scalar and project it into the geometry. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Stop the active spring and remove all input and motion preference listeners."
+}

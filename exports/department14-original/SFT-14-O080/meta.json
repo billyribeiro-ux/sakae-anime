@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O080",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "brand": "Violet Office",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque",
+    "@sveltejs/kit"
+  ],
+  "repair_archetype": "kit_3_imports",
+  "broken_snippet_summary": "Node package resolution in harness: MODULE_NOT_FOUND — Cannot find module '$lib/take.svelte'",
+  "prompt": "User — The Violet Office take for “Eclipse” needs a repair. Keep a moon dissolving into scan lines as the focal point of this light sculpture.\nimport { take } from \"$lib/take.svelte\";\n// old config: import { defineConfig } from \"vite\";\nAssistant — Can you share the first diagnostic or measurement?\nUser — Node package resolution in harness: MODULE_NOT_FOUND — Cannot find module '$lib/take.svelte'\nPort this to Kit 3 with the current URL selecting the second side when take=2. Include any missing local data. Explain the config boundary. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The old alias has no module in this harness. Provide the named data in #lib/candidate with an explicit extension. Keep defineConfig from vite-plus in vite.config.ts and tests under vite-plus/test. No host config changes are included.\nViolet Office frames a moon dissolving into scan lines through circular chord lengths, with a 4s cubic-bezier(.45,0,.25,1) movement toward rotate(-12deg) scale(.94). The paper and ink share a scoped OKLCH mix.\n390×844 stacks the composition, 768×1024 widens the art and 1440×900 uses left specimen with a right-hand key. Reduced motion holds the still. The reported failure only covers the supplied probe.\nUnmount removes the CSS animation and native listeners with their elements."
+}

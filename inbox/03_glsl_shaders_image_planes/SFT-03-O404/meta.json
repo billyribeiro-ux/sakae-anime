@@ -1,0 +1,22 @@
+{
+  "id": "SFT-03-O404",
+  "department": "03_glsl_shaders_image_planes",
+  "collection": "media",
+  "title": "Tread",
+  "brand": "Tread Editions",
+  "tier": "T2",
+  "visual_world": "kinetic_brutalism",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/unbounded"
+  ],
+  "prompt": "Create “Tread” in Svelte 5.61.0. Build an offline film deck for Curiosity on the move using the supplied silent NASA clip in plate.ts. Support seeking, pause and three playback rates. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Treat the clip as a film transport. Bind the playhead in seconds, cycle through half, double and normal speed and release visibility and motion listeners on removal. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion.",
+  "media": {
+    "source": "https://commons.wikimedia.org/wiki/File:Six_Years_of_Curiosity%E2%80%99s_Wheels_on_the_Move_%28PIA26721%29.webm",
+    "credit": "NASA / JPL-Caltech",
+    "clip": "7 seconds from 00:01, silent VP9 transcode"
+  }
+}

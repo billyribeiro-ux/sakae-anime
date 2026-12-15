@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N005",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "gemini-neon",
+  "brand": "Speculum Optics",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis", "ogl"],
+  "prompt": "Build an anamorphic cine-lens engineering showcase for Speculum Optics combining a raymarched OGL liquid-mercury metaballs canvas (smin SDF with Fresnel iridescence and RGB chrome dispersion) with a scroll-scrubbed 3D optical flip-book (scroll.flip-book). Enforce Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker + Lenis + ScrollTrigger sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, static fallback, and full WebGL + RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Wetzlar optical lab where coalescing liquid-mercury droplets reflect studio softboxes beside a hinged 3D calibration flip-book of anamorphic lens folios. (b) Kinematics & Math: One gsap.ticker loop drives Lenis and the OGL raymarching shader (48-step sphere trace over 5 smooth-min SDF blobs with RGB reflected chromatic offset and Fresnel iridescence) while ScrollTrigger scrubs each book folio rotateY from 0deg to -168deg. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the mercury stage and folios cleanly with 44px controls; 1200px+ pins the 3D flip-book sticky beside scroll steps; prefers-reduced-motion hides WebGL and settles folios flat. (d) Deterministic Teardown: {@attach} cleanup removes gsap.ticker, disposes OGL program and triangle geometry, invokes WEBGL_lose_context, reverts GSAP context, kills and disables ScrollTrigger, destroys Lenis, and sleeps gsap.ticker."
+}

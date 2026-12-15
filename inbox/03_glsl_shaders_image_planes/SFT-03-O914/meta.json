@@ -1,0 +1,17 @@
+{
+  "id": "SFT-03-O914",
+  "department": "03_glsl_shaders_image_planes",
+  "collection": "tunnels",
+  "title": "Interlude",
+  "brand": "Interlude Pavilion",
+  "tier": "T3",
+  "visual_world": "kinetic_brutalism",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Create “Interlude” in Svelte 5.61.0. Direct a full-bleed WebGL light show. Luminous strings ready to be plucked. Let the viewer travel inside it with a slider. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Construct the illusion in the fragment shader. Superimpose sinusoidal curves with slowly changing frequencies and damped endpoints. Use a short-edge coordinate system, subpixel grain and a capped clock. Release the context and callbacks on unmount. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

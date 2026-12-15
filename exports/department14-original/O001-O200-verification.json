@@ -1,0 +1,4607 @@
+{
+  "verifier": "scripts/verify_scene.mjs",
+  "isolation": "Hard-linked verifier scripts in separate temporary harnesses with the installed dependency versions.",
+  "interaction_probe": "A separate combined build was exercised in reduced-motion Chromium at 390×844. The probe switched each scene, adjusted available sliders and steppers, tested modal cancel, apply, Enter and Escape, and checked context release after unmount.",
+  "entries": [
+    {
+      "id": "SFT-14-O001",
+      "brand": "Lantern Negative",
+      "world": "35mm_cinema_noir",
+      "repair": "svelte_5_migration",
+      "source_sha256": "8be662a8301871a6d520a2c04e177c2dcd6b7ac58321002460b5f63655ca505e",
+      "verifier_output": "[PASS] SFT-14-O001 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=8be662a83018",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0029,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "05faf7915a847d5a515693ea3dda95b059b668c661f0aa215dd80366cca4c81c",
+        "mobile_390x844_t600.png": "e1093bf352c20fdd8da4b26cc8cee3e9031a1198045f51a9401f78ff45242bf5",
+        "enterprise_desktop_1440x900_t0.png": "6c09c100b248ae946fdedf42359cd7703f70bfe13eed6c4c8b3a25c25562c77a"
+      }
+    },
+    {
+      "id": "SFT-14-O002",
+      "brand": "Raster Editions",
+      "world": "swiss_editorial_print",
+      "repair": "rune_contract",
+      "source_sha256": "661f07a1ea48a85118e106c809615fabdf75d1a62a58084dfe558bc87cb1a257",
+      "verifier_output": "[PASS] SFT-14-O002 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=661f07a1ea48",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0006,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "0b33e8b1a7b56a59de29fe9b76df50547b7308e68796407eeedbff2c9884d728",
+        "mobile_390x844_t600.png": "b8dbc38a8e8a8797cb114c5b051eef9f6e563d797a31f88ad84d7a0384765160",
+        "enterprise_desktop_1440x900_t0.png": "839baef99861ab7467fbe6bf7e5cccd82221c03ab490b8a7238bd1d91f224ffa"
+      }
+    },
+    {
+      "id": "SFT-14-O003",
+      "brand": "Palladio Editions",
+      "world": "museum_warm_alabaster",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "745472fe2e9a48afdfcc389b8aa450489fc32c660342ec395854010a2cd1e164",
+      "verifier_output": "[PASS] SFT-14-O003 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=745472fe2e9a",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0015,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "b991e39ea29de102f25d5448e49a79b08167d1afc5cdd90aba2c8a65d3778e44",
+        "mobile_390x844_t600.png": "5c25241a4d012468eacf5aae14c1040b5e5768c9046ca551dc3bff29b71f46ec",
+        "enterprise_desktop_1440x900_t0.png": "a3cc59b3bfcdc6e00d892704cd1d99c5ef8fe05cbf1ca95c8b086e758acae916"
+      }
+    },
+    {
+      "id": "SFT-14-O004",
+      "brand": "Knuckle Editions",
+      "world": "kinetic_brutalism",
+      "repair": "responsive_overflow",
+      "source_sha256": "f6776900756332544acda0510d5a09e904322466cfa19142e78753833d722b6e",
+      "verifier_output": "[PASS] SFT-14-O004 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=f67769007563",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.006,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "c711d208b13495a5b77695c35043e5c3cb77b1a19c22b9ef6e05162adca91b0f",
+        "mobile_390x844_t600.png": "8fc95f1a483757cf4cccf9058376187d337f3dd27c7608e957409c060d57bedd",
+        "enterprise_desktop_1440x900_t0.png": "4a1bf47bb7ce79876b43b93184908273846f3df6242e76aea282e7ab38e3157c"
+      }
+    },
+    {
+      "id": "SFT-14-O005",
+      "brand": "Silvered Editions",
+      "world": "liquid_chrome_optics",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "954c6208a8ff6767b1cccd3c7c576136c17e85d2cb4f26acd7d6e63f2c901102",
+      "verifier_output": "[PASS] SFT-14-O005 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=954c6208a8ff",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0015,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "8f757d069618e2539200a5411af9c79298008e0ba291bbc6049deb6480602dc1",
+        "mobile_390x844_t600.png": "85fccd34f9c4449a0fc0d2cfb44ac1a585ece26d9cc7b82293f76b8f2d522c7b",
+        "enterprise_desktop_1440x900_t0.png": "cffb916945f45ecda8148347832191de61e3d4d749cf046464882a18da8d665e"
+      }
+    },
+    {
+      "id": "SFT-14-O006",
+      "brand": "Portico Editions",
+      "world": "architectural_concrete_brass",
+      "repair": "native_oklch",
+      "source_sha256": "12f0588834f418a6e8b79e7d2b7c8355318cfd92cab32e4b3d51f76402bd989f",
+      "verifier_output": "[PASS] SFT-14-O006 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=12f0588834f4",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0012,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "18eee70954a73323d698322dfa63987208ab17f8d0d31be9dcfb5d28492ef7ee",
+        "mobile_390x844_t600.png": "ab0c8c4118f74a1ac2dd8bf7b8a222189e84eead793d9fbe1c40481b152dd2b0",
+        "enterprise_desktop_1440x900_t0.png": "15e48138ec3e0c43535b873ae720ab76cf8da6335ca0cbf7a7a29bbe27ba3568"
+      }
+    },
+    {
+      "id": "SFT-14-O007",
+      "brand": "Ash Reed Editions",
+      "world": "japanese_wabi_sabi",
+      "repair": "kit_3_imports",
+      "source_sha256": "13fc1b80d9f193b68838a593546d66aa8bcfa15e88e7fba1a6b1f6161fc56f09",
+      "verifier_output": "[PASS] SFT-14-O007 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=13fc1b80d9f1",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0039,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "3d932f1527a65350e792868f1afd3eea772c0839b05b1baebb3c93fd5defe2c0",
+        "mobile_390x844_t600.png": "460a314eac1b44b46be28dbcafc1d586eeb99a7750ad76fd8ff7f7c4f1f69fc8",
+        "enterprise_desktop_1440x900_t0.png": "c19312af85af41320e8c4cce255fe5e3630b66ec03ba8e854df77bcc7180352b"
+      }
+    },
+    {
+      "id": "SFT-14-O008",
+      "brand": "Fernwood Editions",
+      "world": "organic_botanical_fluid",
+      "repair": "strict_types",
+      "source_sha256": "b2279882a1b83159f03de9b449aa60e7a1aff939b7e8857ff99661a047863a74",
+      "verifier_output": "[PASS] SFT-14-O008 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=b2279882a1b8",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0035,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "d5bf28ab745edd3f8f5e44cc4adafd629e7c86e90983314956fb189f63dccfcc",
+        "mobile_390x844_t600.png": "9841b096ecdb4d0a9b649ddacceafee041aa07c1d4c906661a2f1c6c5773b0da",
+        "enterprise_desktop_1440x900_t0.png": "2123fd415f35816a8e95185009d87c96a7d707761b17d91dd829190c38bfd76e"
+      }
+    },
+    {
+      "id": "SFT-14-O009",
+      "brand": "Apogee Editions",
+      "world": "aerospace_telemetry_hud",
+      "repair": "accessible_widget",
+      "source_sha256": "ee975a8e72de7af7e67a2201660d3d0ec5a92d2128d7f23080bc629782bd36ae",
+      "verifier_output": "[PASS] SFT-14-O009 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=ee975a8e72de",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0012,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "92b1143f9285b164f25782e0251dcbb67bcedb3664a437f2a5ca49cc4c7c53e8",
+        "mobile_390x844_t600.png": "dfc240dcf94febe46b395a8277c046688338581a7d3d936ee0a5ceaf48c1d7eb",
+        "enterprise_desktop_1440x900_t0.png": "4178443267ec3d15d86fe539a1a5a431e5558b5d617a30e7da61152358b7f021"
+      }
+    },
+    {
+      "id": "SFT-14-O010",
+      "brand": "Violet Editions",
+      "world": "iridescent_chromatic_light",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "5bb00d1400ca8822459e6742f3dd68e79549bb668fd0653eeb9a7ea7dbb51859",
+      "verifier_output": "[PASS] SFT-14-O010 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=5bb00d1400ca",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0007,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "0218f8aaea74e98242bc0acd0e739f130668294cfe296686a1eb50c68715e12c",
+        "mobile_390x844_t600.png": "c67f392022765c32876031f50ad19761c0b46776b1168510a8a34b0884d19b85",
+        "enterprise_desktop_1440x900_t0.png": "2b8c7633ff432435f8ef37df2984cf62ce1a44daa5c802256197694aa91843fd"
+      }
+    },
+    {
+      "id": "SFT-14-O011",
+      "brand": "Nightjar Bureau",
+      "world": "35mm_cinema_noir",
+      "repair": "rune_contract",
+      "source_sha256": "d141a91c80fffab845fce5f4956dbdde2a75ad93a480e08c33be4afc479b5cb8",
+      "verifier_output": "[PASS] SFT-14-O011 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=d141a91c80ff",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0038,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "dd4dcdfef41cab1622e5b8bd4cdeee542648c77b2928ee49a99a89d82ae9db6a",
+        "mobile_390x844_t600.png": "52fbc7c6c193b3b38e1d384566527a76b5e8f4807d621b45c1a12c314b9ba668",
+        "enterprise_desktop_1440x900_t0.png": "84e43bca5de0335a6ee630fae65477bb78eda71dd2f5169c53cc9d46f9db8e1b"
+      }
+    },
+    {
+      "id": "SFT-14-O012",
+      "brand": "Raster Bureau",
+      "world": "swiss_editorial_print",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "7691b22b23945de35a2f0fc717ee40e9794f0d63c43e31f673a41fb40f1a25fc",
+      "verifier_output": "[PASS] SFT-14-O012 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=7691b22b2394",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0019,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "30b2488024c9321f6592f5b0b4d79c462b638b355252ddab30707e797c54a3d2",
+        "mobile_390x844_t600.png": "95b1ac3b38856f7817ee0707aad606aa181f312348daad85820ebfed7fa49507",
+        "enterprise_desktop_1440x900_t0.png": "cf5f0d31d6cb75689668088891e4800d9fcef8e29e5559552b5a6958c9369f75"
+      }
+    },
+    {
+      "id": "SFT-14-O013",
+      "brand": "Palladio Bureau",
+      "world": "museum_warm_alabaster",
+      "repair": "responsive_overflow",
+      "source_sha256": "8aa683697fc2e74b62ccc1741767348271ac5cba54773d280d5d0824c6514282",
+      "verifier_output": "[PASS] SFT-14-O013 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=8aa683697fc2",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0055,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "69922ac7353b90739f889aa4eff675121c53b0cec491bd366dd18c01af1d56f4",
+        "mobile_390x844_t600.png": "395406bb5bf3ac598701ca4774bd18dd7576a596db3be86c3e47b496ba75c8aa",
+        "enterprise_desktop_1440x900_t0.png": "a44ad6532f323663eb6ff8cae3d9451d7157d11036026509513f74c37254df2a"
+      }
+    },
+    {
+      "id": "SFT-14-O014",
+      "brand": "Knuckle Bureau",
+      "world": "kinetic_brutalism",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "4d498c3e785cf34f53d5c11f2eaf80dd507e54c2e8cf91a195b03740dd2254d7",
+      "verifier_output": "[PASS] SFT-14-O014 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=4d498c3e785c",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "4f2ce78c1c017bf2526590b4a713e550f616d0bf0b6394aaf5bf1dfad298115b",
+        "mobile_390x844_t600.png": "e5e0f9ff52bf4f3fade03d446c7cf151c1b05fe634b8e4bfa5218a2ef3a690c3",
+        "enterprise_desktop_1440x900_t0.png": "07923b2d267b679389524f653dd7b9194db83d3022b53938ccd72fe3355fb683"
+      }
+    },
+    {
+      "id": "SFT-14-O015",
+      "brand": "Silvered Bureau",
+      "world": "liquid_chrome_optics",
+      "repair": "native_oklch",
+      "source_sha256": "52e9a3c4b6ee2f62f090e40d59fa3316d042ad3ab2015eeaecadfeb5f66d8a03",
+      "verifier_output": "[PASS] SFT-14-O015 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=52e9a3c4b6ee",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0015,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "dc21d8354c2c594356e35c55353b1b7eeb76cfb2afa07f6254001d155c022386",
+        "mobile_390x844_t600.png": "44831e441453276666dac9393316f2e286600bd06a96bde018a57f1a718ccd92",
+        "enterprise_desktop_1440x900_t0.png": "29e3f942b2c88782b203d7bb2ed2d20e561a35ca3029e41668694540d283a6d8"
+      }
+    },
+    {
+      "id": "SFT-14-O016",
+      "brand": "Portico Bureau",
+      "world": "architectural_concrete_brass",
+      "repair": "kit_3_imports",
+      "source_sha256": "06b92e7daf55057c1d95f66b23815d51869fd415886358887ab5e425368421c6",
+      "verifier_output": "[PASS] SFT-14-O016 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=06b92e7daf55",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0012,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "cec6307acd2926e6cc6aae85851dbf5c3812b83bbdd4d9f2ecce1f97751052c8",
+        "mobile_390x844_t600.png": "58e1b19f567b5708b3e682c5a622147f0b8eac7ddcc0b08a23aaffd64466dcb9",
+        "enterprise_desktop_1440x900_t0.png": "2939dcda125cbb8a57269c42be42bbe8d88b9cfa0cb0712b505f296d716fdfd6"
+      }
+    },
+    {
+      "id": "SFT-14-O017",
+      "brand": "Ash Reed Bureau",
+      "world": "japanese_wabi_sabi",
+      "repair": "strict_types",
+      "source_sha256": "c61a1a4789ebbb1439cef9ef224ded4478b6f426a07f260605831005b0acc657",
+      "verifier_output": "[PASS] SFT-14-O017 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=c61a1a4789eb",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0098,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "721abaf11ce16f4f8556825c79825ba62bd6d5116db06a5f3bbabd5b61316b55",
+        "mobile_390x844_t600.png": "4f6493effcb20d44efac32d8cbf324b41ba2ead49ececcd81d1e0ffe0cd1253f",
+        "enterprise_desktop_1440x900_t0.png": "60a424946a4fb22c2bb3fe52b4f0593cb8a51885aba7d6fdf2f2f6ef210c0c83"
+      }
+    },
+    {
+      "id": "SFT-14-O018",
+      "brand": "Fernwood Bureau",
+      "world": "organic_botanical_fluid",
+      "repair": "accessible_widget",
+      "source_sha256": "80041968a95b669bccc2fe06989b9d2f91dd8783630f7161631fc5707a924e52",
+      "verifier_output": "[PASS] SFT-14-O018 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=80041968a95b",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.015,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "3ef30e7d2965160d5653977d22f48f1ad05564d5de5c41f5ddc7e5a9267fd48b",
+        "mobile_390x844_t600.png": "b0d7df4ce0ecde6ca250805e0ed10641e3f17c85d5bd2a66e264eb896e759982",
+        "enterprise_desktop_1440x900_t0.png": "e28b115894c48128e79b8de8bdd81107d8843019f3f29bf0a6cbcf8314d226ec"
+      }
+    },
+    {
+      "id": "SFT-14-O019",
+      "brand": "Apogee Bureau",
+      "world": "aerospace_telemetry_hud",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "30c337298e6e55f8efaca2715d4e76536a9c265d2e376759c3d9ed406abe2bad",
+      "verifier_output": "[PASS] SFT-14-O019 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=30c337298e6e",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0012,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "99896fa6a613d84bebb387555c321643b13545d400d7764a28aedcb86e2e4a13",
+        "mobile_390x844_t600.png": "c4ae6fd37cff5d90a167e8c0aca080a3c7c14a6f5ca996e24ac2df5c3e1928d0",
+        "enterprise_desktop_1440x900_t0.png": "18a5096c705f7f8427dba2d4650dd7bf426127a282af0f7815f7e284a8405c9d"
+      }
+    },
+    {
+      "id": "SFT-14-O020",
+      "brand": "Violet Bureau",
+      "world": "iridescent_chromatic_light",
+      "repair": "svelte_5_migration",
+      "source_sha256": "e568ac89445f8f31bbc816034090aa8a330b5c1a92fb998dcc7e3eaba61c1c6a",
+      "verifier_output": "[PASS] SFT-14-O020 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=e568ac89445f",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0009,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "7478f34d9ebec50dfa0c3d5d7827a327593007425b526fde32d7aeef2e0c3dd1",
+        "mobile_390x844_t600.png": "81c42e31fd2533556bc837492d4f24d343fc6d54c9bc14418515a4771883afa8",
+        "enterprise_desktop_1440x900_t0.png": "7b6c892f33f96640346d81cfded779fc62746d161f22cf3f811cdc88b3d3c732"
+      }
+    },
+    {
+      "id": "SFT-14-O021",
+      "brand": "Nightjar House",
+      "world": "35mm_cinema_noir",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "b9e51e528b3e63d1e6524a3618e8ce713f2fe953b5714096b398279c6c85f805",
+      "verifier_output": "[PASS] SFT-14-O021 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=b9e51e528b3e",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0015,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "cea9c932b6d1bc72d38185ec32e9233555d84b79dd55d5989e542250939c47d9",
+        "mobile_390x844_t600.png": "85f4682d311e64b85b7f12c2844302e4fd8a79add5ca909137c68fc7422409d5",
+        "enterprise_desktop_1440x900_t0.png": "2801d84dd059c43d452956cf4b4099cfe6a2b6406cee5c97704940259202e754"
+      }
+    },
+    {
+      "id": "SFT-14-O022",
+      "brand": "Raster House",
+      "world": "swiss_editorial_print",
+      "repair": "responsive_overflow",
+      "source_sha256": "50ed743519d4dff6ed6870da6782d5492d1c0c133fa7971475aaac3f7c98dc27",
+      "verifier_output": "[PASS] SFT-14-O022 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=50ed743519d4",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0029,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "7c25a554bb04e4c56ba5f7fbdc60e40e7472caf62a8b55e2e3346954e0d2af15",
+        "mobile_390x844_t600.png": "8c2be4b4dea843165150ac86d7627c3775835fc58a5dca0f34455daa1d8722bb",
+        "enterprise_desktop_1440x900_t0.png": "687c98b0e57c9ddc22f64493a211ba34047606dbfce65c59590b47a1758d78b0"
+      }
+    },
+    {
+      "id": "SFT-14-O023",
+      "brand": "Palladio House",
+      "world": "museum_warm_alabaster",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "8e56d15cf5107c3c4ddcbf9837526acc4882086bacdb1b3cd766b102209b031c",
+      "verifier_output": "[PASS] SFT-14-O023 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=8e56d15cf510",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0096,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "06694632907dee9ac748df1ea4a12ae33a109eb4e6e2a27212c6975bbca98bfa",
+        "mobile_390x844_t600.png": "4cf0a30241b294437f6d71633026ad0fb2ff5b81b5b983527c4e00a2c6ccf9d5",
+        "enterprise_desktop_1440x900_t0.png": "fe5b66e77c003cea76543343ec31cd66b3fba843b2b1c6bfda7c17df16d65dab"
+      }
+    },
+    {
+      "id": "SFT-14-O024",
+      "brand": "Knuckle House",
+      "world": "kinetic_brutalism",
+      "repair": "native_oklch",
+      "source_sha256": "57d1c4f7fb65cab7e798643d7c95d5d4b0f8bd647dd27cd490a20c1bca50c9b9",
+      "verifier_output": "[PASS] SFT-14-O024 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=57d1c4f7fb65",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0025,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "1e6dd7e5016ea965b59e6067f7b8f136e273a19ef9f7f65eaf377f745733129a",
+        "mobile_390x844_t600.png": "b4523a512625424b9bea1c7db279d4588e2f2baabcf1e75d3ad16dc1dac9aa62",
+        "enterprise_desktop_1440x900_t0.png": "57f44c6ad8c38619dfae105249b2ff1f5706417106e5e3293fc485e3e46e9dfd"
+      }
+    },
+    {
+      "id": "SFT-14-O025",
+      "brand": "Silvered House",
+      "world": "liquid_chrome_optics",
+      "repair": "kit_3_imports",
+      "source_sha256": "5a6facf27acfaba3eb05709956275337d6fc3d9fd938339f839e24d264ed4e0a",
+      "verifier_output": "[PASS] SFT-14-O025 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=5a6facf27acf",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0012,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "a3327b041eda8386887b38db8154be4b834f5da7876963058d5f862ea452f426",
+        "mobile_390x844_t600.png": "af368c8e9942adff9b86a699d578c6fd6a6248901a6d8100c269f89e01cafec2",
+        "enterprise_desktop_1440x900_t0.png": "19f9e1954e1baf0229801e4ea77c0c40a913a5d41abce0735e8eb9aea713b891"
+      }
+    },
+    {
+      "id": "SFT-14-O026",
+      "brand": "Portico House",
+      "world": "architectural_concrete_brass",
+      "repair": "strict_types",
+      "source_sha256": "6434754a4598a07e7f264780a8f4b2b3d0d1b1a4a6f371c3ea234587a1a20743",
+      "verifier_output": "[PASS] SFT-14-O026 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=6434754a4598",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0012,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "0a1a505104efbb8ce35f29965f4ad2fe7f2289a14cf3e9065f13c3d83185c36f",
+        "mobile_390x844_t600.png": "9ddd474019594cb749d688ddfaa4ed973c5db7362a1ab09f1113ce996372f942",
+        "enterprise_desktop_1440x900_t0.png": "5b2c24416878f86197b11cebeac8c601144a523be22e72362eb3928df05b2ec4"
+      }
+    },
+    {
+      "id": "SFT-14-O027",
+      "brand": "Ash Reed House",
+      "world": "japanese_wabi_sabi",
+      "repair": "accessible_widget",
+      "source_sha256": "161a8a17aa0be5a4e41c34021d0c6703c073c7bfe50621a0c5c97c66563fdd4f",
+      "verifier_output": "[PASS] SFT-14-O027 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=161a8a17aa0b",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0015,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "9e767460c7d2ef569252ea3b956db6045aee7efd54efb75779dc5edaf9c0c593",
+        "mobile_390x844_t600.png": "aeac1a1abb4bf2810ed116b08d5c742744e82bd79c95202dddda8c55cd7ebbf3",
+        "enterprise_desktop_1440x900_t0.png": "1ec03898baacff2c60a9201f767c41fe7b7d29121dd7a569bfcffff2c5d6addb"
+      }
+    },
+    {
+      "id": "SFT-14-O028",
+      "brand": "Fernwood House",
+      "world": "organic_botanical_fluid",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "477f1df44d53e4986d6b014ce92c44f394422f24705ec8997c5adf9b1e068797",
+      "verifier_output": "[PASS] SFT-14-O028 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=477f1df44d53",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0017,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "43c09efc95c1e6aa0418c9e30a92abbb4a315f07fdd078a4cec75290362a2c8d",
+        "mobile_390x844_t600.png": "effd98f5a19eb99ae0a896f9e3fccfd01c785e891c58929d5afd50a25ea60f3c",
+        "enterprise_desktop_1440x900_t0.png": "b825b45fc5df71bf171b336c9dcb724b957bf42fc58a4abe170a3c59eac7a8fa"
+      }
+    },
+    {
+      "id": "SFT-14-O029",
+      "brand": "Apogee House",
+      "world": "aerospace_telemetry_hud",
+      "repair": "svelte_5_migration",
+      "source_sha256": "cd97a9eaf87a73a7f1c523cca2ac6345522c97f2bd5eee37cfc8803b127d7744",
+      "verifier_output": "[PASS] SFT-14-O029 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=cd97a9eaf87a",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0012,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "c94fc9762364b64dac97251f42473b5ef93e698491d2401c4bdd4cc444e126fd",
+        "mobile_390x844_t600.png": "1a039d19d722246c30dcba882c4744dd8efd87d612237c52957d7b56a7c24aa7",
+        "enterprise_desktop_1440x900_t0.png": "e102c572a9b5c24754fd56d153b080975e8e8b6b4035650701b707a310d695e7"
+      }
+    },
+    {
+      "id": "SFT-14-O030",
+      "brand": "Violet House",
+      "world": "iridescent_chromatic_light",
+      "repair": "rune_contract",
+      "source_sha256": "0adeb0671259927ccb5d24ceae8bf4651ebd2e495cc7bf709d753b4c5699192f",
+      "verifier_output": "[PASS] SFT-14-O030 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=0adeb0671259",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "720280ccdfc6527bb70bb72d4b1148ff955325e02d36c9757284c0a851d40fe7",
+        "mobile_390x844_t600.png": "ecc0cf9c90effd47cbcbe4b0e712c1bf03bd54cc3607f106f30b59a9545e26ac",
+        "enterprise_desktop_1440x900_t0.png": "01dde28d9e63b21547c8beb3cafae695f83f67f0f926aecdbe1b6727022e8cc0"
+      }
+    },
+    {
+      "id": "SFT-14-O031",
+      "brand": "Nightjar Studio",
+      "world": "35mm_cinema_noir",
+      "repair": "responsive_overflow",
+      "source_sha256": "3f7a5829a6684c715de0eca9cb921aab794b02c9f93b63cd458996e6100e55c4",
+      "verifier_output": "[PASS] SFT-14-O031 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=3f7a5829a668",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0048,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "d86704e53b88b6e3bd14386606ca8876f9dc3461816e9debbbb50684ff6296e8",
+        "mobile_390x844_t600.png": "31ce063693082753d1f6b804f6261a97f0b5133b408be16bd637d917088169c0",
+        "enterprise_desktop_1440x900_t0.png": "48166275082acee323d188296496b100d073d278a219e187730d3f56cd81b57e"
+      }
+    },
+    {
+      "id": "SFT-14-O032",
+      "brand": "Raster Studio",
+      "world": "swiss_editorial_print",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "458e7fdc9c75d60200adcc9002d9efbbeaab82bbc98174fe7d22b3b73d274f6d",
+      "verifier_output": "[PASS] SFT-14-O032 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=458e7fdc9c75",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "1d13d10cb63c6d5102a62e5d419ccddbb819f9a993e6b42481746827a8d6c705",
+        "mobile_390x844_t600.png": "91c404baafe893a3a74aee544b76702b3a3b7b6b2ee0f268773ec42705be4db3",
+        "enterprise_desktop_1440x900_t0.png": "40471e5b9c1d8f7bea094f60e554b3d98526e8ce2ac8a56a4ebfd63c66d2c81d"
+      }
+    },
+    {
+      "id": "SFT-14-O033",
+      "brand": "Palladio Studio",
+      "world": "museum_warm_alabaster",
+      "repair": "native_oklch",
+      "source_sha256": "ad8580ed1c943c98303035a7d299b7961f1c232cb2b309fdfe3a96c6c6f6c292",
+      "verifier_output": "[PASS] SFT-14-O033 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=ad8580ed1c94",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0017,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "ddb52b00ba1494dad57d503043e01760eeb7e05b8e456c214e5e2a20f8be66c6",
+        "mobile_390x844_t600.png": "b5bfe557360aba667d841b9ea54da86da406c08059cf9a745486dabbf4bc6bec",
+        "enterprise_desktop_1440x900_t0.png": "26fb92496b7d894f08bfb591cc422c9271deee069ce1976ca9758299a5bcb86d"
+      }
+    },
+    {
+      "id": "SFT-14-O034",
+      "brand": "Knuckle Studio",
+      "world": "kinetic_brutalism",
+      "repair": "kit_3_imports",
+      "source_sha256": "18448a66718c44e83abcb99876c7cf1608894e941a0a49de0f1a54a587c3d157",
+      "verifier_output": "[PASS] SFT-14-O034 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=18448a66718c",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "c15f69b6c1c71768e5a2a3b060476ba99f38b7feadcef3abf3703eaabf553ab5",
+        "mobile_390x844_t600.png": "5e3dbea3bd13c77ef9ce938b5c14fdd4687cd9be86cc06a1ce8a0fa5e36f615a",
+        "enterprise_desktop_1440x900_t0.png": "06e37dfe933b7b85e18c4ed2b2e9d4cf5683de418028a01a20c00d1b09f68b06"
+      }
+    },
+    {
+      "id": "SFT-14-O035",
+      "brand": "Silvered Studio",
+      "world": "liquid_chrome_optics",
+      "repair": "strict_types",
+      "source_sha256": "a7d6f22f7ae8e944ba8a077d8b0267db40bb21b8c61aba62405a43139d499c3d",
+      "verifier_output": "[PASS] SFT-14-O035 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=a7d6f22f7ae8",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0016,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "6d7bc4b35c2e2b37e61955537d880c6837dad3c5be8f86c13e4c2ea2298f17cb",
+        "mobile_390x844_t600.png": "eb280ac1d8d91db8cbca88dbd1cec4a877fb4b4e6593338c759887ba62057c25",
+        "enterprise_desktop_1440x900_t0.png": "c34ca02d6dc5de76168484f204d4b435fb7eb422b475d8afe841fa5caaa5141d"
+      }
+    },
+    {
+      "id": "SFT-14-O036",
+      "brand": "Portico Studio",
+      "world": "architectural_concrete_brass",
+      "repair": "accessible_widget",
+      "source_sha256": "e432d4937b7d11e9aa75926d898fedb12f4e4a15d25d97b5ca1992093bdc4543",
+      "verifier_output": "[PASS] SFT-14-O036 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=e432d4937b7d",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0015,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "894a0b6c40be874b4a5652150d85b8d5876aee24b285eb85811f851992f46252",
+        "mobile_390x844_t600.png": "308b379bc753d647ce6398e184cc998a6357034f88c61f13f936b17b17c37888",
+        "enterprise_desktop_1440x900_t0.png": "6bf7f0cf2f4328f692e563cb7310aff54292d428092cef924dec3d8f1a75d6c9"
+      }
+    },
+    {
+      "id": "SFT-14-O037",
+      "brand": "Ash Reed Studio",
+      "world": "japanese_wabi_sabi",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "5c339b6033855dea6a78cc921ad0bd97ccb406869473932fb34b519c5f44392d",
+      "verifier_output": "[PASS] SFT-14-O037 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=5c339b603385",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0049,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "9008d6dde1879cfe5c30eb1428c0257638f00734d2deed9e8c909aff0e6911a6",
+        "mobile_390x844_t600.png": "1b3623410ee738c27ef9d7d19d06850efb83b3c2cf5b3f984d1fde0dda3a0387",
+        "enterprise_desktop_1440x900_t0.png": "17a0f72067b136b14444847da7a754f28d3252fadbaeef0a976f2c81a2bb7d4b"
+      }
+    },
+    {
+      "id": "SFT-14-O038",
+      "brand": "Fernwood Studio",
+      "world": "organic_botanical_fluid",
+      "repair": "svelte_5_migration",
+      "source_sha256": "6442d0ea285de08bd4512191e8d1fd90393e36f62648a4ed7d2512146631a131",
+      "verifier_output": "[PASS] SFT-14-O038 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=6442d0ea285d",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.003,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "a772579f3fbebe918bf3da0f2c24122b4b587514c8de6e9fdf3b4b5f11ee91c8",
+        "mobile_390x844_t600.png": "ab33e0dd6867a6ec83cacbc4b52af1fc37fd2245c73f55bea58dbc0b2f27b8c2",
+        "enterprise_desktop_1440x900_t0.png": "a98b8620304043573af5e32697ef78751079fa6be02f403cf27824df33071f3f"
+      }
+    },
+    {
+      "id": "SFT-14-O039",
+      "brand": "Apogee Studio",
+      "world": "aerospace_telemetry_hud",
+      "repair": "rune_contract",
+      "source_sha256": "ea614591a36e35e4e8819b3f3cb394b533502cc2b8ecd1e3798cd92162c0f6d3",
+      "verifier_output": "[PASS] SFT-14-O039 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=ea614591a36e",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0012,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "35d2dcde5d4fb32c707cc7ce0df79dc1028bc2e50d1255bcbbea962f57ec506f",
+        "mobile_390x844_t600.png": "3be995ec5812a9035ac6d31795e3e4a384dab65c38efa5a5386ab557d9b33e06",
+        "enterprise_desktop_1440x900_t0.png": "72cc95b9e5931f610633904d9796fcd6dea2d19933b886c9e0b11ba825ffcf66"
+      }
+    },
+    {
+      "id": "SFT-14-O040",
+      "brand": "Violet Studio",
+      "world": "iridescent_chromatic_light",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "494d4750af839d1c5f9041675008e238faa4febc9ec60a9bf224e3ed9fdd6677",
+      "verifier_output": "[PASS] SFT-14-O040 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=494d4750af83",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "08239ef25c676f295ef93e053ad1cabfb5912b7672b24be3a5c345008886de13",
+        "mobile_390x844_t600.png": "3373e3a3bd59ab09cdf935614fb09aae154a53a91dbab37d2c40e1f987e04516",
+        "enterprise_desktop_1440x900_t0.png": "807ee2979af59343772958f55c28f490aec1cd1c9d18b69b6f2cb7e414dc0360"
+      }
+    },
+    {
+      "id": "SFT-14-O041",
+      "brand": "Nightjar Works",
+      "world": "35mm_cinema_noir",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "acabc208df19a3c5ee368a1d45f22a283187b6373fa45b95b46880dc7a3633e6",
+      "verifier_output": "[PASS] SFT-14-O041 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=acabc208df19",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0057,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "3cd137d5dc387b38f4f4ea516f939f2d9ed215856958442f8973b4d1463abf68",
+        "mobile_390x844_t600.png": "89dfcdd245f7f0181ef8bb380e721801def85d5d9afd0b7cc844bae63814401e",
+        "enterprise_desktop_1440x900_t0.png": "95514e48413ed3839d71a6337c6e9fe874821279423b48464ba5895c2e04600a"
+      }
+    },
+    {
+      "id": "SFT-14-O042",
+      "brand": "Raster Works",
+      "world": "swiss_editorial_print",
+      "repair": "native_oklch",
+      "source_sha256": "15f3bed0c0b9cab196e1bba890bd99dd0f34e25186de27c85d6e72eb569f32b2",
+      "verifier_output": "[PASS] SFT-14-O042 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=15f3bed0c0b9",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "dc1c2cc2af8a43c1ebd34511fa612efae0d2e26e59f9f856733edcd8e693ea37",
+        "mobile_390x844_t600.png": "b4bc9097046f349d1b9be31e17b5479bc64eba158aa18b75f10f56ae26f0f4c1",
+        "enterprise_desktop_1440x900_t0.png": "39142ffb667d344b108b78834c1e20c7a6e86f9556bbf9a2d5c3ab9debf475f3"
+      }
+    },
+    {
+      "id": "SFT-14-O043",
+      "brand": "Palladio Works",
+      "world": "museum_warm_alabaster",
+      "repair": "kit_3_imports",
+      "source_sha256": "b8dd4e21e33a32aabbee00a7f68e7446f7525f41556432aacf0944ee80b7c154",
+      "verifier_output": "[PASS] SFT-14-O043 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=b8dd4e21e33a",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0017,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "45f2ca02dcbf95597c40e49580b793daa949ab96a8b1be05562dcebe71625b2c",
+        "mobile_390x844_t600.png": "c73e78762e624186a24940cc391d617279d1d0aa1e97f7feb3448f70dd14d851",
+        "enterprise_desktop_1440x900_t0.png": "06d5c91efbd78a1b1668d782cba2937400e6925e56ef5aeecc683541cf4b69f8"
+      }
+    },
+    {
+      "id": "SFT-14-O044",
+      "brand": "Knuckle Works",
+      "world": "kinetic_brutalism",
+      "repair": "strict_types",
+      "source_sha256": "68a059191055a0e5757be1b871369d347654d0bf2d5f103ff39b40ad268f1e44",
+      "verifier_output": "[PASS] SFT-14-O044 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=68a059191055",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "a49850a112bfb45cebfd09206ab96e244a589812c681382876ebe61490c4fd18",
+        "mobile_390x844_t600.png": "e8c215fba91e28516015d933c443cd13e5f9a7eb9bb5202ddbd42bf49deca690",
+        "enterprise_desktop_1440x900_t0.png": "b285d0c64bcfcff02132e25139eb9936dbb8838b5a5e4301e4c4adb7364cb456"
+      }
+    },
+    {
+      "id": "SFT-14-O045",
+      "brand": "Silvered Works",
+      "world": "liquid_chrome_optics",
+      "repair": "accessible_widget",
+      "source_sha256": "24eac14f56677d99ef5c9e0f7f5c81538124e2c6ac507cd04f408d8725c0ec93",
+      "verifier_output": "[PASS] SFT-14-O045 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=24eac14f5667",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0012,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "8818063d934b1cfdc84748d52f6ed0fe6ac4c5d53f2a26e616310a648a649242",
+        "mobile_390x844_t600.png": "bf9e70ffdca2b53ad63eba9cfaa686c301e20b50a863b286e2ee575b8d35221a",
+        "enterprise_desktop_1440x900_t0.png": "20b0a5bf0ff8f810e2e9b3ad13a2519b7e7b0cf1a9021f2f35c5390c2e92a3cd"
+      }
+    },
+    {
+      "id": "SFT-14-O046",
+      "brand": "Portico Works",
+      "world": "architectural_concrete_brass",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "a047ff05cbba720af12601a00315723f582e44fa4221facd8833f0be6d68f770",
+      "verifier_output": "[PASS] SFT-14-O046 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=a047ff05cbba",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.002,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "7f982e49d89edf2c2a9b5eb349529bab320c2a4ba794c490cd5f78f4eeb15743",
+        "mobile_390x844_t600.png": "b26a66f6d14f9c50b355e5e5c4ba9058fa484f420cc7cf98a78011fb14edb3ae",
+        "enterprise_desktop_1440x900_t0.png": "a83bc078de698b0cffbd3513ef21b6b052047d23ea9408e7f119ceab650d6f8b"
+      }
+    },
+    {
+      "id": "SFT-14-O047",
+      "brand": "Ash Reed Works",
+      "world": "japanese_wabi_sabi",
+      "repair": "svelte_5_migration",
+      "source_sha256": "8edfccef4f1a1a89802a42fc3f2b145a7aac9830f968887c957cb55a627a1c73",
+      "verifier_output": "[PASS] SFT-14-O047 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=8edfccef4f1a",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0053,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "f012b053482f0cf6843484870299691f9a9ae9bb7a347e19e80dcd198fe915bb",
+        "mobile_390x844_t600.png": "5b144bee97b66cd4387ef1977b17828285d7d8ad564dd4d8251c99ef04e5fc58",
+        "enterprise_desktop_1440x900_t0.png": "2229fd042fdcffc08f596c69216ab67bbdbb11e3c90a7caa5f4376e3e7327350"
+      }
+    },
+    {
+      "id": "SFT-14-O048",
+      "brand": "Fernwood Works",
+      "world": "organic_botanical_fluid",
+      "repair": "rune_contract",
+      "source_sha256": "28adf5278d886ba303266f5bdda2ec66b8a1cb099012e46465fe22e072abb9f1",
+      "verifier_output": "[PASS] SFT-14-O048 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=28adf5278d88",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0033,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "48626e8cb6964dc3416adb35920a883bf8db55ca86d9b772962575477d95dd5f",
+        "mobile_390x844_t600.png": "4070a4632910021db1c0c04eedb09c549af1efc6831cfb6552cee562ac32f712",
+        "enterprise_desktop_1440x900_t0.png": "9a0a152d8544df80f9991c6d12c5d11aa7a1861c4cba9f84dd3257e93a01549c"
+      }
+    },
+    {
+      "id": "SFT-14-O049",
+      "brand": "Apogee Works",
+      "world": "aerospace_telemetry_hud",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "34f252b7cd5c0b18e6ecc6ac3646191244d367169022e7457448248cca33adb3",
+      "verifier_output": "[PASS] SFT-14-O049 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=34f252b7cd5c",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0012,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "ec0a1fb0dd873e57161fb24c8ea0c08c99473a8e29e4f58121630c47bde04db8",
+        "mobile_390x844_t600.png": "af4e43d8c433f80794a0390b477a87c050f93c719c2b47629808f3073ee8b9c7",
+        "enterprise_desktop_1440x900_t0.png": "569b325e7e49f77cd840ed2fb019e258a5d72a6ded15d165ebbc2c2f4205d3aa"
+      }
+    },
+    {
+      "id": "SFT-14-O050",
+      "brand": "Violet Works",
+      "world": "iridescent_chromatic_light",
+      "repair": "responsive_overflow",
+      "source_sha256": "716b6288e5c3c9bd2a4f0c59a311e8353afa1f1c4f0a7a2b57d196ba2f15ad11",
+      "verifier_output": "[PASS] SFT-14-O050 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=716b6288e5c3",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0004,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "eba3e04b92ac03cf7de844cad4c0d9e69ed01c91fe144669634cd6bb352c66bb",
+        "mobile_390x844_t600.png": "18161507234d2188a04dac3b995e1436bc5acdc6065336d3d18e4ce5a79064d7",
+        "enterprise_desktop_1440x900_t0.png": "f47cfcc6a34d3749c194df5147e36da63c7368cd5dd98c3e4b12deeae378a67f"
+      }
+    },
+    {
+      "id": "SFT-14-O051",
+      "brand": "Nightjar Archive",
+      "world": "35mm_cinema_noir",
+      "repair": "native_oklch",
+      "source_sha256": "a0aaed835b6d09658031fc833cfd1b501dbcab1a158f20f9493e3b58dd38fc6e",
+      "verifier_output": "[PASS] SFT-14-O051 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=a0aaed835b6d",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0122,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "f79bbfbc5948cd6a743564e9bdefa9328e95f115e424148b6315a9ccef62131b",
+        "mobile_390x844_t600.png": "fc56686556f68a64d336acae2a20d40b7e191f1f3bd05387d3d45045335cb496",
+        "enterprise_desktop_1440x900_t0.png": "e9b07e10cf89a0af3fc26d6ff6991c0c801215d46a2b7c4fb9e8174cb8e9fb33"
+      }
+    },
+    {
+      "id": "SFT-14-O052",
+      "brand": "Raster Archive",
+      "world": "swiss_editorial_print",
+      "repair": "kit_3_imports",
+      "source_sha256": "4076deeb91eac0b1622a8a0343b53d882c10f7f4e1684723cd8cf7725a088f85",
+      "verifier_output": "[PASS] SFT-14-O052 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=4076deeb91ea",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.002,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "7e2401ce6f9b43cc2e631c31a2924e811bf4b3538787cf184deb9ccaf5f7d8c2",
+        "mobile_390x844_t600.png": "fe1d83ab34ea090ddb0c2647864e53481dcc6c5c68b13ecca0f5c36ef229e737",
+        "enterprise_desktop_1440x900_t0.png": "c57b598d3655f27f310419ff960dbb5da145ad44cabb2eeb96f3e18e7264af78"
+      }
+    },
+    {
+      "id": "SFT-14-O053",
+      "brand": "Palladio Archive",
+      "world": "museum_warm_alabaster",
+      "repair": "strict_types",
+      "source_sha256": "6b6b8ff535b3335d1d6a52b3cbed6d21f72adda7e16b331d8c9995325a13adbf",
+      "verifier_output": "[PASS] SFT-14-O053 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=6b6b8ff535b3",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0043,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "8c75dcd20501e94f1db500750645ca6378e683287c1357fef745d62a168429f7",
+        "mobile_390x844_t600.png": "4664fc33fa1058202bb2fdfc5961e18934eb9cd224000c793d243a68e1574c32",
+        "enterprise_desktop_1440x900_t0.png": "4c70b5f62ea60483cf557ab630af7fb5c7fc0dcea3bf2e86f4cc4d4cb46a54db"
+      }
+    },
+    {
+      "id": "SFT-14-O054",
+      "brand": "Knuckle Archive",
+      "world": "kinetic_brutalism",
+      "repair": "accessible_widget",
+      "source_sha256": "d116d08e4fdb4d9fd1e5cb10996fd84fbf1d427e7ca3640842cfc9e4b4c99266",
+      "verifier_output": "[PASS] SFT-14-O054 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=d116d08e4fdb",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0025,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "4f6afb8a4e7a470bf0caae7c2b15752fa96129f14410c450089490b0485b82f0",
+        "mobile_390x844_t600.png": "68b94bb490eb5900f6b995117a111577025a30b0c89a91c1c02bcb36d271c119",
+        "enterprise_desktop_1440x900_t0.png": "c4e1e952335285ed0d6b783bc135e50d0681c2e0017c0b49175940cc1e51881d"
+      }
+    },
+    {
+      "id": "SFT-14-O055",
+      "brand": "Silvered Archive",
+      "world": "liquid_chrome_optics",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "a2c0ff157f003bfbf7b319dcb6c2d5c759932e256ba0c20fa3809698ce48df13",
+      "verifier_output": "[PASS] SFT-14-O055 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=a2c0ff157f00",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0012,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "717f741e3f5c0f6de5041371497055e82e278f3d2192933a0117e3ad852c5ebb",
+        "mobile_390x844_t600.png": "b33c0c06309cf406609de4f651a92006083c2a08e4e26ea0543fe40936f78828",
+        "enterprise_desktop_1440x900_t0.png": "af327ab6982e4eb03e59f6f2d7081b06cf6320fe1cd1d612e4a2d0dcba0e15d6"
+      }
+    },
+    {
+      "id": "SFT-14-O056",
+      "brand": "Portico Archive",
+      "world": "architectural_concrete_brass",
+      "repair": "svelte_5_migration",
+      "source_sha256": "58daf60644584bbf0b1b08d10ed042adeab93f8db83ec4274dfa1ae7d7b311f8",
+      "verifier_output": "[PASS] SFT-14-O056 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=58daf6064458",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0015,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "e58de3d5ed447139e9d9d190d54a744c4582e4912eec7acaa7fcb22c687224e0",
+        "mobile_390x844_t600.png": "80ba470792ab6a19b79a31302ba98b2b062f083964d5e3c4be47c90c3da63294",
+        "enterprise_desktop_1440x900_t0.png": "f8fd7254615f26ceb645cbe569a99c3fe50a57ec2ab63796c14eb87b32049db2"
+      }
+    },
+    {
+      "id": "SFT-14-O057",
+      "brand": "Ash Reed Archive",
+      "world": "japanese_wabi_sabi",
+      "repair": "rune_contract",
+      "source_sha256": "2e4a8d52c78a890a69136ad887499f4a17742e1ce53d1ab11dacccfd3543eb58",
+      "verifier_output": "[PASS] SFT-14-O057 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=2e4a8d52c78a",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0015,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "528c8f0cf7ddfa3b02447a036db2d6f84f0c11334ebcbdf048cf956728cec9ef",
+        "mobile_390x844_t600.png": "7554a1ee0013c496b44fb17b881f6b84411837e0bc5778673a7aab82660f1cd0",
+        "enterprise_desktop_1440x900_t0.png": "08efd7527bfd1866a7b48bc9f12bf2ae9e46def3465039cd5300d531c5c9cdab"
+      }
+    },
+    {
+      "id": "SFT-14-O058",
+      "brand": "Fernwood Archive",
+      "world": "organic_botanical_fluid",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "37609cdb22551b029de59711238bea0b052b5207126610208f913d013f6e5669",
+      "verifier_output": "[PASS] SFT-14-O058 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=37609cdb2255",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0121,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "c2bc6d86761eb22ed3a989969457f564197cd6bceb8fd7bc624d5c037661c306",
+        "mobile_390x844_t600.png": "7387149838f2b4551ee33998f19800a924bbcf6b55817725169f5849483f6d6d",
+        "enterprise_desktop_1440x900_t0.png": "efa6f0d3dd12fe5f7b753bf23b4c105f9641fb243d67fc1f18b23d529c6aa3a9"
+      }
+    },
+    {
+      "id": "SFT-14-O059",
+      "brand": "Apogee Archive",
+      "world": "aerospace_telemetry_hud",
+      "repair": "responsive_overflow",
+      "source_sha256": "2af49bdebbf242db1f9a1b39e8643fed4f39331e5530131edd60ebdb9e3c52f7",
+      "verifier_output": "[PASS] SFT-14-O059 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=2af49bdebbf2",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0031,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "38dbe88e496659de348f25ccd7cd1b84f4a9dca7394cd92a33847144c978149c",
+        "mobile_390x844_t600.png": "d1bc8f399c2d616aef2514071296a0e2d424c4c66f4506ba7ec37a4b9117c7f8",
+        "enterprise_desktop_1440x900_t0.png": "1ffde7ee543097697b95d194267a8ef15bb7a57f9e548241e2c325ee20931486"
+      }
+    },
+    {
+      "id": "SFT-14-O060",
+      "brand": "Violet Archive",
+      "world": "iridescent_chromatic_light",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "00301d9d4e83cd05c21d57a0764af10860a4e560360533bb7d24410c466a5216",
+      "verifier_output": "[PASS] SFT-14-O060 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=00301d9d4e83",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0008,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "9b326b8c6223b1e9743421a42d89eb90c15d1c165e3d78e8770219fb2d81961f",
+        "mobile_390x844_t600.png": "10d7274539cc08388d708af1cf82daeede5726946c8b1905409a405abe2be8e7",
+        "enterprise_desktop_1440x900_t0.png": "67bd82c8e5a50c2a94e18742658cdae0e0603f441c6f23da06029e828737d5eb"
+      }
+    },
+    {
+      "id": "SFT-14-O061",
+      "brand": "Nightjar Room",
+      "world": "35mm_cinema_noir",
+      "repair": "kit_3_imports",
+      "source_sha256": "f2a79ce78f47fe64d60cdcb3b9a68365969144310d810acdd0ca2ed87e26c510",
+      "verifier_output": "[PASS] SFT-14-O061 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=f2a79ce78f47",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0017,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "dbec6a529df7aab20818cab8d24e141603ce505e4bfb574aa5d9b19c128e8f69",
+        "mobile_390x844_t600.png": "41aacb4b40ca64c02de9bb70c973923a20e07a561dac857f959c85e88f1aa75c",
+        "enterprise_desktop_1440x900_t0.png": "6459bf0707fe9bbe79cd2c0e080c60c82a88905e9e9593804cc619a6943464f8"
+      }
+    },
+    {
+      "id": "SFT-14-O062",
+      "brand": "Raster Room",
+      "world": "swiss_editorial_print",
+      "repair": "strict_types",
+      "source_sha256": "ccb6265828a784fb789688d2bdd9bda145e22e99724c74738d36f2eda6cf6461",
+      "verifier_output": "[PASS] SFT-14-O062 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=ccb6265828a7",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "ed41ec2dede52290ebb8bfed458ced0beb58dcc2be9ef96811461a36574b023f",
+        "mobile_390x844_t600.png": "f4adcbe916f68c86f12453e6d97dc1c77b5e43a10876257f06a79c5c1c544bb8",
+        "enterprise_desktop_1440x900_t0.png": "d23b273ca66e287591cb4575951cf7008c843b01f8dd7343880cb56dae1ba153"
+      }
+    },
+    {
+      "id": "SFT-14-O063",
+      "brand": "Palladio Room",
+      "world": "museum_warm_alabaster",
+      "repair": "accessible_widget",
+      "source_sha256": "40f41748a8f1dc332fb23b3b1813b851169a171a245ef1cc1b049d293fc54d4e",
+      "verifier_output": "[PASS] SFT-14-O063 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=40f41748a8f1",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0118,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "bdd65be2d7e818e9fd020d43ad561800f624fbe1595b68bd1ae490585e62e3dc",
+        "mobile_390x844_t600.png": "a0b84a5048b8eba18ac85dc1ad7f9fa0a2e61d80544139a99a296d01b77c8047",
+        "enterprise_desktop_1440x900_t0.png": "72f5bf4226dcc402a9ca69495eacc47c63cc192e72d8adce60d3c89b75932681"
+      }
+    },
+    {
+      "id": "SFT-14-O064",
+      "brand": "Knuckle Room",
+      "world": "kinetic_brutalism",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "813aaab543cdfeb4a3c02c533965492f9a3fdb2e1d5d90487bf91f849ecc9775",
+      "verifier_output": "[PASS] SFT-14-O064 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=813aaab543cd",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0069,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "ba59dbbaf306c54c035299fa078997fc07e9398f0982db3548257540bed6235f",
+        "mobile_390x844_t600.png": "88550c651eebf37c265f139049f5a05d94c2ae72078b5f8d8101841d754fb9b4",
+        "enterprise_desktop_1440x900_t0.png": "7fa2caabaeb5a2b2b6a3eaa3a7ac9df5ad6cacd25756351a4b70406155603dc2"
+      }
+    },
+    {
+      "id": "SFT-14-O065",
+      "brand": "Silvered Room",
+      "world": "liquid_chrome_optics",
+      "repair": "svelte_5_migration",
+      "source_sha256": "b4824c31a000e2bffc64ae36bbe9632881f8dfbd92389c1657dbaeaeaaaf8c74",
+      "verifier_output": "[PASS] SFT-14-O065 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=b4824c31a000",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0012,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "5057ef33705e09a107901e7bef739b378ff3ab22851931ecc6c9939ff462c49c",
+        "mobile_390x844_t600.png": "3de2b9ecfcbddf2b9299ce6bcfc7c2868f5726a12dbab28032681caf27af2bd7",
+        "enterprise_desktop_1440x900_t0.png": "6df508088de0f9e083d25638c6436ca204917a3789d309811cfd9d0c8dc86d19"
+      }
+    },
+    {
+      "id": "SFT-14-O066",
+      "brand": "Portico Room",
+      "world": "architectural_concrete_brass",
+      "repair": "rune_contract",
+      "source_sha256": "46ecc412aeb6a4cfa957f9d7fbc82e94591a2103d913b90ab941c163e4b7175d",
+      "verifier_output": "[PASS] SFT-14-O066 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=46ecc412aeb6",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0012,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "5465c6b69f9ab49f5544a7ae65c4cae2c7cfe84182d73570b53d491b7ac8cc7d",
+        "mobile_390x844_t600.png": "919f64fea1a79f983c40e6edcb176e3c0dfc31e5062527b617f2491c15d2d501",
+        "enterprise_desktop_1440x900_t0.png": "f5ffcf81110ae23b2bebd92144a087aceb2af80586c841192206ce82e996a808"
+      }
+    },
+    {
+      "id": "SFT-14-O067",
+      "brand": "Ash Reed Room",
+      "world": "japanese_wabi_sabi",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "e77a2bfbc87f1e81a3eb2c4e7f72cfc2915b85211874a868c2d4887f05e4ca87",
+      "verifier_output": "[PASS] SFT-14-O067 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=e77a2bfbc87f",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0037,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "ccdd17443ce78abd9388d1d265d9cf9a70b42d8e71f5ffff2cd358271ca32a54",
+        "mobile_390x844_t600.png": "bb411cbd03d85941a2105c162eaf2790053618118328976a22b497ed8d1460ca",
+        "enterprise_desktop_1440x900_t0.png": "45656cdc7424379e570a13cce1e11b4cdbfa90475288a782194f169623b99188"
+      }
+    },
+    {
+      "id": "SFT-14-O068",
+      "brand": "Fernwood Room",
+      "world": "organic_botanical_fluid",
+      "repair": "responsive_overflow",
+      "source_sha256": "ac11b1cf18965d51fd8b87d317b94946ca785343d45eeb04204347537b728696",
+      "verifier_output": "[PASS] SFT-14-O068 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=ac11b1cf1896",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0015,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "852bdd4ed842c8cd49af1bc4215f9595c3d3252b40e04a96acd1f079fbf02c0c",
+        "mobile_390x844_t600.png": "3d0ac923f7dd302d0e5d2800abc6bdf3ace0170709bff8ba2a931fd2b1880731",
+        "enterprise_desktop_1440x900_t0.png": "725ce8e9c20ff971bfbb5233fb79f5983b0a089c347ed4c4ca3392bf21a21712"
+      }
+    },
+    {
+      "id": "SFT-14-O069",
+      "brand": "Apogee Room",
+      "world": "aerospace_telemetry_hud",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "53cff7fc3ea0b7c0865c5a186a1a4898c37b9a803c35f5442421d12552880ae6",
+      "verifier_output": "[PASS] SFT-14-O069 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=53cff7fc3ea0",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0015,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "4764037e8ac68f3a90e0600e9c5c160571941af06438bed29e7ea89378eeb389",
+        "mobile_390x844_t600.png": "38002cd04baded4595ba9d594cf71ffbba9430dbece1dbefacce59d36ef2ca2b",
+        "enterprise_desktop_1440x900_t0.png": "978ef6b2747c75bacfbc6235ea9e31c3965338ecbdebe655606f89365b337f04"
+      }
+    },
+    {
+      "id": "SFT-14-O070",
+      "brand": "Violet Room",
+      "world": "iridescent_chromatic_light",
+      "repair": "native_oklch",
+      "source_sha256": "6a5bf06c987a177aa13c1ce03975347c29ea87deea3b5729540501b2de4979a3",
+      "verifier_output": "[PASS] SFT-14-O070 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=6a5bf06c987a",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "7b221ed2664371fa49496828861a10d7808863cf4af6b72f5bd29ed2f31a98b2",
+        "mobile_390x844_t600.png": "f46683100353a41bea20f703f1f22da25ebec2c442ab5c088c9a945de0965612",
+        "enterprise_desktop_1440x900_t0.png": "c5dcda7ba7d08706fac8b6bb7dc253d33860af61f8217fc033401730970475ea"
+      }
+    },
+    {
+      "id": "SFT-14-O071",
+      "brand": "Nightjar Office",
+      "world": "35mm_cinema_noir",
+      "repair": "strict_types",
+      "source_sha256": "2019549e20e2cb2f603be8805b321bd295631a3eab9f7bd8937c286424718785",
+      "verifier_output": "[PASS] SFT-14-O071 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=2019549e20e2",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0061,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "8394b1293f0891f724418f505268b893d36ac820547e12159306d7549e6b6c4b",
+        "mobile_390x844_t600.png": "e227597318e88df8c53aedee8f8f3a243054b68c2081c4d8c3524b0a18270be9",
+        "enterprise_desktop_1440x900_t0.png": "9700e9270c0f7d339d7c6b6524979e6ca21dfe95e1aa19d24c3500589a9b1e3c"
+      }
+    },
+    {
+      "id": "SFT-14-O072",
+      "brand": "Raster Office",
+      "world": "swiss_editorial_print",
+      "repair": "accessible_widget",
+      "source_sha256": "c1ac98578e7511ca9a3faa9213bc95ea674ae146460e8fae6e95c1c0adadcc09",
+      "verifier_output": "[PASS] SFT-14-O072 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=c1ac98578e75",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0028,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "d88030702bb849c868c8ff38c4d53c24f065c10b33d15c9c5d76f9986e672cf9",
+        "mobile_390x844_t600.png": "e53d87da964ce118776d1d7993a8281c80df53a527c61f34bde254398ac8184c",
+        "enterprise_desktop_1440x900_t0.png": "dafc3ac31432ad3ac4576dfdd45f4def886c46b5fe4b7212495a29acb7d2ae88"
+      }
+    },
+    {
+      "id": "SFT-14-O073",
+      "brand": "Palladio Office",
+      "world": "museum_warm_alabaster",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "0d0db4fb6798c9ba208cd6e9fe376afaeeff34c9eb7d42dd1424bd4cc837c675",
+      "verifier_output": "[PASS] SFT-14-O073 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=0d0db4fb6798",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0015,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "87e78cb0d4a777a736a222e18e6b53dc5648f5426addde6a956995318405b5b9",
+        "mobile_390x844_t600.png": "d5aeaf74d3b85008dd99541f2dfd4f34d2a70bab39f6ad5b97ffd0030c6dabfc",
+        "enterprise_desktop_1440x900_t0.png": "5bcd594f5af59623410a154b93c15bf0944e24ecd941410f5d5fc6a729621132"
+      }
+    },
+    {
+      "id": "SFT-14-O074",
+      "brand": "Knuckle Office",
+      "world": "kinetic_brutalism",
+      "repair": "svelte_5_migration",
+      "source_sha256": "fd5d67c7339c0df03439ac93d65da8154a7a247a72803c3949075d89cbba3cdf",
+      "verifier_output": "[PASS] SFT-14-O074 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=fd5d67c7339c",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0006,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "7f0764709d1705a6072f21ae5b5c5b5d905bbdaf305c10396f770509985cd67f",
+        "mobile_390x844_t600.png": "c7aa906d78c884502b226b8e2b3481ad32b72b9d7447ba9d30706dfd9f36f4e8",
+        "enterprise_desktop_1440x900_t0.png": "a3308fc0107130c72cb8cb54c743173e4f5c7b28d57b8ac4e071b5d53b5bc466"
+      }
+    },
+    {
+      "id": "SFT-14-O075",
+      "brand": "Silvered Office",
+      "world": "liquid_chrome_optics",
+      "repair": "rune_contract",
+      "source_sha256": "181a3ddd9e14f2ed8bddedb2fcf3b48622a83a99e6174c236a0e2c82f4ef9f10",
+      "verifier_output": "[PASS] SFT-14-O075 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=181a3ddd9e14",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0012,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "4b0028403b0d4e72f39f52209add25fbf698003fd33b24c200eac4c73ec1598d",
+        "mobile_390x844_t600.png": "b9dbadfd0055c941112fdfe0f51a8cc21187e3a4eaa3621aa2869e1f6f152250",
+        "enterprise_desktop_1440x900_t0.png": "be8a76979729fe95c463832444ef52f9b3e080a76689afdfd98dfc9829cefbdd"
+      }
+    },
+    {
+      "id": "SFT-14-O076",
+      "brand": "Portico Office",
+      "world": "architectural_concrete_brass",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "a7265451db85b0eaeeaf575c82c9903633be7ebbd1c8123bf1c941afeb944c31",
+      "verifier_output": "[PASS] SFT-14-O076 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=a7265451db85",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0017,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "54ddfdf34c076189a6d6d4c1582cf75beef28de38f3cdccf652c865b839f74ee",
+        "mobile_390x844_t600.png": "6da6866bfecb32a2888d3bd89248db03ce935001380ce9f2946dc4c7eb96be6f",
+        "enterprise_desktop_1440x900_t0.png": "e618887ebd4bbd8f8167f710ae361672da78553d4a13a8d80b5ed13c8f5bdeb4"
+      }
+    },
+    {
+      "id": "SFT-14-O077",
+      "brand": "Ash Reed Office",
+      "world": "japanese_wabi_sabi",
+      "repair": "responsive_overflow",
+      "source_sha256": "b8f43dbe1501437c506b5337bf080692c681bc5e1a95fbe227f84042338ec8e9",
+      "verifier_output": "[PASS] SFT-14-O077 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=b8f43dbe1501",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.009,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "ec57b269da0f0163040577ad1f91a4f5444b3643c9204080e10b228314b90aff",
+        "mobile_390x844_t600.png": "d11e5be8b01a499fbfa7ed4de9bef79f6d57b5c5a3215df53725efff0baea6af",
+        "enterprise_desktop_1440x900_t0.png": "d68fb0ab5b41e457e562074d4805c38c81bfa8e9aa871deea187b89dc6584960"
+      }
+    },
+    {
+      "id": "SFT-14-O078",
+      "brand": "Fernwood Office",
+      "world": "organic_botanical_fluid",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "d29ada93a13d69e650e1ce4cb1f0ce72e769213a151c5166fe0edec75cfa79e3",
+      "verifier_output": "[PASS] SFT-14-O078 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=d29ada93a13d",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0072,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "1c159df3df8cd42f0f4d7ae50b70e54b3f34b9dee39f5dfac6401aebd617d05c",
+        "mobile_390x844_t600.png": "d0d02e5ca860ec941b96f14bd0885951d40fc31c9b8202825687aaa5fc25730c",
+        "enterprise_desktop_1440x900_t0.png": "6dad787f7ee064c04ce689ba32f28733632f0102db98fdb36c7944600d69700c"
+      }
+    },
+    {
+      "id": "SFT-14-O079",
+      "brand": "Apogee Office",
+      "world": "aerospace_telemetry_hud",
+      "repair": "native_oklch",
+      "source_sha256": "18b1611f4b0276aec32ac0bc10cb4cb92ef94003ea1e82970e08ea8602f4055d",
+      "verifier_output": "[PASS] SFT-14-O079 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=18b1611f4b02",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0014,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "d0c9a444479712f532679aecab2ac0c7a11dccec3697ff1b9706c7629b894fb0",
+        "mobile_390x844_t600.png": "39cc7a6222f6f35b0d51a48d38b92c3965343102c089fb55a70adcc00820811b",
+        "enterprise_desktop_1440x900_t0.png": "6f9a20c8ea2e9d52624676bbe484e2a51678133175f709023e7f06c5a09382b9"
+      }
+    },
+    {
+      "id": "SFT-14-O080",
+      "brand": "Violet Office",
+      "world": "iridescent_chromatic_light",
+      "repair": "kit_3_imports",
+      "source_sha256": "55ff1732816babde7b510d2792d207e13479ca85186d4debaa8f3e736a7a4395",
+      "verifier_output": "[PASS] SFT-14-O080 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=55ff1732816b",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0008,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "12ba6ddff29478aec763a851735afd63606e021aaa7ab97efe081d410b94768d",
+        "mobile_390x844_t600.png": "6691675409330b595b57c0047c1dcb86978f405cd36a364fd998f698064aecca",
+        "enterprise_desktop_1440x900_t0.png": "2b1306dcd45569ce6d7165dde8468f86d117b3aa97babdc08a344e3b877204f8"
+      }
+    },
+    {
+      "id": "SFT-14-O081",
+      "brand": "Nightjar Project",
+      "world": "35mm_cinema_noir",
+      "repair": "accessible_widget",
+      "source_sha256": "508bafcb277aa9251720d502a725aee223dd62d3c90129384ef45c9bc29350ba",
+      "verifier_output": "[PASS] SFT-14-O081 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=508bafcb277a",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0038,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "0f2183a902fb5739c83d01ee634ec4588437b6b5d46c862fc898e2aba6241b4b",
+        "mobile_390x844_t600.png": "203d966a5a3fca922010c045014cc2ef78e1ba61e12aa4cdbc2e4d19a121b875",
+        "enterprise_desktop_1440x900_t0.png": "840422a65db29d7a182fad3865bc1784eb4f7f26c5097ca393cae51fb7cbb192"
+      }
+    },
+    {
+      "id": "SFT-14-O082",
+      "brand": "Raster Project",
+      "world": "swiss_editorial_print",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "13abaf726527dd4343a6adad7e480d83d168eb6880210b0c621746b92f4aea34",
+      "verifier_output": "[PASS] SFT-14-O082 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=13abaf726527",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0004,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "ce30defc645f0342e2978adf08a9333c9284b48138ab88a4a8b95de486ac0d91",
+        "mobile_390x844_t600.png": "b6a8284b6eecf018360c24a0187d1d523cc6558beedb7fa317b0a2c5056defc9",
+        "enterprise_desktop_1440x900_t0.png": "bc6124a352ab2cea3b9a0055370fa521f5d3db8997dd1f5f11f912808ffdbb7a"
+      }
+    },
+    {
+      "id": "SFT-14-O083",
+      "brand": "Palladio Project",
+      "world": "museum_warm_alabaster",
+      "repair": "svelte_5_migration",
+      "source_sha256": "8c41705f7da9063fccef9a2a8caa7d7a0cde7fcb0ac20325e86290f897616f43",
+      "verifier_output": "[PASS] SFT-14-O083 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=8c41705f7da9",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0011,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "e88caf73b4d720e5f42d9c77349fa5361cf5d5c67691c4969e5dd4ccdfb3c452",
+        "mobile_390x844_t600.png": "735a25059117833070744b6a7fbcace339995964e754d697246df1bd67da547b",
+        "enterprise_desktop_1440x900_t0.png": "925584abb4211cd87e0ba8508d068637fe53542c06af9ee036dace9a3fa55a63"
+      }
+    },
+    {
+      "id": "SFT-14-O084",
+      "brand": "Knuckle Project",
+      "world": "kinetic_brutalism",
+      "repair": "rune_contract",
+      "source_sha256": "ccdfb35825c958d6566c947b24874f8e89ccf92eb620dbe30871cddf94502b16",
+      "verifier_output": "[PASS] SFT-14-O084 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=ccdfb35825c9",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0004,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "6a4b0458e40b65cad6a646e3d5073a61d90b6823b8819187d4e4afa981dea85d",
+        "mobile_390x844_t600.png": "9d26b97ce2d0faca6ab440f6c8eccc541c32ebf5b2653a04193ca535a45e6a55",
+        "enterprise_desktop_1440x900_t0.png": "49659be5cbebbea97b9f4f5cc019e9752df524ca2c4098e483c8449e78a37662"
+      }
+    },
+    {
+      "id": "SFT-14-O085",
+      "brand": "Silvered Project",
+      "world": "liquid_chrome_optics",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "d20766aa274337b802d49787df5b8d5867b5c85d8085d2c58db262b591950e8f",
+      "verifier_output": "[PASS] SFT-14-O085 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=d20766aa2743",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0009,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "2133f131e851457fc31cad9f06faf87197523c8ccf85c6be7f271470db595adc",
+        "mobile_390x844_t600.png": "b8b0a6015a9b71a42006d66607be85c5db5d0f7e06cecd7575287c6231d7c12c",
+        "enterprise_desktop_1440x900_t0.png": "93ae6c2f017407b52865372ab72bf2bb0920f816de75537bbc49880d7a69b867"
+      }
+    },
+    {
+      "id": "SFT-14-O086",
+      "brand": "Portico Project",
+      "world": "architectural_concrete_brass",
+      "repair": "responsive_overflow",
+      "source_sha256": "c03cd0df6170e4b5328d1206a5241f893e141eb47a80166e580477e1eef3d0a3",
+      "verifier_output": "[PASS] SFT-14-O086 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=c03cd0df6170",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0009,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "5393505ae47c5a2a15d61f84bc17815c1fc1476fd98ab9d9e182bd2954fc5db6",
+        "mobile_390x844_t600.png": "3236342a5ece9c4cef8e352e2b3e4564efbb7da7eed190d8670d0bab59e35034",
+        "enterprise_desktop_1440x900_t0.png": "220b91f058f8725d9ce00372869f174682803196190f4240ad68a8dc79fb53dc"
+      }
+    },
+    {
+      "id": "SFT-14-O087",
+      "brand": "Ash Reed Project",
+      "world": "japanese_wabi_sabi",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "6692433a13f5c45c9a9d097f7b294bdc45d8ded614cf5847742a6a25894d7bae",
+      "verifier_output": "[PASS] SFT-14-O087 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=6692433a13f5",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0087,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "4fea231dc983c14b88f765638b480167841abc58bd59aa7cc60b797396689745",
+        "mobile_390x844_t600.png": "9e155487847d62d16c8bedbbd2a2db6ea1d99c74d4d96dbd3bb5bc677691729d",
+        "enterprise_desktop_1440x900_t0.png": "aa5e462d2961efdff88dd863d8fb448cb7919b6cf2eaea74ac7024cef81c2835"
+      }
+    },
+    {
+      "id": "SFT-14-O088",
+      "brand": "Fernwood Project",
+      "world": "organic_botanical_fluid",
+      "repair": "native_oklch",
+      "source_sha256": "419a39c6ff2c9b06e104e64106ecb28148a6fb6b1880ff3b56c765aceebb42b1",
+      "verifier_output": "[PASS] SFT-14-O088 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=419a39c6ff2c",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0011,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "e725372669e39851170b16e694a556408107deaf47a3ceaa1179f657945f77fd",
+        "mobile_390x844_t600.png": "c93112593d251c07b1a43bb6db8d0c4aa472c7b245d4fdbe9839889ee346af08",
+        "enterprise_desktop_1440x900_t0.png": "7faa19a101355799b4565dd22b56fe62b0421a01add58d39e1e3772efc2de179"
+      }
+    },
+    {
+      "id": "SFT-14-O089",
+      "brand": "Apogee Project",
+      "world": "aerospace_telemetry_hud",
+      "repair": "kit_3_imports",
+      "source_sha256": "823518d1682f14a16fa32cce2870391dfe5551f7ab7018677825055b3d582727",
+      "verifier_output": "[PASS] SFT-14-O089 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=823518d1682f",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0009,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "6e094da8120d9965c5b91eff9dfd1b84a4775c1a527d5b30b88990cdf2b3eea6",
+        "mobile_390x844_t600.png": "39e3abb08a94550d453ab5701858fd33d0ba35e5116677454e711ef69a193c83",
+        "enterprise_desktop_1440x900_t0.png": "a9dc73219824db22d19f710dfebb9a6f9616a8c2854dca6a38d0b0204cdfde79"
+      }
+    },
+    {
+      "id": "SFT-14-O090",
+      "brand": "Violet Project",
+      "world": "iridescent_chromatic_light",
+      "repair": "strict_types",
+      "source_sha256": "d81a4e8b34619b99663781d00bc1d45df0868e7dfa36a8bb3162e8fc8c98b0db",
+      "verifier_output": "[PASS] SFT-14-O090 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=d81a4e8b3461",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0001,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "31b074bad944ce3073252d3ee22425f040d21b11ba0ddb6ffcf628c5c4c7b1f3",
+        "mobile_390x844_t600.png": "11e9d751abbfc391b26598af64e02c66502c73027f7adbd4037a9f6357ee27d0",
+        "enterprise_desktop_1440x900_t0.png": "c9860f5b7e84c9ae80aead6e6a60599058429472caa520d736c93c546ecd4769"
+      }
+    },
+    {
+      "id": "SFT-14-O091",
+      "brand": "Nightjar Collection",
+      "world": "35mm_cinema_noir",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "5ec2fbb851d379b541539713bfb0ae878073b0bc9e97bfc81d0d036b28a877ed",
+      "verifier_output": "[PASS] SFT-14-O091 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=5ec2fbb851d3",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0011,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "0590430dff7c04f9360929844283971d42edeef6278eab656ea37f152b9b6033",
+        "mobile_390x844_t600.png": "9cfe6ba0817411e845a94f877c4b4e4b9f02a320abb3b232959e0ebf1bdb049e",
+        "enterprise_desktop_1440x900_t0.png": "e54fd8d68e6e3ef082eb7a92589f1727dfda0a52e58ac363603712ae137a5858"
+      }
+    },
+    {
+      "id": "SFT-14-O092",
+      "brand": "Raster Collection",
+      "world": "swiss_editorial_print",
+      "repair": "svelte_5_migration",
+      "source_sha256": "58a3708454b60b0807a47e89e857ab959cade5647f65ebd6ceda6f4690dca41f",
+      "verifier_output": "[PASS] SFT-14-O092 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=58a3708454b6",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0004,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "3d7ff4834b80d8095bbc5ebe5ed85de6906e56e6b6bdfaf517dc8e879ffe6a4d",
+        "mobile_390x844_t600.png": "c4e78c2c5c006c4b3966ff055584041d8057ef5ea064a22717c3d3e441b77614",
+        "enterprise_desktop_1440x900_t0.png": "4dc1155461e09e0f26586fd1f2dd91d9224eda4f30729da33bd2ab5588c3762a"
+      }
+    },
+    {
+      "id": "SFT-14-O093",
+      "brand": "Palladio Collection",
+      "world": "museum_warm_alabaster",
+      "repair": "rune_contract",
+      "source_sha256": "7ef454704c8ab0e66ebbd2e72df71158e55de099826515218ec8786613c5d1a8",
+      "verifier_output": "[PASS] SFT-14-O093 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=7ef454704c8a",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0011,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "75978bbe3d01779d915111e137a12e4276ccb2ff5ae330f644e0f6c244a2ab6f",
+        "mobile_390x844_t600.png": "81054b863ac6657447c7c4f01e0071ceb85f0349c3d6837a9515421058370811",
+        "enterprise_desktop_1440x900_t0.png": "0c3cb49badfccc521389bd308eabed50f71d74dbb16681ffa7fda412662c503e"
+      }
+    },
+    {
+      "id": "SFT-14-O094",
+      "brand": "Knuckle Collection",
+      "world": "kinetic_brutalism",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "50a6269a01a77d68a052b4ac369cd46bd8cc69edc3404467d38f43d516850660",
+      "verifier_output": "[PASS] SFT-14-O094 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=50a6269a01a7",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0004,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "bb37d87f53aa58d22171cb300178571ae96da9806a8474dd099f837ccd35d2a5",
+        "mobile_390x844_t600.png": "20c7a60a628684436acc79bb54a2d246e5516cbbd5878fd2b56baaf794986d60",
+        "enterprise_desktop_1440x900_t0.png": "b317822bc76522f86effa3faee5792e2fc746ac862884a903245f934e213210e"
+      }
+    },
+    {
+      "id": "SFT-14-O095",
+      "brand": "Silvered Collection",
+      "world": "liquid_chrome_optics",
+      "repair": "responsive_overflow",
+      "source_sha256": "3e140a374b68f12b3cae1c7d82c2d92e6310688ba2af438803c50aadc15c3c58",
+      "verifier_output": "[PASS] SFT-14-O095 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=3e140a374b68",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0009,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "b884f6651808b9828ed5eec7f874af31c6f7df61d972ad4f02886759474fb6c1",
+        "mobile_390x844_t600.png": "958cdf257396e5162370e89b16d0ad260bf3c333ae121450922e3d3f9771d2ec",
+        "enterprise_desktop_1440x900_t0.png": "a31452a3e422da9481f4d9975a3e54b371834f1a159ad0bf9e14a4e4ec952849"
+      }
+    },
+    {
+      "id": "SFT-14-O096",
+      "brand": "Portico Collection",
+      "world": "architectural_concrete_brass",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "f96be74166be82067e39b5700e83a8b61aeecfb00130d9dee352d58a7f721062",
+      "verifier_output": "[PASS] SFT-14-O096 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=f96be74166be",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0012,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "e1f8b073b3c59483b765336fc77eacfd9fb2ea9409988c06ea215f5ad9f87b86",
+        "mobile_390x844_t600.png": "1c0f03a6a5ef26a680f670f98e2591656dfadfba0f45129f8aa7599cd7902eff",
+        "enterprise_desktop_1440x900_t0.png": "d89d49b2cc924b02414eae4660ffacaf1c71bafc30bc1408a14b947e486f8079"
+      }
+    },
+    {
+      "id": "SFT-14-O097",
+      "brand": "Ash Reed Collection",
+      "world": "japanese_wabi_sabi",
+      "repair": "native_oklch",
+      "source_sha256": "dd2073c02cef402b985e658d0114a0492d61dff15dca6bf26a8f30050404102e",
+      "verifier_output": "[PASS] SFT-14-O097 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=dd2073c02cef",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0011,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "a1c19bf9b0d530a3f649517737ba7c6bb8a3ab69d962093ba06a0f1e79a7e35b",
+        "mobile_390x844_t600.png": "538b433029633cf28630c5169ef4904b62c6c217afb7cde8412e37f23a68340d",
+        "enterprise_desktop_1440x900_t0.png": "526c20bd9090fde85600725a022fbe4dd36aaafd82b6fee443bc59f1b3b88ced"
+      }
+    },
+    {
+      "id": "SFT-14-O098",
+      "brand": "Fernwood Collection",
+      "world": "organic_botanical_fluid",
+      "repair": "kit_3_imports",
+      "source_sha256": "e3951f52168dd5128d0d473780de7b172e4666279c48145efa9ee07ded69b1d9",
+      "verifier_output": "[PASS] SFT-14-O098 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=e3951f52168d",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0011,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "d554bd87395325596bcd8403b1ab602aafd525627bbf3e414613129d34a3ba74",
+        "mobile_390x844_t600.png": "9e1879cbf7f5092793c8cb5017d5df73dd0ab1026866c11e49132b24ce16fe11",
+        "enterprise_desktop_1440x900_t0.png": "70220849b55780b3cd413189dfd5d1810a229d1205d019fb767c802770f6baaf"
+      }
+    },
+    {
+      "id": "SFT-14-O099",
+      "brand": "Apogee Collection",
+      "world": "aerospace_telemetry_hud",
+      "repair": "strict_types",
+      "source_sha256": "b0949219e9825d4e4dbc0e210935feba26f32f5308ea697d1f79ee1449a826fa",
+      "verifier_output": "[PASS] SFT-14-O099 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=b0949219e982",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0009,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "76e192196c545f74c880b71a05ae2df58fe8efad0babd3bc40e594c1a726049a",
+        "mobile_390x844_t600.png": "5e5d11141bc9dda0be58afb77e240122523118d8e0c2cab64bde124da2d081f3",
+        "enterprise_desktop_1440x900_t0.png": "026e21c0fab9b67d8dd4442f90a85b2d8354972f0161a5137f7e6ac7ce68d570"
+      }
+    },
+    {
+      "id": "SFT-14-O100",
+      "brand": "Violet Collection",
+      "world": "iridescent_chromatic_light",
+      "repair": "accessible_widget",
+      "source_sha256": "b38dc52a448ac3aa797005cde0f442cbd8a8c182b56494fbff6dad05dbdb67d0",
+      "verifier_output": "[PASS] SFT-14-O100 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=b38dc52a448a",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0001,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "bb85bf0335f7e3b1f96dc20902b82ea28d601fa86b0500e8af97b2dc43cd9af1",
+        "mobile_390x844_t600.png": "00855d91941943a318573a4a2da6a0f3846093a259ec44e647ce5dda5dae08a7",
+        "enterprise_desktop_1440x900_t0.png": "fc76f3077a39a03d7541b5f362304d3cf8e3eb5edf9dbd5fa29bece5cf0d9d10"
+      }
+    },
+    {
+      "id": "SFT-14-O101",
+      "brand": "Nightjar Foundry",
+      "world": "35mm_cinema_noir",
+      "repair": "svelte_5_migration",
+      "source_sha256": "658bc15e35cc4033f62afad79093f17f914b190cdc76cbdb941cd7fe536984ed",
+      "verifier_output": "[PASS] SFT-14-O101 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=658bc15e35cc",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0011,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "757b6126e48b22ebd60621b16556c2f70a0a8b65599a26341d0e6709032d4365",
+        "mobile_390x844_t600.png": "054079f635aac41b7b5d70ed73a73ce300c26471b371d32db8c9dd76132d0449",
+        "enterprise_desktop_1440x900_t0.png": "dcdb07988c0b6da5d3611b145ee3717ef22449623c1a7745af43445a1c731277"
+      }
+    },
+    {
+      "id": "SFT-14-O102",
+      "brand": "Raster Foundry",
+      "world": "swiss_editorial_print",
+      "repair": "rune_contract",
+      "source_sha256": "6fbccfd79ed8db788241e777836c22a4885213fc75eccd62fe7e6fa061260e75",
+      "verifier_output": "[PASS] SFT-14-O102 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=6fbccfd79ed8",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0004,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "d6c07bbfc4502cc4d7c92707a8f85a689c4a23fae90bdf85818e572b223a049a",
+        "mobile_390x844_t600.png": "878009ea522cde354fc3682986bfa171bbd65f4f821d7fba821000a0f5d6df21",
+        "enterprise_desktop_1440x900_t0.png": "02b1d476abbfcf0135b3ba85db62d6bcb0b98ed20ada0fbe05bc0bbfde88ccff"
+      }
+    },
+    {
+      "id": "SFT-14-O103",
+      "brand": "Palladio Foundry",
+      "world": "museum_warm_alabaster",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "88532ddfb0181dafdd8233ac5f8ebddd29b5a45058b6f3e7ed716964b9af7d73",
+      "verifier_output": "[PASS] SFT-14-O103 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=88532ddfb018",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0011,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "0bb89db85194ef4b1debcd61bdb171d0d2550a3af0bde7ba98b2caaf8e75b8bb",
+        "mobile_390x844_t600.png": "733f924a0f0607a66a02960a20d28deedb4943c7410e39899daf4ca771f01cdd",
+        "enterprise_desktop_1440x900_t0.png": "3d67e94d149901a5777e1a05c2b4e2ab50d186cd69a6665c7e5bae5f0f25796e"
+      }
+    },
+    {
+      "id": "SFT-14-O104",
+      "brand": "Knuckle Foundry",
+      "world": "kinetic_brutalism",
+      "repair": "responsive_overflow",
+      "source_sha256": "1403fff93b7c4de1cf9d83f59db7c737f1c03a081d52b328e92a1bbbffc24f48",
+      "verifier_output": "[PASS] SFT-14-O104 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=1403fff93b7c",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0004,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "c4b4e63389e28a7e43da644c41e6b11322fdfd9be235781dd2ed9cc034f48e61",
+        "mobile_390x844_t600.png": "b6a1b5f4ce476364f7c565cd3fb6df243d3f4deb2e3294bbbcb4ce333bdf0f36",
+        "enterprise_desktop_1440x900_t0.png": "1d77fdaa00a4b42aa3eed6b0e37c9f5ce005eb4a20ea233e6cde7fb006238d34"
+      }
+    },
+    {
+      "id": "SFT-14-O105",
+      "brand": "Silvered Foundry",
+      "world": "liquid_chrome_optics",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "9409592a7c8eab3e7655368e94222bca6d220c78d83ce55ce8d947faa4c99c9d",
+      "verifier_output": "[PASS] SFT-14-O105 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=9409592a7c8e",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0032,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "94c57fc4ca322ed550d31d4dffd7c4a5a58e885c94f2df6f22628b9f07b32788",
+        "mobile_390x844_t600.png": "b74ea7f34ea07ee2d9ab3bfa4fa52bdf076cbff9e8e8ce552d9408c4d11b91c2",
+        "enterprise_desktop_1440x900_t0.png": "7ab599d4c555b6a3dfa4762d22003108fbf0a52033077d463db34c40cf7c55c8"
+      }
+    },
+    {
+      "id": "SFT-14-O106",
+      "brand": "Portico Foundry",
+      "world": "architectural_concrete_brass",
+      "repair": "native_oklch",
+      "source_sha256": "0a4fa6d6f98a548de567248d85f5890c2bcbf8d08a1f1bb62142111d663b216b",
+      "verifier_output": "[PASS] SFT-14-O106 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=0a4fa6d6f98a",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0009,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "e061bf003cba2dbfa9ba745f93f4e6337f0882878c672800577cc6fa6c447bd7",
+        "mobile_390x844_t600.png": "7a7c2863ed0e6ff4ce68dc1ff8a3edb0fc1c3b115fecd32ba054fb5508a3c985",
+        "enterprise_desktop_1440x900_t0.png": "dfb28d8aed478e67d3dda9f74a2bdcf578e5e4f38480e8c366f244e1ec45c0dd"
+      }
+    },
+    {
+      "id": "SFT-14-O107",
+      "brand": "Ash Reed Foundry",
+      "world": "japanese_wabi_sabi",
+      "repair": "kit_3_imports",
+      "source_sha256": "b77936af2a82fd89d7f763f5f0648fd757a04cebcd35e5f0e289f02f1c8ef9c1",
+      "verifier_output": "[PASS] SFT-14-O107 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=b77936af2a82",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0011,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "0f37aef038ad3ef736668ffc1b48cf5240444932b03a7706cbe00472f0276b8f",
+        "mobile_390x844_t600.png": "9108b26090959e580f9db55355520364f46bd817c107a265cdb38b029a637c97",
+        "enterprise_desktop_1440x900_t0.png": "40c978ca02bc4b950ac81a28513c1517ddfde74ed2dfc97f466fd7029ec91457"
+      }
+    },
+    {
+      "id": "SFT-14-O108",
+      "brand": "Fernwood Foundry",
+      "world": "organic_botanical_fluid",
+      "repair": "strict_types",
+      "source_sha256": "1291c320a67a3c78450e4520a2f8f35d432d22c82bc8b5218d38b0bfc4582641",
+      "verifier_output": "[PASS] SFT-14-O108 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=1291c320a67a",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0011,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "1bd841371258ae534c452657956413611af33d8486e1f536b894442bb665a4cf",
+        "mobile_390x844_t600.png": "0930105777f08989c747048187619eb144231b1d9921f97ee61570e340abd2a6",
+        "enterprise_desktop_1440x900_t0.png": "65164fad254afec1bcf69107fd5a37c16f83c51199c3fa0cb27a6c27b3e70a39"
+      }
+    },
+    {
+      "id": "SFT-14-O109",
+      "brand": "Apogee Foundry",
+      "world": "aerospace_telemetry_hud",
+      "repair": "accessible_widget",
+      "source_sha256": "4b7e1c3a4188903a85a535a9a734d7e2dd5e5cab6c5df541196c9e7c6c87d22c",
+      "verifier_output": "[PASS] SFT-14-O109 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=4b7e1c3a4188",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0009,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "0325119f35993705d2a0c19475cbf90f4de924fdbc25be934d44565876ac5342",
+        "mobile_390x844_t600.png": "3a15c43b907efdebafe9d8ba5a47ffb3fadce7356e25436301ab0b50becda5b7",
+        "enterprise_desktop_1440x900_t0.png": "f609f325856ae4a7169646e30285433991121bc00f7134b3bbd31be46fcad78e"
+      }
+    },
+    {
+      "id": "SFT-14-O110",
+      "brand": "Violet Foundry",
+      "world": "iridescent_chromatic_light",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "2c7e378d6fb9f959a78c695fefd2b876ecc6b8d3085f3c82372d14bc25f2fd43",
+      "verifier_output": "[PASS] SFT-14-O110 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=2c7e378d6fb9",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0001,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "f343ae808db89966a56def71ab25052fe8a8e63bb8cfbbc22651ce00ee304821",
+        "mobile_390x844_t600.png": "3a38ea517503547023e69441b0f80ec471d870db9629c0a49423ec4e3f4de7bf",
+        "enterprise_desktop_1440x900_t0.png": "2674a6fe922b4fcb89b8cc3c1f25c5f70bc5679e6d5c816f3142566dcc6fca35"
+      }
+    },
+    {
+      "id": "SFT-14-O111",
+      "brand": "Nightjar Folio",
+      "world": "35mm_cinema_noir",
+      "repair": "rune_contract",
+      "source_sha256": "ac1aa037c7ef6c8bc43c742ccfee0b81cd0588f2c4a695b226cf85d7d59d6538",
+      "verifier_output": "[PASS] SFT-14-O111 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=ac1aa037c7ef",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0011,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "b10abb1090d6f6101eb8070afeb5af7e8a11ef722c9c8778dd23781e86beb63c",
+        "mobile_390x844_t600.png": "24d03087c99788621e9c5a4dd799149efe48f2aa497041ec8bd41e01be47e225",
+        "enterprise_desktop_1440x900_t0.png": "2900085645c0a94d05a5d27a8f4688bf0d0496db8c157601e9479e9b21ea7199"
+      }
+    },
+    {
+      "id": "SFT-14-O112",
+      "brand": "Raster Folio",
+      "world": "swiss_editorial_print",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "0ac4436bc18ebd2685519ad8c34fbc2851cd761a37d961f626f60e28fee1fd54",
+      "verifier_output": "[PASS] SFT-14-O112 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=0ac4436bc18e",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0004,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "048f2b6e66837b8abf7ed50c3965a7f2f6499d801a616648423ce8c86ada1852",
+        "mobile_390x844_t600.png": "72580f90860ea5351cf1450beb0e2d077ba24528601620a2286508c790fdf55d",
+        "enterprise_desktop_1440x900_t0.png": "7b081db257ae109d860e829e11c4e0538ab2fd065cbf481eda52e05a12988b89"
+      }
+    },
+    {
+      "id": "SFT-14-O113",
+      "brand": "Palladio Folio",
+      "world": "museum_warm_alabaster",
+      "repair": "responsive_overflow",
+      "source_sha256": "0f783b09b071f7e81ab1e1a6e000696b393704673e1df45bce8637050c13e059",
+      "verifier_output": "[PASS] SFT-14-O113 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=0f783b09b071",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0011,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "c4334e2da4c8e1717f80b07bb7760afa0948573329cd9f1dfefd69889fd0bd55",
+        "mobile_390x844_t600.png": "53637c5c67ec1fdc36c4fb2307b851a6927aa5d9665a9249a566e14b0e19caa5",
+        "enterprise_desktop_1440x900_t0.png": "e02124f43ab407c057f121fadcdeb6f879ce1d1d3dd300349164394ad87411b0"
+      }
+    },
+    {
+      "id": "SFT-14-O114",
+      "brand": "Knuckle Folio",
+      "world": "kinetic_brutalism",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "44839d8272b14abbfd41d729f7284194681cc1683d79fbb0b27755eb703c67fc",
+      "verifier_output": "[PASS] SFT-14-O114 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=44839d8272b1",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0004,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "6ea7ced14d5e160bbe8ccc1583a6963e444c8a1dbd8838a0229ca88f5dadb655",
+        "mobile_390x844_t600.png": "1b3cd25159769018972f4f2b688872820373075389631b65fe9ae8fae434bf9c",
+        "enterprise_desktop_1440x900_t0.png": "8d39ae85fcfd282d16ddeb48c486279b2d7da9155f63a4b0fae2bcd6c49131fc"
+      }
+    },
+    {
+      "id": "SFT-14-O115",
+      "brand": "Silvered Folio",
+      "world": "liquid_chrome_optics",
+      "repair": "native_oklch",
+      "source_sha256": "c657ec176e38863e1dfa341879da1b4e6d58a854450af231b44aafd6344987e6",
+      "verifier_output": "[PASS] SFT-14-O115 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=c657ec176e38",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0009,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "42e9f4e9e7f7c318aa1d22d57cd7fdc5b097a0a1a53f832104283a0ce615be54",
+        "mobile_390x844_t600.png": "8ff6658b5128560cd93b23a736a11f8b1d966e4f1171190b51f3de7754676282",
+        "enterprise_desktop_1440x900_t0.png": "b294091583f95c351acdedc732168306ed7ebb3db5373d792114251fa0500aad"
+      }
+    },
+    {
+      "id": "SFT-14-O116",
+      "brand": "Portico Folio",
+      "world": "architectural_concrete_brass",
+      "repair": "kit_3_imports",
+      "source_sha256": "5a0e323cdd8f9261a3ebbec84efa929e52053d0470811101824f1663720eed29",
+      "verifier_output": "[PASS] SFT-14-O116 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=5a0e323cdd8f",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0009,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "775131a5e4012c6730340e21299c08405d524a7a01c3238371c8658d8060c739",
+        "mobile_390x844_t600.png": "1aa781941d01f7f63ed716da87657c43fd2d6ae65e8aefcb957f3c7da2397069",
+        "enterprise_desktop_1440x900_t0.png": "d6395e143ee7a30a518ecefc8ddd180953715be7965e4e8318f0bc23e0f94cb8"
+      }
+    },
+    {
+      "id": "SFT-14-O117",
+      "brand": "Ash Reed Folio",
+      "world": "japanese_wabi_sabi",
+      "repair": "strict_types",
+      "source_sha256": "9c068650dca859cad302f1a3ad0c35c7c010ead2fbc959d55b8eece56d7d34f6",
+      "verifier_output": "[PASS] SFT-14-O117 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=9c068650dca8",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0011,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "45000396a2991d1bd1fd5dcff52900d59b74c5d040aca258a9b2c82eadf2f851",
+        "mobile_390x844_t600.png": "ff3189022c3eedcfd400049d7ed6cf8960df1e76923b700c93f2850139697946",
+        "enterprise_desktop_1440x900_t0.png": "6f507f7bd8df8ee78b7be1af1b15520493c2a6efb21c0e565fe99eefd4951cf3"
+      }
+    },
+    {
+      "id": "SFT-14-O118",
+      "brand": "Fernwood Folio",
+      "world": "organic_botanical_fluid",
+      "repair": "accessible_widget",
+      "source_sha256": "9f17492cd32b03948e8c621b5857fa87156ff8d67bb5925f783113034ee4c694",
+      "verifier_output": "[PASS] SFT-14-O118 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=9f17492cd32b",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0011,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "98c39c63cadc645c20c4914707ed76024ca367fac9da32d8a623fc2b6f174db6",
+        "mobile_390x844_t600.png": "7c5ac9d7bd9df028109e0db0d36815d482b04b92316a32db73a73cc733164963",
+        "enterprise_desktop_1440x900_t0.png": "bd3388dbad321cd6ba0e406f30628e187ef5f06d1b49635b324fdbae56de57d2"
+      }
+    },
+    {
+      "id": "SFT-14-O119",
+      "brand": "Apogee Folio",
+      "world": "aerospace_telemetry_hud",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "08ad58076eb884fd845f0842f50225edf74c0a03e0c43d32372410e957e8473a",
+      "verifier_output": "[PASS] SFT-14-O119 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=08ad58076eb8",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0009,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "5fa66f1f4a01b12fc411e57242b0ab07203fb31be88ad11a2da75ad494c89bd1",
+        "mobile_390x844_t600.png": "f94a021d88714b18e1e97860435ed5a99a489dd9b7a262c31e94d196c929eb69",
+        "enterprise_desktop_1440x900_t0.png": "48b032ec1f20f4684265f67989dec9a41fb77115c9c97aa4192cd550256ab188"
+      }
+    },
+    {
+      "id": "SFT-14-O120",
+      "brand": "Violet Folio",
+      "world": "iridescent_chromatic_light",
+      "repair": "svelte_5_migration",
+      "source_sha256": "82e00180a068d35162c14679a9ed4ec427ae26d40f77faa67c792b7d2598c5fb",
+      "verifier_output": "[PASS] SFT-14-O120 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=82e00180a068",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0001,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "2b2e1a5186b9ec08977fb38a74edd9c6905bb3fa6a11f8450c22db66573557ed",
+        "mobile_390x844_t600.png": "8a14f2c4b562a32300a617f21abed6940356060ce3317792cd9ad2448a94ddfd",
+        "enterprise_desktop_1440x900_t0.png": "d52d8017203b773e5e7e842807ad4bf3c3e6fd25078ad2757d1e94467790449a"
+      }
+    },
+    {
+      "id": "SFT-14-O121",
+      "brand": "Nightjar Assembly",
+      "world": "35mm_cinema_noir",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "4d0be25a8c44b29c990a65c770ce829662a949d384110df6f35bbf9f70937ee3",
+      "verifier_output": "[PASS] SFT-14-O121 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=4d0be25a8c44",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0013,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "a4201d927becc998afdf836e7a481f7abfc5542a084658705de641566afa4f74",
+        "mobile_390x844_t600.png": "fdf44f8864f2a16c23775b0522dad1cf45b284e18917dfe7fccfe0f9484d9741",
+        "enterprise_desktop_1440x900_t0.png": "a9953d293f14cf820ac28c1d23ad30a2847fe5a1ecd10ecb4fb102cdfe029896"
+      }
+    },
+    {
+      "id": "SFT-14-O122",
+      "brand": "Raster Assembly",
+      "world": "swiss_editorial_print",
+      "repair": "responsive_overflow",
+      "source_sha256": "7e6dff29a73427e164dcc42c47f30be668b558ca077a31c56ff55dadfded7950",
+      "verifier_output": "[PASS] SFT-14-O122 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=7e6dff29a734",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "c4a72c8dd8719c1e144c4e3305c069de2c1bea8a3b2b8d23cbc80d42ac14a794",
+        "mobile_390x844_t600.png": "954d162ee0709b4d7d49405b641cfa7e3ce5ed17b4bd15f3fe4ef09a83181296",
+        "enterprise_desktop_1440x900_t0.png": "7fc22f2bb3437680bcae1240e752ee2ccfccd37e6bbab66b2805fba4d3c47b47"
+      }
+    },
+    {
+      "id": "SFT-14-O123",
+      "brand": "Palladio Assembly",
+      "world": "museum_warm_alabaster",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "d4a8b9f8bf52bca2298c052e6bee389642067bfad8d583089a85c46d69e601c5",
+      "verifier_output": "[PASS] SFT-14-O123 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=d4a8b9f8bf52",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0059,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "9e358ad55c282c6876911e1f42bc161ac5536ccc107a188e994d5567b45ea23b",
+        "mobile_390x844_t600.png": "778e6013009065399e6824228202f569649cf12f61e6b32380c606fbe1e0599a",
+        "enterprise_desktop_1440x900_t0.png": "da23e9b079d53b535fd6421b640170ab51ac82a3c48bb67157eefa3ba5e71044"
+      }
+    },
+    {
+      "id": "SFT-14-O124",
+      "brand": "Knuckle Assembly",
+      "world": "kinetic_brutalism",
+      "repair": "native_oklch",
+      "source_sha256": "1eaa1244cfcead24b30e1240245f4fd17195347fdfc611184e670c99f7d4b8af",
+      "verifier_output": "[PASS] SFT-14-O124 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=1eaa1244cfce",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0003,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "523387e2238c33ccd5ecb58df48389435453f1ec13e4f8e3e8329643c6d0afeb",
+        "mobile_390x844_t600.png": "070cbf8564b43cfa75d14643bcd35462d6e2f8c601e34a382c6cfc5a17df5378",
+        "enterprise_desktop_1440x900_t0.png": "6b9b69d35ab7c50f12c7b8eac69ca13773dccc4d81a79337e9698e88c1f3565c"
+      }
+    },
+    {
+      "id": "SFT-14-O125",
+      "brand": "Silvered Assembly",
+      "world": "liquid_chrome_optics",
+      "repair": "kit_3_imports",
+      "source_sha256": "4c6475ecbc69cf64939fb78edcbdf03eb6ed19d2d82dd54bbf5a5ac8f1fdbdc7",
+      "verifier_output": "[PASS] SFT-14-O125 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=4c6475ecbc69",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0009,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "0f3cc6ab00fa478dcf97ebaf987e98da10104f864a7afec8875e65843b2c9215",
+        "mobile_390x844_t600.png": "9a163169f5a6c867f39d46344739db334e6a1d2ccb6fc2f1ff857542c2d4331a",
+        "enterprise_desktop_1440x900_t0.png": "2f9d14d207ca0a9a1200fb894e1f22c7c6b4387eb0c4a85a088fbbe6ae1bafbf"
+      }
+    },
+    {
+      "id": "SFT-14-O126",
+      "brand": "Portico Assembly",
+      "world": "architectural_concrete_brass",
+      "repair": "strict_types",
+      "source_sha256": "445b36cea62d3c842e98f29e1562ebcca8209a7de13e3071addec57de5ce7a1b",
+      "verifier_output": "[PASS] SFT-14-O126 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=445b36cea62d",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0014,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "dc5c02bf5a93d09cb1b96532253182ee69bd8d14fff95e23d05e636e069c614d",
+        "mobile_390x844_t600.png": "3fd37dc5490b82902df3a11d57b8a8ca05b6c26a11e04a71c2fd96ded02a5493",
+        "enterprise_desktop_1440x900_t0.png": "61f9117fe790c69ff7d3af6a5f1b878dad3824d01880dbcc172746e05c06b40c"
+      }
+    },
+    {
+      "id": "SFT-14-O127",
+      "brand": "Ash Reed Assembly",
+      "world": "japanese_wabi_sabi",
+      "repair": "accessible_widget",
+      "source_sha256": "3cca706a686840e9c4aedb68134f429346ae2fd3a45ea44717c019b0d666ecd0",
+      "verifier_output": "[PASS] SFT-14-O127 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=3cca706a6868",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0011,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "1c62186154014931291e2e46ba189c8c0ce32b3fa9b99c9929fbe2dd8c87c0ee",
+        "mobile_390x844_t600.png": "0a0db9a460b252f19923a015254b84ab4feb7f263a4dd14b309998af34b36c97",
+        "enterprise_desktop_1440x900_t0.png": "3c85874ede8c7fa81658120c54c14a7974100903d5113659b1cb1d8872943dc3"
+      }
+    },
+    {
+      "id": "SFT-14-O128",
+      "brand": "Fernwood Assembly",
+      "world": "organic_botanical_fluid",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "928b4d88dcafdbe1c95ca7359d21143e0f6c8fa3aa84cf10c2062319a0940435",
+      "verifier_output": "[PASS] SFT-14-O128 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=928b4d88dcaf",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0015,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "43ae8aa2a948677116700eff262a02157e560f6957dd2cd6d842376454c4acea",
+        "mobile_390x844_t600.png": "8a7daf4bc62cf36b0005bfc918a97df1700a63dab752e31eeda5f43cf0e0aae3",
+        "enterprise_desktop_1440x900_t0.png": "2ae88ea644f5d662a709e67bdab1f9e1c41a96e8bb0ec1b19a7ceddfde8ab149"
+      }
+    },
+    {
+      "id": "SFT-14-O129",
+      "brand": "Apogee Assembly",
+      "world": "aerospace_telemetry_hud",
+      "repair": "svelte_5_migration",
+      "source_sha256": "c87812dad00a34551e977c099852024290a623362b88bb269e2cd88cce5ff695",
+      "verifier_output": "[PASS] SFT-14-O129 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=c87812dad00a",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0013,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "82868a297dd3d4fdf5ebe1d1dfe695432e20d90b64fb5e871e7b0963d03beb1e",
+        "mobile_390x844_t600.png": "031285f1fd3e64849ad2233239641c4a471e7a1b5ceaf251d57659719a35f78a",
+        "enterprise_desktop_1440x900_t0.png": "143e4b75767b6697c4e10e15e6c7c2671e367d21283707f0609cae98c0f7f993"
+      }
+    },
+    {
+      "id": "SFT-14-O130",
+      "brand": "Violet Assembly",
+      "world": "iridescent_chromatic_light",
+      "repair": "rune_contract",
+      "source_sha256": "2d0dfa691dfb54c0599fe5d46e04d97ad9f102ac3a6aa75f517995a2a73494a5",
+      "verifier_output": "[PASS] SFT-14-O130 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=2d0dfa691dfb",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0002,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "dd9d33b64a81b4d7cfac3039785203000944ebd6f936300527bacd858c14d222",
+        "mobile_390x844_t600.png": "a8a3318c4868d10857f113732ba230ac96d1e32aaf190c23c19b6b8ecfc59582",
+        "enterprise_desktop_1440x900_t0.png": "8a7d6f356899ae05d4487e6a71929fa0a12ed75d121487e69cb7286c3f931b89"
+      }
+    },
+    {
+      "id": "SFT-14-O131",
+      "brand": "Nightjar Atelier",
+      "world": "35mm_cinema_noir",
+      "repair": "responsive_overflow",
+      "source_sha256": "803a49bd84f4f5121e80187c339eba10d6eb9439b1e6cc6f55be59684581e19b",
+      "verifier_output": "[PASS] SFT-14-O131 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=803a49bd84f4",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0061,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "0d1dcd858d6cdda515211d2f911c4dfa2c258b6c3028fbdd111f933dc1491488",
+        "mobile_390x844_t600.png": "be5c2802a2d05a88408218f590d1e8306cdfa8b09eac3c0691a7e8cdab2df700",
+        "enterprise_desktop_1440x900_t0.png": "a39c2175a52b1951370fac36094e2a6314472c5013090ba5ddfa2218ead9e848"
+      }
+    },
+    {
+      "id": "SFT-14-O132",
+      "brand": "Raster Atelier",
+      "world": "swiss_editorial_print",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "0f99a4cb64253353e3dc1d4d7dce95efb8d6fec26565ed15015db25057c1ebdf",
+      "verifier_output": "[PASS] SFT-14-O132 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=0f99a4cb6425",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0054,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "57d048576f514a155071c31908ee9b68a4efbe1fe79d82c9a27c28a24dcd1084",
+        "mobile_390x844_t600.png": "aa5efab06ff3416544a2234e7d850e0b6e0d35eafe2875b31f31b13c9895f19d",
+        "enterprise_desktop_1440x900_t0.png": "c4a182cc438d485063c8314cb9fdd7df5d260dd9d4428becde4df83e09b61a64"
+      }
+    },
+    {
+      "id": "SFT-14-O133",
+      "brand": "Palladio Atelier",
+      "world": "museum_warm_alabaster",
+      "repair": "native_oklch",
+      "source_sha256": "77e1c6b405238f91a1be1f371f5951b4db1cfd999295aa8400350baf20d8fcf2",
+      "verifier_output": "[PASS] SFT-14-O133 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=77e1c6b40523",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0034,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "f7314bd2eeffebae606c4892dc5bf664859884d011bd3ced0a3a049c6e55ab96",
+        "mobile_390x844_t600.png": "c2c15a878dc682ab551f1147b8b7d501066d181e3c2f98b15cdc1a90c96573d6",
+        "enterprise_desktop_1440x900_t0.png": "c6705fc29271ee2ac4764c844ced6999650cd7d81e444e95c61083d623752496"
+      }
+    },
+    {
+      "id": "SFT-14-O134",
+      "brand": "Knuckle Atelier",
+      "world": "kinetic_brutalism",
+      "repair": "kit_3_imports",
+      "source_sha256": "ebdfef10491baa12f8e52b13d713cda9bcdbce8a99d09377cfb0693465622382",
+      "verifier_output": "[PASS] SFT-14-O134 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=ebdfef10491b",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0039,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "244d2d8424a41fd4c945cbcea2cf827023d3bd36dfd86d578de289c4258beaed",
+        "mobile_390x844_t600.png": "c9e2aa323c8d202e192783573542d7121cc7e31b5a8d5c00585a956f493244e2",
+        "enterprise_desktop_1440x900_t0.png": "186dc581620c9c74099e2e83c73eed01a636664a232c175ffbac4b16fbcb624d"
+      }
+    },
+    {
+      "id": "SFT-14-O135",
+      "brand": "Silvered Atelier",
+      "world": "liquid_chrome_optics",
+      "repair": "strict_types",
+      "source_sha256": "c0aa910d939c3226d1e88a484d61829c26b09cef7f2a6801641487c191c47f09",
+      "verifier_output": "[PASS] SFT-14-O135 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=c0aa910d939c",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0024,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "2d5d2efd7fad13863fd1cd46c5f8730985f0369d1f2ff02bcf5593e7a3950e42",
+        "mobile_390x844_t600.png": "a2010fc20052f1cb5ef97f49da99fc9b4379f623f86bd000fb429ed7632f3984",
+        "enterprise_desktop_1440x900_t0.png": "b2be3f7cf459a05b699465711395138ae01fbb2607f5049510f6b89c4fb1a371"
+      }
+    },
+    {
+      "id": "SFT-14-O136",
+      "brand": "Portico Atelier",
+      "world": "architectural_concrete_brass",
+      "repair": "accessible_widget",
+      "source_sha256": "4e3b8317a39b58ffd35ccfd09d9c77e65a3efa087dd580cb4ddf4ac2ef5aedb2",
+      "verifier_output": "[PASS] SFT-14-O136 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=4e3b8317a39b",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0025,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "544370534583a1008f345437bad53ac5fe296ee7b8f0fb5334aac33c894cf74f",
+        "mobile_390x844_t600.png": "21aac4410185fea88f77ed386dc2d1203657d19a3f0d138e0e49e81e01309b93",
+        "enterprise_desktop_1440x900_t0.png": "e143ad0a8fa11a73b243e4a8276ecdf7757563c385820d17e3c9bf04ddaee5de"
+      }
+    },
+    {
+      "id": "SFT-14-O137",
+      "brand": "Ash Reed Atelier",
+      "world": "japanese_wabi_sabi",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "3f09bfa001bc6f85c69797172c1cdebe90a24c3f568fe93b88d1b1db2e94ed2f",
+      "verifier_output": "[PASS] SFT-14-O137 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=3f09bfa001bc",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0072,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "e85c3be8273f5e921fa288b00c7ab13ca5a61446e200657128e3f0e407d2e356",
+        "mobile_390x844_t600.png": "67d00285ceaddef82fb52750c57a870dde68149f303094270485bf6b6b93087f",
+        "enterprise_desktop_1440x900_t0.png": "8a1ab83e74e9803dda78a7945a579eb64de2355227fc384a21611a40d2072de2"
+      }
+    },
+    {
+      "id": "SFT-14-O138",
+      "brand": "Fernwood Atelier",
+      "world": "organic_botanical_fluid",
+      "repair": "svelte_5_migration",
+      "source_sha256": "f87466d410eff72fc1e1dd6c0b5f30cce78aa31030785f73088cb951a608af8e",
+      "verifier_output": "[PASS] SFT-14-O138 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=f87466d410ef",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0045,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "f1f167597814577b993f1c913e3c4430864bae2f694dcd18422d7bbdb95d0515",
+        "mobile_390x844_t600.png": "10ef0ce3675790e5bc4aa5b3e5893503a33c7e34e48eb5ef3c198364d192186c",
+        "enterprise_desktop_1440x900_t0.png": "945c30b5355d0ec45e2ba61347e84a9053af748f00f2fc5d9f41f13d59a2bfda"
+      }
+    },
+    {
+      "id": "SFT-14-O139",
+      "brand": "Apogee Atelier",
+      "world": "aerospace_telemetry_hud",
+      "repair": "rune_contract",
+      "source_sha256": "f62c7ff2cf6292c7d8a910dace613b766a9e0dbdaaf96218236f17ed6e0ed14c",
+      "verifier_output": "[PASS] SFT-14-O139 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=f62c7ff2cf62",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0028,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "76f5a6a69679226b6cdabf9a4d7c5416c8ee8aab2a94904e2b38e67e221b9a11",
+        "mobile_390x844_t600.png": "ea494e32b067f92dcf4f632b31325214018dfe4303f611af4df871c24c853d03",
+        "enterprise_desktop_1440x900_t0.png": "2e3251f8788a0db17e393250d66b67dbdadbdd2dff95ed1bee4a5916f3086566"
+      }
+    },
+    {
+      "id": "SFT-14-O140",
+      "brand": "Violet Atelier",
+      "world": "iridescent_chromatic_light",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "85b2073b60e98457272cf79372cf95c4f2ef43d969bdb693ed480335884f0565",
+      "verifier_output": "[PASS] SFT-14-O140 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=85b2073b60e9",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0031,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "95963e15b76240fcc53529550ee407089e2f7591858f98fd298c78a7e71b8a04",
+        "mobile_390x844_t600.png": "4154dd7e37857c41506314031e8dd3c86b1c18318a71857b4dd1680812eba4ec",
+        "enterprise_desktop_1440x900_t0.png": "caf6c001ded7a5e92cc17e8d31b13bdf40147ebcc395b40efe99f340c1fe5287"
+      }
+    },
+    {
+      "id": "SFT-14-O141",
+      "brand": "Nightjar Index",
+      "world": "35mm_cinema_noir",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "649c1167a0ab516e2556e95f054fa88aaa52e592a3d2f9d67809fc4b526bb375",
+      "verifier_output": "[PASS] SFT-14-O141 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=649c1167a0ab",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0043,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "79ab4911460ca2ba77266f6c52a138ad825ee83ee38881778c83dec16bdfe4c8",
+        "mobile_390x844_t600.png": "63731fbd978aa3ce8846af395ba3a122373ee7009f66610c9ea09aad0d77c0d1",
+        "enterprise_desktop_1440x900_t0.png": "26ec0c4eda6175e9f0000fbc77b583a5f6225cead3417c52b5d579c70958af1e"
+      }
+    },
+    {
+      "id": "SFT-14-O142",
+      "brand": "Raster Index",
+      "world": "swiss_editorial_print",
+      "repair": "native_oklch",
+      "source_sha256": "098fb53bcd08e55539fbbb791e92e9c63bbfa1ee9ca41c126a8f7492dd3d95c8",
+      "verifier_output": "[PASS] SFT-14-O142 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=098fb53bcd08",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0064,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "234127911dcc6a9e36615d3b6adfa0418a8c1ff29946234932f33eefe46ebf62",
+        "mobile_390x844_t600.png": "c10d61f12256e78b3f08ac52e97c173f51d71b6575f6f02cd654968c51b73fe1",
+        "enterprise_desktop_1440x900_t0.png": "ae27d645bbbddba5c5994dfe394b45b40d4d17a98c05ff80b696c738617883ef"
+      }
+    },
+    {
+      "id": "SFT-14-O143",
+      "brand": "Palladio Index",
+      "world": "museum_warm_alabaster",
+      "repair": "kit_3_imports",
+      "source_sha256": "a6417589b6e81319f09579d107e89b90adb1becf32b7c15b6f7dd00fa022eea7",
+      "verifier_output": "[PASS] SFT-14-O143 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=a6417589b6e8",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0101,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "6350e6149d5fc5bbc4ef82b11cda0effb45a8e384c8c7a8a706a92145958e1ce",
+        "mobile_390x844_t600.png": "0b812aef22d33cd18ebcfa8c53c7d33cf5c64ba5bb0df403f899fd6fe4e706e9",
+        "enterprise_desktop_1440x900_t0.png": "62c1982a0bc65efb7d2a34fdd5cfcc1db9d11de60c41d805f4c794d4b1e7c4bf"
+      }
+    },
+    {
+      "id": "SFT-14-O144",
+      "brand": "Knuckle Index",
+      "world": "kinetic_brutalism",
+      "repair": "strict_types",
+      "source_sha256": "d6f7404bd6fbd2a69d68f92af18fd1426adbf909672a5a8aca11f4f58a221e18",
+      "verifier_output": "[PASS] SFT-14-O144 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=d6f7404bd6fb",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0097,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "6eba3961277232255d46828da99e00562029dd4ce124760bf648cdcfd415d97c",
+        "mobile_390x844_t600.png": "abd82ae0c5f6302c91fbb58ec06d91de199948d4c2ad135dc30773b962b689d0",
+        "enterprise_desktop_1440x900_t0.png": "ea1f10bd05ff608904203b5924ee91d75780242c681ed49356b0a15a61c62331"
+      }
+    },
+    {
+      "id": "SFT-14-O145",
+      "brand": "Silvered Index",
+      "world": "liquid_chrome_optics",
+      "repair": "accessible_widget",
+      "source_sha256": "1cf5d1015ed4d69b0a028816896d61b8cd5130968a644530e7398c8580c79c01",
+      "verifier_output": "[PASS] SFT-14-O145 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=1cf5d1015ed4",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0049,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "662ccf48d600e57b8abf0443e85027b28bd98ac0dfcb333ac921112269055721",
+        "mobile_390x844_t600.png": "534247489045f5277db9e7a35aa8244b26f6ef571a66a2406bb834aa990cf2e8",
+        "enterprise_desktop_1440x900_t0.png": "7b869f18c28d18ca76a748bea922b8dfe35591b40f782d52606afad8106656f9"
+      }
+    },
+    {
+      "id": "SFT-14-O146",
+      "brand": "Portico Index",
+      "world": "architectural_concrete_brass",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "09119cf59e6f6c6991b0c493d9c46b1c5d6459951f6d9a2d9b9c08c640b49fe3",
+      "verifier_output": "[PASS] SFT-14-O146 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=09119cf59e6f",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0076,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "66c9099d599bea3ef262ab9f7de20cc0dfbbc443db8155f49dcd6363f9c02a1c",
+        "mobile_390x844_t600.png": "3d6baf225203f2956a44a1c486d8f625e3d35e96c875ed8ecb82babac8cb087c",
+        "enterprise_desktop_1440x900_t0.png": "62e9717a1100f5cd21ddb773baa9ea657231125412005f5e2736421c7bcc9df2"
+      }
+    },
+    {
+      "id": "SFT-14-O147",
+      "brand": "Ash Reed Index",
+      "world": "japanese_wabi_sabi",
+      "repair": "svelte_5_migration",
+      "source_sha256": "eac071fc4917db93dffc1ea94c446f57b1f9e1553501c3606018c02317b55fc9",
+      "verifier_output": "[PASS] SFT-14-O147 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=eac071fc4917",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0118,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "a2c2896b7db522ed951e44e083c055b649470a1393f2ac332da86316a8312914",
+        "mobile_390x844_t600.png": "be131b67f83d0cefaad19e98f59b3d7c75dd797b9703f8fd09b4d94075e6a9fa",
+        "enterprise_desktop_1440x900_t0.png": "b1707a50d44be9895dd5f77881651e88dc45ba580d5e664a8efacdf1b3d59d96"
+      }
+    },
+    {
+      "id": "SFT-14-O148",
+      "brand": "Fernwood Index",
+      "world": "organic_botanical_fluid",
+      "repair": "rune_contract",
+      "source_sha256": "caf4bfdc3ce4645b32824834f30181d38ac116cf782f89ba07e9541769478335",
+      "verifier_output": "[PASS] SFT-14-O148 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=caf4bfdc3ce4",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0104,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "e19df4a70e9616fcf3d9b8c4bd5bcb121e9ce88e1737701eacd044f11b96f5de",
+        "mobile_390x844_t600.png": "7a256b089ac05b6b22437aa3558a4133d75f0db63a846758616ac7cbda1ca6a3",
+        "enterprise_desktop_1440x900_t0.png": "e0b077710d5660dc8e1ec007e370559ff6bc236228e9b7b37708d8c42bd3bf5c"
+      }
+    },
+    {
+      "id": "SFT-14-O149",
+      "brand": "Apogee Index",
+      "world": "aerospace_telemetry_hud",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "4f939cc3f32e9b347577f1fdc223170743a280631893dd1c8c04bc4959c558f5",
+      "verifier_output": "[PASS] SFT-14-O149 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=4f939cc3f32e",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0035,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "7d8b08907933ecfb63c65e7995e603f70bae1f9b2ff98da0d0bca8f68a854711",
+        "mobile_390x844_t600.png": "beeed7b540979b315c42db89f7d933e32b16197a56275cbe763b9e148ba8fc71",
+        "enterprise_desktop_1440x900_t0.png": "7edd70cdf73de1132448c79b59dc55335077d34892698d7c048934ecb1a5683c"
+      }
+    },
+    {
+      "id": "SFT-14-O150",
+      "brand": "Violet Index",
+      "world": "iridescent_chromatic_light",
+      "repair": "responsive_overflow",
+      "source_sha256": "fa22d2db1e1c11bea69a6d59e7a04530df62996f8d2d36c53151f8eba8add0ed",
+      "verifier_output": "[PASS] SFT-14-O150 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=fa22d2db1e1c",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "020d5c4baa42ac18b6edffd6c0c36ef4b3f3ffeeb6f7cc26760d9e2d45331513",
+        "mobile_390x844_t600.png": "f16ba02fac045a512fb1826a83609a46ea54997bda1131a8995f7ba3d233c7d3",
+        "enterprise_desktop_1440x900_t0.png": "efade6b0f2147f5bd7d4ee5234c7db7ff0dbd958b9dec0923154fa4fca2694e3"
+      }
+    },
+    {
+      "id": "SFT-14-O151",
+      "brand": "Nightjar Gallery",
+      "world": "35mm_cinema_noir",
+      "repair": "native_oklch",
+      "source_sha256": "f6ffc80bb86369939e927f8fbb88bd18a6153e45bd478104d521f19dfa0e963d",
+      "verifier_output": "[PASS] SFT-14-O151 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=f6ffc80bb863",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0012,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "1bdd0222bdf6631958e333ef375ec1cb18cc17893910622cebd6fc6a6e26d904",
+        "mobile_390x844_t600.png": "94eb18618a142350c1ce7ed8e039905da5d824a977d8925cf023a4cfe03f9d46",
+        "enterprise_desktop_1440x900_t0.png": "7800c73506fa9a4123864a7e0789a03beee7d6256812970eb7e39cf2e936e517"
+      }
+    },
+    {
+      "id": "SFT-14-O152",
+      "brand": "Raster Gallery",
+      "world": "swiss_editorial_print",
+      "repair": "kit_3_imports",
+      "source_sha256": "9e7b9e7a6c34f30024cffc78c9dd15a123ca91b28ffecb9e9be8770e364233e6",
+      "verifier_output": "[PASS] SFT-14-O152 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=9e7b9e7a6c34",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "874a0e8967bd9e8729a770881039072059cb8434c3d44fc7dc60d77911d7913b",
+        "mobile_390x844_t600.png": "84acb342abaf0fb36c8e19ed5f3c75fe68cbcc27d900e408080aef1a39bbafbd",
+        "enterprise_desktop_1440x900_t0.png": "c024d49628e0fb4a47889a8d5d52f8aaffe012cb29ce68798122d52e4ebda4ff"
+      }
+    },
+    {
+      "id": "SFT-14-O153",
+      "brand": "Palladio Gallery",
+      "world": "museum_warm_alabaster",
+      "repair": "strict_types",
+      "source_sha256": "3c9f50d41a7d2e0b3ce585d1713e6a7781959c450db08fabb0811224261075a8",
+      "verifier_output": "[PASS] SFT-14-O153 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=3c9f50d41a7d",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0013,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "a326fc69a6efce1272488cb395dbff2eac88bda8d8d839cee6eb28f055e3609c",
+        "mobile_390x844_t600.png": "d769e3f197d5b39710ff2c67194c7f663ecb49a4a60ab4200e75c4f9738bd88c",
+        "enterprise_desktop_1440x900_t0.png": "c6429912a83df0f2a911e39d7c650925c89a5597ba7b9fedba4f67dd466ddd7e"
+      }
+    },
+    {
+      "id": "SFT-14-O154",
+      "brand": "Knuckle Gallery",
+      "world": "kinetic_brutalism",
+      "repair": "accessible_widget",
+      "source_sha256": "8c5dbb04bb82d1a9776f5d13c46e8c35c42372825af60c55a95c169d9a6c0f35",
+      "verifier_output": "[PASS] SFT-14-O154 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=8c5dbb04bb82",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "8bdb0f3580442706b165814e2e46a0ab013c3bb0f8d7addb3727ff416404d470",
+        "mobile_390x844_t600.png": "5e65ed93fab75a9e49938aaa88d547b466d3616f80053ac6431f23dc97f41111",
+        "enterprise_desktop_1440x900_t0.png": "2bafb5c6445c89d96fafb19bfbf80d44750ff278b619b70dd90d89045492127f"
+      }
+    },
+    {
+      "id": "SFT-14-O155",
+      "brand": "Silvered Gallery",
+      "world": "liquid_chrome_optics",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "4cbd343ec7d62930fe7542deb9802e688b64b794bc2218036d33b18c4397a0fc",
+      "verifier_output": "[PASS] SFT-14-O155 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=4cbd343ec7d6",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0013,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "a4dd6b9394b3f0315e0e24a8dc81e99751a153c895ce5104c5540ca2364b8e0f",
+        "mobile_390x844_t600.png": "28151eb59bf59b4a649b8162850eb322fc42c23e069a5d8d8ff3c693470ed0d0",
+        "enterprise_desktop_1440x900_t0.png": "aebd41d33b3c26429d29157f5fb9999b4fb7952b6f95f5883d623c80f5f346e6"
+      }
+    },
+    {
+      "id": "SFT-14-O156",
+      "brand": "Portico Gallery",
+      "world": "architectural_concrete_brass",
+      "repair": "svelte_5_migration",
+      "source_sha256": "8d09079ccba777d2c71b2094791bfb1c1ce8647e3c6e58b521f1bb295538878f",
+      "verifier_output": "[PASS] SFT-14-O156 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=8d09079ccba7",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0009,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "e17f2763735b317c91858321f3f73abb0d16a44683315fcb171c1fb5bb5c4906",
+        "mobile_390x844_t600.png": "fbd6ebd9b5d2af8f39f3ea5425e528df4e6311af6135031a7fed83ba57f1febd",
+        "enterprise_desktop_1440x900_t0.png": "ae34e88304855c90699c8002ac8a5f8ae5930d1092d77ad2526146e48f2517b5"
+      }
+    },
+    {
+      "id": "SFT-14-O157",
+      "brand": "Ash Reed Gallery",
+      "world": "japanese_wabi_sabi",
+      "repair": "rune_contract",
+      "source_sha256": "39bd74d0c73ea254ece15414830fa060bb574602bdf5035ca968c09b04b8b529",
+      "verifier_output": "[PASS] SFT-14-O157 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=39bd74d0c73e",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0013,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "3d81c6bcdb17fc48be3048591805656c490487bb1964b7eeea93f9ce2c74309d",
+        "mobile_390x844_t600.png": "3329fc747f09ca20dff8522866ed129c1166db5f1934825e960cf07e5e61d1c8",
+        "enterprise_desktop_1440x900_t0.png": "0c0001dceb9d450a1928791a17f3b3ece1d30debebef1c0ccc53333c5795b539"
+      }
+    },
+    {
+      "id": "SFT-14-O158",
+      "brand": "Fernwood Gallery",
+      "world": "organic_botanical_fluid",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "673724981e4fc8d724d0f420bb0392ea6bd44c6842c4adf1ab10720a87214642",
+      "verifier_output": "[PASS] SFT-14-O158 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=673724981e4f",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0009,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "940e4e8019211b76f6a0e4db6a9f13576b1d619511b371f35cf278382616839b",
+        "mobile_390x844_t600.png": "7bac50cbc0f4577e80db3457e23aa8b9123fcad5a0e4124ec946b6c87ddf6474",
+        "enterprise_desktop_1440x900_t0.png": "43ba6ab198401b4a73918bdd7f58b91901e10aa49eb207cc74ecce74f5ad3d82"
+      }
+    },
+    {
+      "id": "SFT-14-O159",
+      "brand": "Apogee Gallery",
+      "world": "aerospace_telemetry_hud",
+      "repair": "responsive_overflow",
+      "source_sha256": "ba05abfcd6435d530d4e15f8ec238da6437e3318421b4ca7331fcb3cbf8679d2",
+      "verifier_output": "[PASS] SFT-14-O159 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=ba05abfcd643",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0012,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "814db97af009c142e225ff973c65b620b8336347df4b0fc786730f3bf3b463f3",
+        "mobile_390x844_t600.png": "ba4f92feef45df519b98e5cafb3f35a36aa1e1d8d0fea3318fb5f2f7f3825cdc",
+        "enterprise_desktop_1440x900_t0.png": "caa3d145201950b2eb92775dc308ff9071cfce1fe9942ff4fae6a058e02d59aa"
+      }
+    },
+    {
+      "id": "SFT-14-O160",
+      "brand": "Violet Gallery",
+      "world": "iridescent_chromatic_light",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "a7b27e06b683a7aac3a59d00252f4ed9f48d60228bbc5b9e3475708c2a732f04",
+      "verifier_output": "[PASS] SFT-14-O160 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=a7b27e06b683",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "9b27e4fdcc66538d12cfd73cd7a2fb234f699d3e04c820af114c313cf6406d02",
+        "mobile_390x844_t600.png": "24490ce8d640ff7bcff5c70be7d4ad08d5a13494b3aa01d827dd04747b447790",
+        "enterprise_desktop_1440x900_t0.png": "a456524dd27960c9546fd81c065fd9ed0d5d15b07d476261484d94370c221c02"
+      }
+    },
+    {
+      "id": "SFT-14-O161",
+      "brand": "Nightjar Lab",
+      "world": "35mm_cinema_noir",
+      "repair": "kit_3_imports",
+      "source_sha256": "f7661a18b15de6e689ea59b9e6781145c92fe9216286b2008e74e384b8f44d9a",
+      "verifier_output": "[PASS] SFT-14-O161 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=f7661a18b15d",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "52263e1f85606310fac81bff53a17f56a5246453ad4b9f1961ae002aab4bfa1f",
+        "mobile_390x844_t600.png": "01e50d6f64ae02d880a1dd284fbe6e2d6bd7e64af5b2083db1e5674c321785eb",
+        "enterprise_desktop_1440x900_t0.png": "82d076de1fd15536b65c0096f289e48ef7188b9812f89b788c8ae35364e292d7"
+      }
+    },
+    {
+      "id": "SFT-14-O162",
+      "brand": "Raster Lab",
+      "world": "swiss_editorial_print",
+      "repair": "strict_types",
+      "source_sha256": "083ffa97793c495729fdb409f155d7aa88d686154debb2899ab9ad12f3195bd3",
+      "verifier_output": "[PASS] SFT-14-O162 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=083ffa97793c",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0004,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "3f52d04e71cf2edd80371a65ad949becbebdc0617a19cc9ce9837cd97e9d52ad",
+        "mobile_390x844_t600.png": "55ff693744e3342e55a7bde0d1bc53b0ddf08b0d07f313923981409b863b7819",
+        "enterprise_desktop_1440x900_t0.png": "7a773f6133f2e9257909f04e6b3309105cc819f872ea17aa3e998c46926b114e"
+      }
+    },
+    {
+      "id": "SFT-14-O163",
+      "brand": "Palladio Lab",
+      "world": "museum_warm_alabaster",
+      "repair": "accessible_widget",
+      "source_sha256": "769048d4f475b49622b65ea204cd6d24e6ee338be6daa2508e86504cff47dafc",
+      "verifier_output": "[PASS] SFT-14-O163 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=769048d4f475",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "760046307c1f8694018cc24944e8d04f43182d85cffc2b6bb5e44c75bd34e9e7",
+        "mobile_390x844_t600.png": "8fbb569d9525b6c47bced2913ed5e0d52774cf9347def5800fc90a64c15eac63",
+        "enterprise_desktop_1440x900_t0.png": "5053c87f2891aa9f638aa923b8c9fe364510dbf3d7fbbc2ad846a0c05f8a14ee"
+      }
+    },
+    {
+      "id": "SFT-14-O164",
+      "brand": "Knuckle Lab",
+      "world": "kinetic_brutalism",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "036337e1f609c776c139fc7eeb353a0823e60174d52b3a5be60f00a31d1bce0c",
+      "verifier_output": "[PASS] SFT-14-O164 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=036337e1f609",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.001,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "bff15b229c0d33ec28fd9963daf02958901980d7922ade52d1350d2a6e9e9a1a",
+        "mobile_390x844_t600.png": "75a4670393290c47090d4893d6f1785d6ce80afd5184a7a654a3a0d0d83d767f",
+        "enterprise_desktop_1440x900_t0.png": "f21a5b6e7ce360190536602ae515036f435bd7f314dfffe1e836448b3dfb36ce"
+      }
+    },
+    {
+      "id": "SFT-14-O165",
+      "brand": "Silvered Lab",
+      "world": "liquid_chrome_optics",
+      "repair": "svelte_5_migration",
+      "source_sha256": "ca7bbddc589c46d7574d4b1283bddd9ce9c120f5964150595b0b72f6ddf921d2",
+      "verifier_output": "[PASS] SFT-14-O165 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=ca7bbddc589c",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0006,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "c62ab44eebf64de43508a7bfde14de5b02d7d497e7409b87c87949d13f0f6ba6",
+        "mobile_390x844_t600.png": "c35fd7f3b239323642d6247d00b151215c34d43189541a81590d6a8e0bfef946",
+        "enterprise_desktop_1440x900_t0.png": "a029503b4f28e002e09fd9c5ce5f14bcd3f7696925472dfa5bf4c6a75de69cde"
+      }
+    },
+    {
+      "id": "SFT-14-O166",
+      "brand": "Portico Lab",
+      "world": "architectural_concrete_brass",
+      "repair": "rune_contract",
+      "source_sha256": "c946660b98560253d346bb41ab559b7cb5600a25fe6597ae638a87911a4364fc",
+      "verifier_output": "[PASS] SFT-14-O166 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=c946660b9856",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "a016a384685c02a6a13ec29244e8f3152f4ddbe8e5ab87bba8d35a69a414b076",
+        "mobile_390x844_t600.png": "c47595fab3039777c58f0da2777b0015bf12868e0782ca584a2d827fe13f23d8",
+        "enterprise_desktop_1440x900_t0.png": "07290feabde287083cd337f98f603dc66d6f500e6097f11168e6be9a40ab73c1"
+      }
+    },
+    {
+      "id": "SFT-14-O167",
+      "brand": "Ash Reed Lab",
+      "world": "japanese_wabi_sabi",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "1c0d478e2da49c9b785336a961e104dace434492321955fb80410db2e1aa890e",
+      "verifier_output": "[PASS] SFT-14-O167 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=1c0d478e2da4",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "8afd030412814af42aadf1c883d05bbbc45e88516605b4b09e141301b1272bfd",
+        "mobile_390x844_t600.png": "add18952be825d19f53244148bc0314c88abe8729920fc273029382e4df0e46d",
+        "enterprise_desktop_1440x900_t0.png": "c355c6f1ba777f695eaf5fed3fe108794d5685a17cc6d666ee7e77176aaebbef"
+      }
+    },
+    {
+      "id": "SFT-14-O168",
+      "brand": "Fernwood Lab",
+      "world": "organic_botanical_fluid",
+      "repair": "responsive_overflow",
+      "source_sha256": "271b6d9b8f7511ab6b65b2f2c47bf1941e2b554d7fb937fbb364db26715360d8",
+      "verifier_output": "[PASS] SFT-14-O168 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=271b6d9b8f75",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0006,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "bedaaef9b3f06cf7c46bb2bf8a97c35b841484508e08e79de649d6f1d3ab845c",
+        "mobile_390x844_t600.png": "d788080f41e4a495acc0c4b5ed734bcc4b0e6a8f3b8a42a00cef608c6d26e189",
+        "enterprise_desktop_1440x900_t0.png": "15843ae6be89201965ce438d48af0057663bcc5104fd4e21aaef80df09e96bb4"
+      }
+    },
+    {
+      "id": "SFT-14-O169",
+      "brand": "Apogee Lab",
+      "world": "aerospace_telemetry_hud",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "ffc34e19a98351c97abc47cff2b52b48e2fcb489c5edd00de6d0ef36de81c684",
+      "verifier_output": "[PASS] SFT-14-O169 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=ffc34e19a983",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0017,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "2634d37c9b287c056f954b67df583f44dd76a9e43c89e263d840e1141f99d0f1",
+        "mobile_390x844_t600.png": "2c06af03b4c2da638bbb5a3109371d0e56c4c4e68b82aa16ad9b703e7fb75899",
+        "enterprise_desktop_1440x900_t0.png": "6a51ec65d9058a34378670659e0f7f6c34e7f3755506892e81d47ca9117dd1c7"
+      }
+    },
+    {
+      "id": "SFT-14-O170",
+      "brand": "Violet Lab",
+      "world": "iridescent_chromatic_light",
+      "repair": "native_oklch",
+      "source_sha256": "d4a8221d1df5e8fcc07b4bdbb909b44da43e2009ea7aa25a43c18cc840d8ace7",
+      "verifier_output": "[PASS] SFT-14-O170 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=d4a8221d1df5",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0002,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "82da0dcb6a0718ea02421e6484661eb7a12b4a5d281b321ee67001c4205edc03",
+        "mobile_390x844_t600.png": "47af252cc69611a4b268f12ad6e7358f5e7e7bfab2c6089233c16b0cd542b13f",
+        "enterprise_desktop_1440x900_t0.png": "8b566c9a56534b1e6e5b9fb7bc4aecb9e450b124b52c5e23e956ba20b133ee0f"
+      }
+    },
+    {
+      "id": "SFT-14-O171",
+      "brand": "Nightjar Press",
+      "world": "35mm_cinema_noir",
+      "repair": "strict_types",
+      "source_sha256": "f38a0669a676f889082a1bbe1380bc6a1ee6d10de7ff52a4abfde164b7c714fa",
+      "verifier_output": "[PASS] SFT-14-O171 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=f38a0669a676",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "1867d0cdd00621821b4999c060d2b7ce3167dc6a393e47b08e71ab323223def0",
+        "mobile_390x844_t600.png": "90fc563af1b0c98ecefcbcd7be99dc69431a70ea0450b2e3aad915910e6f27f4",
+        "enterprise_desktop_1440x900_t0.png": "4adc8aa6f06a8911bb641df8af7247811c43d0aca3876f0e4078185a1ab7df8e"
+      }
+    },
+    {
+      "id": "SFT-14-O172",
+      "brand": "Raster Press",
+      "world": "swiss_editorial_print",
+      "repair": "accessible_widget",
+      "source_sha256": "d4269236491120e2e0cf4f4a06f44f7c69306a7289a221b4c503daffe3771d4e",
+      "verifier_output": "[PASS] SFT-14-O172 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=d42692364911",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0003,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "59f17e9fb3c89ed4c8709af7266af27c660bcb445eb5f3b347ac9e2e8c0316c7",
+        "mobile_390x844_t600.png": "704eb6cd6f350ab12aa1bd531341878c53da9b704bfdb3a18cda79697e6e2ec9",
+        "enterprise_desktop_1440x900_t0.png": "9e4f42e2f2ec19e5727fec0717abe17694f5daf61d13712bae9c0a093e4c3749"
+      }
+    },
+    {
+      "id": "SFT-14-O173",
+      "brand": "Palladio Press",
+      "world": "museum_warm_alabaster",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "4db9991c3adec7b4e9a003fc08b8f9df502981d84d80bc680047081425f1b139",
+      "verifier_output": "[PASS] SFT-14-O173 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=4db9991c3ade",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0049,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "8be2e43e7995f98ce69af9feca7504ec0d7f798a70d392e56cce7349a7a1bdd2",
+        "mobile_390x844_t600.png": "36e702a28d1f6fb6609f9095d9daf34579514a2a9fcc9bd6de9b1ebcda24e30f",
+        "enterprise_desktop_1440x900_t0.png": "a430e344b27394c9969270315fdc2fa7f8359f0a54a6063ca94edac2b90fdec2"
+      }
+    },
+    {
+      "id": "SFT-14-O174",
+      "brand": "Knuckle Press",
+      "world": "kinetic_brutalism",
+      "repair": "svelte_5_migration",
+      "source_sha256": "cb4ca04b839baccaed9e00d1b781635b3d2b04a98ccc800590bb5a4b18cbf442",
+      "verifier_output": "[PASS] SFT-14-O174 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=cb4ca04b839b",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0002,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "aefac923336c42d8a21c1f9cbe417b7672d9a3459279e883cff3184a91fa285d",
+        "mobile_390x844_t600.png": "9791d2c43419d8347a315e26ff4dc283070d1f451d3dc4384b4d1d49881a52b8",
+        "enterprise_desktop_1440x900_t0.png": "833b2aab88abfde359504755c00ee112f7534d5d4f1dfe64cdbc770a6f0cc832"
+      }
+    },
+    {
+      "id": "SFT-14-O175",
+      "brand": "Silvered Press",
+      "world": "liquid_chrome_optics",
+      "repair": "rune_contract",
+      "source_sha256": "69e22d8f661c8050da63b050836608e578156318bc93205c3b20f35e374804fe",
+      "verifier_output": "[PASS] SFT-14-O175 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=69e22d8f661c",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0006,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "25a3f91499d57ac409e6c9bac7bdf9468b9aeb35c201d271f3eb3c020a05dba2",
+        "mobile_390x844_t600.png": "3bf7dd9dad8b84164daf2933f5e3949288d18e562075a54e72f27d50888f8800",
+        "enterprise_desktop_1440x900_t0.png": "fbacfa8fd4a3145fb9e54b6728bcffb171f2a57097bd0d23a3c4128c04984af1"
+      }
+    },
+    {
+      "id": "SFT-14-O176",
+      "brand": "Portico Press",
+      "world": "architectural_concrete_brass",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "3e042206de07e076134377dcd42c5936db61a3a265976b9409afed02bf0c7f78",
+      "verifier_output": "[PASS] SFT-14-O176 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=3e042206de07",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0006,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "74f30954ae33c71fff934e9ddcd46bfbda2e353f418527b7790daec647a5deb5",
+        "mobile_390x844_t600.png": "9c91cb3da3850ebffe3521c48d4fc06ae7bf7d96aea735d7fdb235ed26a7b1d4",
+        "enterprise_desktop_1440x900_t0.png": "aa38004db0ad1d727872a78c6fa8dabaf6094e126562e3fc015e7d7a7c138e1c"
+      }
+    },
+    {
+      "id": "SFT-14-O177",
+      "brand": "Ash Reed Press",
+      "world": "japanese_wabi_sabi",
+      "repair": "responsive_overflow",
+      "source_sha256": "f90f147648de764dc00d67b46e3c30a31caa35185aa7a8f61c0944642d04107e",
+      "verifier_output": "[PASS] SFT-14-O177 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=f90f147648de",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0004,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "60362b04951961f23ec6117cedfe355e44489f653b12ef45bc5e51cacf69d3fa",
+        "mobile_390x844_t600.png": "e32a4a278773d61fc4e12ab49260ed6647d80e1746f9f5a82e4e5f4404aac17f",
+        "enterprise_desktop_1440x900_t0.png": "45bc71358e280ed5d67bb6f3f3197a91033e4b58eafd665db9714375067f66eb"
+      }
+    },
+    {
+      "id": "SFT-14-O178",
+      "brand": "Fernwood Press",
+      "world": "organic_botanical_fluid",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "714fa9cbd8eee69a87c3d5456422066649f9caf2e21fff905dba1a9517fe8399",
+      "verifier_output": "[PASS] SFT-14-O178 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=714fa9cbd8ee",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0015,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "20d6124d2d738f9908dc3abd56921ea7bf23b3a8cd40f8a64a2e9d93c48f03c0",
+        "mobile_390x844_t600.png": "8752c03ffdfaf0b0811a261f196ed460cc4fb8543d9fc0cf455a72c7b518ea2d",
+        "enterprise_desktop_1440x900_t0.png": "6f313ee053d3078ad2f8bb27890cb07df3e853a3996e660c5ffcef6acc64946a"
+      }
+    },
+    {
+      "id": "SFT-14-O179",
+      "brand": "Apogee Press",
+      "world": "aerospace_telemetry_hud",
+      "repair": "native_oklch",
+      "source_sha256": "9089604f840ffcac3a1d94435dc34112872b7d292db5557ebc81ff472cb939ee",
+      "verifier_output": "[PASS] SFT-14-O179 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=9089604f840f",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0008,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "37fa14754b72bfabb4ff57ee41a6a55678b65005fcbfe5db9ed71c9b66776cdb",
+        "mobile_390x844_t600.png": "0774a74a0e8cfdee31108d905f700a332d3ecbc76731826c2ee62dddd3088b07",
+        "enterprise_desktop_1440x900_t0.png": "b1dc5af9cab0cc81de1448dec882399d88f5b0316ab103cc02e3a6d0c9645f60"
+      }
+    },
+    {
+      "id": "SFT-14-O180",
+      "brand": "Violet Press",
+      "world": "iridescent_chromatic_light",
+      "repair": "kit_3_imports",
+      "source_sha256": "6bb65ac4c6be68dd364661797c477912a859fae33677921e807e085bb72b2207",
+      "verifier_output": "[PASS] SFT-14-O180 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=6bb65ac4c6be",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0002,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "cd8d111f5662685a17fea9ec85b607f07ec0126c59c0fbbc65e2ebce39e7f054",
+        "mobile_390x844_t600.png": "836031bc944cbfa7d30d9b67e78512d3bb60fb819b5bee77a021cebdb74f04fa",
+        "enterprise_desktop_1440x900_t0.png": "0bd5c143b90bdb3ad8a3aebe10846684d9215d88d085787c61c36b155bbff498"
+      }
+    },
+    {
+      "id": "SFT-14-O181",
+      "brand": "Nightjar Studies",
+      "world": "35mm_cinema_noir",
+      "repair": "accessible_widget",
+      "source_sha256": "effa6eb2612554d7d84a6a2600fc201e8a1fc7ba0c78b49adce537abdf0dce60",
+      "verifier_output": "[PASS] SFT-14-O181 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=effa6eb26125",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "0f7fe8eb3c342ae0755d5a8083b3389c35e3c55763e1af76cf03e31520a1a83e",
+        "mobile_390x844_t600.png": "98f6dc49770ae514e9e25e8e0ea59d8c4f5921a0611b347413d773eb9aaaed64",
+        "enterprise_desktop_1440x900_t0.png": "152f6674a2429f5b6793189b8cf3d36251d95ecade9633e38a567eaa36decbd8"
+      }
+    },
+    {
+      "id": "SFT-14-O182",
+      "brand": "Raster Studies",
+      "world": "swiss_editorial_print",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "aaed5ce9f0af97a0e50191570d95fecf4ac48ea3029275fa8fb74f91c67bce25",
+      "verifier_output": "[PASS] SFT-14-O182 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=aaed5ce9f0af",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0021,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "b237ac7133f779fd28383ed95ea37ebc5b3ec060c75463da2be2311ced3ffdcd",
+        "mobile_390x844_t600.png": "b883a61316eac0d65ae92b6ebd3ded13c08880ce12ab88ed87298ad1c963f3c6",
+        "enterprise_desktop_1440x900_t0.png": "ddc167ca80390f05ad9ea0edfbc61aa68f41f26687c455375feb8da75add0bb0"
+      }
+    },
+    {
+      "id": "SFT-14-O183",
+      "brand": "Palladio Studies",
+      "world": "museum_warm_alabaster",
+      "repair": "svelte_5_migration",
+      "source_sha256": "c970b01d47cf28d54bf95190dded7740d434a002a62f7fb1d23055d46dcfa5fc",
+      "verifier_output": "[PASS] SFT-14-O183 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=c970b01d47cf",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "50979fa571cb3501e45cf580d0c7602d50221ed1330b738429a7760f8bc1b139",
+        "mobile_390x844_t600.png": "2b73b8d96efcff5872f5e5948dca1a0cfd2c06c07a575d4193e1463b3c28cc2a",
+        "enterprise_desktop_1440x900_t0.png": "757d009bc717d7b21afbeaa40a2628e67fde890a0ab7988ab1a640416e91f7aa"
+      }
+    },
+    {
+      "id": "SFT-14-O184",
+      "brand": "Knuckle Studies",
+      "world": "kinetic_brutalism",
+      "repair": "rune_contract",
+      "source_sha256": "8abb4b7fbea245008fe101247edfda65454c3ee40ded9024421e1a8c1f54f182",
+      "verifier_output": "[PASS] SFT-14-O184 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=8abb4b7fbea2",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0002,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "f33ecd1e987ea948c56248b34d8a083d5565632ff5cf88a5975dde1b8ceb496c",
+        "mobile_390x844_t600.png": "49969cf7356830cc14f743d2b1ec9b3242798df07870e0a500bd77d2daec6a10",
+        "enterprise_desktop_1440x900_t0.png": "b3873d2c81b0ea6db814816540146b57c39d356a3cd632028f782463adc7f243"
+      }
+    },
+    {
+      "id": "SFT-14-O185",
+      "brand": "Silvered Studies",
+      "world": "liquid_chrome_optics",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "b4ced105ada36e1c20194bda27536f1befb03528cfb55ef4d9f7171c7f5f7593",
+      "verifier_output": "[PASS] SFT-14-O185 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=b4ced105ada3",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0004,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "68bd6a8ce071bb7dd86fbad7a77b82b71d9c250b5e8dcc4f4090787be88a4c13",
+        "mobile_390x844_t600.png": "3639b9222acae38ad5c5982ed5cae9ac82a36c1e2dc9ae8f8ab02fc25e2840bd",
+        "enterprise_desktop_1440x900_t0.png": "e5422bc6d79c1765c3bcf2ff98e4437aae687897232788983e6b0ab40b41ceaf"
+      }
+    },
+    {
+      "id": "SFT-14-O186",
+      "brand": "Portico Studies",
+      "world": "architectural_concrete_brass",
+      "repair": "responsive_overflow",
+      "source_sha256": "c1e8096daf2017469a960d92da185dff9657ec0f922e33697d6006efe91a1a97",
+      "verifier_output": "[PASS] SFT-14-O186 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=c1e8096daf20",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0006,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "9821edc595147f62dce0de22dfbc54110bb576f647ca81e022ff364d02c0593d",
+        "mobile_390x844_t600.png": "97f7c946943e83d2fa5f2722c61f37a9aa5de65795d8c9729de8e3020b26d739",
+        "enterprise_desktop_1440x900_t0.png": "189e828cc99dbff5d84c74a11c54c957f21b7cfbdc6010d5d8c0c17fa6589ce9"
+      }
+    },
+    {
+      "id": "SFT-14-O187",
+      "brand": "Ash Reed Studies",
+      "world": "japanese_wabi_sabi",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "297a3b0a93fdcf101ae71fd3345db90a0edc1ef439f1365f4180f86ba586ef3b",
+      "verifier_output": "[PASS] SFT-14-O187 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=297a3b0a93fd",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0109,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "6ba6d853a3cbdebf3b73601b63ba5038e5ce6fe01be231d30497f8a280d9d6ed",
+        "mobile_390x844_t600.png": "46a7165f5863bb835616c4f14e10697ee93b4ae48a4d2503901e1321870e3c4b",
+        "enterprise_desktop_1440x900_t0.png": "b08eeb9a389396e19cb652e1c89b6bbb0431bf0ce313cc1653baaa5254a329cc"
+      }
+    },
+    {
+      "id": "SFT-14-O188",
+      "brand": "Fernwood Studies",
+      "world": "organic_botanical_fluid",
+      "repair": "native_oklch",
+      "source_sha256": "defbed654ef736e8e26ed316e965e81948c4470b2ff67eb95b94edc51d3cd266",
+      "verifier_output": "[PASS] SFT-14-O188 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=defbed654ef7",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "59481b5c2020086aaf09f9dd1b8e0aa7fa27da890375be777c23bead237447ac",
+        "mobile_390x844_t600.png": "938430fdea8915cfd4174e0e482d70e4812e23e943db562ebcfe1776fbabc02a",
+        "enterprise_desktop_1440x900_t0.png": "225b38bb5d05d6374b76ada4e302e84e6f6e8080843501682d2f8b74f003c017"
+      }
+    },
+    {
+      "id": "SFT-14-O189",
+      "brand": "Apogee Studies",
+      "world": "aerospace_telemetry_hud",
+      "repair": "kit_3_imports",
+      "source_sha256": "b5353590386cd0880b7002bdf55009b4699cc66466b26d81209663d80e1496de",
+      "verifier_output": "[PASS] SFT-14-O189 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=b5353590386c",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0007,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "9e1bfd1d112aee5cd87d35a6803374cc8dc1c9bb65ff280b40fbb784997d1231",
+        "mobile_390x844_t600.png": "49e02967c1bf1897a7fa492eb40157913663ab84d1ed68c8b8363cc94ae8110c",
+        "enterprise_desktop_1440x900_t0.png": "8e3cb94b617d8027615df4646552a225ae2680afeab5b9b386db5a192891bc2c"
+      }
+    },
+    {
+      "id": "SFT-14-O190",
+      "brand": "Violet Studies",
+      "world": "iridescent_chromatic_light",
+      "repair": "strict_types",
+      "source_sha256": "c6e8032075dcffafa3e4651cd99333b550339cad6d23fc428813ab4c511d4744",
+      "verifier_output": "[PASS] SFT-14-O190 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=c6e8032075dc",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0002,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "ba98550a81f3486f47c2562d205d5cc10ad32453126a1371b4f771f0edd06975",
+        "mobile_390x844_t600.png": "8cda4269668e08282af9d115393e5f123669576248c5e116ea7bb161d858a8ec",
+        "enterprise_desktop_1440x900_t0.png": "6dc54c95db86731b67915049aa655bf007228071ca4b3f2d4ed0c386869356a3"
+      }
+    },
+    {
+      "id": "SFT-14-O191",
+      "brand": "Nightjar Workshop",
+      "world": "35mm_cinema_noir",
+      "repair": "missing_asset_honesty",
+      "source_sha256": "45172f051bd14c34c5bdea33c0626ba3af3fe8f9f82efb17a600ec712541f103",
+      "verifier_output": "[PASS] SFT-14-O191 (14_multiturn_repair_and_honesty | 35mm_cinema_noir | openai) sha256=45172f051bd1",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0039,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "5e5febe25ebc26d66e9113e9ceae05a667d3067d8bb5f570d34434938dd02a4e",
+        "mobile_390x844_t600.png": "96bab46a66edecae8b0c7be598a509ac5f31b29d387c660635ddc03ec35be2b0",
+        "enterprise_desktop_1440x900_t0.png": "0aceec60e6d031fd98cf95505f1932551b95328cb492c15f973cf3672e7c599c"
+      }
+    },
+    {
+      "id": "SFT-14-O192",
+      "brand": "Raster Workshop",
+      "world": "swiss_editorial_print",
+      "repair": "svelte_5_migration",
+      "source_sha256": "de2596ef0f5ba9a9aaa966e91da1534af5d62e7d4c8f8c5465d373c54200bb80",
+      "verifier_output": "[PASS] SFT-14-O192 (14_multiturn_repair_and_honesty | swiss_editorial_print | openai) sha256=de2596ef0f5b",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0002,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "3c9284a1898854aa6e729b30e76ad70a70b90c11a0b324d249cc6589a2f2af24",
+        "mobile_390x844_t600.png": "1250deb9786f63b0ba656c85af148ef4e707717112b4d2cfba19ba4bcf046836",
+        "enterprise_desktop_1440x900_t0.png": "6833c8acddfc936e011dcb2f36eee15cacad88ec31486221ce1e92e91bce75ed"
+      }
+    },
+    {
+      "id": "SFT-14-O193",
+      "brand": "Palladio Workshop",
+      "world": "museum_warm_alabaster",
+      "repair": "rune_contract",
+      "source_sha256": "05927a65e5d3125a606e2c1e6878aec18d101f9dc7471742cdad2baf6a82087c",
+      "verifier_output": "[PASS] SFT-14-O193 (14_multiturn_repair_and_honesty | museum_warm_alabaster | openai) sha256=05927a65e5d3",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0006,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "5d8d6bfa4ec03220eab6ac4591ec40909153b9de00548b9e259e3f72e409a7ac",
+        "mobile_390x844_t600.png": "a5250ddc0dd360245fa36fa69082c17c8ab26b2d0b751291fd61cd562bd9e12f",
+        "enterprise_desktop_1440x900_t0.png": "a983a2546403a1167fa892dbb1e3e47d636719a66de294033942a11b5b478664"
+      }
+    },
+    {
+      "id": "SFT-14-O194",
+      "brand": "Knuckle Workshop",
+      "world": "kinetic_brutalism",
+      "repair": "lifecycle_teardown",
+      "source_sha256": "3e4d6b27a8f481c67a6ec4263eb1ef357b0a0f060dbfe0d8eff69b713f95e451",
+      "verifier_output": "[PASS] SFT-14-O194 (14_multiturn_repair_and_honesty | kinetic_brutalism | openai) sha256=3e4d6b27a8f4",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0002,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "04f8a3416810cb1f4f14e3de62a9d9f675fdf4ba58dc3fa65cf3ded996981e72",
+        "mobile_390x844_t600.png": "dec04cfea08f0eb0d50f9b79d7434c646892c4785ea5ae9d92e70c7486122665",
+        "enterprise_desktop_1440x900_t0.png": "0b7ee93f29507abb25cb7f55b6482dcb6b4f1757a51b792806a31e3cb63d685e"
+      }
+    },
+    {
+      "id": "SFT-14-O195",
+      "brand": "Silvered Workshop",
+      "world": "liquid_chrome_optics",
+      "repair": "responsive_overflow",
+      "source_sha256": "85504d6f4485584f7f7fb6ece8343a5fc7d5819dea82b0249c5f3985ce808c6f",
+      "verifier_output": "[PASS] SFT-14-O195 (14_multiturn_repair_and_honesty | liquid_chrome_optics | openai) sha256=85504d6f4485",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0003,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "b5dfb1009111ebe73d17f5957ea509aca136a93ec5d33a924e33ae4f68e7a833",
+        "mobile_390x844_t600.png": "ef36127ed1146e0d9ad70e562f4424be8a504633badda44b8a3735d128e08557",
+        "enterprise_desktop_1440x900_t0.png": "77d7d9c663cdf1920be9dc8817e2d53777cbe1201157cb32589145231907b3af"
+      }
+    },
+    {
+      "id": "SFT-14-O196",
+      "brand": "Portico Workshop",
+      "world": "architectural_concrete_brass",
+      "repair": "glsl_uniform_sync",
+      "source_sha256": "35c6ce3979b9a6276b300eae6c5c0adb9bec764e8616eea1cd9ca3ae85a9f084",
+      "verifier_output": "[PASS] SFT-14-O196 (14_multiturn_repair_and_honesty | architectural_concrete_brass | openai) sha256=35c6ce3979b9",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 1,
+        "dialog": false
+      },
+      "max_cls": 0.0012,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "8d7d27b8681f991d768a5bb5b9557e2be50ea9d177da5922eeb40db51fb77f36",
+        "mobile_390x844_t600.png": "89770728df8151baee53b92f8f14f60b7b3ae4004ae486165470505c9454fbcd",
+        "enterprise_desktop_1440x900_t0.png": "d1e4f8c04ee8c3830f34c82afcf1e0b55181eb1a6fa5e835bfa2261cba3c06e0"
+      }
+    },
+    {
+      "id": "SFT-14-O197",
+      "brand": "Ash Reed Workshop",
+      "world": "japanese_wabi_sabi",
+      "repair": "native_oklch",
+      "source_sha256": "dc3cf90911c70833417f139fd209794ffc14dbc65b8e8d686ee54e1b5f3107c8",
+      "verifier_output": "[PASS] SFT-14-O197 (14_multiturn_repair_and_honesty | japanese_wabi_sabi | openai) sha256=dc3cf90911c7",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "4c85f01fbbbb5b514160ec206fb906350ff33b2b1d5745237582eeb3b09bbd24",
+        "mobile_390x844_t600.png": "24deb1fa00ba93882eb51e6cd6a9ec58f16c5362ef1bd1de64435e9c50bf9a4e",
+        "enterprise_desktop_1440x900_t0.png": "4d56b1beec5b4b677e3a10c98f649f57dcae154cc3be3019ff913f8d8c0dabf9"
+      }
+    },
+    {
+      "id": "SFT-14-O198",
+      "brand": "Fernwood Workshop",
+      "world": "organic_botanical_fluid",
+      "repair": "kit_3_imports",
+      "source_sha256": "01d86e86600a8fd20e196b23ee0f0618c4c5ef26ee21c3f1f91c43ae3c474a62",
+      "verifier_output": "[PASS] SFT-14-O198 (14_multiturn_repair_and_honesty | organic_botanical_fluid | openai) sha256=01d86e86600a",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0004,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "c287305431acb8ad597f0e8419b8424774e7b47175ea1f5588395edca1adee47",
+        "mobile_390x844_t600.png": "ba188cc0b3004eccd902950b5794e5be9eaf28d3af7d27c451bdaaeeb859d761",
+        "enterprise_desktop_1440x900_t0.png": "15076c8dd55e0154c6707dcea3b125325953994706319a3a1038923cd377733d"
+      }
+    },
+    {
+      "id": "SFT-14-O199",
+      "brand": "Apogee Workshop",
+      "world": "aerospace_telemetry_hud",
+      "repair": "strict_types",
+      "source_sha256": "ba720b8f02bff493275c75dc9019ac7b1b4f6d4ec7c4156874aa2c0b7005f75f",
+      "verifier_output": "[PASS] SFT-14-O199 (14_multiturn_repair_and_honesty | aerospace_telemetry_hud | openai) sha256=ba720b8f02bf",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": false
+      },
+      "max_cls": 0.0005,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "3a48fd55fc52dfcc7a712cb0c5ab8385b9bcf99434e213e188f4442ab7a1aabc",
+        "mobile_390x844_t600.png": "46395cc20d7ec94db657151933c9f5e2784945ca766c6564c48e789804e1745d",
+        "enterprise_desktop_1440x900_t0.png": "5fd50f662554645be53747e77e349fceb0a1f981ac71a6e77ae66c0d4ca9fa9e"
+      }
+    },
+    {
+      "id": "SFT-14-O200",
+      "brand": "Violet Workshop",
+      "world": "iridescent_chromatic_light",
+      "repair": "accessible_widget",
+      "source_sha256": "c7f796e326afbdaa0353a5ed6522aa5c80fc71a00fdbfd79eb6af0499970ad1c",
+      "verifier_output": "[PASS] SFT-14-O200 (14_multiturn_repair_and_honesty | iridescent_chromatic_light | openai) sha256=c7f796e326af",
+      "exit_code": 0,
+      "autofixer_issues": [],
+      "mobile_controls": {
+        "issues": [],
+        "height": 844,
+        "problems": [],
+        "gl": 0,
+        "dialog": true
+      },
+      "max_cls": 0.0002,
+      "frames": {
+        "enterprise_desktop_1440x900_t1500.png": "9f8160b94797da2286f73b4d6416e2ff350d088e8e84994b3c4b783eebfc0581",
+        "mobile_390x844_t600.png": "61e08c9b5b46bc181c54de19fced50ddce4b33db95908224162bffd085e4bd3a",
+        "enterprise_desktop_1440x900_t0.png": "8f435f512ed49435bd9f847709136d867cbd3c4dc14c1b1a2cdfa965cb92bc36"
+      }
+    }
+  ]
+}

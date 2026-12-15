@@ -1,0 +1,17 @@
+{
+  "id": "SFT-09-O922",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "title": "Snow Letter",
+  "collection": "backstage",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "brand": "Snow Letter at Nightfall",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/cormorant-garamond"
+  ],
+  "prompt": "Build a tiny backstage theatre for Snow Letter. Invite players to move between Seal, Write, Send. Illustrate the three acts: A flower in the wax. A brush draws a line. Snow over the valley. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Cut a paper theatre with a keyed reveal through circle(1% at 50% 50%). Move the hero toward rotate(18deg) independently. Shift from one column at 390×844 to a 1440×900 theatre grid. Native buttons expose selected state. Keyed CSS animations need no event listeners and stay off for reduced motion."
+}

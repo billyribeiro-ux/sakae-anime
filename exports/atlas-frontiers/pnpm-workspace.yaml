@@ -1,0 +1,3 @@
+minimumReleaseAgeExclude:
+  - playwright-core@1.66.0
+  - ultra-text@1.5.0

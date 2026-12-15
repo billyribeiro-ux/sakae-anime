@@ -1,0 +1,74 @@
+total 95 errors [] changing [
+  {
+    id: 'F17603',
+    collection: 'Skin of salt',
+    stable: false,
+    diff: 0.000004050714951188885
+  },
+  {
+    id: 'F18460',
+    collection: 'Booking office',
+    stable: false,
+    diff: 0.0001093693036820999
+  },
+  {
+    id: 'F16588',
+    collection: 'City lights',
+    stable: false,
+    diff: 0.0003483614858022441
+  },
+  {
+    id: 'F15215',
+    collection: 'Mercury lake',
+    stable: false,
+    diff: 0.00000810142990237777
+  },
+  {
+    id: 'F17272',
+    collection: 'Wing study',
+    stable: false,
+    diff: 0.0002916514764855997
+  },
+  {
+    id: 'F16984',
+    collection: 'High passes',
+    stable: false,
+    diff: 0.000315955766192733
+  },
+  {
+    id: 'F16212',
+    collection: 'Wind rose',
+    stable: false,
+    diff: 0.01406003159557662
+  },
+  {
+    id: 'F15066',
+    collection: 'Nocturne',
+    stable: false,
+    diff: 0.06484789565358286
+  },
+  {
+    id: 'F19373',
+    collection: 'Pencil sketch',
+    stable: false,
+    diff: 0.000004050714951188885
+  },
+  {
+    id: 'F19707',
+    collection: 'Night garden',
+    stable: false,
+    diff: 0.000004050714951188885
+  },
+  {
+    id: 'F17421',
+    collection: 'Watercolor',
+    stable: false,
+    diff: 0.000004050714951188885
+  },
+  {
+    id: 'F12848',
+    collection: 'Edit suite',
+    stable: false,
+    diff: 0.00022278932231538866
+  }
+]

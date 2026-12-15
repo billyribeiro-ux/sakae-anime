@@ -1,0 +1,12 @@
+{
+  "id": "SFT-06-N019",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "visual_world": "aerospace_telemetry_hud",
+  "teacher_model": "gemini-neon",
+  "brand": "NACA Atelier",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build an aerospace telemetry HUD aerodynamics showcase for NACA Atelier featuring an Airfoil Wing-Section Morph diagram. Use GSAP MorphSVGPlugin to morph the wing airfoil section, mean camber line, and upper/lower airflow streamlines across NACA 0012 Symmetric, NACA 2412 Cambered, and SC(2) Supercritical profiles, DrawSVGPlugin for chord and quarter-chord aerodynamic center drafting, and MotionPathPlugin to stream continuous airflow tracer beads across the suction and pressure surfaces. Enforce Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, zero CLS across 390x844, 768x1024, and 1440x900, >=44px tap targets, hover-capable pointer guards, settled prefers-reduced-motion support, and deterministic RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A subsonic/transonic wind-tunnel telemetry screen in deep vacuum navy, avionics cyan, and amber pressure indicators plotting airfoil section curvature and laminar streamlines. (b) Kinematics & Math: GSAP DrawSVGPlugin drafts the chord line, aerodynamic center crosshair, and airfoil contour; switching NACA profiles morphs the wing silhouette, mean camber line, and upper/lower boundary streamlines via MorphSVGPlugin while MotionPathPlugin continuously streams twin cyan airflow tracers over the upper suction peak and lower pressure surface. (c) Responsive 390->768->1440 + reduced-motion: Fixed 60px topbar with layout containment, responsive 1-to-2 column layout at 1024px, fixed 780/460 aspect-ratio SVG stage preventing CLS, and settled static paths under prefers-reduced-motion. (d) Deterministic Teardown: {@attach} cleanup removes event listeners, kills the streamline tweens, reverts gsap.context(), clears gsap.globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker immediately and via queueMicrotask."
+}

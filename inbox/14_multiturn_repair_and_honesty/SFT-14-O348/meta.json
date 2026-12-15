@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O348",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Florin Herbarium",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "repair_archetype": "glsl_uniform_sync",
+  "prompt": "User — I reduced the problem in “Calyx” at Florin Herbarium to this fragment.\n#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*fragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=19.;\n        float d=r*(1.+.28*cos(7.*a+.3*t));\n        float u=.5+.5*cos(18.*d-t*1.6);\n        vec3 dye=mix(vec3(0.533,0.263,0.322),vec3(0.929,0.529,0.592),smoothstep(.12,.79,u));\n        vec3 foil=mix(dye,vec3(0.792,0.875,0.525),pow(u,8.));\n        foil+=.13*sin((p.y+u)*111.)*u;\n        float mask=1.-smoothstep(.83,.842,r+.23*cos(7.*a+.3*t));\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }\nAssistant — What does the fragment compiler log?\nUser — ERROR: 0:7: 'fragCoord' : undeclared identifier\nFix the shader and sync uniforms to the backing size on resize. Cap DPR at 2 and provide a fallback if WebGL2 is unavailable. Compose a star of translucent petals. Let me compare an untouched print with a tinted copy using a reveal slider. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "ERROR: 0:7: 'fragCoord' : undeclared identifier",
+  "think": "The fragment uses an undeclared coordinate. Use matching host uniforms and draw the first frame immediately after sizing.\nCalyx pairs a star of translucent petals with scoped OKLCH colors. Map both axes in units of the shorter side, then mix three colors along phase-shifted cosine bands.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses a wide print beneath the heading. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners. Delete shader handles and the program, then release the WebGL context."
+}

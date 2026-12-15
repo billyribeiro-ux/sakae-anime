@@ -1,0 +1,17 @@
+{
+  "id": "SFT-05-O411",
+  "department": "05_gpu_particles_fluids_canvas",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "35mm_cinema_noir",
+  "title": "Combustion",
+  "brand": "Combustion Systems",
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "collection": "gpu",
+  "prompt": "I want to see a branching cluster of hot cinders in motion. Title the piece “Combustion” and use the art direction of “Cinder field”. Evolve two reaction and diffusion channels in alternating framebuffers. Make the pointer deposit a little extra pigment. Include a keyboard-accessible “Add pigment” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "Seed a circular patch of cinders and keep their centers fed with a traveling pulse. The concentration gradient carries the strongest orange highlights. Keep the lower caption within the frame as the surface widens from 390×844 to 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Delete the program and both texture and framebuffer pairs before releasing the context."
+}

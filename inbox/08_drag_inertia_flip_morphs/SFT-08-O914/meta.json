@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O914",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Sway",
+  "brand": "Sway Midway",
+  "collection": "arcade",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Build Sway for the Midnight Fair. Find an exact counterbalance by shifting two weights and changing the left mass. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Sway takes the form of a balance beam exhibit. Deflect the beam by the difference in signed torque and clamp inclination at 19 degrees. Enter via translateX(-32px) scale(.85) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.45fr 1fr columns at 1440×900."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N001",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "gemini-neon",
+  "brand": "CineGrade Ops",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build an enterprise 35mm color grading and DI render queue operations desk for CineGrade Ops in a 35mm cinema noir visual world. Include a fixed-height sticky command topbar with Cmd+K palette trigger, live d3-shape GPU frame-time telemetry sparkline with GSAP-animated scanline and render-node load meters, filterable reel render ledger with guarded View Transitions, and an @starting-style reel inspection drawer with tactile CDL/ACES switches. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px horizontal overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A nocturnal DI color-grading suite where silver-halide obsidian panels and tungsten amber indicators govern active 35mm reel renders. (b) Kinematics & Math: d3-scale and d3-shape compute the GPU frame-time telemetry curve while a single scoped GSAP context drives ambient render-node utilization bars, a sweeping timecode cursor, and pulse beacons; View Transitions guard filter changes and @starting-style animates the reel inspector drawer. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the telemetry deck and render ledger with 44px controls and hidden brand subtitle; desktop expands into a 2-column control console; prefers-reduced-motion settles all ambient bars and disables transition animations. (d) Deterministic Teardown: {@attach} cleanup removes the keyboard listener, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

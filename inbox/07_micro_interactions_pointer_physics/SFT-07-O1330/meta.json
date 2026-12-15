@@ -1,0 +1,17 @@
+{
+  "id": "SFT-07-O1330",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Offset 01",
+  "brand": "Offset 01 Mechanica",
+  "collection": "machines",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/inter"
+  ],
+  "prompt": "Build Offset 01 for the machines collection. Drag to turn a registration device. Include brake, coast adjustment and reversible keyboard wind-up. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Offset 01 takes the form of a registration exhibit. Convert horizontal travel to crank rotation, low-pass release speed and integrate geometric decay as a time-scaled finite sum. Enter via rotateX(45deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.4fr 1fr columns at 1440×900."
+}

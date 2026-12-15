@@ -1,0 +1,19 @@
+{
+  "id": "SFT-14-N159",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "gemini-neon",
+  "brand": "Schicht Farbe",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces",
+    "@fontsource-variable/jetbrains-mono",
+    "gsap"
+  ],
+  "repair_archetype": "accessible_enterprise_widget",
+  "broken_snippet_summary": "Clickable <div> tabs, suppressed focus outlines, blocking window.confirm(), and silent state changes in Schicht Farbe failed enterprise a11y QA.",
+  "prompt": "User — Schicht Farbe (organic_botanical_fluid) failed accessibility review: clickable `<div>` tabs, `outline: none`, `window.confirm()`, and no `aria-live` feedback.\nAssistant — Confirm the keyboard and dialog contract.\nUser — Implement a `role=\"toolbar\"` with roving `tabindex` (Arrow/Home/End keys), crisp `:focus-visible` outlines, native `<dialog>`, inline two-step confirm, `aria-live=\"polite\"`, `{@attach}` element refs + GSAP motion, and Svelte 5.61.0 + Vite+ (`vp 1.10.0`) across 390×844 → 768×1024 → 1440×900.",
+  "think": "This organic botanical fluid (stage-leading) repair choreographs Schicht Farbe as a chamfered titanium flight-deck annunciator, setting Fraunces telemetry onto luminous paper-toned OKLCH substrates.\n(a) Exact root causes: In Schicht Farbe, unfocused interactive groups, missing polite live regions, blocking browser alert dialogs, and unguarded destructive actions break keyboard and screen-reader usability.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Implemented roving tabindex with arrow/home/end navigation, `:focus-visible` outlines, `aria-live=\"polite\"` status announcements, a native `<dialog>` attached via `{@attach}`, and inline two-step confirmation, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a vertical editorial flow at 390×844 transitioning to an asymmetric dual-pane grid at 768×1024 and 1440×900 with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: claims are limited to this component's local compile, typecheck, build, and render harness; external services remain unverified.\n(d) Deterministic Teardown: The `{@attach}` teardown calls `mm.revert()` to invoke `ctx.revert()` and pauses `gsap.ticker.sleep()`, leaving 0 leaked rafs after unmount."
+}

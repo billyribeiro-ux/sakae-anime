@@ -1,0 +1,17 @@
+{
+  "id": "SFT-09-O415",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "title": "Vortex",
+  "collection": "native",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Vortex Bureau",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Build a single-screen opening for Vortex Bureau. Cut mirrors held inside a turning optical barrel. Offset each rotating shutter by a small fraction of a cycle using browser keyframes. A native popover should show the glass index and close via button or Escape. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Cut mirrors held inside a turning optical barrel. Offset each rotating shutter by a small fraction of a cycle using browser keyframes. A square stage sits between title and action on 390×844 and expands within the 1440×900 grid. Stop motion on request. Cancel every browser animation and remove visibility and media-query listeners."
+}

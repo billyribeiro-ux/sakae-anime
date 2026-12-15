@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O189",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Apogee Studies",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk",
+    "@sveltejs/kit"
+  ],
+  "repair_archetype": "kit_3_imports",
+  "broken_snippet_summary": "Node package resolution in harness: MODULE_NOT_FOUND — Cannot find module '$app/stores'",
+  "prompt": "User — Repair Apogee Studies’s Beacon instrument. A halftone print of a crossing wave should respond to amplitude changes. Start at 68 %, adjust by 4, and provide a reset that disables at the initial value.\nAssistant — Can you isolate the fault from the drawing code?\nUser — This is the smallest case I have.\nimport { page } from \"$app/stores\";\n$: card = $page.url.searchParams.get(\"card\");\n// old config: import { defineConfig } from \"vite\";\nNode package resolution in harness: MODULE_NOT_FOUND — Cannot find module '$app/stores'\nPort this to Kit 3 with the current URL selecting the second side when card=2. Include any missing local data. Explain the config boundary. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "A legacy store subscription cannot supply the Kit 3 route value here. Derive it from page.url without mutation. Keep defineConfig from vite-plus in vite.config.ts and tests under vite-plus/test. No host config changes are included.\nA Gaussian falloff around a sine curve determines dot radius. Amplitude starts at 68 % and drives a halftone print of a crossing wave. A 7.0s cubic-bezier(.4,0,.6,1) cycle eases at each end.\nA flexible plot separates controls at 390×844. Align the title and view actions at 768×1024 and cap the plot width at 1440×900. Reduced motion holds the signal still. The diagnostic concerns the fragment only.\nUnmount removes the CSS animation and native listeners with their elements."
+}

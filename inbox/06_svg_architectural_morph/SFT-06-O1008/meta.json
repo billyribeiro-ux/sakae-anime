@@ -1,0 +1,17 @@
+{
+  "id": "SFT-06-O1008",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "title": "Ivory Frill",
+  "collection": "ecosystems",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "brand": "Ivory Frill Novalith",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader"
+  ],
+  "prompt": "Illustrate a responsive living system called Ivory Frill. A shell adds a ridge with each tide. Animate the individual units of a procedural SVG and add a spread control. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Treat the specimen as repeated living units. Phase their movement toward translateX(-12px) rotate(-22deg) over 3.16s and bring the structure into rotate(-75deg) scale(1.46) when activated. Scale a central study at 390×844 and open the frame across 1440×900. No timers, CSS media gating for reduced motion."
+}

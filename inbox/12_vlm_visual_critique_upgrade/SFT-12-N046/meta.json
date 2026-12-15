@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N046",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "gemini-neon",
+  "brand": "Betonatelier Graz",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Horizontal overflow on 390x844 mobile caused by a rigid stair-tread specification table",
+    "Undersized 34px stair-typology filter buttons failing 44x44px touch targets",
+    "Stuck hover highlights on touch devices lacking fine-pointer media guards"
+  ],
+  "prompt": "Audit the rendered mobile and desktop screenshots of Betonatelier Graz's cast concrete stair detail archive. Diagnose the horizontal bleed on 390x844 mobile, 34px typology filters failing touch ergonomics, and stuck hover states. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH architectural concrete and brushed brass styling, Bricolage Grotesque + JetBrains Mono tabular riser/tread specs, 48px touch filters, fine-pointer hover guards, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP entrance motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: On 390x844 mobile, the stair-tread table overflows horizontally, filter chips shrink to 34px, and hover states stick on touch. (b) Metaphor & OKLCH/Typography Upgrade: Re-architect the archive as a Graz concrete-and-brass detail ledger on cast concrete (oklch(0.19 0.008 85)) with brushed brass (oklch(0.78 0.125 82)), Bricolage Grotesque headings, and tabular riser/tread dimensions. (c) Responsive & Reduced-Motion Architecture: Mobile-first 48px filters and stacked detail cards hold 0px overflow at 390x844 and expand to 3 columns at 768px and 2-column hero at 1200px+ with fine-pointer hover guards; prefers-reduced-motion skips GSAP entrances. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

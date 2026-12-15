@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O057",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "brand": "Ash Reed Archive",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "repair_archetype": "rune_contract",
+  "broken_snippet_summary": "rune_invalid_name — `$state.fiction` is not a valid rune",
+  "prompt": "User — “Sail” broke in our playback mixer at Ash Reed Archive. Here is the isolated case.\n<script>let mix = $state.fiction(1)</script>\nAssistant — Which compiler diagnostic comes first?\nUser — rune_invalid_name — `$state.fiction` is not a valid rune\nReplace the broken declaration or binding with a supported reactive contract. Compose a fleet of paper sails. Let me crossfade the warm and cool treatments and show their proportions. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The state property does not exist. Keep mix writable and compute the rendering response separately.\nSail stages a fleet of paper sails against OKLCH paper. Project triangular folds with logarithmic spacing and a shared wind phase.\n390×844 overlays the caption, 768×1024 opens the margins and 1440×900 uses a full-bleed backdrop. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

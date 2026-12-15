@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O309",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Tycho Research",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "rune_contract",
+  "prompt": "User — “Orbitals” broke in our light meter at Tycho Research. Here is the isolated case.\n<script>let light = $state.snapshot()</script>\nAssistant — Which compiler diagnostic comes first?\nUser — rune_invalid_arguments_length — `$state.snapshot` must be called with exactly one argument\nReplace the broken declaration or binding with a supported reactive contract. Compose an orbital ground track over a latitude mesh. Let me choose among daylight, dusk and night lighting presets. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "rune_invalid_arguments_length — `$state.snapshot` must be called with exactly one argument",
+  "think": "Snapshot needs a source. Keep light writable and compute the rendering response separately.\nOrbitals pairs an orbital ground track over a latitude mesh with scoped OKLCH colors. Wrap the ground track across the antimeridian and pulse the active node.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a tilted print. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

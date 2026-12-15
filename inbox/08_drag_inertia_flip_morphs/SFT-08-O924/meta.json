@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O924",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Bloom Bell",
+  "brand": "Bloom Bell Midway",
+  "collection": "arcade",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Build Bloom Bell for the Midnight Fair. Solve the six-switch flower organ puzzle. Light every pair and allow undo. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Bloom Bell takes the form of a flower organ exhibit. Construct a solvable bit pattern by undoing three paired changes from the all-on goal. Apply the same operation to reverse moves. Enter via scale(1.2) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.5fr 1fr columns at 1440×900."
+}

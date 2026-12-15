@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O282",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "brand": "Reihe Verlag",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo"
+  ],
+  "repair_archetype": "lifecycle_teardown",
+  "prompt": "User — “Radial” broke in our reflection at Reihe Verlag. Here is the isolated case.\nlet id; function drawReflection(){ id=requestAnimationFrame(drawReflection) }\ndrawReflection();\nfunction dispose(){id=0}\nAssistant — What survives removal in your test?\nUser — drawReflection after dispose, one simulated frame: 1 fired and 1 pending\nOwn the drawing clock, stop it offscreen and when hidden, and clean up on removal. Compose a group of postwar color wheels. Let me flip either axis independently and preserve both settings. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "drawReflection after dispose, one simulated frame: 1 fired and 1 pending",
+  "think": "Clearing a number leaves its callback scheduled. Let the attachment own a single pending frame.\nRadial pairs a group of postwar color wheels with scoped OKLCH colors. Distribute asymmetric arcs on discs and let each index control angular velocity.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a tilted print. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

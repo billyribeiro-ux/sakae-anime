@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O074",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "kinetic_brutalism",
+  "brand": "Knuckle Office",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo"
+  ],
+  "repair_archetype": "svelte_5_migration",
+  "broken_snippet_summary": "mixed_event_handler_syntaxes — Mixing old (on:click) and new syntaxes for event handling is not allowed. Use only the onclick syntax",
+  "prompt": "User — The Knuckle Office take for “Halo” needs a repair. Keep a polished annular mirror as the focal point of this sound poster.\n<script>let take = $state(0);</script><button onclick={() => take = 1 - take} on:click={() => {}}>Switch</button><slot/>\nAssistant — Can you share the first diagnostic or measurement?\nUser — mixed_event_handler_syntaxes — Mixing old (on:click) and new syntaxes for event handling is not allowed. Use only the onclick syntax\nRetain an optional title and caption, finishing the event and slot migration. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "Two event syntaxes share one element. Keep one native listener and pass optional content as a snippet.\nKnuckle Office frames a polished annular mirror through radial falloff along the lens, with a 4s cubic-bezier(.7,0,.3,1) movement toward rotate(-12deg) scale(.94). The paper and ink share a scoped OKLCH mix.\n390×844 stacks the composition, 768×1024 widens the art and 1440×900 uses wide heading over a right-hand study. Reduced motion holds the still. The reported failure only covers the supplied probe.\nUnmount removes the CSS animation and native listeners with their elements."
+}

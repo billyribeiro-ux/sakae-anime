@@ -1,0 +1,18 @@
+{
+  "id": "SFT-07-O1108",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Sea Reed",
+  "brand": "Sea Reed Timbre",
+  "collection": "instruments",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces",
+    "animejs"
+  ],
+  "prompt": "Build Sea Reed for the instruments collection. Create a four-key wind garden instrument with audible synthesized notes, decay and gesture-driven Anime.js animation. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Sea Reed takes the form of a wind garden exhibit. Tie the attack and exponential release of a Web Audio oscillator to a single mallet action. Replace any previous animation and close the context on destroy. Enter via scaleY(.57) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.67fr minmax(318px,1fr) columns at 1440×900."
+}

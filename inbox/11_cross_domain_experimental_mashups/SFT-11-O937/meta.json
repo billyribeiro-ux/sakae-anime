@@ -1,0 +1,17 @@
+{
+  "id": "SFT-11-O937",
+  "department": "11_cross_domain_experimental_mashups",
+  "collection": "orchestra",
+  "title": "Rosin",
+  "brand": "Rosin Pavilion",
+  "tier": "T3",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Create “Rosin” in Svelte 5.61.0. Design a playable electronic music box. A violin and a long bow. Offer six solo notes, a looping arrangement and a stop button. Keep it silent until activated. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "A printed instrument sways in time. Interpolate the amplitude scale from the spectral peak and let a gentle alternating rotation carry the silent state. Schedule note envelopes in seconds and fade to 0.0001. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

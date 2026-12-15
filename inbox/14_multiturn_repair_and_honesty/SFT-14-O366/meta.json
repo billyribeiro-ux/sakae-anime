@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O366",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "Quarry Architecture",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans"
+  ],
+  "repair_archetype": "glsl_uniform_sync",
+  "prompt": "User — “Gable” broke in our light meter at Quarry Architecture. Here is the isolated case.\n#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=21.;\n        float d=max(abs(p.y+p.x*.49),abs(p.x-p.y*.5))+.05*sin(p.y*12.+t);\n        float u=.5+.5*cos(24.*d-t*1.6);\n        vec3 dye=mix(vec3(0.518,0.384,0.224),vec3(0.843,0.678,0.400),smoothstep(.12,.79,u));\n        vec3 foil=mix(dye,vec3(0.898,0.855,0.784),pow(u,8.));\n        foil+=.13*sin((p.y+u)*111.)*u;\n        float mask=1.-smoothstep(.83,abs(p.y-p.x*.2));\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }\nAssistant — What does the fragment compiler log?\nUser — ERROR: 0:15: 'smoothstep' : no matching overloaded function found\nFix the shader and sync uniforms to the backing size on resize. Cap DPR at 2 and provide a fallback if WebGL2 is unavailable. Compose a stack of light wells. Let me choose among daylight, dusk and night lighting presets. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "ERROR: 0:15: 'smoothstep' : no matching overloaded function found",
+  "think": "The threshold interpolation is missing an edge. Use matching host uniforms and draw the first frame immediately after sizing.\nGable pairs a stack of light wells with scoped OKLCH colors. Map both axes in units of the shorter side, then mix three colors along phase-shifted cosine bands.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a left panel. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners. Delete shader handles and the program, then release the WebGL context."
+}

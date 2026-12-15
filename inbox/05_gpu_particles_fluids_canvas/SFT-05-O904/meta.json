@@ -1,0 +1,18 @@
+{
+  "id": "SFT-05-O904",
+  "department": "05_gpu_particles_fluids_canvas",
+  "title": "Fanfare",
+  "brand": "Fanfare Glassworks",
+  "collection": "glass",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "kinetic_brutalism",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/syne",
+    "ogl"
+  ],
+  "prompt": "Design “Fanfare” for the Midnight Fair. Depict purple, lime and flame-colored triangles radiating from an off-center point with the caption “Arcade shards”. Add a “Fan angle” switch. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Deflect the fan angle at regular radial steps so adjacent strips share a sharp folded edge. Stack the controls and stage within 390×844 and use an edge-to-edge stage at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

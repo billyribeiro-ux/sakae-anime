@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N005",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "gemini-neon",
+  "brand": "LithoMetric",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build an optical 300mm EUV wafer metrology dashboard for LithoMetric in a liquid chrome optics visual world. Use deep cleanroom graphite, specular chrome-silver surface bevels, optical cyan-violet highlights, Syne + Inter + JetBrains Mono typography, a sticky 60px topbar with Cmd+K palette, a live d3-shape interferometry overlay curve with GSAP-animated laser reticle scan and stage focus meters, filterable wafer lots with guarded View Transitions, and an @starting-style wafer inspection drawer. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A semiconductor cleanroom optical metrology station framed in liquid chrome specular glass and deep graphite where EUV wafer overlay error is measured in sub-nanometers. (b) Kinematics & Math: d3-scale and d3-shape generate the 300mm radial interferometry profile while a scoped GSAP context sweeps a coherent laser scan line, modulates piezo stage-focus bars, and pulses the cleanroom lock indicator. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks lot telemetry and wafer cards with 44px controls; desktop reveals a two-column metrology deck; prefers-reduced-motion freezes ambient animations. (d) Deterministic Teardown: {@attach} cleanup unregisters keyboard listeners, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

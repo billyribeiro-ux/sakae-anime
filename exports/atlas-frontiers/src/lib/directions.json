@@ -1,0 +1,4334 @@
+[
+  {
+    "group": "circuit",
+    "direction": "Circuit racing",
+    "intro": "Turn in late, then unwind the wheel as the straight comes into view.",
+    "names": [
+      "Veloce",
+      "Brava",
+      "Sette",
+      "Arrow",
+      "Apexio",
+      "Kestrel",
+      "Dash",
+      "Torque",
+      "Rossa",
+      "Jeton"
+    ],
+    "alts": [
+      "race track corner",
+      "a race track with cars driving on it",
+      "A road with a sign on the side of it",
+      "A race track with a boat in the background",
+      "A curved road with grass growing on the side of it",
+      "red and white wooden wall",
+      "an aerial view of a curved road in a park",
+      "A race track is shown under a cloudy sky",
+      "A race car speeds around the texas circuit",
+      "long exposure photography of gray road path"
+    ]
+  },
+  {
+    "group": "rally",
+    "direction": "Rally stages",
+    "intro": "A sweep of loose gravel sends the rear wheels wide before the climb.",
+    "names": [
+      "Torr",
+      "Mica",
+      "Grit",
+      "Switch",
+      "Ferno",
+      "Cairn",
+      "Dustmark",
+      "Forda",
+      "Crest",
+      "Pike"
+    ],
+    "alts": [
+      "black and white bmw m 3 coupe",
+      "white and green racing car on dirt road",
+      "Red car driving on a highway at night",
+      "A car driving down a dirt road next to a forest",
+      "A white rally car driving on a road near a wooden fence and trees",
+      "white and red porsche 911 parked near red and white wall",
+      "A red race car speeds through a forest",
+      "yellow rally car on road",
+      "red hatchback on rally trail",
+      "red and black chevrolet camaro on road"
+    ]
+  },
+  {
+    "group": "sprint",
+    "direction": "Track athletics",
+    "intro": "The first strides build height. On the bend the cadence settles into place.",
+    "names": [
+      "Strider",
+      "Lane",
+      "Pace",
+      "Sprint",
+      "Arcus",
+      "Dart",
+      "Synch",
+      "Fleet",
+      "Chase",
+      "Plyo"
+    ],
+    "alts": [
+      "Curving red running track with white lane lines",
+      "red running track lane markings",
+      "A red running track with white lane lines and numbered starting positions",
+      "A red running track curves under a clear blue sky",
+      "a red running track with white lines on it",
+      "a red running track with white lines on it",
+      "white and blue stadium under blue sky during daytime",
+      "Running track with white lines and green border",
+      "an empty tennis court with trees in the background",
+      "A blue running track with white lane markings and a large number seven"
+    ]
+  },
+  {
+    "group": "board",
+    "direction": "Surf heats",
+    "intro": "A long paddle out gives way to a short, fast run along the face of the wave.",
+    "names": [
+      "Chop",
+      "Salt",
+      "Reef",
+      "Curl",
+      "Swell",
+      "Burst",
+      "Foam",
+      "Ripline",
+      "Gully",
+      "Bluefin"
+    ],
+    "alts": [
+      "Surfboards lined up on a rack outdoors",
+      "white and blue surfboard on beach during daytime",
+      "Row of surfboards on a sunny beach",
+      "a wooden surfboard laying on the sand at the beach",
+      "red and blue kayaks on white wooden fence",
+      "six assorted-color surfboards on brown board",
+      "white and blue ocean waves",
+      "a large wave in the middle of the ocean",
+      "sea wave under gray clouds at daytime",
+      "blue sea waves under white sky during daytime"
+    ]
+  },
+  {
+    "group": "downhill",
+    "direction": "Downhill bikes",
+    "intro": "Pump through the rollers and leave a fraction of room for the final berm.",
+    "names": [
+      "Spoke",
+      "Quarry",
+      "Loam",
+      "Ridge",
+      "Jump",
+      "Bank",
+      "Pedal",
+      "Slack",
+      "Dirtline",
+      "Fern"
+    ],
+    "alts": [
+      "Bikepacker on rocky mountain trail among pine trees",
+      "Mountain bike parked on a trail with mountains at sunset",
+      "Mountain bike on a rocky trail overlooking a valley",
+      "orange and black off-road bicycle on hill",
+      "A group of cyclists riding mountain bikes on a gravel path in the Dolomites",
+      "Cyclists riding down a wooded mountain trail",
+      "a red mountain bike parked on top of a grass covered hill",
+      "a bike parked in front of a garage door",
+      "red and black hardtail mountain bike on snow covered ground during daytime",
+      "Mountain biker jumps over a dirt ramp in forest"
+    ]
+  },
+  {
+    "group": "paddock",
+    "direction": "Endurance cars",
+    "intro": "One clean exit is worth carrying through the whole length of the night straight.",
+    "names": [
+      "Stint",
+      "Roar",
+      "Nero",
+      "Rouge",
+      "Sidecar",
+      "Nitro",
+      "Haste",
+      "Shift",
+      "Boost",
+      "Kerb"
+    ],
+    "alts": [
+      "A matte grey sports car with yellow accents parked on an asphalt surface",
+      "orange and black super car",
+      "racing black and green sports car",
+      "A race car speeding around a track corner with a blurred background",
+      "grayscale photo of BMW vehicle",
+      "A blue sports car with white racing stripes driving fast on a road",
+      "A white and green Jaguar race car with number 44 on a grassy field",
+      "A white race car with blue and orange stripes on an asphalt track",
+      "gray coupe parked on gray concrete pavement",
+      "black porsche 911 parked beside wall"
+    ]
+  },
+  {
+    "group": "nebula",
+    "direction": "Deep space",
+    "intro": "A cloud of points folds into a thick ring around an empty centre.",
+    "names": ["Eos", "Sirius", "Veil", "Mare", "Cygnus", "Ether", "Pulsar", "Nox", "Io", "Astral"],
+    "alts": [
+      "Nebula",
+      "A wispy nebula glows with purple and orange hues",
+      "orion nebula photograph in pink purple",
+      "The rosette nebula in vibrant red and pink hues",
+      "blue and black galaxy digital wallpaper",
+      "a large star cluster in the middle of a sky filled with stars",
+      "Deep space nebula with stars and dark clouds",
+      "orion nebula astrophotography",
+      "Red nebula and stars in deep space",
+      "stars in the sky during night time"
+    ]
+  },
+  {
+    "group": "strata",
+    "direction": "Mineral forms",
+    "intro": "Look along the fault line and watch a stack of tiny facets lift out of the stone.",
+    "names": [
+      "Flint",
+      "Slate",
+      "Ore",
+      "Basalt",
+      "Pumice",
+      "Talc",
+      "Shale",
+      "Opal",
+      "Jasper",
+      "Pebble"
+    ],
+    "alts": [
+      "grayscale photo of rock formation",
+      "Close-up of layered sandstone texture with warm lighting",
+      "A dark, textured background with small white speckles",
+      "a close up of a rock surface with small cracks",
+      "a close up of a white stucco wall",
+      "Close-up of a rough, textured grey surface",
+      "a close up of a wall with some paint on it",
+      "Close-up of textured sand dunes under sunlight",
+      "a close up of a rock surface with water",
+      "A rough, grey rock surface with natural textures"
+    ]
+  },
+  {
+    "group": "aether",
+    "direction": "Light sculpture",
+    "intro": "A moving grid of filaments bends as the light passes through it.",
+    "names": [
+      "Aura",
+      "Flux",
+      "Glow",
+      "Luma",
+      "Quanta",
+      "Tint",
+      "Raybeam",
+      "Glint",
+      "Orbit",
+      "Nova"
+    ],
+    "alts": [
+      "a close up of a white wall with wavy lines",
+      "Abstract blue waves with a white top",
+      "teal curved wallpaper",
+      "Abstract blue and white wavy lines background",
+      "deep blue and purple flowing shapes",
+      "a computer generated image of a blue object",
+      "Abstract blue waves on a dark background",
+      "blue and black abstract painting",
+      "Blue abstract background with wavy patterns and light streaks",
+      "blue and black digital wallpaper"
+    ]
+  },
+  {
+    "group": "fluid",
+    "direction": "Pigment flow",
+    "intro": "Suspended grains follow a slow current until two colours cross.",
+    "names": [
+      "Indigo",
+      "Carmine",
+      "Azure",
+      "Cobalt",
+      "Inkdrop",
+      "Umber",
+      "Sienna",
+      "Verdant",
+      "Lilac",
+      "Coral"
+    ],
+    "alts": [
+      "blue and orange smoke",
+      "assorted-color smoke",
+      "Clouds of pastel ink swirling in water against a plain white background",
+      "white and blue smoke illustration",
+      "pink and blue ink in water on a white background",
+      "pink and blue smoke on white and blue stone",
+      "yellow and pink smoke illustration",
+      "A row of different colored nail polish bottles",
+      "pink smoke in the air",
+      "white blue and red abstract painting"
+    ]
+  },
+  {
+    "group": "dust",
+    "direction": "Star trails",
+    "intro": "A long exposure leaves a small trace of each point on its way around the pole.",
+    "names": [
+      "Zenith",
+      "Nadir",
+      "Alba",
+      "North",
+      "Lyra",
+      "Vesper",
+      "Umbra",
+      "Helix",
+      "Polar",
+      "Luna"
+    ],
+    "alts": [
+      "timelapse photography of warped lines",
+      "Star trails in the night sky over dark landscape",
+      "a star trail over a body of water",
+      "Snowy mountain peak under streaking stars",
+      "spiral gray and black digital wallpaper",
+      "timelapse photography of stars",
+      "Circular star trails against a dark blue sky",
+      "Circular star trails rotating around a central point in a dark blue night sky",
+      "Star trails over rocky hills at night",
+      "landscape photography of black mountains"
+    ]
+  },
+  {
+    "group": "shard",
+    "direction": "Crystal chambers",
+    "intro": "Turn the object far enough and its edges briefly line up to form a single plane.",
+    "names": [
+      "Prism",
+      "Cleave",
+      "Ruby",
+      "Quartz",
+      "Chroma",
+      "Lucent",
+      "Beryl",
+      "Zircon",
+      "Onyx",
+      "Halo"
+    ],
+    "alts": [
+      "Abstract crystal-like structure with iridescent colors against black",
+      "A very colorful object with a black background",
+      "Abstract iridescent curves on a black background",
+      "a close up of a multicolored glass object",
+      "purple diamond shaped glass decor",
+      "A colorful torus made of stacked discs",
+      "an abstract image of a star shaped object",
+      "a blurry photo of a tree with a blue sky in the background",
+      "rainbow prism light spectrum on dark surface",
+      "black and red light fixture"
+    ]
+  },
+  {
+    "group": "pass",
+    "direction": "Mountain passes",
+    "intro": "A strip of road doubles back on itself below the last patch of snow.",
+    "names": [
+      "Ascent",
+      "Summit",
+      "Col",
+      "Alto",
+      "Crag",
+      "Scree",
+      "Bend",
+      "Snowcap",
+      "Passo",
+      "Peak"
+    ],
+    "alts": [
+      "a road going through a mountain",
+      "Winding road through dark, moody mountains and pine forest",
+      "aerial view of concrete road between green grass fields",
+      "Winding mountain road with many switchbacks",
+      "Dramatic mountain valley with a winding road and cabin",
+      "A winding mountain path leads to jagged peaks",
+      "Winding road leads to majestic snow-capped mountains",
+      "Motorcyclists on a winding mountain road through lush forest",
+      "Winding mountain road through autumn forest towards rocky peaks",
+      "Row of stupas on a grassy hill overlooking mountains"
+    ]
+  },
+  {
+    "group": "monsoon",
+    "direction": "Rain forest",
+    "intro": "The canopy closes overhead. A single drop makes its way down through every layer.",
+    "names": [
+      "Grove",
+      "Moss",
+      "Frond",
+      "Rainfall",
+      "Wildleaf",
+      "Mist",
+      "Vine",
+      "Canopy",
+      "Verde",
+      "Root"
+    ],
+    "alts": [
+      "A small waterfall cascading over mossy rocks into a pool in a lush garden",
+      "Lush green jungle with a flowing stream and mist",
+      "Dense green palm fronds with orange stems in a tropical rainforest",
+      "Two colorful macaws perched on palm fronds",
+      "green plants and trees near water falls",
+      "area covered with green leafed plants",
+      "Lush green jungle with water falling into a stream",
+      "green palm tree during daytime",
+      "Tropical river winding through lush jungle with mountains in background",
+      "time lapse photography of multi-step waterfalls"
+    ]
+  },
+  {
+    "group": "voyage",
+    "direction": "Open sea",
+    "intro": "Watch the water rise under a rolling horizon and break into a field of white.",
+    "names": [
+      "Tide",
+      "Surge",
+      "Ocean",
+      "Pelagic",
+      "Shoal",
+      "Fathom",
+      "Sounder",
+      "Deepwave",
+      "Floe",
+      "Tidal"
+    ],
+    "alts": [
+      "body of water under sky",
+      "A powerful ocean wave breaking with white spray",
+      "crashing waves",
+      "A powerful ocean wave with green water and white spray",
+      "aerial photo of seashore",
+      "A large wave crashes with white foam against rocks",
+      "blue sea water",
+      "Turbulent ocean water with white foam patterns",
+      "sea waves",
+      "A powerful ocean wave crashes with white foam"
+    ]
+  },
+  {
+    "group": "expedition",
+    "direction": "Polar fieldwork",
+    "intro": "The shoreline goes quiet before the first crack reaches the edge of the ice.",
+    "names": [
+      "Frost",
+      "Glacier",
+      "Polarix",
+      "Drift",
+      "Icecap",
+      "Berg",
+      "Rime",
+      "Shelf",
+      "Tundra",
+      "Solstice"
+    ],
+    "alts": [
+      "mountain with snow near body of water",
+      "A large colony of Adélie penguins on a snowy beach in Antarctica",
+      "King penguins stand together in the snow",
+      "A colony of penguins gathers on a rocky shore",
+      "penguins on snow covered fields during daytime",
+      "brown rocky mountain under cloudy sky during daytime",
+      "mountain near clear river",
+      "Snow-covered trees on a frozen lake at sunrise",
+      "bird's-eye view of icebergs",
+      "Ice formations on a beach at sunset"
+    ]
+  },
+  {
+    "group": "exposure",
+    "direction": "Desert crossings",
+    "intro": "By noon the thin line separating one ridge from the next has almost vanished.",
+    "names": [
+      "Dune",
+      "Copper",
+      "Ochre",
+      "Dust",
+      "Mesa",
+      "Sandbar",
+      "Arid",
+      "Sol",
+      "Heat",
+      "Mirage"
+    ],
+    "alts": [
+      "Desert landscape with large rock formations and yucca plants",
+      "dusty desert valley",
+      "mountains under white clouds at daytime",
+      "Desert landscape with rocky formations and sunset sky",
+      "brown desert under blue sky",
+      "Saguaro cacti in a desert landscape with mountains",
+      "desert photography during daytime",
+      "Golden sunlight illuminates rugged mountain peaks at dawn",
+      "desert under clear blue sky during daytime",
+      "green-leafed tree on desert"
+    ]
+  },
+  {
+    "group": "ember",
+    "direction": "Firelight",
+    "intro": "A bright seam threads its way along the dark edge of the forest.",
+    "names": ["Ember", "Char", "Cinder", "Flare", "Soot", "Ashen", "Coal", "Pyre", "Rust", "Burnt"],
+    "alts": [
+      "wildfire burning across hillside at dusk",
+      "Wildfire burning across a dark landscape at night",
+      "trees on fire",
+      "Wildfire raging on a hillside at night",
+      "A forest fire glowing with bright orange flames and smoke at night",
+      "A wildfire burning along a dark mountain ridge under a smoky orange sky",
+      "green trees under white sky during daytime",
+      "A dirt path leading into a dense forest with glowing red light between trees",
+      "a large fire burning in a field next to a forest",
+      "Massive forest fire burning intensely at night with thick smoke"
+    ]
+  },
+  {
+    "group": "atelier",
+    "direction": "Timepieces",
+    "intro": "The last detail is the edge around the dial. A narrow bevel catches the wrist in motion.",
+    "names": [
+      "Aurel",
+      "Orsen",
+      "Nacre",
+      "Tempo",
+      "Aster",
+      "Axis",
+      "Vanta",
+      "Noon",
+      "Helio",
+      "Altair"
+    ],
+    "alts": [
+      "silver and gold round analog watch at 10 10",
+      "a watch on a rock",
+      "A blue and gold luxury wristwatch resting on an open book",
+      "A blue and gold rolex watch on a stand",
+      "A close-up of a gold dial dive watch",
+      "silver and black round analog watch",
+      "silver and white round analog watch",
+      "round silver-colored chronograph watch with brown leather strap",
+      "silver and gold chronograph watch",
+      "watch at 10:34"
+    ]
+  },
+  {
+    "group": "parfum",
+    "direction": "Fragrance",
+    "intro": "The presentation case opens to a soft insert cut to hold a single bottle.",
+    "names": [
+      "Orris",
+      "Iris",
+      "Figue",
+      "Zeste",
+      "Cedar",
+      "Néroli",
+      "Musc",
+      "Plume",
+      "Ambre",
+      "Oliva"
+    ],
+    "alts": [
+      "A delicate white peony in a crystal vase",
+      "Shiny abstract golden spiral with bright reflections",
+      "selective focus photography of clear glass perfume bottle",
+      "black and white labeled bottle",
+      "Five perfume bottles on a newspaper in a decorative tray",
+      "Sun di Gioia bottle",
+      "glass perfume bottle",
+      "perfume bottle with pink petals",
+      "Bottles of perfume displayed on shelves in a store",
+      "Collection of assorted perfume bottles on a shelf"
+    ]
+  },
+  {
+    "group": "leather",
+    "direction": "Leather goods",
+    "intro": "Turn a curved corner over to see where the saddle stitch doubles back.",
+    "names": [
+      "Sella",
+      "Aven",
+      "Clasp",
+      "Vale",
+      "Siena",
+      "Harrow",
+      "Tanner",
+      "Sable",
+      "Arco",
+      "Vero"
+    ],
+    "alts": [
+      "brown leather handbag on white surface",
+      "brown leather sling bag on white background",
+      "Close-up of a textured golden fabric with soft folds",
+      "A grey leather satchel with gold buckles on a white surface",
+      "Three leather tote bags in different colors",
+      "a black leather bag on a yellow background",
+      "A black leather duffel bag rests against a white wall",
+      "Close-up of a brown leather handbag zipper",
+      "brown leather satchel bag on gray concrete surface near green plant at daytime",
+      "brown leather bag"
+    ]
+  },
+  {
+    "group": "ceramic",
+    "direction": "Ceramics",
+    "intro": "Every thrown vessel settles differently against the folded lining of its box.",
+    "names": ["Raku", "Terra", "Clay", "Sora", "Neve", "Porce", "Onda", "Miro", "Gesso", "Vessel"],
+    "alts": [
+      "A bouquet of colorful flowers in a blue vase",
+      "A vase of yellow daffodils and pink carnations",
+      "a stack of bowls and a vase",
+      "white ceramic vase on brown wooden table",
+      "A small pink decorative vase with a ruffled top",
+      "Three white daffodils in a decorative vase on a table",
+      "A white vase holds a colorful bouquet of flowers",
+      "filed stoneware jugs",
+      "photography of blue ceramic vase against white background",
+      "3 white ceramic jars on white table"
+    ]
+  },
+  {
+    "group": "furniture",
+    "direction": "Seating",
+    "intro": "An upholstered curve meets the visible grain of a solid frame at the armrest.",
+    "names": ["Forma", "Cove", "Arlo", "Reed", "Dwell", "Otis", "Tuck", "Loom", "Nido", "Shell"],
+    "alts": [
+      "brown wooden framed gray padded chair",
+      "A cozy armchair with a white blanket draped over it",
+      "a blue chair and a yellow lamp in a white room",
+      "A round, upholstered armchair with pillows",
+      "tufted white leather sofa chair",
+      "brown leather armchair beside pink roses",
+      "A light-colored armchair with a cushion on wooden floor",
+      "white padded armchair with black wooden frame",
+      "A gray armchair with a cream blanket draped over it",
+      "gray sofa with throw pillows"
+    ]
+  },
+  {
+    "group": "jewels",
+    "direction": "Fine jewellery",
+    "intro": "The box holds the piece above its base so the smallest stone can catch the light.",
+    "names": ["Lune", "Eclat", "Eira", "Amity", "Rune", "Ciel", "Etoile", "Mera", "Pearl", "Aurum"],
+    "alts": [
+      "Two interlocking gold wedding bands on a textured cream fabric surface",
+      "gold ring on white surface",
+      "three gold rings in a white box",
+      "gold chain necklace on white surface",
+      "Two gold rings on a dark reflective surface",
+      "a close up of a ring on a black surface",
+      "a gold necklace with a crown on it",
+      "Two wedding rings resting on a palm",
+      "gold diamond studded ring on white textile",
+      "gold and purple gemstone ring"
+    ]
+  },
+  {
+    "group": "letters",
+    "direction": "Neon lettering",
+    "intro": "A bright outline borrows its colour from the light falling on the glass beside it.",
+    "names": [
+      "Flicker",
+      "Lumen",
+      "Buzz",
+      "Blaze",
+      "Motel",
+      "Wire",
+      "Open",
+      "Neon",
+      "Relay",
+      "Signs"
+    ],
+    "alts": [
+      "red neon signage on glass wall",
+      "The orange shop sign with fresh juice advertised juice advertisement",
+      "a red box office sign hanging from the side of a building",
+      "The orange shop roadside sign with stop sign",
+      "multicolored lighted neon signs",
+      "Vintage mayer rexall drugs sign on building",
+      "a row of shelves filled with lots of bottles",
+      "screw it let's do it neon light signage",
+      "brown wooden quote board on white wall",
+      "A blue corrugated metal sign with the word Vintage in large white letters"
+    ]
+  },
+  {
+    "group": "posters",
+    "direction": "Paste studies",
+    "intro": "At the torn edge of one sheet the headline from another week comes through.",
+    "names": [
+      "Tear",
+      "Fault",
+      "Clash",
+      "Scrap",
+      "Cutout",
+      "Fold",
+      "Stencil",
+      "Block",
+      "Riso",
+      "Spine"
+    ],
+    "alts": [
+      "wall mounted Helvetica alphabet poster above sofa",
+      "white textured paper or plaster surface",
+      "torn layered street posters on wall",
+      "A torn paper strip with 'new word' on gray",
+      "assorted book collection",
+      "white textured paper or plaster surface",
+      "plain beige cardboard or recycled paper texture",
+      "Torn layers of colorful paper posters revealing a black and white hand",
+      "Various posters displayed on a wall outside a shop",
+      "Torn paper posters on a black background"
+    ]
+  },
+  {
+    "group": "subway",
+    "direction": "Transit type",
+    "intro": "Platform lettering has to carry a place name past the eye in a second.",
+    "names": [
+      "Local",
+      "Token",
+      "Express",
+      "Delay",
+      "Metro",
+      "Rail",
+      "Tram",
+      "Rush",
+      "Loop",
+      "Route"
+    ],
+    "alts": [
+      "Subway sign",
+      "Subway station with escalators and directional sign",
+      "white red and green train in train station",
+      "A subway train with open doors at a station",
+      "white concrete train station",
+      "A train station with a train on the tracks",
+      "A train waits at a dark subway station platform",
+      "gray concrete pathway",
+      "A subway train with open doors at a yellow platform",
+      "gray train on subway"
+    ]
+  },
+  {
+    "group": "editions",
+    "direction": "Book arts",
+    "intro": "The spaces between the letters open slowly as a book settles flat.",
+    "names": [
+      "Folio",
+      "Index",
+      "Page",
+      "Serif",
+      "Linen",
+      "Leaf",
+      "Margin",
+      "Spinelet",
+      "Quire",
+      "Script"
+    ],
+    "alts": [
+      "open book lot",
+      "Many open books arranged on a wall with warm lighting",
+      "brown books closeup photography",
+      "Open book with pages shaped like a heart",
+      "open book on top of several stacked books",
+      "An open book with fanned pages against a plain light background",
+      "Scattered old documents with text and illustrations",
+      "An open notebook with handwritten text on pages",
+      "bokeh photography of open book",
+      "Wall covered with open, aged books and papers"
+    ]
+  },
+  {
+    "group": "street",
+    "direction": "Street graphics",
+    "intro": "A bend in the road turns a flat sign into a changing piece of typography.",
+    "names": ["Yield", "Stop", "Merge", "Angle", "West", "Via", "Turn", "Park", "Signal", "South"],
+    "alts": [
+      "white and black One Way-printed road signages",
+      "a yellow sign that says imagine art here",
+      "A sign reads \"me and you\"",
+      "One Way street sign beside road far at the mountain during daytime",
+      "Speed limit sign with 35 on a rural road",
+      "caution runners printed signage on road",
+      "Sidewalk closed, no access to king st",
+      "assorted-color road signs",
+      "A white and green fire hydrant on a grassy lawn",
+      "a speed limit sign and a no parking sign"
+    ]
+  },
+  {
+    "group": "ink",
+    "direction": "Liquid type",
+    "intro": "Ink pools at the bottom of each stroke before the paper draws it in.",
+    "names": [
+      "Bleed",
+      "Stain",
+      "Quill",
+      "Wash",
+      "Brush",
+      "Swash",
+      "Blot",
+      "Gouache",
+      "Etch",
+      "Nib"
+    ],
+    "alts": [
+      "a black and white photo of a piece of fabric",
+      "Abstract brown and white swirling patterns",
+      "Abstract swirling black smoke on a white background",
+      "white and black smoke illustration",
+      "blue and black abstract painting",
+      "Close-up of a succulent plant with water droplets",
+      "a black and white photo of a cow",
+      "Orange, red, and purple fluid streaks on black background",
+      "fountain pen dripping ink",
+      "Dynamic black and white abstract woodcut with angular shapes"
+    ]
+  },
+  {
+    "group": "peony",
+    "direction": "Peony house",
+    "intro": "A close circle of petals opens in bands from the outer rim towards the centre.",
+    "names": [
+      "Belle",
+      "Pivoine",
+      "Rose",
+      "Blush",
+      "Pearlbud",
+      "Flora",
+      "Plum",
+      "Lush",
+      "Satin",
+      "Opaline"
+    ],
+    "alts": [
+      "A cluster of pale pink peonies with small purple flowers against a black background",
+      "Vibrant pink peonies with yellow centers blooming",
+      "pink and white flower in tilt shift lens",
+      "Vibrant pink and red peony flowers with dark green leaves",
+      "pink-petaled flowers",
+      "pink flowering green outdoor plant",
+      "A vibrant pink peony flower with yellow stamens on a thin green stem",
+      "pink and white flower in close up photography",
+      "White peonies and buds with green leaves",
+      "a close up of a bunch of pink flowers"
+    ]
+  },
+  {
+    "group": "dahlia",
+    "direction": "Dahlia garden",
+    "intro": "Each new layer lands a fraction of a turn away from the one below.",
+    "names": [
+      "Dahlia",
+      "Pompon",
+      "Apricot",
+      "Honey",
+      "Crown",
+      "June",
+      "Solana",
+      "Dalia",
+      "Garnet",
+      "Peach"
+    ],
+    "alts": [
+      "pink flowers in tilt shift lens",
+      "A colorful assortment of dahlia flowers viewed from above",
+      "pink dahlia in bloom during daytime",
+      "Vibrant bouquet of orange and red dahlias in a vase",
+      "A bunch of flowers that are in a vase",
+      "Two colorful dahlias, one yellow and one pink",
+      "pink flowers in clear glass vase",
+      "Several bright orange dahlia flowers bloom in the garden",
+      "pink dahlia flowers in focus photography",
+      "A white dahlia flower with green foliage"
+    ]
+  },
+  {
+    "group": "petal",
+    "direction": "Meadow studies",
+    "intro": "A bright central disc holds a loose crown of long, narrow petals.",
+    "names": [
+      "Daisy",
+      "Meadow",
+      "Pollen",
+      "Butter",
+      "May",
+      "Albae",
+      "Cloud",
+      "Sunny",
+      "Field",
+      "Fleck"
+    ],
+    "alts": [
+      "white and yellow daisy flowers",
+      "A field of white daisies with green stems",
+      "a white flower with a yellow center surrounded by green grass",
+      "A field of white daisies with yellow centers",
+      "macro photography of white and yellow daisy flowers",
+      "white daisy in bloom during daytime",
+      "White daisies with yellow centers against blue sky",
+      "white daisy flowers during daytime",
+      "A field of white daisies with yellow centers",
+      "white daisy in bloom during daytime"
+    ]
+  },
+  {
+    "group": "leaf",
+    "direction": "Leaf structures",
+    "intro": "A folded blade finds room to spread between the ribs of a larger leaf.",
+    "names": [
+      "Aralia",
+      "Palm",
+      "Fronda",
+      "Sprout",
+      "Green",
+      "Sprig",
+      "Basil",
+      "Shade",
+      "Plant",
+      "Vein"
+    ],
+    "alts": [
+      "Close-up of lush green monstera plant leaves",
+      "a close up of a green plant with lots of leaves",
+      "Green monstera leaves with water droplets",
+      "green leaves plant during daytime",
+      "closeup photo of green plants",
+      "Large green Alocasia leaves with prominent white veins and a perforated Monstera leaf",
+      "green leaf plants",
+      "Large, perforated green leaves of a tropical plant",
+      "green leaves on white background",
+      "Monstera leaves with dappled sunlight on wall"
+    ]
+  },
+  {
+    "group": "lotus",
+    "direction": "Water lilies",
+    "intro": "The floating edge stays almost still as the flower rises towards the light.",
+    "names": [
+      "Lotus",
+      "Lily",
+      "Delta",
+      "Pond",
+      "Basin",
+      "Float",
+      "Ripple",
+      "Dew",
+      "Aquae",
+      "Marais"
+    ],
+    "alts": [
+      "a white and yellow water lily in a pond",
+      "Pink water lilies and green leaves float on dark water",
+      "pink lotus flowers",
+      "White and pink water lilies with reflections on calm water",
+      "white lotus flower on water",
+      "Pink water lilies and green pads float on dark water",
+      "a pink water lily in a pond with lily pads",
+      "white and yellow lotus flower on water",
+      "a pond filled with lots of pink water lilies",
+      "selective focus photography of flower on body of water"
+    ]
+  },
+  {
+    "group": "pod",
+    "direction": "Seed clocks",
+    "intro": "A ring of small spokes lifts away from a dense central knot.",
+    "names": [
+      "Seed",
+      "Puff",
+      "Breeze",
+      "Wisp",
+      "Thistle",
+      "Aerial",
+      "Sway",
+      "Asteria",
+      "Bloom",
+      "Down"
+    ],
+    "alts": [
+      "white dandelion",
+      "Dandelions in a field with soft sunlight",
+      "shallow focus of white dandelion",
+      "Fluffy dandelion seed heads in a field at dawn",
+      "yellow flower with green leaves",
+      "Dandelion backlit by golden sunset light",
+      "four yellow-petaled flowers",
+      "Close-up of a dandelion seed head at sunset",
+      "white flower in tilt shift lens",
+      "Lone tree on a grassy hill under cloudy sky"
+    ]
+  },
+  {
+    "group": "blocks",
+    "direction": "City blocks",
+    "intro": "A walk between buildings reveals a second skyline in the windows.",
+    "names": [
+      "Plaza",
+      "Blockade",
+      "Tower",
+      "Alloy",
+      "Façade",
+      "Level",
+      "Linea",
+      "City",
+      "Loft",
+      "Stack"
+    ],
+    "alts": [
+      "Curved wooden ceiling with warm ambient lighting",
+      "white modern cement building under blue sky",
+      "Modern spiral staircase with wooden accents and white railings",
+      "The Rock and Roll Hall of Fame in Cleveland with its geometric white facade",
+      "Curved stainless steel panels on the Walt Disney Concert Hall in Los Angeles",
+      "Modern wooden staircase with warm ambient lighting",
+      "high-rise building",
+      "Curved wooden architecture with a narrow window opening",
+      "white concrete building during daytime",
+      "minimalist photography of brown wavy structure"
+    ]
+  },
+  {
+    "group": "atrium",
+    "direction": "Museum rooms",
+    "intro": "Every doorway frames the next room before the eye has left the last one.",
+    "names": [
+      "Salon",
+      "Vault",
+      "Wing",
+      "Curio",
+      "Museum",
+      "Frame",
+      "Court",
+      "Plinth",
+      "Exhibit",
+      "Studio"
+    ],
+    "alts": [
+      "The grand vaulted hall of the Natural History Museum in London with stone arches",
+      "a view of the ceiling of a large building",
+      "a large room filled with statues and a skylight",
+      "Collection of landscape paintings displayed on a wall",
+      "brown and blue desk globe in library",
+      "Ornate room with paintings, chandelier, and red carpet",
+      "Dimly lit art gallery showcasing various paintings on display",
+      "a dimly lit hallway with a display case",
+      "abstract painting hanging on wall",
+      "assorted picture frames on wall"
+    ]
+  },
+  {
+    "group": "arcade",
+    "direction": "Arches",
+    "intro": "A sequence of openings turns solid masonry into alternating bands of light.",
+    "names": [
+      "Arch",
+      "Span",
+      "Stone",
+      "Radius",
+      "Keyway",
+      "Pier",
+      "Archway",
+      "Gate",
+      "Portal",
+      "Bow"
+    ],
+    "alts": [
+      "brown rock formation during daytime",
+      "White architectural arches with stairs under a clear blue sky",
+      "brown rock formation under blue sky during daytime",
+      "brown rock formation under blue sky during daytime",
+      "A blue train crossing the Nine Arches Bridge in Ella, Sri Lanka",
+      "Sunrise illuminates a desert canyon landscape",
+      "white concrete building view",
+      "A natural stone arch frames the sky above desert steps",
+      "brown concrete structure",
+      "Endless arched hallway with brick walls and polished floor"
+    ]
+  },
+  {
+    "group": "quarter",
+    "direction": "Night districts",
+    "intro": "The last shop sign stays lit long enough to guide a walk around the corner.",
+    "names": [
+      "Nite",
+      "Lantern",
+      "Ward",
+      "Pixel",
+      "Quarter",
+      "Blur",
+      "Midnight",
+      "Glare",
+      "East",
+      "Taxi"
+    ],
+    "alts": [
+      "A busy street lined with illuminated signs at dusk",
+      "white and red buss on the middle of crossing street photo",
+      "Bright neon signs in Japanese characters lining a narrow street in Shibuya, Tokyo",
+      "three bicycles parked in front of building",
+      "japanese storefront with paper lantern",
+      "A narrow street in Tokyo viewed from stone stairs under blooming cherry blossoms",
+      "A busy street in a japanese city with many signs",
+      "empty road between buildings",
+      "pagoda surrounded by trees",
+      "Cars driving through a neon-lit intersection in Shibuya, Tokyo, at night"
+    ]
+  },
+  {
+    "group": "alley",
+    "direction": "Old streets",
+    "intro": "Narrow side streets open into a bright square at the end of each turn.",
+    "names": [
+      "Campo",
+      "Ponte",
+      "Rue",
+      "Calle",
+      "Porta",
+      "Borgo",
+      "Largo",
+      "Steps",
+      "Scala",
+      "Rialto"
+    ],
+    "alts": [
+      "Rialto Bridge, Venice Italy",
+      "Gondolas on water with historic buildings and seagull",
+      "Venice, Italy during daytime",
+      "A boat travels on a canal in front of buildings",
+      "landscape photo of a Venice canal",
+      "Venice canal",
+      "Boats on a canal lined with historic buildings in venice",
+      "boats on water near buildings",
+      "Venice canal with historic buildings, boats, and a grand dome",
+      "Venice Grand Canal, Italy"
+    ]
+  },
+  {
+    "group": "haven",
+    "direction": "Waterfronts",
+    "intro": "The roofs drop towards the harbour in small and irregular terraces.",
+    "names": [
+      "Harbor",
+      "Jetty",
+      "Marina",
+      "Port",
+      "Haven",
+      "Bay",
+      "Shore",
+      "Isles",
+      "Dock",
+      "Moor"
+    ],
+    "alts": [
+      "village aerial photography",
+      "Colorful bunting strung across a street with buildings",
+      "high rise buildings near ocean",
+      "Row of colorful beach huts along a path",
+      "a view of a beach with a mountain in the background",
+      "Scenic beach, ocean, and town under majestic mountains",
+      "A coastal town with historic buildings at sunset",
+      "a view of a body of water with hills in the background",
+      "Boats docked in kragerø harbor with hillside houses",
+      "Aerial view of a coastal city nestled against mountains"
+    ]
+  },
+  {
+    "group": "wind",
+    "direction": "Forest tones",
+    "intro": "A low chord hangs under a lighter sound that moves like wind through the branches.",
+    "names": [
+      "Pine",
+      "Quiet",
+      "Timber",
+      "Sylvan",
+      "Fir",
+      "Alder",
+      "Thicket",
+      "Birch",
+      "Willow",
+      "Acorn"
+    ],
+    "alts": [
+      "green pine tree during daytime",
+      "Pine trees towering into a bright blue sky",
+      "Looking up at tall green trees in a forest",
+      "Sunbeams illuminate a tranquil forest path",
+      "Mountain range behind a dense pine forest",
+      "a forest filled with lots of tall green trees",
+      "forest under cloudy sky during day time",
+      "A group of trees that are in the grass",
+      "green pine trees under blue sky during daytime",
+      "aerial photo of green trees"
+    ]
+  },
+  {
+    "group": "ocean",
+    "direction": "Ocean tones",
+    "intro": "A slow pulse passes under the upper notes like a swell rolling under a boat.",
+    "names": [
+      "Brine",
+      "Abyss",
+      "Seabed",
+      "Bayou",
+      "Ebb",
+      "Mild",
+      "Reefside",
+      "Wave",
+      "Current",
+      "Coast"
+    ],
+    "alts": [
+      "five birds flying on the sea",
+      "A vibrant rainbow arcs over a blue ocean",
+      "close-up body of water",
+      "Turquoise ocean waves crash over sunlit rocks",
+      "A breaking ocean wave with white foam on dark blue water",
+      "Turquoise ocean waves with white foam",
+      "body of water on beach shore",
+      "water waves in close up photography",
+      "Sunlight reflecting on the rippling surface of clear blue swimming pool water",
+      "seashore during golden hour"
+    ]
+  },
+  {
+    "group": "static",
+    "direction": "Analogue sound",
+    "intro": "Change the filter until a soft note turns into a narrow band of harmonics.",
+    "names": [
+      "Hertz",
+      "Bias",
+      "Phase",
+      "Patch",
+      "Coil",
+      "Modulo",
+      "Wavelet",
+      "Volt",
+      "Mono",
+      "Dial"
+    ],
+    "alts": [
+      "A room filled with vintage audio equipment and speakers",
+      "A professional audio mixing console with blue lighting",
+      "microphone on DJ controller",
+      "shallow focus photography of audio mixer",
+      "Close-up of a professional audio mixing console",
+      "A microphone on a stand against a yellow background",
+      "A digital audio mixing console with screens and faders",
+      "closeup photography of audio mixer",
+      "Shelf filled with vintage televisions and electronics",
+      "black audio mixer"
+    ]
+  },
+  {
+    "group": "current",
+    "direction": "Streams",
+    "intro": "Two notes overlap for a moment, then separate in the space between stones.",
+    "names": [
+      "Brook",
+      "River",
+      "Weir",
+      "Gorge",
+      "Rill",
+      "Spring",
+      "Flow",
+      "Cascade",
+      "Creek",
+      "Eddy"
+    ],
+    "alts": [
+      "a stream of water running over rocks in a stream",
+      "A peaceful stream flows through a sunlit forest",
+      "flowing river",
+      "A fast-flowing river winds through a rocky, wooded landscape",
+      "green trees near river during daytime",
+      "ocean photography",
+      "Fast-flowing river with large rocks and green trees",
+      "stone on stream of water during daytime",
+      "A clear river flows through a rocky, tree-lined landscape",
+      "green trees beside river during daytime"
+    ]
+  },
+  {
+    "group": "signal",
+    "direction": "Radio skies",
+    "intro": "A carrier tone rises from a bed of noise as the receiver comes into tune.",
+    "names": [
+      "Beacon",
+      "Radio",
+      "Towering",
+      "Echo",
+      "Antenna",
+      "Lowband",
+      "Airlink",
+      "Broadcast",
+      "Skywire",
+      "Station"
+    ],
+    "alts": [
+      "a tall tower with a lot of lights on top of it",
+      "Tall radio tower silhouetted against a hazy sky",
+      "orange and white tower crane",
+      "Two telecommunication towers in silhouette against a warm orange sky",
+      "gray radio tower under the cloudy sky during daytime",
+      "grayscale photo of electric tower",
+      "Tall radio tower against a cloudy sky",
+      "a tall tower with birds flying around",
+      "Cell tower silhouetted against a fiery orange sunset sky",
+      "white and black steel tower under blue sky during daytime"
+    ]
+  },
+  {
+    "group": "echo",
+    "direction": "Underground echoes",
+    "intro": "A single voice returns at a different pitch from the far end of the passage.",
+    "names": [
+      "Tunnel",
+      "Under",
+      "Hollow",
+      "Chamber",
+      "Pipe",
+      "Cavern",
+      "Resonant",
+      "Depth",
+      "Trace",
+      "Return"
+    ],
+    "alts": [
+      "road tunnel wallpaper",
+      "yellow-lighted arch tunnel road",
+      "Endless arched corridor with bright light at the end",
+      "grayscale photo of tunnel with light",
+      "time lapse photography of vehicle under tunnel",
+      "photo of train rail tunnel",
+      "red and white tunnel with red carpet",
+      "A long, empty tunnel with lights overhead",
+      "brown and black brick tunnel",
+      "a building with a mountain in the background"
+    ]
+  },
+  {
+    "group": "summit",
+    "direction": "Alpine traverse",
+    "intro": "The climb starts in shadow. Follow the ridge until the last rise catches the sun.",
+    "names": [
+      "Moraine",
+      "Alpenglow",
+      "Bernina",
+      "Cresta",
+      "Granit",
+      "Serac",
+      "Firn",
+      "Weissen",
+      "Aravis",
+      "Zinne"
+    ],
+    "alts": [
+      "Snow-capped mountains bathed in warm sunset light",
+      "Layered blue mountain ranges fade into the sky",
+      "mountain ranges",
+      "photo of mountain range under clear sky",
+      "green and gray mountain under white clouds",
+      "A wooden cabin nestled in a green mountain valley with tall pine trees",
+      "Green mountain slopes and rocky peaks under a clear blue sky",
+      "A small wooden cabin on a grassy mountain slope below a rocky peak",
+      "A rugged mountain range rising above a dense forest of evergreen trees",
+      "Rocky mountain peaks partially obscured by low clouds above a pine forest"
+    ]
+  },
+  {
+    "group": "tides",
+    "direction": "Tidal clock",
+    "intro": "A day on the rocks, measured by the water that comes and goes.",
+    "names": [
+      "Saltmarsh",
+      "Headland",
+      "Seaglass",
+      "Driftwood",
+      "Sandspit",
+      "Saltpan",
+      "Ternrock",
+      "Shingle",
+      "Bowline",
+      "Lowtide"
+    ],
+    "alts": [
+      "Rugged coastline with crashing waves and stormy skies",
+      "a lone tree stands on a rocky shore",
+      "green trees on brown rock formation near body of water during daytime",
+      "The sun is setting over the ocean with a rock in the foreground",
+      "Large waves crash against dark rocks under a stormy sky",
+      "a rocky coast line",
+      "Misty mountains rise from the calm blue ocean",
+      "a rocky cliff with a body of water below",
+      "Rocky coastline with calm ocean water and rock formations",
+      "a cave in the water"
+    ]
+  },
+  {
+    "group": "cosmos",
+    "direction": "Celestial paths",
+    "intro": "Trace a thread of light between the first stars and the last glow of morning.",
+    "names": [
+      "Deneb",
+      "Sidereal",
+      "Novae",
+      "Meridian",
+      "Asterism",
+      "Umbrae",
+      "Auriga",
+      "Arcturus",
+      "Cassini",
+      "Rigel"
+    ],
+    "alts": [
+      "milky way on mountains",
+      "Starry night sky over a calm lake reflecting stars",
+      "blue and purple galaxy digital wallpaper",
+      "Milky way over a mountain reflected in water",
+      "Milky Way Galaxy wallpaper",
+      "blue and white starry night sky",
+      "Starry night sky over desert rock formations",
+      "milky way",
+      "Milky way and mountains reflected in a serene lake",
+      "snow mountain under stars"
+    ]
+  },
+  {
+    "group": "isles",
+    "direction": "Island passage",
+    "intro": "An island chain turns into a string of bearings as the boat clears the reef.",
+    "names": [
+      "Atoll",
+      "Skerry",
+      "Lagoon",
+      "Isola",
+      "Shoals",
+      "Blueway",
+      "Cayes",
+      "Palmera",
+      "Sargasso",
+      "Leeward"
+    ],
+    "alts": [
+      "an aerial view of an island in the middle of the ocean",
+      "aerial photography of a green island",
+      "bird's eye view of islet",
+      "an aerial view of an island in the middle of the ocean",
+      "green and brown island in the middle of blue water",
+      "Aerial view of bridges connecting small islands with houses in the Lofoten archipelago",
+      "green and brown island in the middle of blue sea",
+      "An aerial view of an island in the ocean",
+      "green trees near body of water during daytime",
+      "aerial photography of island surrounded by sea"
+    ]
+  },
+  {
+    "group": "canyon",
+    "direction": "Stone strata",
+    "intro": "Follow the seams of sediment from the rim down to the riverbed.",
+    "names": [
+      "Ochres",
+      "Arroyo",
+      "Caldera",
+      "Umbria",
+      "Ravine",
+      "Bedrock",
+      "Sandsea",
+      "Petrichor",
+      "Vermilion",
+      "Petrus"
+    ],
+    "alts": [
+      "scenery of mountain canyon",
+      "Sunlight illuminates the smooth, wavy sandstone walls of a canyon",
+      "The Grand Canyon, Arizona",
+      "Smooth sandstone curves illuminated by warm light",
+      "Antelope Canyon, Arizona",
+      "landscape photography of canyp",
+      "brown rock formation during daytime",
+      "Swirling rock formations with warm light filtering through",
+      "a narrow slot in the side of a canyon",
+      "Light streams through a narrow sandstone canyon"
+    ]
+  },
+  {
+    "group": "grove",
+    "direction": "Tree rings",
+    "intro": "Read one year at a time from the centre of a tree to the bark.",
+    "names": [
+      "Lichen",
+      "Fernwood",
+      "Ashwood",
+      "Mossbank",
+      "Hemlock",
+      "Sequoia",
+      "Verdure",
+      "Larch",
+      "Aspen",
+      "Juniper"
+    ],
+    "alts": [
+      "Misty forest with ancient, gnarled trees and green grass",
+      "Misty evergreen forest with tall trees",
+      "Misty forest valley with mountains in background",
+      "A dirt path winding through a dense forest filled with thick grey fog",
+      "green pine trees during daytime",
+      "silhouette of trees covered by fog",
+      "green trees on forest during daytime",
+      "Sunlight streams through trees onto a field of wildflowers",
+      "green leafed trees during daytime",
+      "Sunlight streams through trees onto a field of purple flowers"
+    ]
+  },
+  {
+    "group": "brutal",
+    "direction": "Concrete halftones",
+    "intro": "A wall of concrete breaks apart into an orderly field of ink dots.",
+    "names": [
+      "Pylon",
+      "Brut",
+      "Noire",
+      "Bloc",
+      "Grille",
+      "Cast",
+      "Forme",
+      "Dalle",
+      "Lintel",
+      "Slab"
+    ],
+    "alts": [
+      "A white geometric building facade with jagged peaks against a deep blue sky",
+      "A black and white photo of a walkway",
+      "Geometric concrete stairs cast shadows in sunlight",
+      "gray concrete monolith",
+      "Concrete ceiling with square skylights and a central hanging structure",
+      "3D artwork illustration",
+      "a black and white photo of a tall building",
+      "Modern brutalist building with large glass windows and stone facade",
+      "a black and white photo of a building",
+      "Modern concrete building with a palm tree"
+    ]
+  },
+  {
+    "group": "flora",
+    "direction": "Botanical duotones",
+    "intro": "Two inks separate the veins of a leaf from the light passing through it.",
+    "names": [
+      "Sorrel",
+      "Chloris",
+      "Lobelia",
+      "Carpel",
+      "Bract",
+      "Palma",
+      "Irisleaf",
+      "Verbena",
+      "Petiole",
+      "Linnea"
+    ],
+    "alts": [
+      "green leaf",
+      "A pink rose with a bud on a white background",
+      "shallow photography of leaves",
+      "White flowers bloom against a pale blue sky",
+      "green leaf plant",
+      "Pressed green leaves arranged on a pale background",
+      "pink and white flower painting",
+      "Three pink roses with green leaves on a white background",
+      "zz plant stem against white background",
+      "Colorful flowers and leaves floating against a blue background"
+    ]
+  },
+  {
+    "group": "chrome",
+    "direction": "Offset colour",
+    "intro": "Slide the colour plates apart. A parked car picks up a little speed.",
+    "names": [
+      "Octane",
+      "Futura",
+      "Berlina",
+      "Corsa",
+      "Motorik",
+      "Coupé",
+      "Coachwork",
+      "Roadster",
+      "Rallye",
+      "Taillight"
+    ],
+    "alts": [
+      "An orange Dodge Challenger on a gravel road before a dark mountain slope",
+      "Vintage cream car parked on a desert road",
+      "A black Chevrolet Impala with glowing headlights parked on an asphalt lot",
+      "Classic two-tone car parked on a city street",
+      "A red vintage Ford Mustang parked before ornate black and gold iron gates",
+      "A red vintage Ford Mustang parked on a dirt path among tall pine trees",
+      "A classic red car parked on a city street",
+      "black muscle car on road during sunset",
+      "A classic turquoise convertible car driving on a road",
+      "greyscale photo of classic vehicle on ground"
+    ]
+  },
+  {
+    "group": "metro",
+    "direction": "Neon solarisation",
+    "intro": "Reverse the brightest signs until the shadows become the light source.",
+    "names": [
+      "Midtown",
+      "Shibuya",
+      "Nocturne",
+      "Uptown",
+      "Taxicab",
+      "Lightbox",
+      "Latehour",
+      "Vespertine",
+      "Afterglow",
+      "Sodium"
+    ],
+    "alts": [
+      "Cityscape with illuminated tower reflecting at night",
+      "A sprawling cityscape illuminated by countless lights at night",
+      "A busy street in Shinjuku at night with neon signs and a tall hotel",
+      "Vast cityscape illuminated at night with distant glowing tower",
+      "lighted Chinese lantern",
+      "Vibrant city street at night with numerous illuminated neon signs",
+      "cars parked on street in between buildings during night time",
+      "Blurry abstract streaks of colorful lights at night",
+      "multicolored hallway",
+      "Cityscape at night with glowing buildings and traffic"
+    ]
+  },
+  {
+    "group": "facade",
+    "direction": "Folded architecture",
+    "intro": "Fold the elevation along a moving axis and a second building appears.",
+    "names": [
+      "Portico",
+      "Mullion",
+      "Eaves",
+      "Cornice",
+      "Soffit",
+      "Pilaster",
+      "Cladding",
+      "Dormer",
+      "Bevel",
+      "Parapet"
+    ],
+    "alts": [
+      "gray and black architectural design",
+      "Modern building facade with many windows reflecting the blue sky",
+      "An office building in Memphis with symmetrical gray textured walls and double windows",
+      "An ornate building illuminated at dusk with a purple sky",
+      "modern glass building at dusk with light trails",
+      "ground shot of beige concrete building",
+      "A pale pink building facade with white columns and ornate window moldings",
+      "low angle photo of beige concrete building under cloudy sky",
+      "A neoclassical building with white tiled facade and columns in warm golden light",
+      "Three white fluted columns in front of a building with wooden framed windows"
+    ]
+  },
+  {
+    "group": "wing",
+    "direction": "Flight etchings",
+    "intro": "Fine strokes gather in the shadows and lift away at the edge of a wing.",
+    "names": [
+      "Skylark",
+      "Serein",
+      "Vireo",
+      "Rookery",
+      "Curlew",
+      "Swiftlet",
+      "Osprey",
+      "Lapwing",
+      "Linnet",
+      "Gannet"
+    ],
+    "alts": [
+      "low angle photography of flock of silhouette of bird illustration",
+      "A flock of birds flying in the sky",
+      "low-angle photography of brown bird",
+      "A flock of birds flying against a clear sky",
+      "white and black bird flying during daytime",
+      "A flock of Canada geese flying in formation against a pale sky",
+      "Many birds flying in a cloudy sky",
+      "flock of birds flying under white clouds during daytime",
+      "Three seagulls flying in a cloudy sky",
+      "blue and white bird flying on green grass during daytime"
+    ]
+  },
+  {
+    "group": "arcaa",
+    "direction": "Camera lenses",
+    "intro": "Camera lenses",
+    "names": [
+      "Focal",
+      "Prime",
+      "Daito",
+      "Viis",
+      "Ultra",
+      "Maven",
+      "Strata",
+      "Optic",
+      "Split",
+      "Range"
+    ],
+    "alts": [
+      "flat lay photography of black Sony DSLR camera on black surface",
+      "A hand holding a black camera with a large zoom lens",
+      "black Canon DSLR camera beside camera lens",
+      "Island viewed through a camera lens with ocean",
+      "Close-up of a camera lens with reflection",
+      "black and white round light",
+      "black camera lens on brown wooden table",
+      "clear glass round ornament on white surface",
+      "A clear bubble floats against a dark background",
+      "A grid of colorful, reflective spheres creating a vibrant pattern"
+    ]
+  },
+  {
+    "group": "arcab",
+    "direction": "Studio speakers",
+    "intro": "Studio speakers",
+    "names": [
+      "Decibel",
+      "Boom",
+      "Erira",
+      "Chorus",
+      "Enose",
+      "Duo",
+      "Emaken",
+      "Vox",
+      "Tone",
+      "Cassette"
+    ],
+    "alts": [
+      "black and gray speakers on brown wooden table",
+      "A bunch of speakers are stacked on top of each other",
+      "Concentric circles on a dark background",
+      "black and brown round speaker",
+      "black speaker on table",
+      "Wall of speakers with blue lighting",
+      "black and gray speaker on brown wooden table",
+      "A modern podium with a microphone on a stage",
+      "black jbl portable speaker on brown wooden table",
+      "black and brown bookshelf speaker on black surface"
+    ]
+  },
+  {
+    "group": "arcac",
+    "direction": "Wristwatches",
+    "intro": "Wristwatches",
+    "names": [
+      "Osela",
+      "Tena",
+      "Renu",
+      "Ciear",
+      "Second",
+      "Koano",
+      "Else",
+      "Hours",
+      "Winder",
+      "Steel"
+    ],
+    "alts": [
+      "A hanging silver pocket watch on a black background",
+      "A close-up of a luxury chronograph wristwatch",
+      "round silver-colored Fossil chronograph watch at 9:22 with brown leather band",
+      "A gold pocket watch hanging from a chain",
+      "black and silver chronograph watch",
+      "A close-up of a gold and silver watch",
+      "round silver-colored Rolex analog watch with link band",
+      "round silver-colored Tissot chronograph watch",
+      "black and silver round analog watch",
+      "A Festina wristwatch on a rocky outcrop against a warm orange sky"
+    ]
+  },
+  {
+    "group": "arcad",
+    "direction": "Table lamps",
+    "intro": "Table lamps",
+    "names": [
+      "Beam",
+      "Sconce",
+      "Mushroom",
+      "Tilt",
+      "Habitat",
+      "Hood",
+      "Amber",
+      "Column",
+      "Table",
+      "Rene"
+    ],
+    "alts": [
+      "gray balanced-arm lamp on brown wooden table",
+      "A modern lamp with a wooden base glows softly",
+      "black laptop computer on brown wooden table",
+      "A wooden nightstand with a lamp and plant",
+      "red and silver table lamp",
+      "gold table almp",
+      "A white lamp sits on a wooden nightstand",
+      "gray laptop computer turned on",
+      "A modern wooden lamp with a glowing wavy light strip",
+      "black wooden desk and brown desk lamp"
+    ]
+  },
+  {
+    "group": "arcae",
+    "direction": "Turntables",
+    "intro": "Turntables",
+    "names": [
+      "Record",
+      "Needle",
+      "Oriie",
+      "Belt",
+      "Revolve",
+      "Spiral",
+      "Slip",
+      "Platter",
+      "Analog",
+      "Scratch"
+    ],
+    "alts": [
+      "black turntable on brown wooden table",
+      "Black headphones resting against a row of vintage vinyl record albums",
+      "black and blue turntable",
+      "Abstract circular design with colorful dots and geometric shapes",
+      "A watch with motion blur on a dark surface",
+      "white usb cable on white paper",
+      "a close up of a red record on a black surface",
+      "A vinyl record spinning on a turntable",
+      "grey and black metal tool",
+      "a black record on a white background"
+    ]
+  },
+  {
+    "group": "arcaf",
+    "direction": "Headphones",
+    "intro": "Headphones",
+    "names": [
+      "Listen",
+      "Nian",
+      "Cush",
+      "Pulse",
+      "Stereo",
+      "Irasa",
+      "Viso",
+      "Mix",
+      "Rhythm",
+      "Kaito"
+    ],
+    "alts": [
+      "flatlay photography of wireless headphones",
+      "Cream colored headphones resting on an open book",
+      "black wireless headphones on white table",
+      "Black headphones with lemon slices over the ear cups on a pink background",
+      "gold Beats wireless headphones",
+      "black wireless headphones between Apple Keyboard and Apple Magic Mouse on white surface",
+      "A modern desk setup with laptop and books",
+      "Shiny metallic head with circuit board patterns",
+      "pink and white wireless headphones",
+      "black and silver headphones on white surface"
+    ]
+  },
+  {
+    "group": "arcag",
+    "direction": "Espresso makers",
+    "intro": "Espresso makers",
+    "names": [
+      "Steam",
+      "Tamp",
+      "Crema",
+      "Doppio",
+      "Roast",
+      "Milk",
+      "Near",
+      "Ritual",
+      "Remilo",
+      "Viore"
+    ],
+    "alts": [
+      "Espresso dripping from a metal portafilter into a yellow cup",
+      "Fresh espresso pouring into a glass",
+      "black and silver coffee maker",
+      "Espresso pouring into a small glass cup",
+      "clear drinking glass with brown liquid on silver and black espresso machine",
+      "Espresso dripping into a porcelain mug from a steel machine",
+      "Espresso pouring from a coffee machine",
+      "white ceramic cup on brown wooden table",
+      "Espresso machine brewing coffee with starbucks beans",
+      "espresso cups on espresso maker"
+    ]
+  },
+  {
+    "group": "arcah",
+    "direction": "Film cameras",
+    "intro": "Film cameras",
+    "names": [
+      "Snap",
+      "Flash",
+      "Roll",
+      "Shutter",
+      "Exposure",
+      "Silver",
+      "Grain",
+      "Click",
+      "Niaor",
+      "Film"
+    ],
+    "alts": [
+      "black and gray Canon camera on white surface",
+      "Medium format camera focused on rippling water",
+      "two reels",
+      "Hand holding a vintage yashica camera",
+      "black and gray film camera near printed photos",
+      "A vintage silver and black Canon rangefinder camera on a plain white background",
+      "black and silver vintage camera",
+      "Black digital camera on a table",
+      "black and gray video camera",
+      "Hand holding vintage camera with scenic forest background"
+    ]
+  },
+  {
+    "group": "arcai",
+    "direction": "Perfume bottles",
+    "intro": "Perfume bottles",
+    "names": [
+      "Lenor",
+      "Petal",
+      "Rain",
+      "Jasmine",
+      "Clove",
+      "Smoke",
+      "Powder",
+      "Unais",
+      "Musk",
+      "Essence"
+    ],
+    "alts": [
+      "A clear glass perfume bottle with black cap",
+      "a black and white photo of a bottle of prada",
+      "black and gold perfume bottle",
+      "calvin klein one perfume bottle",
+      "Bottles of skincare products displayed on shelves",
+      "Bottles of perfume displayed on a wooden counter and shelves",
+      "pink and silver perfume bottle",
+      "three green and pink bottles on black textile",
+      "grayscale photo of perfume bottles",
+      "clear glass bottle on white table"
+    ]
+  },
+  {
+    "group": "arcaj",
+    "direction": "Mechanical keyboards",
+    "intro": "Mechanical keyboards",
+    "names": [
+      "Strike",
+      "Type",
+      "Tab",
+      "Blank",
+      "Enter",
+      "Escape",
+      "Key",
+      "Visa",
+      "Chord",
+      "Command"
+    ],
+    "alts": [
+      "black and orange computer keyboard",
+      "Close-up of a white mechanical keyboard with blue switches",
+      "closeup photo of computer keyboard",
+      "A mechanical keyboard with white, teal, and coral keycaps",
+      "a black and white keyboard with red keys",
+      "Close-up of a modern mechanical keyboard with orange keycap",
+      "yellow and white computer keyboard",
+      "Close-up of a mechanical keyboard with grey keycaps",
+      "white green and blue computer keyboard",
+      "Close-up of a mechanical keyboard with gray and red keys"
+    ]
+  },
+  {
+    "group": "arcba",
+    "direction": "Ice passage",
+    "intro": "Ice passage",
+    "names": [
+      "Alusa",
+      "Fjord",
+      "Thaw",
+      "Leoe",
+      "Capsize",
+      "Icefall",
+      "Remies",
+      "Enoes",
+      "Narrow",
+      "Breakup"
+    ],
+    "alts": [
+      "a large iceberg floating in the water",
+      "Icebergs floating in a calm blue ocean under clear sky",
+      "a large iceberg floating in the middle of a body of water",
+      "photo of iceberg",
+      "Arch shaped iceberg floating in the ocean",
+      "glacier near body of water",
+      "A large blue iceberg floats in calm ocean waters",
+      "ice berg beside river",
+      "Abstract pattern of ice with dark water pockets",
+      "white ice on body of water during daytime"
+    ]
+  },
+  {
+    "group": "arcbb",
+    "direction": "Sandstone vaults",
+    "intro": "Sandstone vaults",
+    "names": [
+      "Cieso",
+      "Fireline",
+      "Freva",
+      "Canyon",
+      "Echoes",
+      "Rift",
+      "Passage",
+      "Enois",
+      "Reila",
+      "Sunwell"
+    ],
+    "alts": [
+      "Antelope Canyon",
+      "Antelope Canyon",
+      "Vibrant orange and red slot canyon with light from above",
+      "brown rock formation under blue sky during daytime",
+      "Winding sandstone canyon walls with blue sky",
+      "brown and red wallpaper",
+      "Inside a sandstone canyon with flowing curves",
+      "Arizona cave",
+      "starry sky through slot canyon walls",
+      "brown and black rock formation"
+    ]
+  },
+  {
+    "group": "arcbc",
+    "direction": "Silent pines",
+    "intro": "Silent pines",
+    "names": [
+      "Avar",
+      "Mists",
+      "Shadow",
+      "Fogline",
+      "Trunks",
+      "Forest",
+      "Underwood",
+      "Arken",
+      "Kaimi",
+      "Wolf"
+    ],
+    "alts": [
+      "Dense evergreen trees emerging from thick grey mist on a mountain slope",
+      "A dark, overgrown forest path with gnarled trees",
+      "flowing river between tall trees",
+      "Misty forest path surrounded by tall evergreen trees",
+      "photography of forest",
+      "bare trees on forest during daytime",
+      "gray wooden house covered by fog",
+      "A dark, misty forest path leads into shadows",
+      "gray road in between trees in grayscale photography",
+      "a black and white photo of a dark forest"
+    ]
+  },
+  {
+    "group": "arcbd",
+    "direction": "Blue hour",
+    "intro": "Blue hour",
+    "names": [
+      "Violet",
+      "Dusk",
+      "Azur",
+      "Eclipse",
+      "Comet",
+      "Unata",
+      "Fade",
+      "Leono",
+      "Summer",
+      "Twilight"
+    ],
+    "alts": [
+      "green trees and mountains under white clouds",
+      "a dark blue sky over the ocean at night",
+      "Dusk settles over a coastal town with lights twinkling",
+      "birds eye photograph of high rise buildings",
+      "aerial photography of buildings",
+      "Dark mountain silhouettes against a colorful twilight sky",
+      "Blurred view of a blue sky with streaks",
+      "Mountains above clouds at dusk with a sliver of moon",
+      "green grass field under blue sky during daytime",
+      "A lone streetlamp glows against a dusky sky"
+    ]
+  },
+  {
+    "group": "arcbe",
+    "direction": "Lava fields",
+    "intro": "Lava fields",
+    "names": [
+      "Trise",
+      "Scoria",
+      "Lava",
+      "Triko",
+      "Crust",
+      "Mois",
+      "Melt",
+      "Maa",
+      "Valero",
+      "Daisa"
+    ],
+    "alts": [
+      "Volcano erupting smoke above clouds at sunset",
+      "brown rocky mountain under gray sky",
+      "black and brown rock formation",
+      "white and orange lightning on sky",
+      "red and black abstract painting",
+      "Fiery lava erupts from a volcano during an eruption",
+      "red and black abstract painting",
+      "Volcano erupting with molten lava and smoke",
+      "Fiery lava erupting from a volcano at night",
+      "Abstract fiery orange and black swirling pattern"
+    ]
+  },
+  {
+    "group": "arcbf",
+    "direction": "Open ocean",
+    "intro": "Open ocean",
+    "names": [
+      "Tides",
+      "Seafoam",
+      "Surface",
+      "Deep",
+      "Osevo",
+      "Valela",
+      "Ciero",
+      "Riptide",
+      "Sound",
+      "Below"
+    ],
+    "alts": [
+      "landscape photography of waves and clouds",
+      "bird's-eye view of sea waves",
+      "ocean wave during daytime",
+      "photo og calm body of water",
+      "time lapse photography of body of water",
+      "A large ocean wave crests and breaks",
+      "A turbulent blue ocean wave with white sea foam swirling in dark water",
+      "choppy ocean waves with foam",
+      "Waves crashing on a deep blue ocean",
+      "landscape photography of ocean"
+    ]
+  },
+  {
+    "group": "arcbg",
+    "direction": "Alpine rail",
+    "intro": "Alpine rail",
+    "names": [
+      "Northbound",
+      "Depart",
+      "Erien",
+      "Vioie",
+      "Alo",
+      "Curves",
+      "Oriair",
+      "Alpine",
+      "Crossing",
+      "Mile"
+    ],
+    "alts": [
+      "yellow train on rail tracks during daytime",
+      "red and white train on rail near body of water during daytime",
+      "white train with the distance of mountain during daytime",
+      "orange train between fall trees",
+      "red and white train near trees during daytime",
+      "train near mountain range",
+      "approaching red train across mountains",
+      "red train near lake",
+      "red train near mountain",
+      "red and white train"
+    ]
+  },
+  {
+    "group": "arcbh",
+    "direction": "Salt flats",
+    "intro": "Salt flats",
+    "names": [
+      "Mirror",
+      "Miora",
+      "Distance",
+      "Cieli",
+      "Unau",
+      "Flats",
+      "Rinsa",
+      "Horizon",
+      "Evaporate",
+      "Solar"
+    ],
+    "alts": [
+      "brown mountain near body of water during daytime",
+      "a couple of boats on water",
+      "dry soil under white clouds and blue sky at daytime",
+      "Cactus plants on rocky ground overlooking a vast salt flat",
+      "Tall saguaro cactus against a desert landscape at sunset",
+      "a car is parked on the beach at sunset",
+      "A vast, clear blue sky above a shallow, pale lake",
+      "Volcano with a reddish-purple summit under a clear blue sky",
+      "blue sky and white clouds over calm sea",
+      "city skyline across green mountain during daytime"
+    ]
+  },
+  {
+    "group": "arcbi",
+    "direction": "Night drive",
+    "intro": "Night drive",
+    "names": [
+      "Nightfall",
+      "Motion",
+      "Headlight",
+      "Valene",
+      "Traffic",
+      "Haze",
+      "Freeway",
+      "Vino",
+      "Exit",
+      "Niaro"
+    ],
+    "alts": [
+      "Abstract long exposure light trails in vibrant shades of blue, pink, and orange",
+      "Light streaks against a dark background",
+      "timelapse photography",
+      "Abstract streaks of light at night",
+      "blue and red illusion clip art",
+      "high-angle photography of road at nighttime",
+      "Horizontal streaks of neon purple and blue light against a dark background",
+      "time lapsed photography of yellow light",
+      "gray asphalt road between brown mountains during daytime",
+      "timelapse on road"
+    ]
+  },
+  {
+    "group": "arcbj",
+    "direction": "Into orbit",
+    "intro": "Into orbit",
+    "names": [
+      "Apogee",
+      "Dawn",
+      "Void",
+      "Cosmos",
+      "Aurora",
+      "Redshift",
+      "Gravitas",
+      "Blackout",
+      "Cadence",
+      "Triren"
+    ],
+    "alts": [
+      "Starry night sky over a desert landscape with rock formations",
+      "astronaut in spacesuit floating in space",
+      "photo of outer space",
+      "Rock arch under a starry night sky",
+      "view of Earth and satellite",
+      "starry sky",
+      "black hole galaxy illustration",
+      "The Milky Way galaxy glowing brightly above a dark silhouetted mountain range",
+      "Milky way arching over a rocky mountain path",
+      "A black hole with an accretion disk"
+    ]
+  },
+  {
+    "group": "arcca",
+    "direction": "Circuit racing",
+    "intro": "Circuit racing",
+    "names": [
+      "Rinie",
+      "Callum",
+      "Beatriz",
+      "Avery",
+      "Remy",
+      "Dante",
+      "Luca",
+      "Kenji",
+      "Jade",
+      "Tomas"
+    ],
+    "alts": [
+      "A race car is driving on the track",
+      "Formula 1 race cars speeding around a track",
+      "Formula 1 race car on track with trees background",
+      "A black race car on a track with red and blue painted curbs",
+      "Close-up of a silver formula 1 car nose cone",
+      "Race car speeding on track with motion blur",
+      "A black and white photo of a racing car",
+      "A formula 1 race car with marlboro branding",
+      "yellow and black f 1 car on road during daytime",
+      "a black and yellow race car in the dark"
+    ]
+  },
+  {
+    "group": "arccb",
+    "direction": "Snowboard cross",
+    "intro": "Snowboard cross",
+    "names": ["Ari", "Zara", "Axel", "Liv", "Eli", "Jules", "Maar", "Nico", "Mika", "Sven"],
+    "alts": [
+      "brown trees on snow covered ground during daytime",
+      "a park covered in snow next to trees",
+      "snow covered field near trees under white clouds and blue sky during daytime",
+      "a snow covered path in a park with lots of trees",
+      "snow covered trees under white sky",
+      "cable cars over snow covered mountain",
+      "a snow covered park with trees and benches",
+      "snow covered field and trees during daytime",
+      "snow-covered curved bench, ground, and hedge",
+      "a snow covered field next to a row of pine trees"
+    ]
+  },
+  {
+    "group": "arccc",
+    "direction": "Road cycling",
+    "intro": "Road cycling",
+    "names": ["Noel", "Ines", "Ana", "Elio", "Rafa", "Bram", "Celine", "Adria", "Hugo", "Mae"],
+    "alts": [
+      "black road bike",
+      "A cyclist rides on a winding road through a forest",
+      "Cyclist riding a bicycle on a road",
+      "black road bike against wooden wall",
+      "gray bike",
+      "A white road bike with black wheels and two water bottles on a grey surface",
+      "black and blue mountain bike on brown dirt road during daytime",
+      "a bike parked in front of a black wall",
+      "Cyclists racing in front of a modern brick building",
+      "Cyclists in a race on a sunny day"
+    ]
+  },
+  {
+    "group": "arccd",
+    "direction": "Open water",
+    "intro": "Open water",
+    "names": ["Nadia", "Ian", "Jae", "Unaca", "Livia", "Clara", "Noa", "Matias", "Kai", "Covi"],
+    "alts": [
+      "a row of boats floating on top of a body of water",
+      "Two lane markers dividing blue water with different surface textures in an outdoor pool",
+      "text",
+      "Blue swimming pool water with a lane rope and ladder",
+      "Turquoise mosaic tiles lining a swimming pool with sunlight casting shadows on the floor",
+      "Swimmers in caps and goggles training in an indoor pool with lane markers",
+      "black and white abstract painting",
+      "Outdoor swimming pool with lanes and diving blocks",
+      "Swimmer with orange cap races in a pool",
+      "swimming pool close-up photography"
+    ]
+  },
+  {
+    "group": "arcce",
+    "direction": "Skateboarding",
+    "intro": "Skateboarding",
+    "names": ["Lex", "Asa", "Flovi", "Skye", "Dani", "Orato", "Paz", "Ziggy", "Juno", "Ash"],
+    "alts": [
+      "a group of skateboard ramps covered in graffiti",
+      "Skatepark with ramps and blue sky with clouds",
+      "gray concrete skate park near bridge",
+      "bare trees near graffiti wall",
+      "a black and white photo of a skateboard ramp",
+      "Skateboarder performs trick in a park setting",
+      "Two skateboards with detroit michigan text",
+      "Skateboards and memorabilia displayed on shelves",
+      "white and red wall with white and red metal door",
+      "three assorted-color fingerboards"
+    ]
+  },
+  {
+    "group": "arccf",
+    "direction": "Trail running",
+    "intro": "Trail running",
+    "names": ["Hana", "Ravi", "Rosa", "Ellis", "Kira", "Ren", "Theo", "Soren", "Leon", "Yuna"],
+    "alts": [
+      "A lone runner on a shaded forest path",
+      "A narrow hiking trail winding up a grassy slope toward jagged rocky peaks",
+      "pathway between trees",
+      "A stone path winding through pink flowers towards majestic mountains",
+      "green grass field near snow covered mountain during daytime",
+      "A winding path leads through green mountains to jagged peaks",
+      "a sign pointing in different directions on a trail",
+      "green grass field near mountain during daytime",
+      "A winding path ascends a foggy, tree-covered mountain",
+      "green grass field near rocky mountain under blue sky during daytime"
+    ]
+  },
+  {
+    "group": "arccg",
+    "direction": "Tennis",
+    "intro": "Tennis",
+    "names": ["Mara", "Ida", "Ezra", "Victor", "Flynn", "Tess", "Mira", "Logan", "Timo", "Freya"],
+    "alts": [
+      "shallow focus photography of tennis ball",
+      "A bright yellow tennis ball rests on a blue court",
+      "A yellow tennis ball rests on a clay court",
+      "Hand holding tennis racket hitting yellow ball",
+      "A single tennis ball rests on wooden planks",
+      "a tennis ball on a table",
+      "tennis ball on tennis court",
+      "green tennis ball on green grass field during daytime",
+      "green tennis ball on ground",
+      "A bright yellow tennis ball between two black tennis rackets on a dark surface"
+    ]
+  },
+  {
+    "group": "arcch",
+    "direction": "Alpine skiing",
+    "intro": "Alpine skiing",
+    "names": ["Selma", "Milo", "Nina", "Heidi", "Lars", "Otto", "Faye", "Emil", "Elise", "Annana"],
+    "alts": [
+      "Snowy mountains above fog with light trails",
+      "white sand under blue sky during daytime",
+      "Freshly groomed ski slope with mountain landscape",
+      "snow covered field during day",
+      "Ski lift station on a snowy hill",
+      "Skiers on a snowy mountain slope under a blue sky",
+      "red and white snow covered road during daytime",
+      "Ski lift chair moving over snowy slope with trees",
+      "brown wooden houses",
+      "village near snow mountain"
+    ]
+  },
+  {
+    "group": "arcci",
+    "direction": "Velodrome",
+    "intro": "Velodrome",
+    "names": ["Gabi", "Dean", "Ivo", "Amara", "Niko", "Quentin", "Tessa", "Ruben", "Sara", "Owen"],
+    "alts": [
+      "black and gray city bicycle",
+      "a bicycle parked in front of a blue wall",
+      "brown concrete building",
+      "a night view of a building with a curved roof",
+      "two cyclist on road near stadium at daytime",
+      "brown concrete building under blue sky during daytime",
+      "a close up of a building with a blue sky in the background",
+      "a yellow bicycle leaning against a blue wall",
+      "a bicycle leaning against a wall with a sign on it",
+      "a yellow bike parked next to a red and blue chair"
+    ]
+  },
+  {
+    "group": "arccj",
+    "direction": "Surfing",
+    "intro": "Surfing",
+    "names": ["Kei", "Aria", "Santi", "Zane", "Sage", "Tui", "Cruz", "Keanu", "Isla", "Triri"],
+    "alts": [
+      "Surfboards of various colors and sizes displayed vertically",
+      "Three colorful surfboards stand against a rustic fence",
+      "blue and white metal chain",
+      "blue body of water during daytime",
+      "black and white stripe shirt on vehicle window",
+      "A large ocean wave breaking with spray",
+      "long exposure photography of body of water",
+      "Abstract motion blur of ocean waves crashing on shore",
+      "hole center of twirl water",
+      "time lapse photography of ocean waves"
+    ]
+  },
+  {
+    "group": "arcda",
+    "direction": "Silk cloth",
+    "intro": "Silk cloth",
+    "names": [
+      "Drape",
+      "Enono",
+      "Silk",
+      "Valevo",
+      "Weave",
+      "Cloth",
+      "Emaor",
+      "Elina",
+      "Thread",
+      "Violo"
+    ],
+    "alts": [
+      "white textile on brown wooden table",
+      "Soft folds of white silk fabric with a smooth and lustrous surface",
+      "A light beige textured fabric with a grid pattern",
+      "draped white silk fabric folds",
+      "Soft folds of cream colored satin fabric with smooth highlights and deep shadows",
+      "A close up view of a white fabric",
+      "pink textile in close up photography",
+      "red textile",
+      "pink textile in close up photography",
+      "a close up view of a teal colored fabric"
+    ]
+  },
+  {
+    "group": "arcdb",
+    "direction": "Wave tank",
+    "intro": "Wave tank",
+    "names": [
+      "Daica",
+      "Nikovi",
+      "Rainpool",
+      "Splash",
+      "Break",
+      "Wake",
+      "Selel",
+      "Fluid",
+      "Still",
+      "Drop"
+    ],
+    "alts": [
+      "Rippling blue ocean water with gentle waves across the surface",
+      "Clear water with shimmering light patterns and a tiny fish",
+      "Sunlight refracting through clear blue water onto a sandy seabed",
+      "Calm ocean water with gentle ripples",
+      "blue ocean",
+      "Dark, rippling water with small waves on the surface",
+      "Dark blue water with gentle ripples and soft golden light reflections",
+      "Deep blue ocean water with gentle ripples and small waves",
+      "a close up of a blue water surface",
+      "Rippling blue water surface with tiled pattern below"
+    ]
+  },
+  {
+    "group": "arcdc",
+    "direction": "Orbit field",
+    "intro": "Orbit field",
+    "names": [
+      "Iraes",
+      "Chaos",
+      "Ezren",
+      "Swarm",
+      "Quasar",
+      "Gravity",
+      "Mass",
+      "Leako",
+      "Arso",
+      "Renken"
+    ],
+    "alts": [
+      "A spiral galaxy in a starry night sky",
+      "A distant galaxy surrounded by countless stars",
+      "The stars and galaxy as seen from Rocky Mountain National Park",
+      "A glowing full moon in a dark, starry night sky",
+      "galaxy with starry night",
+      "a purple and blue spiral shaped object with stars in the background",
+      "silhouette photo of mountain during night time",
+      "Colorful nebula with bright stars in deep space",
+      "a very large star in the middle of the sky",
+      "The Horsehead Nebula glowing in golden light among scattered stars in deep space"
+    ]
+  },
+  {
+    "group": "arcdd",
+    "direction": "Collision table",
+    "intro": "Collision table",
+    "names": [
+      "Carom",
+      "Chalk",
+      "Inali",
+      "Breaker",
+      "Teken",
+      "Cue",
+      "Spin",
+      "Rebound",
+      "Corner",
+      "Side"
+    ],
+    "alts": [
+      "billiard balls on billiard table",
+      "Billiard balls racked on a green felt table",
+      "A rack of colorful numbered billiard balls arranged in a wooden triangle",
+      "billiard balls on billiard table",
+      "A green pool table with balls and cues",
+      "Close-up of billiard balls with number eleven prominent",
+      "a pool table with a rack of pool balls and cues",
+      "Three billiard balls on a green felt table",
+      "a pool table with balls on it",
+      "A pile of colorful plastic balls"
+    ]
+  },
+  {
+    "group": "arcde",
+    "direction": "Spring array",
+    "intro": "Spring array",
+    "names": [
+      "Kaire",
+      "Tension",
+      "Elastic",
+      "Bounce",
+      "Stretch",
+      "Pull",
+      "Force",
+      "Nees",
+      "Vioren",
+      "Load"
+    ],
+    "alts": [
+      "A white coil spring against a dark background",
+      "gray and black shock absorber close-up photography",
+      "Black and white photograph of a bunch of metal bars",
+      "A 3D render of an orange coiled spring shaped into a torus on a black background",
+      "gray metal spring on yellow and green textile",
+      "black metal tool in grayscale photography",
+      "brass coil spring",
+      "Close-up of a metal spring mechanism with blurred motion",
+      "Raindrops cling to a metal chain and spring outdoors",
+      "Two carabiners attached to green ropes"
+    ]
+  },
+  {
+    "group": "arcdf",
+    "direction": "Hanging chains",
+    "intro": "Hanging chains",
+    "names": [
+      "Chain",
+      "Link",
+      "Ele",
+      "Hang",
+      "Swing",
+      "Valeia",
+      "Eriair",
+      "Flex",
+      "Weight",
+      "Rope"
+    ],
+    "alts": [
+      "used gray steel chain",
+      "Transparent chain links with rainbow refractions on black",
+      "a close up of a chain with a sky in the background",
+      "Chains casting shadows on an orange textured surface",
+      "a close up of a metal chain with a blurry background",
+      "brown metal chain with white background",
+      "Two green ropes tied together with a knot",
+      "grey metal chain in close up photography",
+      "A metallic chain against a dark background",
+      "black chain"
+    ]
+  },
+  {
+    "group": "arcdg",
+    "direction": "Flock study",
+    "intro": "Flock study",
+    "names": [
+      "Formation",
+      "Flight",
+      "Murmur",
+      "Unity",
+      "Maen",
+      "Miois",
+      "Gather",
+      "Soar",
+      "Swifts",
+      "Sweep"
+    ],
+    "alts": [
+      "a large flock of birds flying over a field",
+      "A flock of birds flying in a cloudy sky",
+      "A flock of birds flies through cloudy skies",
+      "white bird",
+      "a large flock of birds flying over a body of water",
+      "A flock of birds flying in a cloudy sky",
+      "flock of birds flying under blue sky during daytime",
+      "flock of birds flying on sky during daytime",
+      "A flock of seagulls flying through a blue sky",
+      "flock of soaring birds on body of water"
+    ]
+  },
+  {
+    "group": "arcdh",
+    "direction": "Sand dunes",
+    "intro": "Sand dunes",
+    "names": ["Riki", "Wind", "Sin", "Siie", "Silt", "Alues", "Beach", "Slope", "Emavi", "Pour"],
+    "alts": [
+      "Abstract patterns of wet sand on a beach",
+      "Windblown ripples in fine golden sand forming organic flowing patterns",
+      "Fine beige sand with subtle ripples and soft shadows across the surface",
+      "Rippled sand dunes under a pale blue sky",
+      "Rippled white sand under clear blue ocean water",
+      "a blurry photo of a sand dune",
+      "Rippled patterns in fine beige sand on a beach",
+      "Golden desert dunes under a clear blue sky",
+      "desert under white sky during daytime",
+      "Golden sand dunes with sparse green vegetation and shadows"
+    ]
+  },
+  {
+    "group": "arcdi",
+    "direction": "Magnetic flux",
+    "intro": "Magnetic flux",
+    "names": [
+      "Polarity",
+      "Dailo",
+      "Nikoko",
+      "Lines",
+      "Magnet",
+      "Joel",
+      "Attract",
+      "Repel",
+      "Annako",
+      "Charge"
+    ],
+    "alts": [
+      "Aurora borealis illuminates dark night sky over ocean and cliffs",
+      "Aurora borealis over a snowy forest landscape with pine trees",
+      "northern light at night",
+      "green aurora lights during night time",
+      "Aurora borealis over snow-capped mountains and starry sky",
+      "Aurora Borealis",
+      "aurora borealis",
+      "aurora borealis",
+      "Green northern lights reflecting on a calm beach in Flakstad, Norway",
+      "scenery of aurora"
+    ]
+  },
+  {
+    "group": "arcdj",
+    "direction": "Pendulum clock",
+    "intro": "Pendulum clock",
+    "names": [
+      "Time",
+      "Arc",
+      "Beat",
+      "Miota",
+      "Period",
+      "Pivot",
+      "Suspense",
+      "Alen",
+      "Meter",
+      "Clock"
+    ],
+    "alts": [
+      "round black and brown analog clock",
+      "analog clock at 12 am",
+      "Close-up of intricate clockwork gears and roman numerals",
+      "gold and silver round accessory",
+      "brown and black round decor",
+      "Close-up of intricate watch gears and mechanisms",
+      "brass-colored analog clock",
+      "A vintage pocket watch hanging against a black background",
+      "silver and gold bicycle wheel",
+      "close-up photography of white and black clock"
+    ]
+  },
+  {
+    "group": "arcea",
+    "direction": "Iris shutter",
+    "intro": "Iris shutter",
+    "names": ["Focus", "Blink", "Avsa", "Eln", "Lens", "Marren", "Tete", "Riair", "View", "Rotate"],
+    "alts": [
+      "black Canon DSLR camera lens",
+      "six black zoom lenses",
+      "black camera lens",
+      "a close up view of a camera lens",
+      "a close up of a camera lens on a table",
+      "round light in dark room",
+      "a close up of a camera lens",
+      "black camera lens on gray rock",
+      "Close-up of camera lens aperture markings",
+      "Close-up of a camera lens in shadow"
+    ]
+  },
+  {
+    "group": "arceb",
+    "direction": "Jet turbine",
+    "intro": "Jet turbine",
+    "names": [
+      "Jet",
+      "Turbo",
+      "Rotor",
+      "Spline",
+      "Corli",
+      "Whirl",
+      "Exhaust",
+      "Inlet",
+      "Thrust",
+      "Rise"
+    ],
+    "alts": [
+      "black and white airliner turbine",
+      "Black and white view of a spinning jet engine turbine",
+      "gray and yellow industrial machine",
+      "Close-up of a jet engine turbine",
+      "a black and white photo of a jet engine",
+      "a black and white photo of a turbine",
+      "Internal view of a jet engine's turbine and compressor",
+      "white airplane in mid air during daytime",
+      "Close-up of a modern airplane jet engine",
+      "Close-up of jet engine fan blades"
+    ]
+  },
+  {
+    "group": "arcec",
+    "direction": "Solar array",
+    "intro": "Solar array",
+    "names": [
+      "Daybreak",
+      "Umara",
+      "Panel",
+      "Harvest",
+      "Ray",
+      "Bright",
+      "Rinri",
+      "Light",
+      "Valena",
+      "Sun"
+    ],
+    "alts": [
+      "solar panels on green field",
+      "Rows of solar panels under a cloudy sky",
+      "A close up of a solar panel on a building",
+      "Aerial view of a solar panel farm with green grass",
+      "solar panel under blue sky",
+      "black and white solar panels",
+      "Modern building facade with integrated solar panels",
+      "blue solar panel",
+      "Solar panels in a field under a cloudy sky",
+      "solar panels on a roof"
+    ]
+  },
+  {
+    "group": "arced",
+    "direction": "Nautical compass",
+    "intro": "Nautical compass",
+    "names": [
+      "Bearing",
+      "True",
+      "Pilot",
+      "Chart",
+      "Windrose",
+      "Points",
+      "Guide",
+      "Buoy",
+      "Avta",
+      "Mariner"
+    ],
+    "alts": [
+      "A vintage brass compass rests on a dark surface",
+      "round white compass",
+      "Compass rose on a stone surface overlooking landscape",
+      "north, east, west, and south wall decor",
+      "Antique brass compass with open lid on dark surface",
+      "Close-up of a nautical compass showing direction",
+      "shallow focus photo of compass",
+      "silver and black round analog watch",
+      "shallow focus photograph of black and gray compass",
+      "black and white analog watch"
+    ]
+  },
+  {
+    "group": "arcee",
+    "direction": "Wind rotor",
+    "intro": "Wind rotor",
+    "names": ["Gust", "Sail", "Enoca", "Umae", "Pitch", "Viko", "Mill", "Farm", "Vane", "Gusts"],
+    "alts": [
+      "white windmill during daytime",
+      "A windmill on a green hill against a blue sky",
+      "wind turbine emerging from fog at sunrise",
+      "White windmill in green field with yellow dandelions",
+      "windmills on green field under white sky during daytime",
+      "a field of green grass with wind turbines in the background",
+      "A lone wind turbine stands in a dry field",
+      "wind turbines on brown sand under white clouds and blue sky during daytime",
+      "Livermore wind turbines on misty green hills",
+      "a group of windmills on a hill at sunset"
+    ]
+  },
+  {
+    "group": "arcef",
+    "direction": "Vinyl deck",
+    "intro": "Vinyl deck",
+    "names": [
+      "Deck",
+      "Vinyl",
+      "Liaes",
+      "Groove",
+      "Ayan",
+      "Skip",
+      "Disc",
+      "Tonearm",
+      "Play",
+      "Press"
+    ],
+    "alts": [
+      "A wooden media console holding vintage audio equipment on a patterned rug",
+      "Close-up of stacked metal rings in black and white",
+      "black and silver vinyl record",
+      "Colorful vinyl record spines stacked closely together",
+      "Abstract textured background with orange and blue light",
+      "black wooden shelf with books",
+      "purple vinyl record on black and white table",
+      "closeup photo of gramophone",
+      "Antique gramophone with wooden base and brass horn",
+      "A teacup and a vintage gramophone in silhouette against a bright window"
+    ]
+  },
+  {
+    "group": "arceg",
+    "direction": "Signal meter",
+    "intro": "Signal meter",
+    "names": [
+      "Amplitude",
+      "Siia",
+      "Gain",
+      "Fader",
+      "Koavo",
+      "Noise",
+      "Input",
+      "Output",
+      "Selva",
+      "Bar"
+    ],
+    "alts": [
+      "Close-up of a professional audio mixing console with sliders",
+      "close up photo of audio mixer",
+      "Close-up of a sound mixing board with many sliders",
+      "grayscale photography of mixing console",
+      "closeup photo of audio mixer",
+      "selective focus photo of DJ mixer",
+      "photo of black digital audio mixer",
+      "Audio mixing board with glowing lights and screen",
+      "a close up of a sound mixing console",
+      "gray and white audio mixer"
+    ]
+  },
+  {
+    "group": "arceh",
+    "direction": "Loom",
+    "intro": "Loom",
+    "names": [
+      "Warp",
+      "Weft",
+      "Tapestry",
+      "Shuttle",
+      "Pattern",
+      "String",
+      "Spindle",
+      "Inaen",
+      "Remiro",
+      "Fibre"
+    ],
+    "alts": [
+      "brown wooden framed white padded armchair",
+      "A wall hanging made of vertical strands of colorful fabric knots",
+      "a close up of a piece of yarn",
+      "a close up of an old weaving machine",
+      "Abstract textile art with colorful geometric patterns",
+      "red yellow and green abstract painting",
+      "Abstract wavy pattern with red, yellow, and blue colors",
+      "Colorful crocheted textile with intricate patterns",
+      "Skilled artisan operates a traditional textile loom with vibrant threads",
+      "An old weaving loom with a chair in a workshop"
+    ]
+  },
+  {
+    "group": "arcei",
+    "direction": "Power gauge",
+    "intro": "Power gauge",
+    "names": [
+      "Vioro",
+      "Gauge",
+      "Speed",
+      "Power",
+      "Energy",
+      "Voltage",
+      "Eriko",
+      "Readout",
+      "Pressure",
+      "Limit"
+    ],
+    "alts": [
+      "selective focus photography of gauge",
+      "A protractor with rainbow colors on a black background",
+      "black and white analog clock at 10 00",
+      "a close up of a pressure gauge on a wall",
+      "gray and multicolored analog gauges",
+      "Close-up of a weathered, metallic eye on a cylindrical object",
+      "a clock on a bike",
+      "A colorful protractor against a black background",
+      "a close up of a clock on a wooden surface",
+      "Wooden case holding two round scientific instruments"
+    ]
+  },
+  {
+    "group": "arcej",
+    "direction": "Kaleidoscope",
+    "intro": "Kaleidoscope",
+    "names": [
+      "Glass",
+      "Facets",
+      "Splinter",
+      "Spectrum",
+      "Scatter",
+      "Floral",
+      "Refraction",
+      "Reio",
+      "Color",
+      "Oseva"
+    ],
+    "alts": [
+      "A geometric crystal refracts light on a black background",
+      "black and red triangle illustration",
+      "Abstract geometric shapes with light and shadow",
+      "A prism refracts light into a rainbow spectrum",
+      "Colorful rainbow light refractions on a dark surface",
+      "blurred rainbow light leak abstract",
+      "Abstract rainbow light streaks on dark background",
+      "a colorful object with a rainbow light coming out of it",
+      "Colorful light rays emanating from a central point",
+      "triangular red and blue triangle illustration"
+    ]
+  },
+  {
+    "group": "arcfa",
+    "direction": "The working harbour",
+    "intro": "The working harbour",
+    "names": [
+      "Wharf",
+      "Haul",
+      "Annato",
+      "Mooring",
+      "Cargo",
+      "Trawl",
+      "Quay",
+      "Nets",
+      "Harbour",
+      "Mavo"
+    ],
+    "alts": [
+      "green and brown boat on sea under blue sky during daytime",
+      "Boats docked in a sunny harbor with a seagull",
+      "a fishing boat with seagulls flying around it",
+      "Boats docked in a harbor on a cloudy day",
+      "a boat sailing on the sea",
+      "Fishing boats docked in a harbor with calm water",
+      "Fishing boats docked at a harbor under a cloudy sky",
+      "white and brown yacht on dock during daytime",
+      "Boats docked in a harbor at sunset",
+      "white and blue powerboat ahead"
+    ]
+  },
+  {
+    "group": "arcfb",
+    "direction": "Glass and fire",
+    "intro": "Glass and fire",
+    "names": [
+      "Furnace",
+      "Kiln",
+      "Maeca",
+      "Leaes",
+      "Air",
+      "Form",
+      "Reire",
+      "Shape",
+      "Molten",
+      "Fire"
+    ],
+    "alts": [
+      "yellow and blue ball on brown wooden fence",
+      "Glassblower working with molten glass at a furnace",
+      "Glassblower holds molten glass in workshop",
+      "selective focus photograph of melted glass",
+      "blue and red glass bottle",
+      "fire in brown wooden container",
+      "photo of glass vase molding",
+      "A close up view of a glass vase",
+      "Colorful translucent agate slices create a vibrant abstract pattern",
+      "Three clear glass daffodils against a plain background"
+    ]
+  },
+  {
+    "group": "arcfc",
+    "direction": "Rain on the canopy",
+    "intro": "Rain on the canopy",
+    "names": [
+      "Sino",
+      "Monsoon",
+      "Nikosa",
+      "Osere",
+      "Flood",
+      "Leaves",
+      "Wet",
+      "Season",
+      "Umate",
+      "Streams"
+    ],
+    "alts": [
+      "landscape photo of trees on mountain",
+      "Misty forest path leading to a dark tunnel entrance",
+      "A winding dirt path through a lush green forest",
+      "aerial view of green trees",
+      "green trees on forest during daytime",
+      "Water droplets on a textured surface",
+      "a close up of a window with drops of water",
+      "timelapse photography of water drops",
+      "Heavy rain falling on a dark blue water surface with splashing droplets",
+      "Lush green ferns and tropical leaves create a dense wall"
+    ]
+  },
+  {
+    "group": "arcfd",
+    "direction": "Beneath the reef",
+    "intro": "Beneath the reef",
+    "names": [
+      "Neren",
+      "Annaso",
+      "Sands",
+      "Irate",
+      "Corki",
+      "Joki",
+      "Remiso",
+      "Diving",
+      "Liao",
+      "Blue"
+    ],
+    "alts": [
+      "Colorful coral reef teeming with small fish",
+      "school of fish in body of water",
+      "Small orange fish swimming around a vibrant coral reef in deep blue water",
+      "an underwater view of a coral reef with fish",
+      "school of fish underwater",
+      "Underwater view of a breaking ocean wave and sandy seabed",
+      "Three stingrays swim in clear shallow ocean water",
+      "Green and yellow textured background with water droplets",
+      "A vibrant green brain coral against a dark background",
+      "brown coral reef in blue water"
+    ]
+  },
+  {
+    "group": "arcfe",
+    "direction": "A changing glacier",
+    "intro": "A changing glacier",
+    "names": [
+      "Ice",
+      "Glacial",
+      "Ayaki",
+      "Unato",
+      "Valley",
+      "Water",
+      "Snow",
+      "Change",
+      "Remivo",
+      "Enoel"
+    ],
+    "alts": [
+      "snow covered mountain under cloudy sky during daytime",
+      "selective focus of white snow butte",
+      "ice bergs and alp mountains facing calm body of water",
+      "snow blocks breaks during daytime",
+      "white glacier",
+      "ice formation under gray clouds",
+      "icebergs on body of water under blue and white sky at daytime",
+      "A large glacier with a mountain in the background",
+      "an aerial view of a snow covered mountain range",
+      "a large body of water surrounded by snow"
+    ]
+  },
+  {
+    "group": "arcff",
+    "direction": "Tea terraces",
+    "intro": "Tea terraces",
+    "names": [
+      "Alair",
+      "Hills",
+      "Terrace",
+      "Tea",
+      "Ayala",
+      "Pickers",
+      "Slopes",
+      "Irara",
+      "Irao",
+      "First"
+    ],
+    "alts": [
+      "A small white bowl of amber liquid nestled among dense green leaves",
+      "Workers harvesting tea leaves on a lush hillside plantation",
+      "Misty green tea gardens on rolling hills in Munnar, Kerala, India",
+      "Lush green tea terraces on rolling hills",
+      "Rows of vibrant green tea bushes planted along a sloping hillside",
+      "Rolling green tea plantations on hillsides under a thick layer of low fog",
+      "green leaves with water droplets",
+      "a field of tea plants with a hill in the background",
+      "green grass field with smoke",
+      "Rolling green tea plantations under a cloudy sky with distant mountains"
+    ]
+  },
+  {
+    "group": "arcfg",
+    "direction": "The life of a hive",
+    "intro": "The life of a hive",
+    "names": [
+      "Colony",
+      "Wax",
+      "Verra",
+      "Bees",
+      "Ezn",
+      "Nest",
+      "Queen",
+      "Remisa",
+      "Worker",
+      "Dance"
+    ],
+    "alts": [
+      "A golden honeycomb with hexagonal cells filled with liquid honey",
+      "Close-up of a golden honeycomb structure",
+      "a close up of a bunch of honeycombs",
+      "A piece of honeycomb with dripping honey",
+      "brown and white square pattern",
+      "a bunch of bees that are on a beehive",
+      "Close-up of dripping honeycomb filled with golden honey",
+      "a honey dripping from a spoon onto a honeycomb",
+      "Close-up of fresh honeycomb filled with golden honey",
+      "brown wooden stick with brown ice cream"
+    ]
+  },
+  {
+    "group": "arcfh",
+    "direction": "A city at night",
+    "intro": "A city at night",
+    "names": [
+      "Lights",
+      "Grid",
+      "Kieis",
+      "Streets",
+      "Night",
+      "Kieno",
+      "Skyline",
+      "Afterdark",
+      "Kaica",
+      "Roof"
+    ],
+    "alts": [
+      "Vibrant cityscape with illuminated skyscrapers at night",
+      "Illuminated skyscrapers and elevated highways at night in the city of Shanghai",
+      "Glow of city lights reflecting on the water at night",
+      "city skyline during night time",
+      "Long exposure light trails on a highway before the illuminated New York City skyline",
+      "City street at night with light trails",
+      "Blurred city lights and car trails at night",
+      "building lights photography",
+      "The illuminated skyline of New York City at night with glowing skyscrapers",
+      "The illuminated skyline of Los Angeles at night under a deep blue sky"
+    ]
+  },
+  {
+    "group": "arcfi",
+    "direction": "Patterns in stone",
+    "intro": "Patterns in stone",
+    "names": [
+      "Avor",
+      "Layer",
+      "Red",
+      "Reisa",
+      "Erosion",
+      "Nikoair",
+      "Cut",
+      "Ciesa",
+      "Koalo",
+      "Archive"
+    ],
+    "alts": [
+      "a piece of wood that is brown and red",
+      "Close-up of layered rock with blue and tan colors",
+      "a close up of a rock formation with many layers of rock",
+      "Striped geological formations with varying colors and textures",
+      "a bird is perched on a rock formation",
+      "a group of rocks that are next to each other",
+      "Layered red and yellow rock with a deep vertical crack",
+      "Close-up of layered rock formations with brown and black colors",
+      "black and white mountain during daytime",
+      "Layers of colorful soil and rock strata"
+    ]
+  },
+  {
+    "group": "arcfj",
+    "direction": "Wind and grain",
+    "intro": "Wind and grain",
+    "names": ["Wheat", "Mioki", "Reiso", "Ayare", "Aren", "Earth", "Daimi", "Loie", "Crop", "Gold"],
+    "alts": [
+      "A field of golden wheat under a clear blue sky",
+      "a field of wheat with a blue sky in the background",
+      "brown wheat field under white clouds during daytime",
+      "shallow focus photograph of green plants",
+      "green wheat field during daytime",
+      "A blurred green field of growing crops",
+      "background pattern",
+      "A vast field of golden wheat under a cloudy sky",
+      "a close up of a wheat plant in a field",
+      "a field of ripe wheat ready to be harvested"
+    ]
+  },
+  {
+    "group": "arcga",
+    "direction": "Classical colonnades",
+    "intro": "Classical colonnades",
+    "names": [
+      "Forum",
+      "Temple",
+      "Atrium",
+      "Capital",
+      "Hall",
+      "Ionic",
+      "Neel",
+      "Vie",
+      "Arcade",
+      "Alne"
+    ],
+    "alts": [
+      "white concrete pillar during daytime",
+      "A row of ancient greek columns stretches into the distance",
+      "a black and white photo of a row of columns",
+      "Row of marble columns with sunlight and shadows",
+      "gray concrete columns",
+      "a building with columns",
+      "brown wooden poles under blue sky during daytime",
+      "A row of classical fluted columns with ornate capitals",
+      "grayscale photo of a building",
+      "White marble columns of a grand building"
+    ]
+  },
+  {
+    "group": "arcgb",
+    "direction": "Art galleries",
+    "intro": "Art galleries",
+    "names": [
+      "Daiis",
+      "Canvas",
+      "Learen",
+      "Corvi",
+      "Ella",
+      "Cubes",
+      "Collection",
+      "Wall",
+      "Hanging",
+      "Nee"
+    ],
+    "alts": [
+      "assorted paintings on white painted wall",
+      "An art gallery with paintings, exposed beams, and skylights",
+      "white clouds painting",
+      "Open doorway into a room with tables, chairs, and paintings",
+      "white wall with paintings on wall",
+      "wooden center table in middle of room",
+      "Various colorful illustrated postcards displayed on white stands",
+      "Collection of framed photographs displayed on a white wall",
+      "photo frames inside building",
+      "A wall of books on illuminated shelves in a library"
+    ]
+  },
+  {
+    "group": "arcgc",
+    "direction": "Desert courtyards",
+    "intro": "Desert courtyards",
+    "names": [
+      "Medina",
+      "Niau",
+      "Mioli",
+      "Selno",
+      "Square",
+      "Sand",
+      "Fountain",
+      "Patio",
+      "Mint",
+      "Riad"
+    ],
+    "alts": [
+      "green palm tree near white and blue concrete building",
+      "Intricate moroccan architecture with tile and carved stone",
+      "concrete houses surrounded by trees",
+      "Outdoor seating area with pool and cabana",
+      "A blue courtyard with potted plants and traditional decor in Chefchaouen, Morocco",
+      "Ornate moroccan architecture with intricate tilework and carvings",
+      "Courtyard with pool and palm trees in desert architecture",
+      "A series of red brick arches forming a long corridor in Tinmel Mosque",
+      "a decorative fountain in the middle of a courtyard",
+      "Courtyard with pool, ornate door, and chairs"
+    ]
+  },
+  {
+    "group": "arcgd",
+    "direction": "Glass houses",
+    "intro": "Glass houses",
+    "names": [
+      "Maca",
+      "Winter",
+      "Vioel",
+      "Pavilion",
+      "Emasa",
+      "Garden",
+      "Kitko",
+      "Viair",
+      "Keso",
+      "House"
+    ],
+    "alts": [
+      "Modern home with folding glass doors opening to deck",
+      "a black door with a sign on it",
+      "Modern living room with large windows overlooking trees",
+      "white and black diamond shape illustration",
+      "Greenhouse glowing with warm light at dusk",
+      "gray concrete building under cloudy sky during daytime",
+      "Modern living room with fireplace and large windows",
+      "trees painting",
+      "Sunflowers in a black pot beside a white greenhouse in a garden",
+      "green plant near glass window"
+    ]
+  },
+  {
+    "group": "arcge",
+    "direction": "Reading rooms",
+    "intro": "Reading rooms",
+    "names": [
+      "Stacks",
+      "Vioar",
+      "Eliki",
+      "Books",
+      "Pages",
+      "Oak",
+      "Reading",
+      "Lamp",
+      "Renren",
+      "Study"
+    ],
+    "alts": [
+      "interior building",
+      "Cozy living room with fireplace and two armchairs",
+      "library interior",
+      "Cozy living room with large bookshelf and comfortable seating",
+      "books on table",
+      "white wooden book shelves with books",
+      "Cozy living room with stone fireplace and comfortable chairs",
+      "gray sofa",
+      "Modern library interior with multi-level bookshelves and stairs",
+      "Elegant antique room featuring a carved table and large bookshelf"
+    ]
+  },
+  {
+    "group": "arcgf",
+    "direction": "Industrial lofts",
+    "intro": "Industrial lofts",
+    "names": [
+      "Works",
+      "Eries",
+      "Factory",
+      "Foundry",
+      "Brick",
+      "Core",
+      "Barn",
+      "Workshop",
+      "Rita",
+      "Leoki"
+    ],
+    "alts": [
+      "brown wooden table near green potted plant",
+      "Spacious modern interior with high ceilings and sunlight",
+      "A spacious industrial loft with a black leather sofa, dining area, and mezzanine level",
+      "Empty modern warehouse interior with polished concrete floor",
+      "blue and black chairs on brown wooden floor",
+      "leaf plant near bed",
+      "Sunlight streams into an empty industrial warehouse interior",
+      "silver transistor radio beside green leafed plant",
+      "Shiny warehouse floor with overhead lights and ceiling",
+      "white ceiling light turned on in a room"
+    ]
+  },
+  {
+    "group": "arcgg",
+    "direction": "Tea houses",
+    "intro": "Tea houses",
+    "names": ["Cha", "Inaca", "Renva", "Screen", "Mats", "Rinva", "Sakura", "Room", "Alko", "Vera"],
+    "alts": [
+      "Traditional japanese house with tiled roof and gate",
+      "brown 2-story house under cloudy sky",
+      "Traditional japanese house with wooden exterior and tiled roof",
+      "an empty room with sliding doors and windows",
+      "green leaf tree near house during daytime",
+      "Traditional japanese room with shoji screens and garden view",
+      "a clock on a wall",
+      "Modern house with large windows overlooking forest",
+      "a room that has a table in it",
+      "A traditional Japanese house with sliding glass doors illuminated at night in a garden"
+    ]
+  },
+  {
+    "group": "arcgh",
+    "direction": "Concert halls",
+    "intro": "Concert halls",
+    "names": [
+      "Opera",
+      "Stage",
+      "Balcony",
+      "Rivi",
+      "Organ",
+      "Choir",
+      "Nevo",
+      "Velvet",
+      "Kieri",
+      "Pit"
+    ],
+    "alts": [
+      "black grand piano on opera stand",
+      "Empty vintage theater with rows of seats",
+      "black chairs on white floor",
+      "An audience watches a performance in a dark theater",
+      "speaker on stage addressing large audience",
+      "A stage performance with audience in dark theater",
+      "Chairs stacked neatly in a large room with windows",
+      "photography of theater chairs",
+      "Speaker presenting to large audience in auditorium",
+      "a large auditorium with rows of red seats"
+    ]
+  },
+  {
+    "group": "arcgi",
+    "direction": "Sculpture gardens",
+    "intro": "Sculpture gardens",
+    "names": [
+      "Grounds",
+      "Verso",
+      "Enova",
+      "Mosa",
+      "Unae",
+      "Jolo",
+      "Grass",
+      "Remivi",
+      "Daise",
+      "Art"
+    ],
+    "alts": [
+      "a large monument with many statues on top of it",
+      "a sculpture in a park surrounded by trees",
+      "Two figures in a metallic sculpture by a lake",
+      "Sculptures in a park with buildings behind",
+      "Golden giraffe sculpture on a lamppost",
+      "White sculpture in a sunny park with palm trees",
+      "Abstract bronze sculpture in a park setting",
+      "A metallic deer sculpture in front of a dark blue crescent moon display",
+      "Lush flower beds and manicured shrubs in The Butchart Gardens in Victoria, Canada",
+      "Lush garden with blooming roses and green foliage"
+    ]
+  },
+  {
+    "group": "arcgj",
+    "direction": "Pool houses",
+    "intro": "Pool houses",
+    "names": [
+      "Pool",
+      "Villa",
+      "Miose",
+      "Sunlight",
+      "Niaar",
+      "Sky",
+      "Kitso",
+      "Niaen",
+      "Unaro",
+      "Edge"
+    ],
+    "alts": [
+      "empty gray floor beside pool",
+      "Sunny patio with wicker chairs and a swimming pool",
+      "swimming pool near green trees during daytime",
+      "Swimming pool with inflatable rings and lounge chairs",
+      "swimming pool near palm trees during daytime",
+      "two juice cups",
+      "A swimming pool with a ladder and wooden deck",
+      "a pool with chairs and a table by it with flowers on the side",
+      "A swimming pool surrounded by lounge chairs and umbrellas in a lush garden",
+      "green banana tree near swimming pool during daytime"
+    ]
+  },
+  {
+    "group": "archa",
+    "direction": "Spiral staircases",
+    "intro": "Spiral staircases",
+    "names": [
+      "Selki",
+      "Twist",
+      "Moca",
+      "Stair",
+      "Erili",
+      "Marar",
+      "Emalo",
+      "Landing",
+      "Gyre",
+      "Koaes"
+    ],
+    "alts": [
+      "A spiral staircase viewed from below with a gold circular ceiling feature",
+      "spiral ladder photography",
+      "black and white spiral staircase",
+      "close up photo of spiral staircase",
+      "white and brown concrete spiral stairs",
+      "photo of spiral white stairs",
+      "A wooden spiral staircase in a library with floor to ceiling bookshelves",
+      "white spiral staircase in close up photography",
+      "brown spiral staircase during daytime",
+      "blue spiral staircase"
+    ]
+  },
+  {
+    "group": "archb",
+    "direction": "Suspension bridges",
+    "intro": "Suspension bridges",
+    "names": [
+      "Cable",
+      "Nikote",
+      "Bridge",
+      "Truss",
+      "Nesa",
+      "Annao",
+      "Comi",
+      "Reach",
+      "Sire",
+      "Alute"
+    ],
+    "alts": [
+      "brown wooden bridge in the forest during daytime",
+      "gray and black wooden bridge across mountains covered by trees",
+      "A suspension bridge spans a lake surrounded by green mountains",
+      "white bridge over blue sea during daytime",
+      "Modern white bridge tower with red suspension cables",
+      "a suspension bridge in the middle of a forest",
+      "white bridge over blue sea during daytime",
+      "a view of the underside of a bridge",
+      "a large bridge spanning over a large body of water",
+      "San Francisco bridge"
+    ]
+  },
+  {
+    "group": "archc",
+    "direction": "Ferris wheels",
+    "intro": "Ferris wheels",
+    "names": [
+      "Wheel",
+      "Kevi",
+      "Carnival",
+      "Circle",
+      "Fair",
+      "High",
+      "Reita",
+      "Ride",
+      "Annaen",
+      "Niali"
+    ],
+    "alts": [
+      "landscape photography of London Eye",
+      "Colorful ferris wheel against a pale sky",
+      "white ferris wheel under blue sky during daytime",
+      "Large white ferris wheel under a sunny blue sky",
+      "ferris wheel near body of water during daytime",
+      "photo of red and white Ferris wheel during daytime",
+      "Colorful ferris wheel cabins against a clear blue sky",
+      "red and brown carousel",
+      "The Navy Pier Ferris wheel against a clear blue sky in Chicago",
+      "worm's eye view of red, orange, and yellow Ferris wheel"
+    ]
+  },
+  {
+    "group": "archd",
+    "direction": "Architectural arches",
+    "intro": "Architectural arches",
+    "names": [
+      "Iran",
+      "Door",
+      "Corre",
+      "Eriva",
+      "Path",
+      "Curve",
+      "Renra",
+      "Gallery",
+      "Marlo",
+      "Entry"
+    ],
+    "alts": [
+      "gray and brown concrete hallway",
+      "train on bridge in forest",
+      "Delicate Arch, Utah",
+      "grayscale photography of hallway",
+      "green grass field under white sky during daytime",
+      "Orange arched hallway with stairs leading upwards",
+      "Rocky archway with yellow flowers and misty background",
+      "white archway corridor with stairs",
+      "Hallway with arches leading to a wooden door",
+      "brown and white concrete ceiling"
+    ]
+  },
+  {
+    "group": "arche",
+    "direction": "Paper sculptures",
+    "intro": "Paper sculptures",
+    "names": [
+      "Crease",
+      "Arna",
+      "Paper",
+      "Note",
+      "Nena",
+      "Sheet",
+      "Plane",
+      "Selken",
+      "Freo",
+      "Crane"
+    ],
+    "alts": [
+      "two yellow-red-blue papers",
+      "A colorful collection of origami paper cranes",
+      "A pastel rainbow origami crane on a white background",
+      "a white paper airplane",
+      "red, yellow, and blue flower origami",
+      "Red origami crane with white polka dots",
+      "an orange origami bird on a white surface",
+      "A green origami dinosaur on a white background",
+      "yellow and red paper boats",
+      "Origami crane on a dark, reflective surface"
+    ]
+  },
+  {
+    "group": "archf",
+    "direction": "Mosaic tiles",
+    "intro": "Mosaic tiles",
+    "names": [
+      "Tile",
+      "Tessera",
+      "Daite",
+      "Floor",
+      "Miosa",
+      "Glaze",
+      "Elie",
+      "Chips",
+      "Kaior",
+      "Osea"
+    ],
+    "alts": [
+      "blue orange and white floral textile",
+      "white green and red floral textile",
+      "Mosaic benches with flower design by the sea",
+      "a close up of a mosaic with a painting on it",
+      "green, teal, and white surface",
+      "Colorful geometric cube pattern in yellow, blue, and teal",
+      "brown and blue brick wall",
+      "Colorful circular mosaic pattern with yellow, red, blue, and white",
+      "brown white and blue textile",
+      "green white and brown floral textile"
+    ]
+  },
+  {
+    "group": "archg",
+    "direction": "Water reflections",
+    "intro": "Water reflections",
+    "names": [
+      "Remien",
+      "Nikova",
+      "Viola",
+      "Alar",
+      "Kaiair",
+      "Reflection",
+      "Twins",
+      "Lenn",
+      "Erivi",
+      "Renno"
+    ],
+    "alts": [
+      "body of water surrounded by green trees during daytime",
+      "a body of water surrounded by trees and fog",
+      "body of water near mountain during daytime",
+      "green trees beside lake under blue sky during daytime",
+      "green trees near lake under blue sky during daytime",
+      "trees beside body of water",
+      "Snow-capped mountains reflected in a calm lake at dusk",
+      "a body of water surrounded by a forest",
+      "body of water near building under blue sky during daytime",
+      "a mountain is reflected in the still water of a lake"
+    ]
+  },
+  {
+    "group": "archh",
+    "direction": "Ocean waves",
+    "intro": "Ocean waves",
+    "names": [
+      "Irava",
+      "Sea",
+      "Spray",
+      "Surf",
+      "Leoel",
+      "Moair",
+      "Ories",
+      "Orira",
+      "Reiia",
+      "Leata"
+    ],
+    "alts": [
+      "ocean waves crashing on shore during daytime",
+      "A large ocean wave breaks against the shore",
+      "ocean waves crashing on shore during daytime",
+      "ocean wave in shallow focus lens",
+      "ocean waves at daytime",
+      "ocean waves crashing on shore during daytime",
+      "aerial photography of large body of water and shoreline",
+      "clear blue body of water",
+      "A large blue wave cresting over boats near Mount Fuji in Japan",
+      "ocean wave photography"
+    ]
+  },
+  {
+    "group": "archi",
+    "direction": "Glass buildings",
+    "intro": "Glass buildings",
+    "names": [
+      "Avken",
+      "Office",
+      "Window",
+      "Facade",
+      "Orisa",
+      "Elair",
+      "Emaes",
+      "Nikoli",
+      "Reflect",
+      "Alula"
+    ],
+    "alts": [
+      "low angle photography of high-rise building",
+      "Modern glass building with reflections of sky and structures",
+      "architectural photography of glass buildings",
+      "Modern building facade with glass reflections",
+      "glass building under clear blue sky",
+      "Sleek, futuristic building with curved lines and illuminated balconies",
+      "A modern glass office building corner against a clear deep blue sky",
+      "Modern building with reflective glass facade and sharp architectural angles",
+      "white and blue glass walled building",
+      "Curved glass facade of a modern building against sky"
+    ]
+  },
+  {
+    "group": "archj",
+    "direction": "Hot air balloons",
+    "intro": "Hot air balloons",
+    "names": [
+      "Lift",
+      "Oriren",
+      "Leato",
+      "Kaila",
+      "Balloon",
+      "Flame",
+      "Umaren",
+      "Emau",
+      "Remiair",
+      "Loo"
+    ],
+    "alts": [
+      "panning photography of flying blue, yellow, and red hot air balloon",
+      "A red hot air balloon glows at sunset over mountains",
+      "worm's eye view photography of multicolored hot air balloon",
+      "A hot air balloon floating above golden sand dunes under a clear blue sky",
+      "assorted-color hot air balloons during daytime",
+      "black hot air balloon under white sky during daytime",
+      "A colorful hot air balloon against a clear blue sky",
+      "Many colorful hot air balloons floating in a clear blue sky",
+      "Two hot air balloons float over mountains at sunset",
+      "assorted hot air balloons flying at high altitude during daytime"
+    ]
+  },
+  {
+    "group": "arcia",
+    "direction": "Alpine lakes",
+    "intro": "Alpine lakes",
+    "names": ["Triva", "Corso", "Uman", "Cold", "Daira", "Ela", "Cabin", "Lake", "Freli", "Kese"],
+    "alts": [
+      "a beautiful blue lake surrounded by mountains and trees",
+      "Turquoise mountain lake surrounded by golden larches and rocky peaks",
+      "brown wooden wooden ladder submersed in body of water with rocky mountain ahead under white and blue sky",
+      "Turquoise lake nestled between majestic mountains and pine trees",
+      "A lake surrounded by mountains and trees",
+      "a large body of water surrounded by mountains",
+      "Purple wildflowers in the foreground of a glacial lake surrounded by rugged mountain peaks",
+      "Canoes glide on a turquoise lake surrounded by mountains",
+      "Turquoise lake reflects majestic mountains under a cloudy sky",
+      "a view of a lake surrounded by trees"
+    ]
+  },
+  {
+    "group": "arcib",
+    "direction": "Railway stations",
+    "intro": "Railway stations",
+    "names": [
+      "Platform",
+      "Last",
+      "Kieor",
+      "Arrival",
+      "Emael",
+      "Leaar",
+      "Tracks",
+      "Train",
+      "Remie",
+      "Lenu"
+    ],
+    "alts": [
+      "white and red DB train subway",
+      "Sunlight streams into a grand, empty train station hall",
+      "photo of train station",
+      "green metal train station bench",
+      "white and red train beside building at daytime",
+      "Empty train station platform on a foggy day",
+      "train station at daytime",
+      "a train parked at a train station next to a platform",
+      "time lapse photography of subway train",
+      "blue and gray train station"
+    ]
+  },
+  {
+    "group": "arcic",
+    "direction": "Medieval castles",
+    "intro": "Medieval castles",
+    "names": [
+      "Fort",
+      "Keep",
+      "Valeis",
+      "King",
+      "Orica",
+      "Valese",
+      "Flose",
+      "Ava",
+      "Story",
+      "Marla"
+    ],
+    "alts": [
+      "white concrete castle in green field",
+      "Castle on a hill overlooking a calm body of water",
+      "Eltz Castle in Wierschem, Germany, with a stone bridge and misty golden light",
+      "Majestic castle overlooking a lake and mountains",
+      "Mont Saint-Michel abbey reflecting in calm water under a cloudy grey sky",
+      "Neuschwanstein Castle on a snowy hillside surrounded by frost-covered pine trees in Germany",
+      "Castle on a forested mountain under cloudy skies",
+      "castle on cliff",
+      "The fortified church of Biertan on a hill above a village in Romania",
+      "white clouds hovering above grey castle"
+    ]
+  },
+  {
+    "group": "arcid",
+    "direction": "Rainy cities",
+    "intro": "Rainy cities",
+    "names": [
+      "Storm",
+      "Coru",
+      "Raincoat",
+      "Awning",
+      "Street",
+      "Fog",
+      "Osen",
+      "Drizzle",
+      "Shelter",
+      "Umbrella"
+    ],
+    "alts": [
+      "Cars driving on a snowy street in Times Square under glowing digital billboards",
+      "Wet street reflects colorful traffic lights at night",
+      "a black and white photo of rain drops on a window",
+      "Wet crosswalk at night with traffic lights reflecting",
+      "a city skyline at night with a plane flying in the sky",
+      "concrete road between trees during nighttime",
+      "city buildings near body of water during night time",
+      "Cars driving on a wet highway at night",
+      "black asphalt road between green trees under white clouds during daytime",
+      "a flooded street with a white fence and trees"
+    ]
+  },
+  {
+    "group": "arcie",
+    "direction": "Fishing villages",
+    "intro": "Fishing villages",
+    "names": [
+      "Mioes",
+      "Catch",
+      "Miolo",
+      "Village",
+      "Morning",
+      "Bell",
+      "Orita",
+      "Elsa",
+      "Maero",
+      "Annaca"
+    ],
+    "alts": [
+      "brown cages",
+      "Sailboats docked at a harbor with houses",
+      "A fishing boat sails on the water",
+      "a body of water with a bunch of houses on it",
+      "Colorful fishing boats and buildings line a tranquil harbor",
+      "Colorful village by a fjord surrounded by majestic mountains",
+      "a view of a city with a body of water in the background",
+      "Boat floats on water near stilted houses",
+      "a red and white boat in the water",
+      "a bunch of boats that are in the water"
+    ]
+  },
+  {
+    "group": "arcif",
+    "direction": "Old libraries",
+    "intro": "Old libraries",
+    "names": [
+      "Orana",
+      "Ledger",
+      "Valeie",
+      "Letters",
+      "Vioto",
+      "Desk",
+      "Lenken",
+      "Loso",
+      "Eliko",
+      "Fable"
+    ],
+    "alts": [
+      "Ornate library with wooden tables and chairs",
+      "A wooden ladder leaning against tall bookshelves filled with antique books in Dublin",
+      "Walls covered with books in a dimly lit, vintage library",
+      "book lot on black wooden shelf",
+      "brown wooden book shelf with books",
+      "A library with wooden shelves filled with books and a stained glass lamp",
+      "A room with a lot of books in it",
+      "Ornate spiral staircase in a historic library with bookshelves",
+      "photo of library shelves",
+      "Interior of a library with spiral staircase and bookshelves"
+    ]
+  },
+  {
+    "group": "arcig",
+    "direction": "Lavender fields",
+    "intro": "Lavender fields",
+    "names": ["Moki", "Unaki", "Arla", "Keli", "Coar", "Avre", "Fields", "Alia", "Scent", "Umaair"],
+    "alts": [
+      "Rows of purple lavender in Valensole, France, under a soft pink sky",
+      "A beautiful lavender field at sunset with distant mountains",
+      "purple flower field under blue sky during daytime",
+      "Vast field of purple lavender flowers under a blue sky",
+      "lavender field",
+      "lavender flower field blooms at daytime",
+      "A field of vibrant purple lavender under a blue sky",
+      "purple flower in tilt shift lens",
+      "Rows of blooming purple lavender fields under a blue sky",
+      "A stone path through purple flowers leading to a wooden pier on Lake Atitlan"
+    ]
+  },
+  {
+    "group": "arcih",
+    "direction": "Caves",
+    "intro": "Caves",
+    "names": ["Dark", "Ayane", "Unan", "Arre", "Vire", "Maevo", "Enon", "Freor", "Enoso", "Torch"],
+    "alts": [
+      "a light shines through the opening of a cave",
+      "A dark cave with dramatic lighting on rock formations",
+      "Rough cave interior with textured walls and floor",
+      "gray rock formation beside beach",
+      "A calm river flowing through a narrow canyon with steep mossy rock walls",
+      "A limestone cave with hanging stalactites above a pool of bright blue water",
+      "Cave opening reveals a stunning blue lake with a boat",
+      "Sunlight streaming through a large opening in a limestone cave ceiling",
+      "water falls on brown rocky mountain",
+      "a cave filled with lots of cave like formations"
+    ]
+  },
+  {
+    "group": "arcii",
+    "direction": "Lighthouses",
+    "intro": "Lighthouses",
+    "names": [
+      "Keen",
+      "Daiken",
+      "Keeper",
+      "Point",
+      "Triel",
+      "Trivi",
+      "Rock",
+      "Lenra",
+      "Loken",
+      "Leno"
+    ],
+    "alts": [
+      "Lighthouse illuminated against a dark twilight sky",
+      "Portland Head Light on a rocky cliff above the ocean in Cape Elizabeth",
+      "lighthouse",
+      "red and white lighthouse beside green wall",
+      "white and red lighthouse near bodies of water at night",
+      "A tall red lighthouse rising above dark trees along a calm blue waterway",
+      "Winding path leads to a lighthouse on a rocky island",
+      "Lighthouse on a small island at dusk",
+      "A grey motorcycle parked on an asphalt road with a lighthouse in the distance",
+      "Lighthouse on rocky island with causeway at sunset"
+    ]
+  },
+  {
+    "group": "arcij",
+    "direction": "Desert dunes",
+    "intro": "Desert dunes",
+    "names": ["Nomad", "Freu", "Jomi", "Ezvo", "Elna", "Trail", "Avko", "Joar", "Niaair", "Stars"],
+    "alts": [
+      "brown sand dunes under white sky during daytime",
+      "a large group of sand dunes in the desert",
+      "green grass under blue sky and white clouds during daytime",
+      "brown sand with water during daytime",
+      "Golden desert sand dunes with intricate ripple patterns",
+      "Textured sand dunes with intricate ripple patterns",
+      "a large sand dune in the middle of a desert",
+      "desert under blue sky during daytime",
+      "sand dunes during daytime",
+      "brown grass field during daytime"
+    ]
+  },
+  {
+    "group": "arcja",
+    "direction": "Boutique hotels",
+    "intro": "Boutique hotels",
+    "names": [
+      "Casa",
+      "Hotel",
+      "Maison",
+      "Lodge",
+      "Mioo",
+      "Flois",
+      "Suites",
+      "Rooms",
+      "Osero",
+      "Retreat"
+    ],
+    "alts": [
+      "white bed linen with throw pillows",
+      "Modern bedroom with a large bed and garden view",
+      "A hotel bedroom with a wooden bed, teal pillows, and a private garden view",
+      "Modern hotel lobby with lounge seating and reception desk",
+      "a large swimming pool surrounded by palm trees",
+      "white bed with gray pillow",
+      "Sunlight streams through sheer curtains in a hotel room",
+      "white bed linen on bed",
+      "Modern bedroom with wooden accents and natural light",
+      "a bed with white sheets and pillows in a room"
+    ]
+  },
+  {
+    "group": "arcjb",
+    "direction": "Woodland cabins",
+    "intro": "Woodland cabins",
+    "names": [
+      "Renvi",
+      "Annaair",
+      "Erila",
+      "Elm",
+      "Kieren",
+      "Leoar",
+      "Cova",
+      "Osesa",
+      "Orasa",
+      "Spruce"
+    ],
+    "alts": [
+      "photo of brown wooden cabin in forest during daytime",
+      "A small wooden cabin sits on a grassy hill",
+      "brown wooden cabin near trees during day",
+      "Wooden cabin on a grassy hill with fog",
+      "wooden house near pine trees and pond coated with snow during daytime",
+      "a room with a stove and a chair in it",
+      "A rustic log cabin nestled in a foggy forest setting",
+      "brown house near body of water",
+      "Wooden cabins with dark shingled roofs nestled in a forest below rocky mountain peaks",
+      "black and brown house near trees"
+    ]
+  },
+  {
+    "group": "arcjc",
+    "direction": "Fine dining",
+    "intro": "Fine dining",
+    "names": [
+      "Olive",
+      "Arte",
+      "Inato",
+      "Trila",
+      "Kitra",
+      "Pepper",
+      "Plate",
+      "Fig",
+      "Thyme",
+      "Floes"
+    ],
+    "alts": [
+      "Elegant restaurant dining area with warm lighting",
+      "restaurant close-up photography",
+      "Chef garnishing a small dish with fresh greens",
+      "a white plate topped with fish and vegetables",
+      "A spread of appetizers and drinks on a table",
+      "baked pancakes",
+      "A beautifully set table with charcuterie and food",
+      "A variety of healthy breakfast bowls and dishes",
+      "Ramen dish",
+      "Gourmet dish with meat and vegetables on plate"
+    ]
+  },
+  {
+    "group": "arcjd",
+    "direction": "Mineral spas",
+    "intro": "Mineral spas",
+    "names": ["Calm", "Selso", "Ezvi", "Kiemi", "Leoro", "Sauna", "Frela", "Herbal", "Bath", "Moe"],
+    "alts": [
+      "Green forest mountain view from a window with a book",
+      "A reed diffuser with wooden sticks, a rolled white towel, and two lit candles",
+      "Milky blue water between two concrete walls leading to a rocky landscape",
+      "A blue and white striped towel on a wooden sauna bench with a bucket",
+      "Skincare products and a wooden body brush on a slatted wooden bench",
+      "A smooth white stone on a textured rock beside a dropper bottle and dried lavender",
+      "A water feature pouring into a blue tiled swimming pool on a patio",
+      "brown wooden egg rack on brown wooden table",
+      "Gardener votive candle on table",
+      "brown nipa hut near palm trees and body of water during daytime"
+    ]
+  },
+  {
+    "group": "arcje",
+    "direction": "Sailing yachts",
+    "intro": "Sailing yachts",
+    "names": [
+      "Dairi",
+      "Corlo",
+      "Skipper",
+      "Eriel",
+      "Daytrip",
+      "Enosa",
+      "Aqua",
+      "Rinel",
+      "Annari",
+      "Charter"
+    ],
+    "alts": [
+      "white and brown boat in body of water",
+      "a white sailboat floating on top of a large body of water",
+      "A solitary sailboat glides across a vast, calm ocean",
+      "three sail boats on water during daytime",
+      "black sailing boat digital wallpaper",
+      "white sailboat on sea under blue sky during daytime",
+      "red and white boat on sea during daytime",
+      "grayscale photography of sailing boat on body of water",
+      "white sail boat on sea during daytime",
+      "aerial photography of white yacht on calm waters"
+    ]
+  },
+  {
+    "group": "arcjf",
+    "direction": "Bicycles",
+    "intro": "Bicycles",
+    "names": [
+      "Daia",
+      "Inaes",
+      "Inalo",
+      "Ezie",
+      "Wheels",
+      "Coel",
+      "Carbon",
+      "Unaren",
+      "Maeri",
+      "Elki"
+    ],
+    "alts": [
+      "grayscale photography of road bicycle",
+      "Bicycle parked by the ocean on a clear day",
+      "Bicycle parked by a beach railing under a clear sky",
+      "A black and red mountain bike parked on asphalt against a corrugated wall",
+      "yellow and purple bicycle near white wall at daytime",
+      "Many bicycles parked in an outdoor rack",
+      "Rows of blue and yellow bicycles parked together",
+      "Many yellow and blue bicycles parked in a row",
+      "Bicycles parked along a brick wall near an arched gateway",
+      "Bicycles parked outside a modern building entrance"
+    ]
+  },
+  {
+    "group": "arcjg",
+    "direction": "Ceramic teapots",
+    "intro": "Ceramic teapots",
+    "names": ["Flosa", "Eliken", "Eles", "White", "Ayase", "Bowl", "Liata", "Pot", "Keor", "Maeen"],
+    "alts": [
+      "white and yellow flower in clear glass vase",
+      "a teapot with a wooden handle on a yellow background",
+      "white and brown ceramic teapot on wooden tray",
+      "brown teapot",
+      "A white teapot on a doily and saucer indoors",
+      "white ceramic teapot pouring tea on cup",
+      "black ceramic teapot with cups",
+      "white-and-multicolored mugs filled with tea beside fruits",
+      "stainless steel teapot pouring water on clear drinking glass",
+      "A porcelain tea set with colorful candies on a table outdoors"
+    ]
+  },
+  {
+    "group": "arcjh",
+    "direction": "Artisan bread",
+    "intro": "Artisan bread",
+    "names": ["Flola", "Enota", "Loaf", "Oven", "Annane", "Bake", "Flour", "Toast", "Dough", "Rye"],
+    "alts": [
+      "Hands holding a freshly baked loaf of sourdough bread",
+      "bread on brown wooden round tray",
+      "A rustic loaf of sourdough bread on a wooden board",
+      "bread on brown wooden table",
+      "white and gray stone fragments",
+      "Several loaves of artisan bread on a rack",
+      "brown bread on brown wooden chopping board",
+      "Close-up of a crusty loaf of sourdough bread",
+      "bread on brown wooden chopping board",
+      "A rustic loaf of sourdough bread on a dark background"
+    ]
+  },
+  {
+    "group": "arcji",
+    "direction": "Designer chairs",
+    "intro": "Designer chairs",
+    "names": ["Seat", "Lounge", "Legs", "Elire", "Maro", "Cane", "Erilo", "Soft", "Lean", "Ezko"],
+    "alts": [
+      "Wicker chair with metal legs on a wooden floor",
+      "gray and white padded chair",
+      "brown wooden chair on grass covered plain",
+      "beige wooden bar stool",
+      "A blurred chair stands against an orange background",
+      "vacant brown wooden armless chair",
+      "brown and black rolling chair beside green plant",
+      "Modern black and white chair casting shadow on gray background",
+      "A modern, sleek, olive green chair on a brown background",
+      "A unique, sculptural armchair with rounded forms"
+    ]
+  },
+  {
+    "group": "arcjj",
+    "direction": "Vinyl records",
+    "intro": "Vinyl records",
+    "names": [
+      "Inara",
+      "Erito",
+      "Elila",
+      "Sleeve",
+      "Marsa",
+      "Elvo",
+      "Alli",
+      "Album",
+      "Bass",
+      "Selar"
+    ],
+    "alts": [
+      "black vinyl record on black vinyl record",
+      "Rows of vinyl records and music posters in a record store",
+      "A wall of vinyl records and music posters in a record store",
+      "a room filled with lots of records and cds",
+      "Records and posters displayed in a vintage shop",
+      "assorted-title books on display",
+      "Vinyl records in crates and on display shelves in a music store",
+      "Rows of vinyl record albums displayed on wooden shelves in a music store",
+      "Rows of records displayed in a store",
+      "Wooden bins filled with vinyl records for sale"
+    ]
+  }
+]

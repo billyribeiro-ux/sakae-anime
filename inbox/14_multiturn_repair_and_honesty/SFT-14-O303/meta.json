@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O303",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "brand": "Aurell Museum",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader"
+  ],
+  "repair_archetype": "native_oklch",
+  "prompt": "User — “Hoop” broke in our color wheel at Aurell Museum. Here is the isolated case.\n<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-hue\"></i>Color wheel</button>\nAssistant — How large is the unstyled control in Chromium?\nUser — hue width=86.390625px, height=21px, overflow=0px\nRemove the utility and icon dependencies. Use native controls and scoped @layer styles. Compose interlocking gilt loops suspended against a wall. Let me rotate the hue between minus and plus 180 degrees. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "hue width=86.390625px, height=21px, overflow=0px",
+  "think": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.\nHoop pairs interlocking gilt loops suspended against a wall with scoped OKLCH colors. Tilt each concentric hoop around a different axis to carry the highlight.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a rounded wide frame. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

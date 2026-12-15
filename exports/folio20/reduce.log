@@ -1,0 +1,14 @@
+total 95 errors [] changing [
+  { id: 'F15504', collection: 'Signal atlas', stable: false },
+  { id: 'F19259', collection: 'Broken signal', stable: false },
+  { id: 'F17249', collection: 'Cyanotype', stable: false },
+  { id: 'F11289', collection: 'Screen print', stable: false },
+  { id: 'F13957', collection: 'Crosshatching', stable: false },
+  { id: 'F19900', collection: 'Orbit line', stable: false },
+  { id: 'F16984', collection: 'High passes', stable: false },
+  { id: 'F16723', collection: 'Fault line', stable: false },
+  { id: 'F18152', collection: 'Print room', stable: false },
+  { id: 'F13779', collection: 'Grain elevator', stable: false },
+  { id: 'F13180', collection: 'Petal archive', stable: false },
+  { id: 'F12848', collection: 'Edit suite', stable: false }
+]

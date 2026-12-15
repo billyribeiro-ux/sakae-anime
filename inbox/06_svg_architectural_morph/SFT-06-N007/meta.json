@@ -1,0 +1,12 @@
+{
+  "id": "SFT-06-N007",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "visual_world": "japanese_wabi_sabi",
+  "teacher_model": "gemini-neon",
+  "brand": "Kigumi Craft",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build a Japanese wabi-sabi architectural joinery showcase for Kigumi Craft featuring a Joinery Mortise-Tenon SVG Draw. Use GSAP DrawSVGPlugin to reveal hinoki cypress joinery schematics on unbleached washi paper, MorphSVGPlugin to morph interlocking timber profiles across Kanawa-tsugi Scarf, Kama-tsugi Gooseneck, and Ari-tsugi Dovetail joints, and continuous gentle assembly seating motion with a persimmon locking wedge. Enforce Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, zero CLS across 390x844, 768x1024, and 1440x900, >=44px tap targets, hover-capable pointer guards, settled prefers-reduced-motion support, and deterministic RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Kyoto carpentry manual printed in sumi charcoal and persimmon vermilion on unbleached washi paper, detailing nail-less mortise-and-tenon cypress joints that lock purely through opposing grain geometry. (b) Kinematics & Math: GSAP DrawSVGPlugin strokes the timber beam outlines and end-grain cut marks from 0% to 100%; switching joint types morphs the left tenon and right mortise SVG paths via MorphSVGPlugin while an ambient breathing cycle gently slides the mating beam and locking key-pin along the horizontal grain axis. (c) Responsive 390->768->1440 + reduced-motion: Fixed 60px topbar with layout containment, single-column mobile layout expanding to a 5:7 split at 1024px, fixed 760/480 aspect-ratio SVG plate eliminating CLS, and settled static paths under prefers-reduced-motion. (d) Deterministic Teardown: {@attach} cleanup removes event listeners, reverts gsap.context(), clears gsap.globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker immediately and via queueMicrotask."
+}

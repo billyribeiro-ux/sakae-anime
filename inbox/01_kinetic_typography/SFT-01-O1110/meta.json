@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O1110",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Loop",
+  "collection": "letters",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "brand": "Loop Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader"
+  ],
+  "prompt": "Build a kinetic lettering study called Loop. Use CSS @property to drive the effect, include a print inversion switch and convey this idea. A line of type returns to its point of origin. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Use Spiral study to motivate the letter movement. A registered number interpolates across 3.29s, staggering transformation and weight. Frame type at 390×844 and reset the print grid at 1440×900. Disable loops for reduced motion, CSS owns disposal."
+}

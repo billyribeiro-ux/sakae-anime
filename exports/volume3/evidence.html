@@ -1,0 +1,58 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>Folio III · Evidence</title><meta name="viewport" content="width=device-width, initial-scale=1">
+<style>
+@font-face{font-family:Beyond;src:url(/beyond.woff2)}@font-face{font-family:Fair;src:url(/fair-i.woff2);font-style:italic}
+*{box-sizing:border-box}body{font:17px/1.5 Beyond,sans-serif;background:#f7f6f0;color:#20201d;margin:auto;width:min(92%,1070px);padding-bottom:8vh}
+nav,.row,.downloads{display:flex;align-items:center;flex-wrap:wrap;gap:10px 19px}nav{padding:12px 0;border-bottom:1px solid}nav a:first-child{margin-right:auto}
+h1,h2{margin:26px 0;letter-spacing:-.054em;line-height:1;font-weight:500;font-size:clamp(44px,7vw,96px)}h2{font-size:clamp(32px,4vw,60px)}em{color:#b63d1d;font:italic 1em Fair,serif}p{max-width:72ch}
+a,button,input,select{color:inherit;display:inline-flex;align-items:center;min-height:44px;font:inherit;padding:0;cursor:pointer;text-underline-offset:4px;max-width:100%}
+button,input,select{background:none;padding:0 15px;border:1px solid #96958b;border-radius:6px}
+button{background:#1c1c18;color:white}input{width:150px;cursor:text}
+section{padding:20px 0 36px;border-bottom:1px solid #a5a399}
+img{display:block;width:100%;border-radius:3px}small{font:13px/1.4 monospace}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin:22px 0}
+.grid a{display:block;text-decoration:none}.grid img{margin-bottom:8px}
+.downloads a{color:#aa3418}summary{min-height:44px;cursor:pointer}#tags{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:10px 24px;font-size:15px}
+#tags div{border-bottom:1px solid #cdcac0;padding:6px 0;display:flex;justify-content:space-between}
+@media(max-width:640px){.grid{grid-template-columns:1fr}nav{font-size:14px}.row{gap:8px}}
+@media(hover:hover) and (pointer:fine){a:hover{color:#ac3318}}
+</style>
+<nav><a href="/">← All studies</a><a href="/records.csv" download>Records ↓</a><a href="/Source.zip" download>Source ↓</a></nav>
+<section><h1>What we <em>measured</em></h1>
+<p>Each of the 10,000 scene files contains a composition and a set of instructions for one of four shared Svelte renderers. The gallery includes 50 variations per collection across 200 collections.</p>
+<p><a href="/?edit=1">Browse COUNT_HERE scenes with more visual separation ↗</a> across COLLECTION_HERE collections. The selection tries to include one scene from each collection first. It then favors scenes that exclude the fewest other candidates. The highest pairwise similarity in this selection is PEAK_HERE. All 10,000 are available in the main gallery.</p><p id="state">Loading the measurements…</p>
+<div class="row"><form><input aria-label="Scene ID" value="V20001" pattern="[Vv]?[0-9]{5}" required> <button>Inspect</button></form>
+<select aria-label="Choose comparison"><option value="none">Jump to a comparison</option><option value="high">Closest pair</option><option value="low">Most distinct</option><option value="random">Random pair</option></select></div>
+<div class="grid"><a id="a"><img id="first" alt="Selected study"><span></span></a><a id="b"><img id="second" alt="Closest study"><span></span></a></div>
+<p id="sim"></p><img id="strip" alt="Two desktop frames, phone and tablet"><p><small id="metrics"></small></p>
+<div class="downloads"><a id="record">Scene file ↓</a><a id="check">Browser record ↗</a><a id="film">Open strip ↗</a></div></section>
+<section><h2>What the browser saw</h2>
+<p>Each strip shows two desktop frames followed by a phone and a tablet. Chromium used 1440 × 900, 390 × 844 and 768 × 1024 CSS pixels at 0.4 device scale. The first view samples 13.7% of the timeline with scroll at the top. The second desktop view samples 63.2% of the timeline with scroll at 72%. Video playback runs on its own media clock.</p>
+<p>All 30,000 views showed nonuniform pixels. The test found zero horizontal overflow, undersized visible controls, captured browser errors, pending animation frames or live WebGL contexts after teardown. The highest measured layout shift was CLS_HERE. GL_HERE views opened a WebGL context, each covering at least 60% of the stage. In each scene the two desktop captures differed. These checks sample specific states and cannot establish whether every interaction works on every device.</p>
+<p>We also sampled one scene from each collection at phone width with reduced motion enabled. Each pair of resting captures was identical, and all 200 changed when the probe supplied a new scroll position. A separate wheel test sampled one scene per discipline on a desktop at device scale 1. Frame intervals depend on the device and its workload.</p>
+<div class="downloads"><a href="/reduced.json">Reduced motion ↗</a><a href="/player.json">Wheel test and frame timing ↗</a><a href="/autofix.json">Svelte checks ↗</a></div>
+<h2>How close is close?</h2><p>We resized desktop previews to 224 × 224 pixels and compared their DINOv2 Small embeddings by cosine similarity against all other previews in this volume. The optional selection has a ceiling of 0.85. This comparison reflects the first frame, including typography. It cannot judge animation, interaction or artistic merit.</p></section>
+<section><h2>Inside the collection</h2>
+<p>Explore rigged 3D figures and spatial environments, GPU shaders, cloth, particles, procedural landscapes, cut paper, sound and motion workspaces. The film lab builds on 25 original procedural clips from Volume I. We estimated block motion between frames to drive vector fields and distortion. Sound starts on request. Some effects use WebGPU when available. Headset playback remains unverified.</p>
+<p>The table counts scene labels. A label may describe an optional feature or an offline process. It does not count independent implementations or prove that every user ran the corresponding code.</p><details><summary>View technique and library counts</summary><div id="tags"></div></details>
+<div class="downloads"><a href="/Volume-III.zip" download>10,000 scene files ↓</a><a href="/Source.zip" download>Player and sources ↓</a><a href="/digest.json" download>File hashes ↓</a><a href="http://127.0.0.1:4321/evidence.html">Previous audit ↗</a></div></section>
+<script type=module>
+const get=s=>document.querySelector(s),load=s=>fetch('/'+s+'.json').then(r=>r.json())
+const [list,near,tags,checks]=await Promise.all(['index','matches','tags','digest'].map(load))
+const rows=Object.fromEntries(list.map(r=>[r.id,r])),order=list.map(r=>r.id).sort((a,b)=>near[a][1]-near[b][1])
+get('#state').textContent=order.filter(k=>near[k][1]>.85).length.toLocaleString('en-US')+' of 10,000 desktop previews have a nearest match above 0.85. This counts scenes, so a mutual match counts twice.'
+for(const [name,n] of tags){const el=document.createElement('div'),a=document.createElement('span');el.textContent=name;a.textContent=n;el.append(a);get('#tags').append(el)}
+function show(){
+ const k=rows[location.hash.slice(1)]?location.hash.slice(1):list[0].id,[j,sim]=near[k],d=checks[k]
+ get('input').value=k
+ for(const [id,s] of [[k,'#a'],[j,'#b']]){
+ const a=get(s);a.href='/?scene='+id;a.querySelector('img').src='/thumbs/'+id.slice(1,3)+'/'+id+'.webp';a.querySelector('span').textContent=rows[id].title+' · '+id+' ↗'}
+ get('#sim').textContent='Closest desktop match for '+k+' · '+sim.toFixed(5)+' cosine similarity'
+ get('#metrics').textContent=k+' · Desktop pixel change '+d.delta.toFixed(3)+' / 255 · Peak CLS '+d.cls.toFixed(5)
+ get('#film').href=get('#strip').src='/film/'+k.slice(1,3)+'/'+k+'.webp'
+ get('#record').href='/scores/'+k.slice(1,3)+'/'+k+'.json';get('#record').download=k+'.json';get('#check').href='/checks/'+k.slice(1,3)+'/'+k+'.json'
+}
+get('form').onsubmit=e=>{e.preventDefault();const s='V'+get('input').value.toUpperCase().replace('V','');if(rows[s])location.hash=s;else{get('input').setCustomValidity('Choose V20001 through V30000');get('input').reportValidity()}}
+get('input').oninput=e=>e.target.setCustomValidity('')
+get('select').onchange=e=>{const v=e.target.value;if(v!=='none')location.hash=v==='high'?order.at(-1):v==='low'?order[0]:order[Math.floor(Math.random()*order.length)];e.target.value='none'}
+window.onhashchange=show;show()
+</script></html>

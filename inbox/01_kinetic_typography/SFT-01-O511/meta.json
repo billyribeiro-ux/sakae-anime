@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O511",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Torch Song",
+  "collection": "posters",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Torch Song Bureau",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Compose a kinetic two-word festival identity for Torch Song, blues on film at Regal Theatre on 15 Jun. Illustrate an old microphone casting a long shadow. Give visitors a keyboard-accessible running order. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "The print treats an old microphone casting a long shadow as movable type. Offset alternate ease-in-out cycles across the marks and letters, leaving the endpoints legible. Recompose the 390×844 stack as a 1440×900 broadside with independently sized SVG type. Keep the venue and programme outside the animated area."
+}

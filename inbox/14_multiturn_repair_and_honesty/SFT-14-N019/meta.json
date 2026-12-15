@@ -1,0 +1,19 @@
+{
+  "id": "SFT-14-N019",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T1",
+  "visual_world": "museum_warm_alabaster",
+  "teacher_model": "gemini-neon",
+  "brand": "Norma Offizin",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/cormorant-garamond",
+    "@fontsource-variable/jetbrains-mono",
+    "gsap"
+  ],
+  "repair_archetype": "accessible_enterprise_widget",
+  "broken_snippet_summary": "Clickable <div> tabs, suppressed focus outlines, blocking window.confirm(), and silent state changes in Norma Offizin failed enterprise a11y QA.",
+  "prompt": "User — Norma Offizin (museum_warm_alabaster) failed accessibility review: clickable `<div>` tabs, `outline: none`, `window.confirm()`, and no `aria-live` feedback.\nAssistant — Confirm the keyboard and dialog contract.\nUser — Implement a `role=\"toolbar\"` with roving `tabindex` (Arrow/Home/End keys), crisp `:focus-visible` outlines, native `<dialog>`, inline two-step confirm, `aria-live=\"polite\"`, `{@attach}` element refs + GSAP motion, and Svelte 5.61.0 + Vite+ (`vp 1.10.0`) across 390×844 → 768×1024 → 1440×900.",
+  "think": "This museum warm alabaster (stage-leading) repair stages Norma Offizin as a chamfered titanium flight-deck annunciator, pairing Cormorant Garamond typography with luminous paper-toned OKLCH contrast.\n(a) Exact root causes: In Norma Offizin, unfocused interactive groups, missing polite live regions, blocking browser alert dialogs, and unguarded destructive actions break keyboard and screen-reader usability.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Implemented roving tabindex with arrow/home/end navigation, `:focus-visible` outlines, `aria-live=\"polite\"` status announcements, a native `<dialog>` attached via `{@attach}`, and inline two-step confirmation, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a vertical editorial flow at 390×844 transitioning to an asymmetric dual-pane grid at 768×1024 and 1440×900 with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: local component source and browser verification apply solely to this scene; no external backend or unshown repo files were modified.\n(d) Deterministic Teardown: The `{@attach}` teardown calls `mm.revert()` to invoke `ctx.revert()` and pauses `gsap.ticker.sleep()`, leaving 0 leaked rafs after unmount."
+}

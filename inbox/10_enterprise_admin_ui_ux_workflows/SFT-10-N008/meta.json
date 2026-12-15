@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N008",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "gemini-neon",
+  "brand": "SerreControl",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build an agritech hydroponic greenhouse climate control console for SerreControl in an organic botanical fluid visual world. Use deep botanical forest slate, chlorophyll glass cards, living emerald-lime telemetry accents, Fraunces + Plus Jakarta Sans + JetBrains Mono typography, a sticky 60px topbar with Cmd+K palette, a live d3-shape VPD transpiration area wave with GSAP-animated nutrient flow meters and canopy scanline, filterable greenhouse bays with guarded View Transitions, and an @starting-style fertigation control drawer. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Dutch glasshouse agronomy deck bathed in nocturnal chlorophyll slate and living emerald telemetry where VPD, PAR light, and hydroponic fertigation flow in organic equilibrium. (b) Kinematics & Math: d3-scale and d3-shape render the smooth VPD kPa transpiration wave while a scoped GSAP context gently breathes nutrient-pump load bars, pulses the misting beacon, and sweeps the canopy timeline. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks greenhouse bays and climate charts with 44px controls; desktop reveals a two-column botanical command console; prefers-reduced-motion halts ambient breathing animations. (d) Deterministic Teardown: {@attach} cleanup unbinds keyboard shortcuts, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

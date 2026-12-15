@@ -1,0 +1,102 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Atlas of motion · Evidence</title>
+<style>
+@font-face{font-family:Beyond;src:url(/beyond.woff2)}@font-face{font-family:Fair;src:url(/fair-i.woff2);font-style:italic}
+*{box-sizing:border-box}
+body{max-width:1210px;padding:0 5vw 5vw;background:#f7f5ed;color:#181813;margin:auto;font:16px/1.55 Beyond,sans-serif}
+nav,.bar{display:flex;align-items:center;gap:8px 17px;flex-wrap:wrap}
+nav,section{border-bottom:1px solid #a3a39b}nav{padding:12px 0}nav a:first-child{margin-right:auto}
+h1,h2{letter-spacing:-.06em;line-height:1;font-size:clamp(45px,7.1vw,94px);margin:0 0 24px;font-weight:400}
+h2{font-size:clamp(32px,4.6vw,59px)}em{font-family:Fair,serif;color:#b43814}
+p{max-width:78ch}
+section{padding:clamp(25px,4vw,55px) 0}
+a,input,button,select,summary{color:inherit;cursor:pointer;display:inline-flex;align-items:center;min-height:44px;text-underline-offset:4px;font:inherit}
+button,select,input{padding:0 13px;background:none;border:1px solid #9a998f;border-radius:4px;max-width:100%}
+button{background:#1b1b18;border-color:#1b1b18;color:white}
+input{width:185px;cursor:text}
+.grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:20px}.grid a{display:block;text-decoration:none;font-size:20px;letter-spacing:-.03em}
+.grid img{margin-bottom:8px}
+img{display:block;width:100%;border-radius:3px}
+figure{margin:20px 0}
+small,figcaption,.mono{display:block;font:12px/1.55 ui-monospace,monospace;margin:5px 0;letter-spacing:0}
+.links a{color:#a53312}
+.table{overflow:auto}
+table{border-collapse:collapse;min-width:580px;width:100%;font-variant-numeric:tabular-nums}
+th,td{text-align:right;border-bottom:1px solid #cdcdc4;padding:10px 4px}th:first-child,td:first-child{text-align:left}
+summary{font-size:19px;text-decoration:underline}
+@media(max-width:620px){.grid{grid-template-columns:1fr}nav{font-size:14px}.bar{gap:8px}input{width:158px}}
+@media(hover:hover) and (pointer:fine){a:hover{color:#ae310c}}
+</style>
+<nav><a href="/">← Atlas of motion</a><a href="#methods">Methods</a><a href="#download">Downloads ↓</a></nav>
+<section><h1>Look <em>closer</em></h1>
+<p>Compare any scene with its closest desktop preview in the archive. Choose a volume to find the closest match there. Open either image to play the scene.</p>
+<form class="bar"><input aria-label="Scene ID" value="A30001" required maxlength="24"><button>Inspect</button>
+<select aria-label="Compare with"><option value="0">All volumes</option><option value="1">I · Origins</option><option value="2">II · Motion studies</option><option value="3">III · Moving archive</option><option value="4">IV · Frontier engineering</option><option value="5">V · Cinematic art direction</option><option value="6">VI · Interaction &amp; experience</option></select></form>
+<div class="grid"><a id="left"><img alt="Selected scene"><span></span><small></small></a><a id="right"><img alt="Closest match"><span></span><small></small></a></div>
+<p id="score" aria-live="polite">Loading comparisons…</p>
+<div id="details"><figure><img id="film" alt="Desktop at two points, phone and tablet"><figcaption></figcaption></figure>
+<div class="links bar"><a id="recipe" download>Scene file ↓</a><a id="checks">Chromium record ↗</a><a id="strip">Filmstrip ↗</a></div></div></section>
+<section><h2>Across all <em>six volumes</em></h2>
+<p id="summary"></p>
+<div class="table"><table><thead><tr><th>Volume</th><th>Scenes</th><th>Median nearest</th><th>Above 0.85</th><th>Other volume &gt; 0.85</th><th>Visual range</th></tr></thead><tbody id="overview"></tbody></table></div>
+<p>The last two similarity columns count scenes. A mutual match counts twice. “Other volume” excludes the selected scene’s own volume. The six-volume comparison uses the original previews for I–III and the new desktop captures for IV–VI. The original artwork and its gallery records remain in place.</p>
+<a href="/?range=1" id="subset">Open Visual range ↗</a>
+</section>
+<section id="methods"><h2>How we <em>checked</em></h2>
+<p>Each of the 30,000 new scenes is a JSON configuration interpreted by one of four Svelte renderers. Each discipline includes 50 related collections of 20 scenes. Shared models, typography and techniques recur across the variations. The first three volumes retain their original players.</p>
+<p>We rendered each new score in Chromium at 1440 × 900, 390 × 844 and 768 × 1024 CSS pixels, using isolated frames at one-third device scale. The strips show two desktop states at 15.9% and 61% of playback, with scroll at 0% and 76%, then the initial phone and tablet states. The desktop change includes time and scroll. We also activated one primary control in each scene.</p>
+<p id="totals"></p>
+<p>For each of the 1,500 collections we sampled a phone layout with reduced motion, recorded resting frames, moved the scroll position with time fixed, then activated the main control. The first pass detected small changes at rest in 188 captures. All 188 were identical on a second check at native phone resolution after fonts loaded and the layout settled.</p>
+<p>Separate desktop tests sent wheel input through the live player in both directions, paused, sought to four seconds and resumed. We tested one scene per new discipline. Results describe this device and workload. They cannot guarantee frame rates on other devices or verify every possible interaction.</p>
+<details><summary>Frame timing by discipline</summary><div class="table"><table><thead><tr><th>Discipline</th><th>Scene</th><th>Intervals</th><th>Median</th><th>95th percentile</th></tr></thead><tbody id="pacing"></tbody></table></div></details>
+<p>DINOv2 Small embeds desktop previews resized to 224 × 224. We normalized the vectors and compared all pairs by cosine. Visual range favors previews with fewer similar neighbors and attempts to cover each collection. Members are accepted only if no selected neighbor exceeds the threshold. This is a still-image comparison. It cannot grade aesthetics, motion, sound or usability.</p>
+<p>The splat studies use procedural Gaussian point clouds. They do not reconstruct photographed locations. The GPU compute scenes have a software fallback. The transport studies trace indirect diffuse light at a capped working resolution. Character and fashion studies use original stylized figures. The rainfall stations and studio data are simulated. Audio starts on request.</p>
+<details><summary>How the prior catalogs informed the work</summary><p>We scanned tags and collection names in the first 30,000 records, with additional library and source markers from Volume I’s inventory. A zero indicates a missing label in that scan. Untagged techniques may already exist.</p><div class="table"><table><thead><tr><th>Marker group</th><th>I</th><th>II</th><th>III</th></tr></thead><tbody id="gaps"></tbody></table></div></details></section>
+<section id="download"><h2>Take the <em>files</em></h2><p>The three scene archives contain the individual JSON definitions. The player source archive includes the four renderers and setup instructions. Use the original local players for Volumes I–III.</p>
+<div class="bar links"><a href="/Volume-4.zip" download>Volume IV ↓</a><a href="/Volume-5.zip" download>Volume V ↓</a><a href="/Volume-6.zip" download>Volume VI ↓</a><a href="/Atlas-source.zip" download>Player source ↓</a><a href="/Verification.zip" download>Verification ↓</a><a href="/records.csv" download>60,000 records ↓</a></div></section>
+<script type="module">
+const el=s=>document.querySelector(s),load=s=>fetch('/'+s+'.json').then(r=>r.json())
+const roman=['','I','II','III','IV','V','VI'],fmt=n=>n.toLocaleString('en-US')
+const [a,b,sim,totals,pace,scan]=await Promise.all(['prior','current','similarity','summary','wheel','baseline'].map(load))
+const all=[...a,...b],byId=new Map(all.map((x,i)=>[x.id,i]))
+const row=(table,values)=>{const tr=document.createElement('tr');for(const v of values){const cell=document.createElement('td');cell.textContent=v;tr.append(cell)}el(table).append(tr)}
+for(const r of sim.volumes)row('#overview',[roman[r.volume],'10,000',r.median.toFixed(4),fmt(r.above),fmt(r.crossAbove),fmt(r.selected)])
+for(const r of pace.wheel)row('#pacing',[r.category,r.id,r.frames,r.median.toFixed(1)+' ms',r.p95.toFixed(1)+' ms'])
+for(const [k,v] of Object.entries(scan.markers))row('#gaps',[k,...v.map(fmt)])
+el('#summary').textContent='We compared '+fmt(sim.comparisons)+' pairs of previews. '+fmt(sim.above)+' scenes have a nearest match above 0.85. The optional Visual range filter includes '+fmt(sim.size)+' scenes. Its highest pairwise similarity is '+sim.peak.toFixed(6)+'.'
+el('#totals').textContent=fmt(totals.layouts)+' new layouts passed the checks for stage overflow, nonuniform pixels, control size and control visibility. '+fmt(totals.gl)+' layouts opened WebGL, each covering at least 60% of the stage. We recorded no console errors, unhandled page errors or remaining animation frames or WebGL contexts at teardown. These checks cover the sampled states and tracked resources.'
+let serial=0
+function card(sel,x){
+ const node=el(sel),base=x.volume>3?'':'http://127.0.0.1:'+(4319+x.volume)
+ node.href=base+'/?scene='+x.id
+ node.querySelector('img').src=x.img?base+'/'+x.img:'/thumb/'+x.id.slice(1,3)+'/'+x.id+'.webp'
+ node.querySelector('span').textContent=x.title+' ↗'
+ node.querySelector('small').textContent=roman[x.volume]+' / '+x.collection+' / '+x.id
+}
+async function show(){
+ const code=++serial
+ const id=byId.has(location.hash.slice(1))?location.hash.slice(1):'A30001'
+ const i=byId.get(id),x=all[i]
+ el('input').value=id
+ card('#left',x)
+ const m=await load('matches/'+Math.floor(i/1000))
+ if(code!==serial)return
+ const vol=+el('select').value
+ const [j,score]=vol?m[id][vol-1]:m[id].reduce((a,b)=>a[1]>b[1]?a:b)
+ card('#right',all[byId.get(j)])
+ el('#score').textContent='Closest match for '+id+' · '+score.toFixed(6)+' cosine similarity'
+ el('#details').hidden=x.volume<=3
+ if(x.volume>3){
+  const key=id.slice(1,3)+'/'+id
+  el('#strip').href=el('#film').src='/film/'+key+'.webp'
+  el('#checks').href='/checks/'+key+'.json'
+  el('#recipe').href='/scores/'+key+'.json'
+  const r=await load('checks/'+key)
+  if(code===serial)el('figcaption').textContent='Desktop mean luminance difference '+r.delta.toFixed(3)+' / 255 · Peak CLS '+Math.max(...r.layouts.map(v=>v.unmount.cls)).toFixed(6)
+ }
+}
+el('input').oninput=e=>e.target.setCustomValidity('')
+el('form').onsubmit=e=>{e.preventDefault();const id=el('input').value.toUpperCase().trim();if(byId.has(id))location.hash=id;else {el('input').setCustomValidity('Enter the ID printed on a gallery card.');el('input').reportValidity()}}
+el('select').onchange=show
+window.onhashchange=show;show()
+</script></html>

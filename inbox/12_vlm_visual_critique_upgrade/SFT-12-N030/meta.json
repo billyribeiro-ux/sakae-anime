@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N030",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T3",
+  "visual_world": "iridescent_chromatic_light",
+  "teacher_model": "gemini-neon",
+  "brand": "Kroma Laserworks",
+  "requires_webgl": true,
+  "libraries": ["svelte", "ogl", "gsap"],
+  "visual_defects_diagnosed": [
+    "Undersized 44% boxed WebGL cavity viewport failing the >=60% canvas host coverage gate",
+    "Unreadable femtosecond pulse metrics floating directly over bright laser core emission without a dark scrim",
+    "Missing CSS chromatic poster fallback and unthrottled pulse oscillation under prefers-reduced-motion: reduce"
+  ],
+  "prompt": "Audit the rendered screenshot of Kroma Laserworks' Jena femtosecond optical cavity lab. Diagnose the 44% boxed WebGL canvas, unscrimmed pulse metrics colliding with laser emission highlights, missing poster fallback, and unthrottled motion under prefers-reduced-motion. Rebuild it in Svelte 5.61.0 using OGL with a full-field spectral pulse interference shader, high-contrast scrimmed OKLCH HUD, Syne + JetBrains Mono tabular readouts, interactive harmonic preset selector, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44x44px tap targets, single-frame reduced-motion lock, and full WebGL teardown.",
+  "think": "(a) Visual Diagnosis: The prior laser bench confines its WebGL cavity to 44% of its stage, lays raw pulse numbers over bright beam cores, omits a poster fallback, and ignores reduced-motion preferences. (b) Metaphor & OKLCH/Typography Upgrade: Expand the shader into a full-aperture OGL femtosecond interference cavity on deep graphite (oklch(0.1 0.015 274)) with protective 90%-opacity HUD scrim, Syne Variable headings, and tabular JetBrains Mono readouts. (c) Responsive & Reduced-Motion Architecture: Mobile-first 82px harmonic buttons stack cleanly at 390x844 and expand to 3 columns at 768px and split HUD bar at 1200px+ with 0px overflow; prefers-reduced-motion renders one static pulse frame with zero active RAFs. (d) Deterministic Teardown: Attachment cleanup cancels RAF, disconnects ResizeObserver, deletes OGL geometry/program, calls WEBGL_lose_context, removes pointer listeners, reverts GSAP, and sleeps gsap.ticker."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O052",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "brand": "Raster Archive",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo",
+    "@sveltejs/kit"
+  ],
+  "repair_archetype": "kit_3_imports",
+  "broken_snippet_summary": "TS2307: Cannot find module '$lib/candidate/rateSpec52.ts' or its corresponding type declarations.",
+  "prompt": "User — I reduced the problem in “Velvet” at Raster Archive to this fragment.\nimport { rateSpec } from \"$lib/candidate/rateSpec52.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(rateSpec.printKey)\nAssistant — What does TypeScript say about that import?\nUser — TS2307: Cannot find module '$lib/candidate/rateSpec52.ts' or its corresponding type declarations.\nExport rateSpec from the companion file, use the current Kit imports and let ?rate=mono make the print monochrome. Compose pleated theater curtains. Let me choose a playback rate while keeping the motion continuous. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The old alias cannot resolve the local rate specification. Use #lib/candidate and read the URL reactively through $app/state.\nVelvet stages pleated theater curtains against OKLCH paper. Construct each shaded fold from a pair of cubic curves. Crop three separate time samples into vertical panels.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses a wide plate under the title. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

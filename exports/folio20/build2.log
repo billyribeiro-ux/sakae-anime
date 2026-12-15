@@ -1,0 +1,44 @@
+note: You are running `vp build` as a Vite+ built-in command. If you meant to run the build npm script, use `vpr build` instead.
+warn: No project-local vite-plus installation was found. Run `vp install` in `/Users/billyribeiro/sakae-anime/exports/folio20` to install dependencies.
+vite.config.ts (1:339) [UNRESOLVED_IMPORT] Could not resolve '@sveltejs/adapter-static' in vite.config.ts
+ - Module not found, treating it as an external dependency in vite.config.ts at 339..365
+
+vite.config.ts (2:26) [UNRESOLVED_IMPORT] Could not resolve '@sveltejs/kit/vite' in vite.config.ts
+   ╭─[ vite.config.ts:2:27 ]
+   │
+ 2 │ import { sveltekit } from '@sveltejs/kit/vite'
+   │                           ──────────┬─────────  
+   │                                     ╰─────────── Module not found, treating it as an external dependency
+───╯
+
+vite.config.ts (3:31) [UNRESOLVED_IMPORT] Could not resolve '@sveltejs/enhanced-img' in vite.config.ts
+   ╭─[ vite.config.ts:3:32 ]
+   │
+ 3 │ import { enhancedImages } from '@sveltejs/enhanced-img'
+   │                                ────────────┬───────────  
+   │                                            ╰───────────── Module not found, treating it as an external dependency
+───╯
+
+vite.config.ts (4:29) [UNRESOLVED_IMPORT] Could not resolve 'vite-plus' in vite.config.ts
+   ╭─[ vite.config.ts:4:30 ]
+   │
+ 4 │ import { defineConfig } from 'vite-plus'
+   │                              ─────┬─────  
+   │                                   ╰─────── Module not found, treating it as an external dependency
+───╯
+
+failed to load config from /Users/billyribeiro/sakae-anime/exports/folio20/vite.config.ts
+error during build:
+  Error [ERR_MODULE_NOT_FOUND]: Cannot find package '@sveltejs/adapter-static' imported from /Users/billyribeiro/sakae-anime/exports/folio20/node_modules/.vite-temp/vite.config.ts.timestamp-1797278190166-2ff33eccb198e8.mjs
+      at Object.getPackageJSONURL (node:internal/modules/package_json_reader:378:9)
+      at packageResolve (node:internal/modules/esm/resolve:751:25)
+      at moduleResolve (node:internal/modules/esm/resolve:840:18)
+      at defaultResolve (node:internal/modules/esm/resolve:973:11)
+      at #cachedDefaultResolve (node:internal/modules/esm/loader:756:20)
+      at #resolveAndMaybeBlockOnLoaderThread (node:internal/modules/esm/loader:776:38)
+      at ModuleLoader.resolveSync (node:internal/modules/esm/loader:814:56)
+      at ModuleLoader.getOrCreateModuleJob (node:internal/modules/esm/loader:655:27)
+      at ModuleJobSync.syncLink (node:internal/modules/esm/module_job:328:33)
+      at ModuleJobSync.link (node:internal/modules/esm/module_job:626:17) {
+    code: 'ERR_MODULE_NOT_FOUND'
+  }

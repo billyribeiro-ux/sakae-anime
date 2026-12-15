@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O1404",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Tram Nine",
+  "brand": "Tram Nine Overland",
+  "collection": "journeys",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans"
+  ],
+  "prompt": "Build Tram Nine for the journeys collection. Reserve and release places in three local urban passes slots. Enforce capacity and expose the current count. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Tram Nine takes the form of a urban passes exhibit. Keep three independent allocations bounded by capacity. Encode occupied places with a row of punches on the pass. Enter via rotateY(50deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.47fr 1fr columns at 1440×900."
+}

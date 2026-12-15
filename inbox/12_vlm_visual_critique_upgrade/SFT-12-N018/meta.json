@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N018",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "gemini-neon",
+  "brand": "Mycelia Atelier",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Cramped 1.3x H1-to-body ratio flattening hierarchy across the bio-material specification archive",
+    "Unbounded 98-character wall-of-text prose measure fatiguing readability on 1440x900 desktop",
+    "Unaligned incubation cycle days and NRC acoustic absorption decimals lacking tabular-nums"
+  ],
+  "prompt": "Audit the rendered screenshot of Mycelia Atelier's Copenhagen bio-material archive. Diagnose the weak 1.3x H1/body ratio, 98ch unbounded prose lines, and unaligned growth-cycle and NRC acoustic ratings. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH organic botanical tones, Fraunces Variable + JetBrains Mono tabular specs, 52ch editorial measure, 4.1x display scale, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44x44px tap targets, GSAP entrance motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The prior bio-material sheet suffers from a flat 1.3x H1 scale, 98ch line lengths, and ragged growth-cycle/NRC columns. (b) Metaphor & OKLCH/Typography Upgrade: Reframe the sheet as a Nordic botanical lab dossier on warm oat paper (oklch(0.955 0.015 110)) with deep moss ink (oklch(0.19 0.024 152)) and chlorophyll accents (oklch(0.42 0.095 148)), pairing Fraunces Variable at 4.1x scale with 52ch prose and tabular JetBrains Mono rows. (c) Responsive & Reduced-Motion Architecture: Mobile-first 58px batch rows stack cleanly at 390x844 and expand to a 4-column ledger at 768px and 2-column split at 1200px+; prefers-reduced-motion holds the spore ring still. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

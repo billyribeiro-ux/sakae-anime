@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N009",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "aerospace_telemetry_hud",
+  "teacher_model": "gemini-neon",
+  "brand": "RangeOps Aero",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build a mission range safety and launch flight desk for RangeOps Aero in an aerospace telemetry HUD visual world. Use midnight avionics slate, phosphor cyan and amber telemetry indicators, Space Grotesk + JetBrains Mono typography, a sticky 60px topbar with Cmd+K palette, a live d3-shape downrange S-band SNR trace with GSAP-animated radar-lock cursor and telemetry station meters, filterable range stations with guarded View Transitions, and an @starting-style Go/No-Go flight safety drawer. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: An orbital launch range safety console with midnight HUD hairlines, phosphor cyan S-band signal traces, and amber hold beacons. (b) Kinematics & Math: d3-scale and d3-shape plot real-time downrange SNR dB telemetry while a scoped GSAP context sweeps a radar-lock scanline, modulates telemetry receiver gain bars, and pulses the T-minus sync indicator. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the station poll board and HUD waveform with 44px controls; desktop splits into a flight-director command deck; prefers-reduced-motion freezes ambient animations. (d) Deterministic Teardown: {@attach} cleanup unregisters keydown listeners, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

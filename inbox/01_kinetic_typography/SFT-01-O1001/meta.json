@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O1001",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Wax",
+  "collection": "type",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Wax Novalith",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Build a living variable type study of Wax. Heat pulls the inscription into long amber threads. Give it a button to melt and reverse the physical effect. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Use the visual behavior of Wax as a mechanism. Cycle the moving type over 1.91s toward translateY(51px) scaleY(1.14), then transition to translateY(96px) skewX(-12deg) scaleY(.6) on demand. Stack the figure at 390×844 and recompose at 1440×900. Disable loops for reduced motion and release all animations on removal."
+}

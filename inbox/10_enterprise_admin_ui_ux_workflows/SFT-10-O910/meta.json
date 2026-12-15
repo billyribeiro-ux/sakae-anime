@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O910",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Grandstand",
+  "brand": "Grandstand Pavilion",
+  "collection": "tickets",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Build Grandstand for the Midnight Fair. Build a local river parade seat picker for up to four people. Mark occupied places, calculate tokens and allow confirmation and revision. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Grandstand takes the form of a river parade exhibit. Place selectable wells in perspective on a venue-specific map. Store seat numbers and derive party cost from selection length. Enter via translateX(45px) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.6fr 1fr columns at 1440×900."
+}

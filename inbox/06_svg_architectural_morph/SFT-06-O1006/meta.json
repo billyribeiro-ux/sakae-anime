@@ -1,0 +1,17 @@
+{
+  "id": "SFT-06-O1006",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "title": "Blood Moon",
+  "collection": "ecosystems",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Blood Moon Novalith",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Illustrate a responsive living system called Blood Moon. A colony of fruit bats crosses the moon. Animate the individual units of a procedural SVG and add a rouse control. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Treat the specimen as repeated living units. Phase their movement toward translateX(-37px) scaleY(.56) over 2.34s and bring the structure into rotate(17deg) translate(-113px,-74px) when activated. Scale a central study at 390×844 and open the frame across 1440×900. No timers, CSS media gating for reduced motion."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N006",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "gemini-neon",
+  "brand": "Baukunst Foundry",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Generic AI SaaS slop aesthetic: centered purple pill buttons, bloated 24px border-radius, and washed-out glassmorphic blur cards",
+    "Symmetric 3-card filler layout lacking orthographic engineering detail or real material hierarchy",
+    "Inconsistent tabular typography on alloy, acoustic seal, and millimeter dimension specifications"
+  ],
+  "prompt": "Audit the rendered screenshot of Baukunst Foundry's architectural hardware showcase. Diagnose the generic AI SaaS slop (centered purple pill buttons, 24px border-radius blurred glass cards, symmetric filler cards) and missing tabular engineering tolerances. Rebuild it in Svelte 5.61.0 using vanilla scoped OKLCH cast-concrete and brushed-brass styling with sharp 0px architectural edges, Bricolage Grotesque + JetBrains Mono typography, orthographic SVG hardware elevation, interactive hardware spec tabs, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44x44px tap targets, GSAP entrance motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The original interface looks like generic SaaS template slop—centered pill CTAs, 24px rounded glass cards, and unformatted spec text that contradict architectural brass craftsmanship. (b) Metaphor & OKLCH/Typography Upgrade: Re-architect the showcase as a monolithic cast-concrete specification slab (oklch(0.2 0.008 85)) accented with brushed solid brass (oklch(0.76 0.12 82)), zero border-radius chamfers, Bricolage Grotesque display headlines, an orthographic SVG elevation drawing, and a hairline-divided tabular tolerance matrix. (c) Responsive & Reduced-Motion Architecture: Mobile-first stacked tabs and elevation sheet at 390x844 expand into a 2-column architectural split at 1200px+ with 54px touch tabs and hover/pointer guards; prefers-reduced-motion removes the brass sheen sweep and skips GSAP entrances. (d) Deterministic Teardown: Attachment cleanup reverts the GSAP context cleanly with zero leaked RAFs."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N047",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "japanese_wabi_sabi",
+  "teacher_model": "gemini-neon",
+  "brand": "Urushi Lacquer Studio",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Generic AI SaaS slop aesthetic: neon gradient pills and 24px blurred glass cards clashing with Wajima urushi craftsmanship",
+    "Symmetric filler cards hiding 30-coat muro humidity and curing-day specifications",
+    "Missing keyboard focus indicators and unaligned curing metrics"
+  ],
+  "prompt": "Audit the rendered screenshot of Urushi Lacquer Studio's Wajima lacquerware curing archive. Diagnose the generic SaaS neon pills, 24px rounded blurred cards, and hidden muro curing specs. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH roiro-black and gold-kintsugi wabi-sabi styling, Newsreader + JetBrains Mono tabular curing metrics, animated SVG kintsugi gold seam, 54px touch tabs, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP seam draw, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The prior lacquerware page uses neon SaaS pills and blurry rounded cards that contradict Wajima urushi craft. (b) Metaphor & OKLCH/Typography Upgrade: Re-architect the archive as a dark roiro-lacquer monograph (oklch(0.12 0.01 38)) accented with 24k kintsugi gold (oklch(0.8 0.14 84)), Newsreader serif titling, animated SVG gold joinery, and tabular muro humidity metrics. (c) Responsive & Reduced-Motion Architecture: Mobile-first 54px vessel tabs and curing card hold 0px overflow at 390x844 and split 2-column at 1200px+; prefers-reduced-motion halts the seam draw. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

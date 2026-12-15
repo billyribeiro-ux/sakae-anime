@@ -1,0 +1,64 @@
+{
+  "sources": {
+    "product": 716,
+    "product/remix": 584
+  },
+  "proofs": 1300,
+  "issues": [],
+  "sourceHashes": {
+    "product": "2f59b46b348fa70b8af12d93cadfd5d510e971bf51135148efce8d4c74ebcb8e",
+    "product/remix": "adb8ba9e56074c2a689f1d432003527883a2e52b79276d5d579ff94fa2c00ed2"
+  },
+  "scroll": 968,
+  "titles": 1300,
+  "collections": 45,
+  "departments": {
+    "10": 434,
+    "08": 433,
+    "09": 433
+  },
+  "worlds": {
+    "0": 130,
+    "1": 130,
+    "2": 130,
+    "3": 130,
+    "4": 130,
+    "5": 130,
+    "6": 130,
+    "7": 130,
+    "8": 130,
+    "9": 130
+  },
+  "desktop": {
+    "total": 1300,
+    "maxCLS": 0.04934931079670889,
+    "overflows": 0,
+    "smallControls": 0,
+    "minSpread": 21.32,
+    "minMotion": 0.0157,
+    "survivingRafs": 0
+  },
+  "phone": {
+    "total": 1300,
+    "maxCLS": 0.04928347070008449,
+    "overflows": 0,
+    "smallControls": 0,
+    "minSpread": 22.98,
+    "minMotion": 0.0178
+  },
+  "tablet": {
+    "total": 1300,
+    "maxCLS": 0,
+    "overflows": 0,
+    "smallControls": 0,
+    "minSpread": 25.02
+  },
+  "reduce": {
+    "total": 1300,
+    "maxCLS": 0,
+    "overflows": 0,
+    "smallControls": 0,
+    "minSpread": 22.83,
+    "maxRestDelta": 0.0216
+  }
+}

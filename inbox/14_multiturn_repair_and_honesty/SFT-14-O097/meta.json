@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O097",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "brand": "Ash Reed Collection",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "repair_archetype": "native_oklch",
+  "broken_snippet_summary": "edition width=103.4375px, height=21px, overflow=0px",
+  "prompt": "User — “Abyss” broke in our edition archive at Ash Reed Collection. Here is the isolated case.\n<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-edition\"></i>Edition archive</button>\nAssistant — How large is the unstyled control in Chromium?\nUser — edition width=103.4375px, height=21px, overflow=0px\nRemove the utility and icon dependencies. Use native controls and scoped @layer styles. Compose a deep star field in forward flight. Let me step between three editions with wraparound. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.\nAbyss stages a deep star field in forward flight against OKLCH paper. Project each particle through reciprocal depth and stretch its trail.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a wide oval below the controls. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

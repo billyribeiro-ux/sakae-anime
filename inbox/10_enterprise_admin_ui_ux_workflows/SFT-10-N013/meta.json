@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N013",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "museum_warm_alabaster",
+  "teacher_model": "gemini-neon",
+  "brand": "Casa d'Asta",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build an auction house lot valuation and saleroom reserve desk for Casa d'Asta in a museum warm alabaster visual world. Use Venetian travertine alabaster, linen surfaces, burgundy-walnut ink, gold-ochre accents, Fraunces + Inter + JetBrains Mono typography, a sticky 60px topbar with Cmd+K palette, a live d3-shape pre-sale bidder interest curve with GSAP-animated reserve coverage meters and saleroom sweep, filterable auction lots with guarded View Transitions, and an @starting-style valuation appraisal drawer. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Milanese fine-art auction house valuation desk dressed in travertine alabaster and walnut ink where evening-sale reserves and third-party guarantees are adjudicated. (b) Kinematics & Math: d3-scale and d3-shape plot pre-sale bidder registration momentum while a scoped GSAP context gently animates reserve-coverage meters, a saleroom timeline sweep, and live paddle-desk pulses. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the lot ledger and valuation telemetry with 44px controls; desktop reveals a refined two-column saleroom desk; prefers-reduced-motion settles ambient motion. (d) Deterministic Teardown: {@attach} cleanup unregisters keydown listeners, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

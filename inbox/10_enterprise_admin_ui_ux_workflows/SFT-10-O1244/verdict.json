@@ -1,0 +1,140 @@
+{
+  "id": "SFT-10-O1244",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T3",
+  "visual_world": "aerospace_telemetry_hud",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "pass": true,
+  "verified_at_utc": "2026-12-13T23:00:28.584Z",
+  "source_sha256": "c931f1ee6dca94f6c8463763e5cd40b36f3ed3223a495c875d615d693d4cfbcf",
+  "source_files": [
+    "CandidateScene.svelte"
+  ],
+  "renders_dir": "renders",
+  "failures": [],
+  "gates": {
+    "staticScan": {
+      "pass": true,
+      "leaks": []
+    },
+    "svelteKitSync": {
+      "ok": true,
+      "stderr": ""
+    },
+    "vpCheck": {
+      "ok": true,
+      "stderr": "note: You are running `vp check` as a Vite+ built-in command. If you meant to run the check npm script, use `vpr check` instead."
+    },
+    "tscNoEmit": {
+      "ok": true,
+      "stderr": ""
+    },
+    "vpBuild": {
+      "ok": true,
+      "stderr": "note: You are running `vp build` as a Vite+ built-in command. If you meant to run the build npm script, use `vpr build` instead.\n5:59:57 PM [vite-plugin-svelte] src/lib/scenes/SFT-10-Q009.svelte:277:12 Visible, non-interactive element `<div>` with a click event must be accompanied by a keyboard event handler. Consider whether an interactive element such as `<button type=\"button\">` or `<a>` might be more appropriate\nhttps://svelte.dev/e/a11y_click_events_have_key_events\n275:           </svg>\n276:           {#each nodes as node, i}\n277:             <div class=\"node n{i}\" data-node class:picked={"
+    },
+    "chromium": [
+      {
+        "viewport": "390x844",
+        "name": "mobile",
+        "reducedMotion": "no-preference",
+        "consoleErrors": [],
+        "pageErrors": [],
+        "overflowPx": 0,
+        "cls": 0,
+        "webglContexts": 1,
+        "webglErrors": [],
+        "canvases": [
+          {
+            "width": 351,
+            "height": 444,
+            "hostRatio": 1
+          }
+        ],
+        "smallTapTargets": [],
+        "bodyTextLen": 129,
+        "motionDeltaDetected": null,
+        "canvasPixelAudit": null,
+        "unmountLeakAudit": null
+      },
+      {
+        "viewport": "768x1024",
+        "name": "tablet",
+        "reducedMotion": "no-preference",
+        "consoleErrors": [],
+        "pageErrors": [],
+        "overflowPx": 0,
+        "cls": 0.0002,
+        "webglContexts": 1,
+        "webglErrors": [],
+        "canvases": [
+          {
+            "width": 676,
+            "height": 554,
+            "hostRatio": 1
+          }
+        ],
+        "smallTapTargets": [],
+        "bodyTextLen": 129,
+        "motionDeltaDetected": null,
+        "canvasPixelAudit": null,
+        "unmountLeakAudit": null
+      },
+      {
+        "viewport": "1440x900",
+        "name": "enterprise_desktop",
+        "reducedMotion": "no-preference",
+        "consoleErrors": [],
+        "pageErrors": [],
+        "overflowPx": 0,
+        "cls": 0.0001,
+        "webglContexts": 1,
+        "webglErrors": [],
+        "canvases": [
+          {
+            "width": 817,
+            "height": 750,
+            "hostRatio": 1
+          }
+        ],
+        "smallTapTargets": [],
+        "bodyTextLen": 129,
+        "motionDeltaDetected": true,
+        "canvasPixelAudit": {
+          "visibleInViewport": true,
+          "nonFlat": true,
+          "stdDev": 38.54,
+          "distinctBuckets": 133
+        },
+        "unmountLeakAudit": {
+          "rafTicksAfterUnmount": 0,
+          "activeRafsAfterUnmount": 0
+        }
+      },
+      {
+        "viewport": "1440x900",
+        "name": "reduced_motion",
+        "reducedMotion": "reduce",
+        "consoleErrors": [],
+        "pageErrors": [],
+        "overflowPx": 0,
+        "cls": 0.0001,
+        "webglContexts": 1,
+        "webglErrors": [],
+        "canvases": [
+          {
+            "width": 817,
+            "height": 750,
+            "hostRatio": 1
+          }
+        ],
+        "smallTapTargets": [],
+        "bodyTextLen": 129,
+        "motionDeltaDetected": null,
+        "canvasPixelAudit": null,
+        "unmountLeakAudit": null
+      }
+    ]
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "id": "SFT-02-O1431",
+  "method": "Five scroll offsets at 1440 by 900 on the local server, 180 ms to settle per frame.",
+  "frames": [
+    {
+      "file": "scroll-0.png",
+      "top": 0,
+      "sha": "9eeca32f2a7d031cade40a869f80d485318f1d2a56e90372e792e46cd0d835af"
+    },
+    {
+      "file": "scroll-495.png",
+      "top": 495,
+      "sha": "783c3559459d63843dad1e03286c53f60884154e333ebd0357b53c93576aaf25"
+    },
+    {
+      "file": "scroll-900.png",
+      "top": 900,
+      "sha": "8ca0808efcdaf01481f83d57dbe006851c48b9d52be998df3b773f422d2786e9"
+    },
+    {
+      "file": "scroll-1440.png",
+      "top": 1440,
+      "sha": "a47def32503734d9924a0f7c5b9aa1294b57dad7623464342a0101722689a843"
+    },
+    {
+      "file": "scroll-1800.png",
+      "top": 1800,
+      "sha": "c8fbbd7ac5ac431aa9af4a50e7d28e70f8e78934d3b8dbea519f66eeb4291047"
+    }
+  ],
+  "errors": []
+}

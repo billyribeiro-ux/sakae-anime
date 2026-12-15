@@ -1,0 +1,19 @@
+{
+  "id": "SFT-02-O426",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "title": "Floor",
+  "collection": "scroll",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "Floor Journal",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans",
+    "lenis",
+    "tempus"
+  ],
+  "prompt": "Build a sticky scroll story for Floor Journal about a brass architectural plan drawn over tracing paper. Sequence “Blueprint”, “Partition” and “Furnished” with Lenis and Tempus. Include a progress line and a button that advances chapters or returns to the opening. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Layer a brass architectural plan drawn over tracing paper. Drive Lenis with a single Tempus clock, easing the three planes against the scroll distance. Preserve a static plate and legible chapters for reduced motion. Stack the title and drawing at 390×844, allowing a wider stage at 1440×900. Unsubscribe from the shared clock, destroy Lenis and remove viewport listeners."
+}

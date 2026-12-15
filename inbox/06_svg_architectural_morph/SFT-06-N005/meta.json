@@ -1,0 +1,12 @@
+{
+  "id": "SFT-06-N005",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "gemini-neon",
+  "brand": "Spiegelform",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build a liquid chrome optics showcase for Spiegelform featuring a Chromatic Caustic SVG-to-Path Morph. Use GSAP MorphSVGPlugin to morph specular reflection caustic envelopes across Nephroid Mirror, Cardioid Cusp, and Astroid Lens geometries with RGB-separated chromatic fringe layers, DrawSVGPlugin for silvered ray normals, and MotionPathPlugin to orbit specular light beads along the caustic boundary. Enforce Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, zero CLS across 390x844, 768x1024, and 1440x900, >=44px tap targets, hover-capable pointer guards, settled prefers-reduced-motion support, and deterministic RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A dark optical mercury bench where a polished chrome cylindrical mirror focuses collimated light into luminous chromatic caustic cusps, splitting slightly at cyan and violet refractive fringes. (b) Kinematics & Math: GSAP MorphSVGPlugin morphs three stacked caustic paths (cyan, silver core, violet) with slight staggered delays (0s, 0.05s, 0.1s) to create organic chromatic dispersion lag during transitions, while MotionPathPlugin continuously sweeps twin specular beads along the caustic cusp and a chrome phase ring breathes smoothly. (c) Responsive 390->768->1440 + reduced-motion: Fixed 60px topbar with layout containment, responsive 1-to-2 column hero grid at 1024px, fixed 760/520 aspect-ratio SVG stage for zero CLS, and instant settled SVG geometry under prefers-reduced-motion. (d) Deterministic Teardown: {@attach} cleanup removes listeners, reverts gsap.context(), clears gsap.globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker immediately and via queueMicrotask."
+}

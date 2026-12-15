@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O140",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "brand": "Violet Atelier",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "repair_archetype": "lifecycle_teardown",
+  "broken_snippet_summary": "RAF queue probe after dispose, one frame: 2 callbacks ran, 2 pending",
+  "prompt": "User — Preserve the two exposures of Deep Blue for Violet Atelier. I need a full-bleed title sequence with a rising disc reflected across broken water and no external requests.\nAssistant — Which fragment and diagnostic should the repair target?\nUser — Here is the reduced case.\nlet ticks = 0; function angle(){ticks++; requestAnimationFrame(angle)}\nangle(); angle();\nfunction dispose(){}\nRAF queue probe after dispose, one frame: 2 callbacks ran, 2 pending\nKeep one motion clock. Pause offscreen, when hidden and on reduced motion. Release all callbacks on disposal. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "Each callback queues its own successor. A no-op disposer leaves the queue alive. One attachment owns the frame handle and pauses on visibility or motion changes.\nDeep Blue uses a rising disc reflected across broken water. Short horizontal strokes spread with depth below the waterline. A sine moves the foreground up to 20 units horizontally.\nKeep the disc near the center at 390×844. Widen the header at 768×1024 and separate title and controls at 1440×900. Reduced motion locks the foreground. The diagnostic comes from the reduced case only.\nCancel the pending frame, disconnect observers and remove visibility and motion listeners."
+}

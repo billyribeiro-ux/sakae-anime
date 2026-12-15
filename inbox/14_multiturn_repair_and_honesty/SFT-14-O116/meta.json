@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O116",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "Portico Folio",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans",
+    "@sveltejs/kit"
+  ],
+  "repair_archetype": "kit_3_imports",
+  "broken_snippet_summary": "TS2307: Cannot find module '$lib/candidate/editionSpec116.ts' or its corresponding type declarations.",
+  "prompt": "User — “Flame” broke in our edition archive at Portico Folio. Here is the isolated case.\nimport { editionSpec } from \"$lib/candidate/editionSpec116.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(editionSpec.printKey)\nAssistant — What does TypeScript say about that import?\nUser — TS2307: Cannot find module '$lib/candidate/editionSpec116.ts' or its corresponding type declarations.\nExport editionSpec from the companion file, use the current Kit imports and let ?edition=mono make the print monochrome. Compose a filament tracing a complex bloom. Let me step between three editions with wraparound. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The old alias cannot resolve the local edition specification. Use #lib/candidate and read the URL reactively through $app/state.\nFlame stages a filament tracing a complex bloom against OKLCH paper. Move the pen along a rose curve with an exponentially fading tail. Offset the phases of four aligned studies.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a three-part left plate. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

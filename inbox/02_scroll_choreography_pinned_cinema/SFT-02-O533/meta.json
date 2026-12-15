@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O533",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T3",
+  "title": "Amber Drift",
+  "collection": "journeys",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Amber Drift Observatory",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Direct an interactive depth journey called Amber Drift. Project a flying insect encased in amber into receding planes. Travel from Falling resin through Inclusion to Fossil as the visitor scrolls. Include an alternate way to advance. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Treat a flying insect encased in amber as scenery photographed through a moving lens. Depth increases by 0.27 per plane. Reciprocal depth controls projection with a near clip and opacity ramp. The 390×844 stacked stage shifts to an offset wide composition at 1440×900. Pause the idle dolly when motion is reduced."
+}

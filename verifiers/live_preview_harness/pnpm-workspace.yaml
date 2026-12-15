@@ -1,0 +1,5 @@
+allowBuilds:
+  '@vgpu/adapter-node': set this to true or false
+  webgpu: set this to true or false
+minimumReleaseAgeExclude:
+  - ultra-text@1.5.0

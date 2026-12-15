@@ -1,0 +1,77 @@
+node:internal/process/promises:324
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND svelte.dev
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:
+node:internal/process/promises:324
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND svelte.dev
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:
+node:internal/process/promises:324
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND svelte.dev
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:
+node:internal/process/promises:324
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND svelte.dev
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:
+node:internal/process/promises:324
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND svelte.dev
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:
+node:internal/process/promises:324
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND svelte.dev
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:
+node:internal/process/promises:324
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND svelte.dev
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:
+node:internal/process/promises:324
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND svelte.dev
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:
+node:internal/process/promises:324
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND svelte.dev
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:
+node:internal/process/promises:324
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND svelte.dev
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:
+node:internal/process/promises:324
+    triggerUncaughtException(err, true /* fromPromise */);
+    ^
+
+[TypeError: fetch failed] {
+  [cause]: Error: getaddrinfo ENOTFOUND svelte.dev
+      at GetAddrInfoReqWrap.onlookupall [as oncomplete] (node:dns:122:

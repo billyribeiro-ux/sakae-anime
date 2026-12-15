@@ -1,0 +1,17 @@
+{
+  "id": "SFT-09-O1320",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "title": "Signal 9",
+  "brand": "Signal 9 Editions",
+  "collection": "portals",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/inter"
+  ],
+  "prompt": "Build Signal 9 for the portals collection. Switch the masked alignment print inside out using a native View Transition, with a separate aperture adjustment. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Signal 9 takes the form of a alignment exhibit. Build a geometric mask in logical coordinates, reverse the negative layer and interpolate the named snapshot with the browser transition API. Enter via translateX(-32px) scale(.85) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.9fr 1fr columns at 1440×900."
+}

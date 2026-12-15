@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O436",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "organic_botanical_fluid",
+  "title": "Vale",
+  "brand": "Vale Atelier",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces",
+    "three"
+  ],
+  "collection": "3d",
+  "prompt": "I want to see a pocket conifer forest cut by a winding river in motion. Title the piece “Vale” and use the art direction of “Field notes”. Run the perspective camera along a closed arc-length path. Use a moving key light and real cast shadows. Include a keyboard-accessible “Plan view” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "Chain short river slabs along a sine curve and use the boat's longitudinal position to recover its lateral offset. Cluster tall trees along the banks. Keep the lower caption within the frame as the surface widens from 390×844 to 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Dispose the shared forms and pigments, the directional shadow map, the renderer and its context."
+}

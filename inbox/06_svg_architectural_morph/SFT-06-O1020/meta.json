@@ -1,0 +1,17 @@
+{
+  "id": "SFT-06-O1020",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "title": "Ice Forest",
+  "collection": "ecosystems",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Ice Forest Novalith",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Illustrate a responsive living system called Ice Forest. A lace of blue crystals rises from the water. Animate the individual units of a procedural SVG and add a freeze control. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Treat the specimen as repeated living units. Phase their movement toward scaleY(.78) rotate(9deg) over 3.98s and bring the structure into skew(-22deg) translateY(65px) when activated. Scale a central study at 390×844 and open the frame across 1440×900. No timers, CSS media gating for reduced motion."
+}

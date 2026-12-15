@@ -1,0 +1,4 @@
+from fix import *
+fix(8,1302,'main{background:#2f522c;--paper:#223d28;--ink:#f9ebb1;--key:#e6994e;--on:#211422}figure{border-radius:8% 8% 44% 44%}aside{padding:22px;background:#152c23}',[('fill="#e6dcb4"/>','fill="#64aa89"/><path d="M0 438Q297 217 601 430V520H0" fill="#a9daca"/><path d="M0 458Q210 320 603 454" stroke="#ffffe1" stroke-width="25" stroke-dasharray="14 33"/>')])
+fix(8,1319,'main{background:#2e352c;--paper:#242423;--ink:#f0ecde;--key:#ffbc89;--on:#33231a}figure{border-radius:31% 31% 0 0}article{grid-template-areas:"f" "h" "a"}@media(min-width:900px){article{grid-template-areas:"f h" "f a";grid-template-columns:1.5fr 1fr}}',[('fill="#ece0c5"/>','fill="#487060"/><circle cx="355" cy="173" r="102" fill="#ffdbb9"/><path d="M0 147Q228 70 579 193M0 12Q420 85 596 21" stroke="#b5ccae" stroke-width="26"/>')])
+fix(7,1427,'@media(min-width:940px){article{grid-template-columns:1.4fr 1fr;grid-template-areas:"f h" "f a"}aside{display:grid}}')

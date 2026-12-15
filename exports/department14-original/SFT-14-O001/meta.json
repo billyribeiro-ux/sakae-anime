@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O001",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Lantern Negative",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "repair_archetype": "svelte_5_migration",
+  "broken_snippet_summary": "legacy_export_invalid Cannot use `export let` in runes mode — use `$props()` instead",
+  "prompt": "User — Our Lantern Negative title sequence broke halfway through migration. Keep the title prop, optional caption and two film exposures.\n<script>\n export let title = 'After Rain';\n let reel = $state(0);\n $: frame = reel + 1;\n</script>\n<h1>{title}</h1><slot />\n<button on:click={() => reel = 1 - reel}>{frame}</button>\nAssistant — What does the compiler report?\nUser — legacy_export_invalid Cannot use `export let` in runes mode — use `$props()` instead. Finish the migration, including the old event and slot. Restore the rainy skyline, reflected city lights and an iris of amber light behind the towers. State the limits of your checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The rune opts the file into modern syntax. Read the title and optional caption from typed props, render a snippet and derive the exposure label from local state.\nAfter Rain uses an amber OKLCH sky behind staggered tenements. A linear rain loop crosses still windows while the exposure switch changes the print temperature.\n390×844 stacks the title over the water, 768×1024 opens the margins and 1440×900 keeps the switch opposite the title. Reduced motion freezes the rain. The compiler diagnostic covers the supplied fragment only.\nCSS owns the rain and Svelte removes the button handler with its node."
+}

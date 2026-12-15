@@ -1,0 +1,19 @@
+{
+  "id": "SFT-14-N068",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "gemini-neon",
+  "brand": "Stele Sammlung",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque",
+    "@fontsource-variable/jetbrains-mono",
+    "gsap"
+  ],
+  "repair_archetype": "strict_typescript_and_contracts",
+  "broken_snippet_summary": "Dangling ./types.js import, : any parameters, as unknown as casts, @ts-ignore, and unkeyed {#each} in Stele Sammlung broke tsc --noEmit.",
+  "prompt": "User — Stele Sammlung (architectural_concrete_brass) fails `tsc --noEmit` with `TS2307: Cannot find module './types.js'`, `no-explicit-any`, and unkeyed `{#each}`.\nAssistant — Share the required contract behavior.\nUser — Remove all `: any`, `as unknown as`, `@ts-ignore`, and dangling imports; define inline `readonly` interfaces and an exhaustive discriminated-union `switch`; key every `{#each}`; add `{@attach}` GSAP motion and OKLCH styling for Svelte 5.61.0 + Vite+ (`vp 1.10.0`) across 390×844 → 768×1024 → 1440×900.",
+  "think": "This architectural concrete brass (reversed rail-first) repair treats Stele Sammlung as a board-formed concrete bay trimmed in satin brass, letting Bricolage Grotesque lettering breathe across dark low-glare OKLCH planes.\n(a) Exact root causes: In Stele Sammlung, untyped escape hatches, unsafe casts, compiler suppressions, dangling relative imports, and unkeyed iteration blocks undermine strict TypeScript 7.1 soundness.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Enforced `readonly` domain interfaces, discriminated unions, narrow type guards, keyed `{#each}` loops, and zero type suppressions, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a compact touch-first column at 390×844 expanding into a wide split workbench at 768×1024 and 1440×900 with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: local component source and browser verification apply solely to this scene; no external backend or unshown repo files were modified.\n(d) Deterministic Teardown: Unmounting triggers `{@attach}` cleanup via `mm.revert()`, `ctx.revert()`, and `gsap.ticker.sleep()`, guaranteeing 0 lingering animation callbacks."
+}

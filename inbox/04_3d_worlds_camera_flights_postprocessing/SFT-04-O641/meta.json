@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O641",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "title": "Cinder isle",
+  "brand": "Cinderisle Wildlife Guild",
+  "collection": "terrarium",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "35mm_cinema_noir",
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "three"
+  ],
+  "prompt": "Create “Cinder isle” for Cinderisle Wildlife Guild. Depict a smoking crater island surrounded by a deep sea. Give the viewer a continuous “Survey” slider. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Raise the rim with a narrow radial Gaussian and cool the outer slopes. Lift small puffs out of the throat. At 390×844, place the subject and control within one viewport. At 1440×900, use a side-by-side composition. Approach the selected state with 1 − exp(−7Δt) and settle immediately for reduced motion. Cancel the frame, disconnect both observers, abort listeners and release the WebGL resources."
+}

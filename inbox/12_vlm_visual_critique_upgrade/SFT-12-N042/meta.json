@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N042",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "gemini-neon",
+  "brand": "Laboratoire Eclairage",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Cramped 1.3x H1-to-body ratio flattening hierarchy across the photochemical bleach-bypass console",
+    "Unaligned RGB printer-light points and chemical bath seconds lacking tabular-nums",
+    "Weak visual distinction on selected timing reel rows"
+  ],
+  "prompt": "Audit the rendered screenshot of Laboratoire Eclairage's Lyon photochemical color-timing console. Diagnose the 1.3x flat H1/body hierarchy, unaligned RGB printer-light points missing tabular-nums, and weak active row state. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH 35mm cinema noir styling, 4.2x Fraunces display scale, 52ch measure, tabular JetBrains Mono printer-light sheet, 58px touch rows, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP entrance motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The prior color-timing lab flattens its headline to 1.3x body size and leaves RGB printer points and bath seconds misaligned. (b) Metaphor & OKLCH/Typography Upgrade: Reframe the lab as a Lyon photochemical timing sheet on deep graphite (oklch(0.11 0.008 260)) with safelight amber accents (oklch(0.78 0.16 70)), 4.2x Fraunces Variable headings, and tabular JetBrains Mono rows. (c) Responsive & Reduced-Motion Architecture: Mobile-first 58px reel rows hold 0px overflow at 390x844 and expand to a 4-column timing sheet at 768px and 2-column split at 1200px+; prefers-reduced-motion skips GSAP entrances. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

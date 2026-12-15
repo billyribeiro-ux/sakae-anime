@@ -1,0 +1,19 @@
+{
+  "id": "SFT-14-N001",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "gemini-neon",
+  "brand": "Rasternorm Verlag",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo",
+    "@fontsource-variable/jetbrains-mono",
+    "gsap"
+  ],
+  "repair_archetype": "svelte_4_to_5_migration",
+  "broken_snippet_summary": "Mixed Svelte 4 (`export let`, `$:`, `on:click`, `<slot>`, `{@const}`) inside a Svelte 5.61.0 runes component causes `legacy_export_invalid` and `event_directive_deprecated` errors.",
+  "prompt": "User — Our Rasternorm Verlag Swiss editorial specimen sheet broke during Svelte 5.61.0 migration:\n```svelte\n<script>\n  export let editionTitle = 'Rasternorm Verlag';\n  let activeIndex = $state(0);\n  $: measure = activeIndex + 1;\n</script>\n<slot />\n<button on:click={() => activeIndex = (activeIndex + 1) % 3}>{@const n = measure}{n}</button>\n```\nAssistant — Please share the exact compiler diagnostics and target viewport constraints.\nUser — `legacy_export_invalid: Cannot use export let in runes mode`, `legacy_reactive_statement_invalid: $: is not allowed in runes mode`, and `event_directive_deprecated: Use onclick instead of on:click`. Complete the Svelte 5.61.0 migration using `$props()`, `$state()`, `$derived()`, `{#snippet}`/`{@render}`, `{@attach}` for GSAP motion, native `onclick`, and scoped OKLCH CSS for Vite+ (`vp 1.10.0`) + SvelteKit 3.5.2 + `pnpm`. Enforce mobile-first 390×844 → 768×1024 → 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px tap targets, `@media (hover: hover) and (pointer: fine)`, `100dvh`, `prefers-reduced-motion: reduce`, and state honestly what was verified vs. not run.",
+  "think": "This swiss editorial print (stage-leading) repair stages Rasternorm Verlag as a letterpress ink proof on heavy cotton rag, pairing Archivo typography with luminous paper-toned OKLCH contrast.\n(a) Exact root causes: In Rasternorm Verlag, mixing runes with legacy Svelte 4 prop exports, reactive dollar-colon labels, colon event directives, slot elements, and legacy template constants triggers strict Svelte 5.61.0 compiler diagnostics.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Migrated to typed `$props()` with an optional `snippet` fallback rendered through `{@render}`, `$derived()` computed state, native `onclick` handlers, and `{@attach}` gsap motion, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a single-column stack at 390×844 opening into a balanced 2-column stage at 768×1024 and 1440×900 with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: local component source and browser verification apply solely to this scene; no external backend or unshown repo files were modified.\n(d) Deterministic Teardown: The `{@attach}` teardown calls `mm.revert()` to invoke `ctx.revert()` and pauses `gsap.ticker.sleep()`, leaving 0 leaked rafs after unmount."
+}

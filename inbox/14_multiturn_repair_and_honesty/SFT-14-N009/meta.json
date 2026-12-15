@@ -1,0 +1,19 @@
+{
+  "id": "SFT-14-N009",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "visual_world": "japanese_wabi_sabi",
+  "teacher_model": "gemini-neon",
+  "brand": "Kintsugi Archive",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader",
+    "@fontsource-variable/jetbrains-mono",
+    "gsap"
+  ],
+  "repair_archetype": "accessible_enterprise_widget",
+  "broken_snippet_summary": "Clickable `<div>` tabs without keyboard navigation, `outline: none`, `window.confirm()` blocking alert, and missing `aria-live` status updates failed enterprise accessibility review.",
+  "prompt": "User — Our Kintsugi Archive provenance widget failed accessibility QA:\n```svelte\n<div class=\"tab\" onclick={() => select(i)}>{v.title}</div>\n<button onclick={() => { if (confirm('Archive?')) archive(v.id); }}>Archive</button>\n```\nAssistant — Please confirm the required keyboard and assistive-technology contracts.\nUser — Replace clickable `<div>` elements with semantic `<button>` controls inside a roving-`tabindex` `role=\"toolbar\"` supporting Arrow/Home/End keys, restore crisp `:focus-visible` rings, replace `window.confirm()` with an inline two-step confirmation pattern, add a native `<dialog>` protocol modal, announce state transitions via `aria-live=\"polite\"`, animate the gold urushi seam via `{@attach}` GSAP, and ship in Svelte 5.61.0 + Vite+ (`vp 1.10.0`) with OKLCH wabi-sabi styling across 390×844 → 768×1024 → 1440×900.",
+  "think": "This japanese wabi sabi (stage-leading) repair stages Kintsugi Archive as a cedar tea-house transom framing raked gravel, pairing Newsreader typography with luminous paper-toned OKLCH contrast.\n(a) Exact root causes: In Kintsugi Archive, unfocused interactive groups, missing polite live regions, blocking browser alert dialogs, and unguarded destructive actions break keyboard and screen-reader usability.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Implemented roving tabindex with arrow/home/end navigation, `:focus-visible` outlines, `aria-live=\"polite\"` status announcements, a native `<dialog>` attached via `{@attach}`, and inline two-step confirmation, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a single-column stack at 390×844 opening into a balanced 2-column stage at 768×1024 and 1440×900 with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: fixtures shown are local offline data; no external storage, network service, or uninspected repository route is claimed verified.\n(d) Deterministic Teardown: The `{@attach}` teardown calls `mm.revert()` to invoke `ctx.revert()` and pauses `gsap.ticker.sleep()`, leaving 0 leaked rafs after unmount."
+}

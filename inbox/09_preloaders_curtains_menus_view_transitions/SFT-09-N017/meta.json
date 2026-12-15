@@ -1,0 +1,12 @@
+{
+  "id": "SFT-09-N017",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "visual_world": "japanese_wabi_sabi",
+  "teacher_model": "gemini-neon",
+  "brand": "Koto Paperworks",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build an Echizen washi paper mill showcase for Koto Paperworks featuring a translucent cedar-lattice shoji slide transition (view-transition.shoji-slide) that glides across hand-laid paper specimens. Use Svelte 5.61.0 runes + {@attach}, GSAP horizontal slide timeline, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: A Fukui washi mill where a translucent cedar-lattice shoji screen slides smoothly across kozo and gampi paper samples. (b) Kinematics & Math: GSAP tweens shojiOffset from 68% to 0% (closed), swaps the reactive paper specimen, and glides back open to 68%. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the header and shoji frame with 44px kanji controls; desktop frames a 100dvh 2-column spread; prefers-reduced-motion hides the moving screen. (d) Deterministic Teardown: {@attach} cleanup reverts GSAP context, clears globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O1318",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Night Vine",
+  "collection": "imprints",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Night Vine Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Turn “Ivy” into an experimental two-plate type print. A vine finds the counter of a letter. Use an actual SVG text mask, animate a registered CSS property, and expose an alignment control. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Each heavy word cuts a clear stencil for moving ink. Keep the registration line and translateX(48px) motion independent. Fit the pattern as an illustration from 390×844 to 1440×900 and let reduced motion keep manual alignment."
+}

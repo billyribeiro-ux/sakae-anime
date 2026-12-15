@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O523",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Wobble",
+  "brand": "Wobble Apparatus",
+  "collection": "toys",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Design “Wobble” for Wobble Apparatus. Create a draggable toy called Wobble. Drag to steer the gaze of a jelly. Toggle a blink and try different expressions. Include keyboard controls and capture pointers across the play surface. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Drag to steer the gaze of a jelly. Toggle a blink and try different expressions. Six ribbons trail the bell-shaped head. Normalize the pointer vector to cap pupil travel. Invert the SVG screen matrix on drag and remove listeners on unmount. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave transitions and animation lifetimes to the owning DOM elements."
+}

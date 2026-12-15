@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N048",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "gemini-neon",
+  "brand": "Lichen Index Oslo",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Cluttered 9-column air-purity monitoring table overflowing 390x844 mobile",
+    "Buried alert-threshold toggle lacking 48px touch targets and keyboard focus rings",
+    "Weak monochrome status pills failing to separate PRISTINE, SENSITIVE, and STRESSED field stations"
+  ],
+  "prompt": "Audit the rendered screenshot of Lichen Index Oslo's Norwegian bio-indicator field atlas. Diagnose the 9-column station table overflow on 390x844 mobile, buried alert threshold actions, missing focus rings, and weak status badges. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH botanical field-atlas styling, Fraunces italic taxonomy + JetBrains Mono tabular SO2 readings, top-level 48px threshold toggles, semantic PRISTINE/SENSITIVE/STRESSED tags, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP entrance motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The prior field monitoring console overflows 390px with 9 columns, hides alert thresholds, omits focus rings, and renders air-purity grades in flat grey. (b) Metaphor & OKLCH/Typography Upgrade: Re-architect the atlas on Nordic oat paper (oklch(0.955 0.015 112)) with semantic emerald/amber/crimson purity tags, Fraunces italic lichen binomials, and tabular SO2 readouts. (c) Responsive & Reduced-Motion Architecture: Top-level 48px threshold buttons and 4-field stacked rows hold 0px overflow at 390x844 and expand to a split ledger/station dossier at 1200px+; prefers-reduced-motion skips GSAP entrances. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

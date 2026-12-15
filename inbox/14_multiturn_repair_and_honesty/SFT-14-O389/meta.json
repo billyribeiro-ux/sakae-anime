@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O389",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Hadley Research",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "missing_asset_honesty",
+  "prompt": "User — “Azimuth” broke in our color wheel at Hadley Research. Here is the isolated case.\n<img src=\"/hue-azimuth.svg\" alt=\"Azimuth\">\nAssistant — Is that asset present in the harness static folder?\nUser — ENOENT — static/hue-azimuth.svg is missing from the harness\nShow an offline drawing and explicitly identify the missing file hue-azimuth.svg. Compose a calibrated compass card in a banked turn. Let me rotate the hue between minus and plus 180 degrees. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "ENOENT — static/hue-azimuth.svg is missing from the harness",
+  "think": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.\nAzimuth pairs a calibrated compass card in a banked turn with scoped OKLCH colors. Counter-rotate the degree scale against a fixed pointer and horizon.\n390×844 overlays the caption, 768×1024 opens the margins and 1440×900 uses a full-width image. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

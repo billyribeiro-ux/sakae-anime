@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N006",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "gemini-neon",
+  "brand": "Tragwerk Desk",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build a structural BIM change-order and engineering signoff console for Tragwerk Desk in an architectural concrete and brass visual world. Use poured architectural concrete grays, brushed brass accents, warm ivory typography in Space Grotesk + Inter + JetBrains Mono, a sticky 60px topbar with Cmd+K palette, a live d3-shape structural load-margin telemetry curve with GSAP-animated stress-zone meters and scan hairline, filterable BIM change orders with guarded View Transitions, and an @starting-style PE signoff drawer. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Zurich structural engineering studio desk cast in matte board-formed concrete and inlaid with brushed brass revision indicators. (b) Kinematics & Math: d3-scale and d3-shape chart structural load-margin ratios across floor cores while a scoped GSAP context drives ambient tension-gauge bars, a datum scan line, and live BIM sync beacons. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the change-order ledger and structural load telemetry with 44px controls; desktop reveals a balanced architectural 2-column grid; prefers-reduced-motion settles all ambient motion. (d) Deterministic Teardown: {@attach} cleanup removes keydown listeners, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

@@ -1,0 +1,23 @@
+{
+  "id": "SFT-03-O413",
+  "department": "03_glsl_shaders_image_planes",
+  "collection": "media",
+  "title": "Oxbow",
+  "brand": "Oxbow Editions",
+  "tier": "T2",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Create “Oxbow” in Svelte 5.61.0. Build a photographic proof table. Compare the supplied image with a hue-rotate(155deg) print. Include a movable seam and swap the two treatments. Use plate.ts and credit Thomas Cole. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Register both impressions to the same bounds, clip the second at the slider percentage and ease the plate into view with a decelerating scale. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion.",
+  "media": {
+    "source": "https://www.metmuseum.org/art/collection/search/10497",
+    "credit": "Thomas Cole",
+    "title": "View from Mount Holyoke, Northampton, Massachusetts, after a Thunderstorm—The Oxbow",
+    "access": "The Met Open Access, CC0"
+  }
+}

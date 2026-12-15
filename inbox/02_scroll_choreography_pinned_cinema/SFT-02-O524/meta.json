@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O524",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T3",
+  "title": "Sea Level",
+  "collection": "journeys",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Sea Level Observatory",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "prompt": "Direct an interactive depth journey called Sea Level. Project a bathysphere surrounded by pressure dials into receding planes. Travel from Surface through Twilight zone to Black trench as the visitor scrolls. Include an alternate way to advance. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Treat a bathysphere surrounded by pressure dials as scenery photographed through a moving lens. Depth increases by 0.27 per plane. Reciprocal depth controls projection with a near clip and opacity ramp. The 390×844 stacked stage shifts to an offset wide composition at 1440×900. Pause the idle dolly when motion is reduced."
+}

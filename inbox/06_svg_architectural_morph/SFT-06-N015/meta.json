@@ -1,0 +1,12 @@
+{
+  "id": "SFT-06-N015",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "gemini-neon",
+  "brand": "Fizeau Optics",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build a liquid chrome optics metrology showcase for Fizeau Optics featuring an Optical Interferometer Wave Morph. Compute smooth reference, test, and superposed interference waveforms with d3-shape and d3-scale, morph them via GSAP MorphSVGPlugin across Constructive 0°, Quadrature 90°, and Destructive 180° phase shifts, draft optical cavity axes with DrawSVGPlugin, and sweep a coherent phase marker along the superposed wavefront using MotionPathPlugin. Enforce Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, zero CLS across 390x844, 768x1024, and 1440x900, >=44px tap targets, hover-capable pointer guards, settled prefers-reduced-motion support, and deterministic RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A precision optical flats metrology bench in deep mercury obsidian, specular silver, and cyan-violet phase fringes where a coherent He-Ne beam splits and recombines to measure nanometer surface deviation. (b) Kinematics & Math: d3-scale maps sample indices to SVG coordinates while d3-shape line().curve(curveCatmullRom) generates exact sinusoidal reference, phase-shifted test, and superposed sum waves; switching phase presets runs GSAP MorphSVGPlugin on the test and interference paths while MotionPathPlugin sweeps a glowing photon crest across the resultant standing wave. (c) Responsive 390->768->1440 + reduced-motion: Fixed 60px topbar with layout containment, responsive 1-to-2 column split at 1024px, fixed 780/460 aspect-ratio SVG stage preventing CLS, and instant settled SVG paths under prefers-reduced-motion. (d) Deterministic Teardown: {@attach} cleanup removes event listeners, kills the active crest tween, reverts gsap.context(), clears gsap.globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker immediately and via queueMicrotask."
+}

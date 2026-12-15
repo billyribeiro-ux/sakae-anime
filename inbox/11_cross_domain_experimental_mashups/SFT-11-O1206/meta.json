@@ -1,0 +1,18 @@
+{
+  "id": "SFT-11-O1206",
+  "department": "11_cross_domain_experimental_mashups",
+  "title": "Vortex 27",
+  "brand": "Vortex 27 Atlas Series",
+  "collection": "dataart",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "kinetic_brutalism",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo",
+    "d3-shape"
+  ],
+  "prompt": "Build Vortex 27 for the dataart collection. Convert synthetic cyclone tracks readings to a layered print. Isolate groups, adjust the mapping and resample. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Vortex 27 takes the form of a cyclone tracks exhibit. Build 14 paths with D3 curveNatural from 29 phase-shifted samples. Sweep the selected traces into view. Enter via rotateX(45deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.4fr 1fr columns at 1440×900."
+}

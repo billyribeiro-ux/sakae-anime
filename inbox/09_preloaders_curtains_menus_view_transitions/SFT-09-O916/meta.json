@@ -1,0 +1,17 @@
+{
+  "id": "SFT-09-O916",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "title": "Midnight Cat",
+  "collection": "backstage",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Midnight Cat at Nightfall",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Build a tiny backstage theatre for Midnight Cat. Invite players to move between Look, Call, Follow. Illustrate the three acts: A pair of eyes. A cat answers. Footprints on the stairs. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Cut a paper theatre with a keyed reveal through inset(0 50% round 35%). Move the hero toward rotate(-8deg) scale(.9) independently. Shift from one column at 390×844 to a 1440×900 theatre grid. Native buttons expose selected state. Keyed CSS animations need no event listeners and stay off for reduced motion."
+}

@@ -1,0 +1,141 @@
+{
+  "id": "SFT-03-O066",
+  "department": "03_glsl_shaders_image_planes",
+  "tier": "T3",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "pass": true,
+  "verified_at_utc": "2026-12-13T01:22:34.471Z",
+  "source_sha256": "15463e4c9a3f123920511f789abd712c9ed28c593dda0b71b47e96ced826ffb8",
+  "source_files": [
+    "CandidateScene.svelte",
+    "optics.ts"
+  ],
+  "renders_dir": "renders",
+  "failures": [],
+  "gates": {
+    "staticScan": {
+      "pass": true,
+      "leaks": []
+    },
+    "svelteKitSync": {
+      "ok": true,
+      "stderr": ""
+    },
+    "vpCheck": {
+      "ok": true,
+      "stderr": "note: You are running `vp check` as a Vite+ built-in command. If you meant to run the check npm script, use `vpr check` instead."
+    },
+    "tscNoEmit": {
+      "ok": true,
+      "stderr": ""
+    },
+    "vpBuild": {
+      "ok": true,
+      "stderr": "note: You are running `vp build` as a Vite+ built-in command. If you meant to run the build npm script, use `vpr build` instead.\n8:22:14 PM [vite-plugin-svelte] src/lib/scenes/SFT-07-Q013.svelte:252:2 Unused CSS selector \".trail\"\nhttps://svelte.dev/e/css_unused_selector\n250:   .lamp { position: absolute; right: 6%; top: 8%; width: 10px; height: 10px; border-radius: 50%; background: var(--brass); box-shadow: 0 0 12px var(--brass); }\n251:   .wall-hint { position: absolute; left: 6%; right: 6%; bottom: 4%; margin: 0; text-align: center; font: 400 0.52rem ui-monospace, monospace; letter-spacing: 0"
+    },
+    "chromium": [
+      {
+        "viewport": "390x844",
+        "name": "mobile",
+        "reducedMotion": "no-preference",
+        "consoleErrors": [],
+        "pageErrors": [],
+        "overflowPx": 0,
+        "cls": 0,
+        "webglContexts": 1,
+        "webglErrors": [],
+        "canvases": [
+          {
+            "width": 353,
+            "height": 361,
+            "hostRatio": 0.989
+          }
+        ],
+        "smallTapTargets": [],
+        "bodyTextLen": 260,
+        "motionDeltaDetected": null,
+        "canvasPixelAudit": null,
+        "unmountLeakAudit": null
+      },
+      {
+        "viewport": "768x1024",
+        "name": "tablet",
+        "reducedMotion": "no-preference",
+        "consoleErrors": [],
+        "pageErrors": [],
+        "overflowPx": 0,
+        "cls": 0,
+        "webglContexts": 1,
+        "webglErrors": [],
+        "canvases": [
+          {
+            "width": 697,
+            "height": 558,
+            "hostRatio": 0.994
+          }
+        ],
+        "smallTapTargets": [],
+        "bodyTextLen": 259,
+        "motionDeltaDetected": null,
+        "canvasPixelAudit": null,
+        "unmountLeakAudit": null
+      },
+      {
+        "viewport": "1440x900",
+        "name": "enterprise_desktop",
+        "reducedMotion": "no-preference",
+        "consoleErrors": [],
+        "pageErrors": [],
+        "overflowPx": 0,
+        "cls": 0,
+        "webglContexts": 1,
+        "webglErrors": [],
+        "canvases": [
+          {
+            "width": 1310,
+            "height": 511,
+            "hostRatio": 0.995
+          }
+        ],
+        "smallTapTargets": [],
+        "bodyTextLen": 259,
+        "motionDeltaDetected": true,
+        "canvasPixelAudit": {
+          "visibleInViewport": true,
+          "nonFlat": true,
+          "stdDev": 40.59,
+          "distinctBuckets": 83
+        },
+        "unmountLeakAudit": {
+          "rafTicksAfterUnmount": 0,
+          "activeRafsAfterUnmount": 0
+        }
+      },
+      {
+        "viewport": "1440x900",
+        "name": "reduced_motion",
+        "reducedMotion": "reduce",
+        "consoleErrors": [],
+        "pageErrors": [],
+        "overflowPx": 0,
+        "cls": 0,
+        "webglContexts": 1,
+        "webglErrors": [],
+        "canvases": [
+          {
+            "width": 1310,
+            "height": 511,
+            "hostRatio": 0.995
+          }
+        ],
+        "smallTapTargets": [],
+        "bodyTextLen": 259,
+        "motionDeltaDetected": null,
+        "canvasPixelAudit": null,
+        "unmountLeakAudit": null
+      }
+    ]
+  }
+}

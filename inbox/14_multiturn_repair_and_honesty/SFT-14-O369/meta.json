@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O369",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Delta Research",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "strict_types",
+  "prompt": "User — I reduced the problem in “Climb” at Delta Research to this fragment.\nexport interface Cue16 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue16[] = [{id:1,label:\"Safe areas\",amount:0}];\nconst rect: [number,number] = [rows[0].amount];\nAssistant — Which error does strict type checking report first?\nUser — TS2322: Type '[number]' is not assignable to type '[number, number]'.\nDefine a strict cue contract in a companion module and key the visible list by ID. Compose a rolling artificial horizon. Let me show thirds, center marks or an unmarked image. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "TS2322: Type '[number]' is not assignable to type '[number, number]'.",
+  "think": "One value cannot fill a two-value tuple. Export Cue16 in the companion file and key the display by id.\nClimb pairs a rolling artificial horizon with scoped OKLCH colors. Counter-rotate calibrated pitch bars against a fixed flight marker.\n390×844 overlays the caption, 768×1024 opens the margins and 1440×900 uses a lower right title. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O308",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Eucalyptus Herbarium",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "repair_archetype": "svelte_5_migration",
+  "prompt": "User — I reduced the problem in “Pond” at Eucalyptus Herbarium to this fragment.\n<script>let gear = $state(0);</script><button onclick={() => gear += 1} on:click={() => {}}>Transport</button><slot/>\nAssistant — What does the Svelte compiler report?\nUser — mixed_event_handler_syntaxes — Mixing old (on:click) and new syntaxes for event handling is not allowed. Use only the onclick syntax\nComplete the migration. Accept a heading and optional byline snippet with a fallback. Compose lily pads and rippling concentric rings. Let me step through three speed gears and suspend playback. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "mixed_event_handler_syntaxes — Mixing old (on:click) and new syntaxes for event handling is not allowed. Use only the onclick syntax",
+  "think": "Two event syntaxes compete on the same button. Give each action one native event property.\nPond pairs lily pads and rippling concentric rings with scoped OKLCH colors. Grow rings from drifting nodes while the leaf notch turns with the current.\n390×844 overlays the caption, 768×1024 opens the margins and 1440×900 uses a full-bleed stage. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O1302",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Shell Drive",
+  "brand": "Shell Drive Mechanica",
+  "collection": "machines",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Build Shell Drive for the machines collection. Drag to turn a nautilus crank device. Include brake, coast adjustment and reversible keyboard wind-up. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Shell Drive takes the form of a nautilus crank exhibit. Convert horizontal travel to crank rotation, low-pass release speed and integrate geometric decay as a time-scaled finite sum. Enter via rotate(-18deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1fr 1.38fr columns at 1440×900."
+}

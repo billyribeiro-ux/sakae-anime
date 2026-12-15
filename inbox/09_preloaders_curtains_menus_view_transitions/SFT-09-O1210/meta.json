@@ -1,0 +1,18 @@
+{
+  "id": "SFT-09-O1210",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "title": "Tidal Ink",
+  "brand": "Tidal Ink Atlas Series",
+  "collection": "dataart",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "d3-shape"
+  ],
+  "prompt": "Build Tidal Ink for the dataart collection. Convert synthetic coastal contours readings to a layered print. Isolate groups, adjust the mapping and resample. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Tidal Ink takes the form of a coastal contours exhibit. Build 13 paths with D3 curveBumpX from 8 phase-shifted samples. Sweep the selected traces into view. Enter via rotateX(45deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.4fr 1fr columns at 1440×900."
+}

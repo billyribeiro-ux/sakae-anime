@@ -1,0 +1,17 @@
+{
+  "id": "SFT-09-O1460",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "collection": "scrolls",
+  "title": "Obelisk",
+  "brand": "Obelisk Studio",
+  "tier": "T2",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Create “Obelisk” in Svelte 5.61.0. Build an interactive rotating screen. Dark blue crystal spires pivot out of the stone. Add an accessible button to fold and unfold it. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Dark blue crystal spires pivot out of the stone. Layer a constant-speed Web Animations rotation with an eased binary transition applied at the hinge of each blade. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

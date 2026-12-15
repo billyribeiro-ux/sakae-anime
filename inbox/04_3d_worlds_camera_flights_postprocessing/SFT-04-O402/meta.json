@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O402",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "organic_botanical_fluid",
+  "title": "Fibonacci",
+  "brand": "Fibonacci Atelier",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces",
+    "three"
+  ],
+  "collection": "3d",
+  "prompt": "Our Fibonacci Atelier exhibit needs a moving plate titled “Fibonacci”. It should evoke a seed cone assembled from hundreds of glazed scales. Batch repeated solids with Three.js instancing and shade them with directional light. Include a keyboard-accessible “Close view” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "Use the golden angle of 2.399963 radians for neighboring scales and taper the ellipse radius toward both tips. A second phase along the seed index changes the local depth of each tile. Stack the arched image above its label at 390×844. Place the label on the right at 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Dispose the instance buffers, geometry, shared material, renderer and context."
+}

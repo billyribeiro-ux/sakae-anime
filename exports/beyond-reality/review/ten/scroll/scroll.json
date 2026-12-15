@@ -1,0 +1,44 @@
+{
+  "samples": 20,
+  "viewports": [
+    "390x844",
+    "1440x900"
+  ],
+  "units": "Normalized scene progress. Programmatic steps from 0 to 0.37, then to 0.09. One sample per renderer per viewport.",
+  "original": {
+    "forward": {
+      "medianLargestStep": 0.370115,
+      "medianTimeTo95PercentMs": 16.5
+    },
+    "reverse": {
+      "medianLargestStep": 0.28025177908496735,
+      "medianTimeTo95PercentMs": 17.0
+    }
+  },
+  "tuned": {
+    "forward": {
+      "medianLargestStep": 0.08991943296650709,
+      "medianTimeTo95PercentMs": 183.0
+    },
+    "reverse": {
+      "medianLargestStep": 0.06786378587413794,
+      "medianTimeTo95PercentMs": 183.0
+    }
+  },
+  "verifiedScenes": 3655,
+  "sweep": "Every new scroll scene was tested forward and back in the production build, distributed across phone, tablet and desktop sizes.",
+  "liveRetest": {
+    "forward": {
+      "medianLargestStep": 0.08965744068737735,
+      "medianTimeTo95PercentMs": 183.0
+    },
+    "reverse": {
+      "medianLargestStep": 0.06781780769942647,
+      "medianTimeTo95PercentMs": 183.5
+    }
+  },
+  "chapterChecks": [
+    "SFT-09-O1807 Silver Loop Bitter Press wheel, reverse, keyboard, rapid reversal passed",
+    "SFT-09-O1714 Rose Studio Bitter Island wheel, reverse, keyboard, rapid reversal passed"
+  ]
+}

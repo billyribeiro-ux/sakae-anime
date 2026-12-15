@@ -1,0 +1,18 @@
+{
+  "id": "SFT-07-O1138",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Thread dial",
+  "brand": "Threaddial Flex Lab",
+  "collection": "tension",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "iridescent_chromatic_light",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/unbounded",
+    "three"
+  ],
+  "prompt": "Imagine a circular mechanism made of rotating short needles for the tension collection. Title it “Thread dial” and caption it “Orbital strands”. Add a “Strength” switch. Apply a spring and exponential drag to pointer movement. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Index the perimeter by angle and apply torque in a wave traveling outward from the cursor. Reuse one instanced geometry and update its transform field from a persistent seed. Stack the controls and stage within 390×844 and use a split between typography and art at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

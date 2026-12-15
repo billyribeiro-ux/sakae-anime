@@ -1,0 +1,23 @@
+{
+  "id": "SFT-03-O408",
+  "department": "03_glsl_shaders_image_planes",
+  "collection": "media",
+  "title": "Primrose",
+  "brand": "Primrose Editions",
+  "tier": "T3",
+  "visual_world": "museum_warm_alabaster",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Create “Primrose” in Svelte 5.61.0. Sample the supplied plate through a roving magnifying lens and let me control refraction strength. Use plate.ts and credit Paul Cézanne. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Fit the image texture with aspect-correct UVs. Ease the inset with a smooth radial falloff. Keep the original under the canvas and release the frame, texture, program and context. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion.",
+  "media": {
+    "source": "https://www.metmuseum.org/art/collection/search/435882",
+    "credit": "Paul Cézanne",
+    "title": "Still Life with Apples and a Pot of Primroses",
+    "access": "The Met Open Access, CC0"
+  }
+}

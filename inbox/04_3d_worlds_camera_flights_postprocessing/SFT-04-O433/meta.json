@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O433",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "architectural_concrete_brass",
+  "title": "Rotunda",
+  "brand": "Rotunda Atelier",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans",
+    "three"
+  ],
+  "collection": "3d",
+  "prompt": "Design an interactive cover for “Rotunda”. The art direction at Rotunda Atelier calls for a circular colonnade broken by a brass sphere. Run the perspective camera along a closed arc-length path. Use a moving key light and real cast shadows. Include a keyboard-accessible “Plan view” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "A gap in the colonnade reveals one floating sphere. Swing the sun through the gap and let the sphere rise by .39 units on a separate clock. Reserve space for the footer at 390×844 and allow a wider composition at 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Dispose the shared forms and pigments, the directional shadow map, the renderer and its context."
+}

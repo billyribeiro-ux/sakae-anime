@@ -1,0 +1,18 @@
+{
+  "id": "SFT-10-O1443",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Stencil",
+  "brand": "Stencil Model Works",
+  "collection": "fabworks",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "organic_botanical_fluid",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces",
+    "three"
+  ],
+  "prompt": "Design “Stencil” for the fabworks collection. Depict a perforated test plate with five rows of progressively larger circular holes with the caption “Cutting layout”. Include three inspection presets, an angle slider and a reversible local approval decision. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Subtract a sequence of circular contours from a single bevelled planar outline and hold the cut sheet on an angle. Stack the controls and stage within 390×844 and use a split between typography and art at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O072",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "brand": "Raster Office",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo"
+  ],
+  "repair_archetype": "accessible_widget",
+  "broken_snippet_summary": "cues tab target=BODY, aria-hidden=null, visible label=\"Confirm\"",
+  "prompt": "User — “Spin” broke in our field recorder at Raster Office. Here is the isolated case.\n<div role=\"dialog\" aria-label=\"Field recorder\"><span>Confirm</span></div>\nAssistant — Where does Tab land in the broken fragment?\nUser — cues tab target=BODY, aria-hidden=null, visible label=\"Confirm\"\nRestore keyboard operation, visible focus and meaningful state announcements. Compose a rippling screen of split discs. Let me capture up to three numbered cues and undo the last one. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The improvised dialog offers no keyboard target. Use labeled native controls with a visible focus ring and expose changes to assistive technology.\nSpin stages a rippling screen of split discs against OKLCH paper. Rotate paired semicircles with a delay based on grid coordinates. Reflect two phases across a central seam.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses an arched left frame. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

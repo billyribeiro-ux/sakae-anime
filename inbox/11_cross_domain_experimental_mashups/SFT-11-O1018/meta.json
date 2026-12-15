@@ -1,0 +1,17 @@
+{
+  "id": "SFT-11-O1018",
+  "department": "11_cross_domain_experimental_mashups",
+  "title": "Lichen",
+  "brand": "Lichen Imaginary Works",
+  "collection": "impossible",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Build Lichen for Beyond Reality. Design a planetary garden synthesizer with controls for spread and age. Morph the form and reset the study. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Lichen takes the form of a planetary garden exhibit. Project a detuned phyllotactic sequence into a circular colony. Use two independent normalized channels to modify its geometry. Enter via translateX(-32px) scale(.85) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.5fr 1fr columns at 1440×900."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-03-O1002",
+  "department": "03_glsl_shaders_image_planes",
+  "collection": "cinema",
+  "title": "Blue Hour",
+  "brand": "Blue Hour Studio",
+  "tier": "T3",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Create “Blue Hour” in Svelte 5.61.0. Compose a cinematic interactive WebGL study. Falling snow beneath a wall of blue ice. Vary the dolly with a live range input. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Sample a stack of jagged ridgelines and shift nearer crags faster. Normalize by the shorter canvas side. Advance the phase with capped delta time and release the context on exit. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

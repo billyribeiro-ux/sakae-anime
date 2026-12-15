@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O526",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Brass Club",
+  "collection": "posters",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "Brass Club Bureau",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Compose a kinetic two-word festival identity for Brass Club, jazz courtyard at Grand Arcade on 09 Apr. Illustrate a set of three flared brass bells. Give visitors a keyboard-accessible running order. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "The print treats a set of three flared brass bells as movable type. Offset alternate ease-in-out cycles across the marks and letters, leaving the endpoints legible. Recompose the 390×844 stack as a 1440×900 broadside with independently sized SVG type. Keep the venue and programme outside the animated area."
+}

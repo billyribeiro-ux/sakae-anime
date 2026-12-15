@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O376",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "Bevel Architecture",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans"
+  ],
+  "repair_archetype": "native_oklch",
+  "prompt": "User — My Bevel Architecture study “Gallery” needs its viewfinder restored.\n<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-east\"></i>Viewfinder</button>\nAssistant — How large is the unstyled control in Chromium?\nUser — east width=78px, height=21px, overflow=0px\nRemove the utility and icon dependencies. Use native controls and scoped @layer styles. Compose a grid of brass louvers on concrete. Let me shift the horizontal and vertical origin independently. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "east width=78px, height=21px, overflow=0px",
+  "think": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.\nGallery pairs a grid of brass louvers on concrete with scoped OKLCH colors. Pivot each shutter around a vertical edge with delayed reflected light.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a rounded wide frame. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

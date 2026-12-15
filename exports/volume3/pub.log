@@ -1,0 +1,4 @@
+Unique images 10000 Counter({'gl': 9750})
+nearest > 0.85 9586 Counter({'scroll': 1248, 'cinema': 1191, 'shader': 1170, 'enterprise': 988, 'film': 962, 'simulation': 961, 'art': 955, 'audio': 750, 'spatial': 743, 'gesture': 618})
+Selected 2543 0.8499840497970581
+Start [('V20976', 'Onyx Anther', 'Meadow in focus'), ('V24361', 'Winter Midnight', 'After hours'), ('V26462', 'Indigo Velvet', 'Atlas moths'), ('V23314', 'Earth Falls', 'Sea cliffs'), ('V26584', 'Blue winter Split', 'Cut glass'), ('V28248', 'Elm Drum', 'Drum machine'), ('V28581', 'Reno Capsule', 'Arcade keys'), ('V20934', 'Baltic Accordion', 'Light press'), ('V25033', 'Pale Beacon · Cliff light', 'Cliff light'), ('V26157', 'Open Eclipse · Mechanical eclipse', 'Mechanical eclipse')]

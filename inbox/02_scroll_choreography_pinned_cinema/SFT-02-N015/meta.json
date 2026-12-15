@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N015",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "gemini-neon",
+  "brand": "Polychrome Camera",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis"],
+  "prompt": "Build a medium-format optical lab showcase for Polychrome Camera featuring a scroll-scrubbed image-trail cascade (scroll.image-trail-scroll) where five liquid-chrome proof plates stagger through depth with progressive scale and opacity. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker + Lenis + ScrollTrigger sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: A Copenhagen medium-format camera bench where chrome calibration plates cascade diagonally across optical depth as the user scrolls. (b) Kinematics & Math: One gsap.ticker loop drives Lenis and ScrollTrigger; a scrubbed timeline cascades five proof cards with 0.1s staggered offsets from translated/scaled depth into crisp alignment. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the hero and proof deck with 44px controls; tablet opens a 3-column proof grid; desktop frames a 100dvh 2-column lab spread; prefers-reduced-motion settles all cards flat at opacity 1. (d) Deterministic Teardown: {@attach} cleanup removes gsap.ticker, reverts GSAP context, kills and disables ScrollTrigger with syncInterval disabled, destroys Lenis, and sleeps gsap.ticker."
+}

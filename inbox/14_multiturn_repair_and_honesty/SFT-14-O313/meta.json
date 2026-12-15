@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O313",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "brand": "Orla Museum",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader",
+    "@sveltejs/kit"
+  ],
+  "repair_archetype": "kit_3_imports",
+  "prompt": "User — My Orla Museum study “Ringlet” needs its cut sheet restored.\nimport { partSpec } from \"$lib/candidate/partSpec313.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(partSpec.printKey)\nAssistant — What does TypeScript say about that import?\nUser — TS2307: Cannot find module '$lib/candidate/partSpec313.ts' or its corresponding type declarations.\nExport partSpec from the companion file, use the current Kit imports and let ?part=mono make the print monochrome. Compose interlocking gilt loops suspended against a wall. Let me choose a section and return to the previous one with undo. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "TS2307: Cannot find module '$lib/candidate/partSpec313.ts' or its corresponding type declarations.",
+  "think": "The old alias cannot resolve the local part specification. Use #lib/candidate and read the URL reactively through $app/state.\nRinglet pairs interlocking gilt loops suspended against a wall with scoped OKLCH colors. Tilt each concentric hoop around a different axis to carry the highlight.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses a right print. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

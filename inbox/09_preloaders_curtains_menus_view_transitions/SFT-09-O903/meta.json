@@ -1,0 +1,17 @@
+{
+  "id": "SFT-09-O903",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "title": "Moth House",
+  "collection": "backstage",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Moth House at Nightfall",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Build a tiny backstage theatre for Moth House. Invite players to move between Shade, Glow, Flight. Illustrate the three acts: A little table lamp. A moth finds the light. Wings in the dark. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Cut a paper theatre with a keyed reveal through polygon(0 0,0 0,0 100%,0 100%). Move the hero toward skewX(-8deg) scaleX(.82) independently. Shift from one column at 390×844 to a 1440×900 theatre grid. Native buttons expose selected state. Keyed CSS animations need no event listeners and stay off for reduced motion."
+}

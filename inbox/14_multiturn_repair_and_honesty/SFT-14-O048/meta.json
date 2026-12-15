@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O048",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Fernwood Works",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "repair_archetype": "rune_contract",
+  "broken_snippet_summary": "expected_token — Expected token }",
+  "prompt": "User — My Fernwood Works study “Solstice” needs its chapter player restored.\n<script>let act = $state(0)</script><button {act === 0}>Next act</button>\nAssistant — Which compiler diagnostic comes first?\nUser — expected_token — Expected token }\nReplace the broken declaration or binding with a supported reactive contract. Compose a molten eclipse. Let me advance through three acts and restart after the finale. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "Attribute shorthand accepts an identifier. Keep act writable and compute the rendering response separately.\nSolstice stages a molten eclipse against OKLCH paper. Offset two circular silhouettes and feather the rim with radial falloff. Place two staggered impressions on a diagonal.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses a vaulted right frame. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

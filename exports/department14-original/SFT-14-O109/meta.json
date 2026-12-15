@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O109",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Apogee Foundry",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "accessible_widget",
+  "broken_snippet_summary": "Chromium keyboard probe: DIV tabIndex=-1, absent from sequential focus",
+  "prompt": "Designer — In Apogee Foundry’s contour plotter, Signal shows a suspended stack of contour lines. Keep the pitch slider, live percentage and a reversible view of all 76 elements. This is the failing extract.\n<div onclick=\"advance()\">Next mode</div>\nDeveloper — Which part fails before the artwork appears or responds?\nDesigner — Chromium keyboard probe: DIV tabIndex=-1, absent from sequential focus\nRequire confirmation before flipping. Support Tab, Enter, Escape and polite change announcements. Apply commits the change and Cancel keeps the previous side. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "A clickable div has no keyboard activation. A native action opens a modal with explicit cancel and apply. A polite status reports the committed choice.\nSignal draws 76 elements using layered cubic contours around a baseline. The pitch input updates geometry in local state. A 4s ease-in-out rocks the complete assembly.\nAt 390×844 the controls sit below the plate. At 768×1024 the drawing grows to 51dvh. At 1440×900 the controls sit on the right. Reduced motion leaves the slider usable. The probe covers the supplied fragment only.\nUnmount removes the CSS animation and native listeners with their elements."
+}

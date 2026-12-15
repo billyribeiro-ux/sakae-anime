@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O727",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Paper Boat",
+  "collection": "playbills",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "brand": "Paper Boat Editions",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/cormorant-garamond"
+  ],
+  "prompt": "Art direct a typographic concert bill for Paper Boat, family theatre at Ori Stage. Make the print feel like a tilted stack, at 81 beats per minute. Include a programme with the two pieces The river begins and Return by sea. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Use a tilted stack as the movement score. Three beats at 81 BPM define the alternate phase with half beat offsets. Design the fixed physical bill in SVG before stretching it between a portrait 390×844 sheet and a 1440×900 marquee. Pause animations for reduced motion and cancel on removal."
+}

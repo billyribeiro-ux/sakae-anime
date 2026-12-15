@@ -1,0 +1,17 @@
+{
+  "id": "SFT-11-O916",
+  "department": "11_cross_domain_experimental_mashups",
+  "title": "Curtain Call",
+  "brand": "Curtain Call Cabinet",
+  "collection": "oddities",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Build Curtain Call for the Midnight Fair. Conduct a pendulum theatre kinetic sculpture. Adjust tempo, pause each layer together and reverse their motion. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Curtain Call takes the form of a pendulum theatre exhibit. Stagger eleven elements at negative delays and alternate between rotate(-13deg) and rotate(13deg) using smooth symmetric timing. Enter via translateX(-32px) scale(.85) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.45fr 1fr columns at 1440×900."
+}

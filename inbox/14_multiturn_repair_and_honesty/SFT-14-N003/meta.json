@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-N003",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T3",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "gemini-neon",
+  "brand": "Speculum Optics",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "repair_archetype": "leaked_raf_and_webgl_teardown",
+  "broken_snippet_summary": "Unbounded `requestAnimationFrame(tick)` inside `$effect` without cleanup and undisposed WebGL2 buffers/program/context causing `Unmount RAF leak detected: rafTicksAfterUnmount > 0`.",
+  "prompt": "User — Our Speculum Optics liquid chrome WebGL2 hero failed the unmount leak audit:\n```svelte\n<script lang=\"ts\">\n  let canvas: HTMLCanvasElement;\n  $effect(() => {\n    const gl = canvas.getContext('webgl2');\n    function loop(t: number) { draw(gl, t); requestAnimationFrame(loop); }\n    requestAnimationFrame(loop);\n  });\n</script>\n<canvas bind:this={canvas}></canvas>\n```\nAssistant — Please provide the verifier failure and hardware/motion requirements.\nUser — `Unmount RAF leak detected: { rafTicksAfterUnmount: 19, activeRafsAfterUnmount: 1 }` and GPU context exhaustion after repeated route transitions. Repair it using a single `Tempus.add()` loop inside `{@attach}`, pause when `document.hidden` is true, cap `devicePixelRatio` at 2, dispose buffers/program/shaders and invoke `WEBGL_lose_context`, render a settled static frame under `prefers-reduced-motion: reduce`, provide a clean OKLCH poster fallback if WebGL2 fails, and meet Svelte 5.61.0 + Vite+ (`vp 1.10.0`) + 390×844 → 768×1024 → 1440×900 (0px overflow, CLS ≤ 0.05, ≥ 44×44px targets, pointer-guarded hovers).",
+  "think": "This liquid chrome optics (stage-leading) repair stages Speculum Optics as a mercury meniscus gliding across milled steel, pairing Space Grotesk typography with dark low-glare OKLCH contrast.\n(a) Exact root causes: In Speculum Optics, untracked animation loops and undisposed WebGL2 buffers, shaders, programs, and contexts persist after unmount and leak active RAF callbacks.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Consolidated into a single `{@attach}` lifecycle owning `requestanimationframe`, `document.hidden` pause, `resizeobserver`, gl resource deletion, and `webgl_lose_context`, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a vertical editorial flow at 390×844 transitioning to an asymmetric dual-pane grid at 768×1024 and 1440×900 with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: local component source and browser verification apply solely to this scene; no external backend or unshown repo files were modified.\n(d) Deterministic Teardown: The `{@attach}` cleanup flips the disposal flag, cancels any pending raf handle, disconnects `resizeobserver`, removes pointer and visibility listeners, deletes vbo/program/shaders, and invokes `webgl_lose_context`."
+}

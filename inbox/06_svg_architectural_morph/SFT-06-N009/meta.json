@@ -1,0 +1,12 @@
+{
+  "id": "SFT-06-N009",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "visual_world": "aerospace_telemetry_hud",
+  "teacher_model": "gemini-neon",
+  "brand": "Perigee Aero",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build an aerospace telemetry HUD orbital mechanics showcase for Perigee Aero featuring an Orbital Trajectory MotionPath diagram. Use GSAP MotionPathPlugin to fly an auto-oriented orbital vehicle and telemetry marker along live transfer ellipses, MorphSVGPlugin to morph the trajectory path across Hohmann Transfer, Molniya High-Eccentricity, and Cislunar Figure-8 profiles, and DrawSVGPlugin for radar range-ring drafting. Enforce Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, zero CLS across 390x844, 768x1024, and 1440x900, >=44px tap targets, hover-capable pointer guards, settled prefers-reduced-motion support, and deterministic RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A mission-control orbital mechanics plotting display in deep vacuum navy, avionics cyan, and burn-window amber, tracking live perigee/apogee transfer ellipses around a planetary body. (b) Kinematics & Math: GSAP DrawSVGPlugin sweeps the concentric altitude rings and transfer ellipse on load; selecting an orbital profile morphs the primary transfer orbit via MorphSVGPlugin and re-binds MotionPathPlugin so the auto-rotated spacecraft vector continuously orbits the active trajectory while radar sweep ticks pulse. (c) Responsive 390->768->1440 + reduced-motion: Fixed 60px topbar with layout containment, responsive 1-to-2 column split at 1024px, fixed 760/500 aspect-ratio SVG HUD eliminating CLS, and settled static paths under prefers-reduced-motion. (d) Deterministic Teardown: {@attach} cleanup removes event listeners, kills the active orbit tween, reverts gsap.context(), clears gsap.globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker immediately and via queueMicrotask."
+}

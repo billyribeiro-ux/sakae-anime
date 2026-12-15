@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O1432",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Liquid Index",
+  "collection": "thresholds",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "brand": "Liquid Index Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Illustrate a passage named Liquid Index. Colour has an address. Use kinetic lettering on the printed face and a manual aperture to expose its second reading. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Reveal a private illustration by expanding an inverse mask around an off-center motif. The rear counterweight moves independently with rotate(31deg) skewX(7deg). Keep the portal clipped and its typography free in both 390×844 and 1440×900 layouts, and release motion when leaving."
+}

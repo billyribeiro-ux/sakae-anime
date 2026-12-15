@@ -1,0 +1,18 @@
+{
+  "id": "SFT-05-O1026",
+  "department": "05_gpu_particles_fluids_canvas",
+  "title": "Calla",
+  "brand": "Calla Loom House",
+  "collection": "fashion",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "architectural_concrete_brass",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans",
+    "ogl"
+  ],
+  "prompt": "Imagine a sculptural jade evening gown gathered into a narrow waist for Beyond Reality. Title it “Calla” and caption it “Silk gown”. Let visitors adjust “Flourish” with a slider and see the result as a percentage. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Fit the radial silhouette to a waist then release its lower pleats toward a scalloped hem. Use derivative normals for glossy silk. Stack the controls and stage within 390×844 and use an edge-to-edge stage at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

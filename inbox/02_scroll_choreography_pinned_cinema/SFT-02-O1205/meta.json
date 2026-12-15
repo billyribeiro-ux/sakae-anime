@@ -1,0 +1,19 @@
+{
+  "id": "SFT-02-O1205",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "title": "Tokyo",
+  "collection": "publishing",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "brand": "Tokyo Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque",
+    "gsap",
+    "gsap/ScrollToPlugin"
+  ],
+  "prompt": "Design an illustrated Travel Press cover about Tokyo that opens into a three-stop scroll essay. A million signs fill a taxi window. Add a field note and GSAP page navigation. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Treat each spread as a sliding paper screen. Rain doubles the neon on the road. Translate the foreground with scale(1.3) and zoom the rear on a document timeline, stack portrait at 390×844 then widen the masthead for 1440×900. Cancel scroll tweens on exit."
+}

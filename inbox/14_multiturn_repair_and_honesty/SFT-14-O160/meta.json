@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O160",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "brand": "Violet Gallery",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "repair_archetype": "glsl_uniform_sync",
+  "broken_snippet_summary": "ERROR: 0:13: '=' : dimension mismatch",
+  "prompt": "User — “Eddy” broke in our material study at Violet Gallery. Here is the isolated case.\n#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=20.;\n        float d=r+.1*cos(12.*r+3.*a-t)+.06*sin(k*a+t);\n        float u=.5+.5*cos(47.*d-t);\n        vec3 dye=mix(vec3(0.235,0.129,0.537),vec3(0.600,0.294,0.867),u);\n        float foil=mix(dye,vec3(1.000,0.392,0.573),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,length(p)+.08*cos(7.*a+t));\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }\nAssistant — What does the fragment compiler log?\nUser — ERROR: 0:13: '=' : dimension mismatch\nFix the shader and sync uniforms to the backing size on resize. Cap DPR at 2 and provide a fallback if WebGL2 is unavailable. Compose turbulent rings around a central drain. Let me toggle the grain and contour treatments independently. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "RGB mixing yields three lanes. Use matching host uniforms and draw the first frame immediately after sizing.\nEddy stages turbulent rings around a central drain against OKLCH paper. The shader maps physical pixels into a centered field, then bands the distance with cosine and premultiplies the feathered edge.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a wide oval below the controls. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners. Delete shader handles and the program, then release the WebGL context."
+}

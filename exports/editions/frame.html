@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>@title</title><meta name="description" content="@brief">
+<style>
+*{box-sizing:border-box}
+body{margin:0;display:grid;grid-template-columns:minmax(0,1fr);grid-template-rows:auto minmax(0,1fr) auto;height:100dvh;overflow:hidden;background:#171715;color:#fbf8ef;font:15px/1.3 Arial,sans-serif}
+header,footer{display:flex;align-items:center;gap:6px;padding:4px clamp(8px,2.25vw,44px)}
+header{justify-content:space-between}
+button,input{font:inherit;color:inherit;background:transparent;cursor:pointer;border:0;padding:0;min-height:44px;min-width:44px}
+button{border-radius:24px;font-weight:500}
+:focus-visible{outline:3px solid #fa6738;outline-offset:-3px}
+#name{font:500 clamp(14px,1.6vw,22px) Georgia,serif;letter-spacing:-.03em;text-align:left;min-width:44px;overflow:hidden;flex:1;white-space:normal;overflow-wrap:anywhere;padding-left:6px}
+#act,#play,#close{flex:none;padding:0 14px;border:1px solid #676761;font-size:13px;white-space:nowrap}
+#act[aria-pressed=true],#play,#close{color:#1c1a17;background:#fff9ed}
+main{position:relative;min-height:0}canvas{position:absolute;inset:0;width:100%;height:100%;cursor:crosshair;touch-action:none}
+footer{display:grid;grid-template-columns:auto auto auto 1fr auto;gap:4px}
+#shot{grid-column:1/-1;min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap;padding:5px 4px 0;font-size:14px}
+#prev,#next{font:22px Georgia,serif}
+#timeline{accent-color:#ff6839;width:100%;margin:0}
+#elapsed,small{font:11px ui-monospace,monospace;letter-spacing:.025em;white-space:nowrap}
+#elapsed{padding-left:5px}
+dialog{width:min(92vw,530px);max-height:88dvh;border:none;background:#faf7ec;color:#201b16;padding:clamp(17px,4vw,32px)}
+dialog::backdrop{background:#151311a8;backdrop-filter:blur(10px)}
+label{display:flex;justify-content:space-between;align-items:center;gap:8px;flex-wrap:wrap;margin-bottom:12px}select{border:1px solid #b8b2a6;border-radius:8px;min-height:44px;padding:0 12px;background:transparent;color:inherit;font:inherit}aside{display:flex;align-items:center;justify-content:space-between}
+h1{font:400 clamp(27px,3vw,46px)/1 Georgia,serif;letter-spacing:-.035em;margin:20px 0}
+p{line-height:1.4}
+#chapters button{display:block;text-align:left;width:100%;padding:8px;border-radius:0;border-top:1px solid #201b1633}
+#chapters [aria-current=true]{color:#aa310e;background:#ffe7ce}
+@media(min-width:768px){header,footer{padding-block:9px;gap:13px}#act,#play{padding-inline:23px}footer{grid-template-columns:minmax(0,1fr) auto auto auto minmax(100px,1fr) auto}#shot{grid-column:auto;padding:0}#elapsed{font-size:13px}}
+@media(max-height:500px){header,footer{padding-block:0}#shot{display:none}}
+@media(hover:hover) and (pointer:fine){button:hover{background:#ffffff28}#chapters button:hover{color:#aa310e}#play:hover{background:#ff9263}}
+</style></head>
+<body>
+<header><button id="name" aria-label="Project information and chapters">ⓘ　@title</button><button id="act" aria-pressed="false">Interact</button></header>
+<main><canvas id="screen" aria-label="@brief" tabindex="0"></canvas></main>
+<footer>
+<span id="shot"></span>
+<button id="prev" aria-label="Previous scene">←</button>
+<button id="play">Play</button>
+<button id="next" aria-label="Next scene">→</button>
+<input id="timeline" type="range" min="0" step=".001" value="0" aria-label="Playback time">
+<span id="elapsed"></span></footer>
+<dialog id="about"><aside><small>@id　 /　 @division</small><button id="close">Close</button></aside>
+<h1>@title</h1><p>@brief</p><label>Transitions<select id="transitions"><option value="soft">Soft · Longer</option><option value="original">Original</option></select></label><section id="chapters"></section>
+<p>Move or drag across the artwork. Scroll to scrub through the scenes, or use the timeline and arrow keys. Select Play to resume.</p></dialog>
+<script id="work" type="application/json">@work</script>
+<script>@engine
+Edition.run(JSON.parse(document.getElementById("work").textContent),Studio.draw,Studio)</script>
+</body></html>

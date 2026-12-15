@@ -1,0 +1,23 @@
+{
+  "id": "SFT-03-O406",
+  "department": "03_glsl_shaders_image_planes",
+  "collection": "media",
+  "title": "Irises",
+  "brand": "Irises Editions",
+  "tier": "T3",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Create “Irises” in Svelte 5.61.0. Sample the supplied plate through oscillating concentric lenses and let me control refraction strength. Use plate.ts and credit Vincent van Gogh. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Fit the image texture with aspect-correct UVs. Use radial distance for the phase and scale the radius. Keep the original under the canvas and release the frame, texture, program and context. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion.",
+  "media": {
+    "source": "https://www.metmuseum.org/art/collection/search/436528",
+    "credit": "Vincent van Gogh",
+    "title": "Irises",
+    "access": "The Met Open Access, CC0"
+  }
+}

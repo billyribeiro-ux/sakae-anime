@@ -1,0 +1,17 @@
+{
+  "id": "SFT-09-O1015",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "title": "Split Neon",
+  "collection": "analog",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "brand": "Split Neon Novalith",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Create a simulated darkroom study for Split Neon. Neon splits through a shop window Use a tactile moving grain pattern. Provide three selectable processes covering Flare, Icy, Rose. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Layer procedural grain above a hand-cut negative. Drift the film toward skewX(17deg) translateY(-51px), stepping noise at six intervals per .62s. Alternate views shift contrast or colour (hue-rotate(-113deg), sepia(.73) saturate(3.4) hue-rotate(298deg)). Let the frame crop vertically on 390×844 and open into a landscape at 1440×900. CSS stops on reduced motion or removal."
+}

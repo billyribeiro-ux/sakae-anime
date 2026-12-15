@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O912",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Claw Club",
+  "brand": "Claw Club Midway",
+  "collection": "arcade",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Build Claw Club for the Midnight Fair. Traverse the carriage and scoop up four cat plushies. Allow replay. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Claw Club takes the form of a plush machine exhibit. Tie the carriage to a four-stop rail. Lift each cat with the claw after closing over the selected well. Enter via translateY(50px) rotate(7deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 4fr 7fr columns at 1440×900."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O1118",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Petals",
+  "brand": "Petals Shuffle Works",
+  "collection": "sorting",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Build Petals for the sorting collection. Arrange Iris, Lily, Rose, Sage for the floral desk. Move the selected piece to the top or bottom, sort alphabetically. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Petals takes the form of a floral desk exhibit. Each object has a stable identity and a separate passing rank. Capture the displacement with Svelte FLIP, then interpolate to zero via quintic easing. Enter via rotate(-18deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1fr 1.38fr columns at 1440×900."
+}

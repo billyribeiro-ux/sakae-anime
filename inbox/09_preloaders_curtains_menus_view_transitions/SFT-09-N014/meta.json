@@ -1,0 +1,12 @@
+{
+  "id": "SFT-09-N014",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "visual_world": "kinetic_brutalism",
+  "teacher_model": "gemini-neon",
+  "brand": "Kraftbau Press",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build a kinetic brutalism navigation showcase for Kraftbau Press featuring an @starting-style staggered steel-slat fullscreen drawer (menu.brutalist-slat-drawer) with interactive slat preview cards. Use Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS with @starting-style, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and zero leaked RAFs.",
+  "think": "(a) Physical/Visual Metaphor: An Essen industrial press navigation system built from four interlocking steel slats that slide across the viewport on open. (b) Kinematics & Math: Native CSS @starting-style animates each drawer slat from translateX(-48px) and opacity 0 with 45ms index-based transition delays, paired with a GSAP telemetry scanline. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the header and slat deck cleanly with >=44px buttons; desktop frames a 100dvh 2-column brutalist grid; prefers-reduced-motion settles instantaneously. (d) Deterministic Teardown: {@attach} cleanup reverts GSAP context, clears globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker."
+}

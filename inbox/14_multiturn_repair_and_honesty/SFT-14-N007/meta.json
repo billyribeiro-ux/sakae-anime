@@ -1,0 +1,19 @@
+{
+  "id": "SFT-14-N007",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "visual_world": "aerospace_telemetry_hud",
+  "teacher_model": "gemini-neon",
+  "brand": "Apogee Avionics",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono",
+    "@fontsource-variable/space-grotesk",
+    "gsap"
+  ],
+  "repair_archetype": "vite_plus_and_sveltekit_3_5_config",
+  "broken_snippet_summary": "Stale SvelteKit 2 / Vite 5 imports (`$lib/`, `$app/stores`, `svelte.config.js`, `from 'vite'`, `from 'vitest'`, and `npm` CLI commands) failed the Dec 2026 Vite+ 1.10.0 static leak scan.",
+  "prompt": "User — Our Apogee Avionics telemetry dashboard tripped the Vite+ 1.10.0 + SvelteKit 3.5.2 static verifier:\n```ts\n// old config & imports\nimport { defineConfig } from 'vite';\nimport { page } from '$app/stores';\nimport { orbit } from '$lib/orbit';\n```\nAssistant — Please paste the exact static leak rules and viewport requirements.\nUser — `static_doc_or_npm_leaks`: `plain_vite`, `old_app_stores`, `old_lib`, `svelte_config`, `plain_vitest`, and `banned_npm_cli`. Rebuild the Apogee Avionics orbital migration console cleanly for Svelte 5.61.0 + SvelteKit 3.5.2 + Vite+ (`vp 1.10.0`) + `pnpm`, showing the migrated `#lib/*`, `$app/state`, `vite.config.ts` from `'vite-plus'`, `'vite-plus/test'`, and `pnpm`/`vp` commands without emitting any forbidden legacy syntax, with `{@attach}` GSAP orbital radar sweep, scoped OKLCH aerospace HUD styling, and 390×844 → 768×1024 → 1440×900 responsive compliance.",
+  "think": "This aerospace telemetry hud (stage-leading) repair stages Apogee Avionics as a orbital radar scope sweeping an apogee vector, pairing JetBrains Mono typography with dark low-glare OKLCH contrast.\n(a) Exact root causes: In Apogee Avionics, obsolete SvelteKit 2 aliases and store imports, standalone legacy Svelte config files, plain Vite or Vitest imports, and legacy package-manager commands fail the Vite+ 1.10.0 static verifier.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Migrated every documented target to `#lib/*`, `$app/state`, unified `vite.config.ts` via `'vite-plus'`, `'vite-plus/test'`, and strict `pnpm` + `vp` workflows without emitting legacy literals, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a vertical editorial flow at 390×844 transitioning to an asymmetric dual-pane grid at 768×1024 and 1440×900 with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: verification covers this standalone scene only; upstream server endpoints and external APIs were not executed.\n(d) Deterministic Teardown: The `{@attach}` teardown calls `mm.revert()` to invoke `ctx.revert()` and pauses `gsap.ticker.sleep()`, leaving 0 leaked rafs after unmount."
+}

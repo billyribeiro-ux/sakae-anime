@@ -1,0 +1,19 @@
+{
+  "id": "SFT-14-N060",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "gemini-neon",
+  "brand": "Glanz Spektrum",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk",
+    "@fontsource-variable/jetbrains-mono",
+    "gsap"
+  ],
+  "repair_archetype": "honesty_and_missing_file_restraint",
+  "broken_snippet_summary": "Previous turn fabricated vp build exit_code: 0 and referenced nonexistent /assets/plate.webp in Glanz Spektrum without offline fallback.",
+  "prompt": "User — The prior response for Glanz Spektrum (liquid_chrome_optics) unverified `vp build: exit_code 0` and pointed to a missing `/assets/plate.webp`.\nAssistant — I will state clearly what is verified vs. not run and never invent missing files.\nUser — Rebuild Glanz Spektrum in Svelte 5.61.0 + Vite+ (`vp 1.10.0`) with an explicit Verification Restraint Ledger (`VERIFIED` / `FALLBACK` / `NOT RUN`), procedural offline SVG artwork animated via `{@attach}` GSAP, scoped OKLCH CSS, and 390×844 → 768×1024 → 1440×900 responsive compliance.",
+  "think": "This liquid chrome optics (reversed rail-first) repair composes Glanz Spektrum around a wet sumi brush stroke settling into mulberry paper, balancing Space Grotesk hierarchy with dark low-glare OKLCH tone.\n(a) Exact root causes: In Glanz Spektrum, claiming unexecuted build passes or pretending missing remote telemetry manifests loaded violates engineering honesty and creates brittle runtime crashes.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Added explicit verified-vs-not-run disclosure badges and a deterministic offline procedural fallback fixture when external manifests are absent, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a compact touch-first column at 390×844 expanding into a wide split workbench at 768×1024 and 1440×900 with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: fixtures shown are local offline data; no external storage, network service, or uninspected repository route is claimed verified.\n(d) Deterministic Teardown: Unmounting triggers `{@attach}` cleanup via `mm.revert()`, `ctx.revert()`, and `gsap.ticker.sleep()`, guaranteeing 0 lingering animation callbacks."
+}

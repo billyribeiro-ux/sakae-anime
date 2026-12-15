@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O1404",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Leaf Type",
+  "collection": "cutouts",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Leaf Type Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Craft a layered paper kinetic lettering titled Leaf Type. The letters GROW open in a spring wreath. Cut a physical opening with an SVG mask and let the viewer separate the sheets. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Use a luminance aperture and soft offset shadow to lift the top sheet. A cubic-bezier(.3,.64,.42,1) shift translate(33px,-28px) behind the gap supplies depth. Keep the stack centered for 390×844 and 1440×900 and offer direct control with reduced motion."
+}

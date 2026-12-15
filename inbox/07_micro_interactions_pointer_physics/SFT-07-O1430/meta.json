@@ -1,0 +1,17 @@
+{
+  "id": "SFT-07-O1430",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Semaphore",
+  "brand": "Semaphore Pieces",
+  "collection": "puzzles",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/inter"
+  ],
+  "prompt": "Build Semaphore for the puzzles collection. Drag a signal flag rotor until its white index aligns with a stationary indicator. Provide fine angular nudges. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Semaphore takes the form of a signal flag exhibit. Track horizontal pointer velocity for a small overrun. Find the shortest angular difference modulo 360 and latch within three degrees. Enter via translateY(-55px) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into minmax(307px,1fr) 1.55fr columns at 1440×900."
+}

@@ -1,0 +1,4 @@
+[
+  { mode: 'all', pages: 250, links: 10000, unique: 10000 },
+  { mode: 'selection', pages: 64, links: 2543, unique: 2543 }
+]

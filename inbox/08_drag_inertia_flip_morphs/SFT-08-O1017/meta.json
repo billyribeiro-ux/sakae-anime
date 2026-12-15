@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O1017",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Solar Bell",
+  "brand": "Solar Bell Kinetic Lab",
+  "collection": "physics",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans"
+  ],
+  "prompt": "Build Solar Bell for Beyond Reality. Simulate brass bell. Tune push, apply a swing, freeze time, step and reset. Support reduced motion with stepped simulation. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Solar Bell takes the form of a brass bell exhibit. Advance each pendulum with angular acceleration proportional to negative sine divided by its arm length, retaining slight bearing friction. Run bounded fixed increments of 1/60 second and cancel the frame handle when detached. Enter via translateY(50px) rotate(7deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.64fr 1fr columns at 1440×900."
+}

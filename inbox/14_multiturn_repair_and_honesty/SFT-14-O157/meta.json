@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O157",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "brand": "Ash Reed Gallery",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "repair_archetype": "rune_contract",
+  "broken_snippet_summary": "constant_assignment — Cannot assign to constant",
+  "prompt": "User — I reduced the problem in “Moonrise” at Ash Reed Gallery to this fragment.\n<script>const {rate} = $state({rate:1}); function set(){ rate=2 }</script>\nAssistant — Which compiler diagnostic comes first?\nUser — constant_assignment — Cannot assign to constant\nReplace the broken declaration or binding with a supported reactive contract. Compose a ghost moon over broken water. Let me choose a playback rate while keeping the motion continuous. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "A destructured constant is read-only. Keep rate writable and compute the rendering response separately.\nMoonrise stages a ghost moon over broken water against OKLCH paper. Widen reflected highlights with distance from the horizon. Place two staggered impressions on a diagonal.\n390×844 overlays the caption, 768×1024 opens the margins and 1440×900 uses a full-bleed backdrop. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

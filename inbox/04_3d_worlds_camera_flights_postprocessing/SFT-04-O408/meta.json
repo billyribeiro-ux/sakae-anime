@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O408",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "liquid_chrome_optics",
+  "title": "Silk road",
+  "brand": "Silkroad Atelier",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk",
+    "three"
+  ],
+  "collection": "3d",
+  "prompt": "Our Silkroad Atelier exhibit needs a moving plate titled “Silk road”. It should evoke a liquid satin ribbon whose pleats wind through a loop. Batch repeated solids with Three.js instancing and shade them with directional light. Include a keyboard-accessible “Close view” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "Transport narrow ribs around a loop while accumulating a half turn along the circumference. Three vertical undulations keep the highlights from appearing stationary. Keep the lower caption within the frame as the surface widens from 390×844 to 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Dispose the instance buffers, geometry, shared material, renderer and context."
+}

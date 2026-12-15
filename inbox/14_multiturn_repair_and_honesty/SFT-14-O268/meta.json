@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O268",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Foxglove Herbarium",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces",
+    "@sveltejs/kit"
+  ],
+  "repair_archetype": "kit_3_imports",
+  "prompt": "User — I reduced the problem in “Tendril” at Foxglove Herbarium to this fragment.\nimport { backwardsSpec } from \"$lib/candidate/backwardsSpec268.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(backwardsSpec.printKey)\nAssistant — What does TypeScript say about that import?\nUser — TS2307: Cannot find module '$lib/candidate/backwardsSpec268.ts' or its corresponding type declarations.\nExport backwardsSpec from the companion file, use the current Kit imports and let ?backwards=mono make the print monochrome. Compose a climbing branch with paired leaves. Let me reverse playback without resetting the clock. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "TS2307: Cannot find module '$lib/candidate/backwardsSpec268.ts' or its corresponding type declarations.",
+  "think": "The old alias cannot resolve the local backwards specification. Use #lib/candidate and read the URL reactively through $app/state.\nTendril pairs a climbing branch with paired leaves with scoped OKLCH colors. Anchor each leaf to a swaying stem using the same displacement function.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses an arched right edge. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

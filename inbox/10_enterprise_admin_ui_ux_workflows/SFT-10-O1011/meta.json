@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O1011",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Night Desk",
+  "brand": "Night Desk Studio IX",
+  "collection": "enterprise",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "prompt": "Build Night Desk for Beyond Reality. Reassign draft stories between draft, review and ready with a keyboard-friendly selection model and one-step undo. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Night Desk takes the form of a editorial · release queue exhibit. Group by status on each edit. Keep one immutable snapshot for exact rollback. Enter via translateY(50px) rotate(7deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.64fr 1fr columns at 1440×900."
+}

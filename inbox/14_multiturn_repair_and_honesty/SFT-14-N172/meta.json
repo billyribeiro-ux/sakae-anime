@@ -1,0 +1,19 @@
+{
+  "id": "SFT-14-N172",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T1",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "gemini-neon",
+  "brand": "Nadir Funk",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo",
+    "@fontsource-variable/jetbrains-mono",
+    "gsap"
+  ],
+  "repair_archetype": "broken_runes_and_fictional_api",
+  "broken_snippet_summary": "Invalid let $query = $derived(''), reassigned $derived gain, destructured $state, fictional svelte/reactivity.js import, and invalid <button {adjustTrim}> in Nadir Funk.",
+  "prompt": "User — Nadir Funk (swiss_editorial_print) fails Svelte 5.61.0 compilation:\n```svelte\n<script lang=\"ts\">\n  import { ReactiveStore } from 'svelte/reactivity.js';\n  let $query = $derived('');\n  const { trim } = $state({ trim: 0 });\n  const gain = $derived(trim + 1);\n  function bump() { gain = gain + 0.15; }\n</script>\n<button {bump}>Bump</button>\n```\nAssistant — Share the diagnostics and responsive targets.\nUser — `rune_invalid_name`, `constant_assignment`, `Cannot find module 'svelte/reactivity.js'`, and `attribute_invalid_name`. Repair Nadir Funk cleanly for Svelte 5.61.0 + Vite+ (`vp 1.10.0`) + scoped OKLCH CSS + `{@attach}` GSAP motion across 390×844 → 768×1024 → 1440×900.",
+  "think": "This swiss editorial print (reversed rail-first) repair builds Nadir Funk like a oscilloscope phosphor trace decaying on dark glass, contrasting Archivo headlines with luminous paper-toned OKLCH depth.\n(a) Exact root causes: In Nadir Funk, invalid rune declarations, mutating read-only derived values, destructuring reactive state into dead local bindings, and importing nonexistent reactivity modules break compilation and reactivity.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Replaced with valid `$state()` primitives, pure `$derived()` projections, real `svelte/attachments` hooks, and clean svelte 5.60.2 event bindings, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a compact touch-first column at 390×844 expanding into a wide split workbench at 768×1024 and 1440×900 with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: fixtures shown are local offline data; no external storage, network service, or uninspected repository route is claimed verified.\n(d) Deterministic Teardown: Unmounting triggers `{@attach}` cleanup via `mm.revert()`, `ctx.revert()`, and `gsap.ticker.sleep()`, guaranteeing 0 lingering animation callbacks."
+}

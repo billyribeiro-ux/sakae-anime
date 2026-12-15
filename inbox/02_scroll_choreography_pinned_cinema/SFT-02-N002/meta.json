@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N002",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "gemini-neon",
+  "brand": "Zürich Satzbau",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis", "tempus"],
+  "prompt": "Build a Swiss editorial print type specimen for Zürich Satzbau featuring scroll-scrubbed split-curtain shutter reveals (scroll.split-curtain-reveal) that part horizontally in the hero aperture and vertically across typographic monograph plates. Use Svelte 5.61.0 runes + {@attach}, single-RAF Tempus + Lenis + GSAP ScrollTrigger sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44px tap targets, hover-capable pointer guards, and settled prefers-reduced-motion support.",
+  "think": "(a) Physical/Visual Metaphor: A Swiss letterpress proof cabinet with twin architectural shutters parting along strict X and Y baselines to unveil oversized neo-grotesque specimen plates. (b) Kinematics & Math: A single Tempus loop synchronizes Lenis smooth scroll with gsap.updateRoot(t/1000) and ScrollTrigger; each plate scrubs opposing shutter leaves to -102%/+102% while scaling the underlying glyph plate from 1.08 to 1.0. (c) Responsive 390->768->1440 + reduced-motion: Stacks cleanly on 390x844 mobile with 44px controls and expands into an asymmetric 2-column 100dvh Swiss spread at 1200px+; prefers-reduced-motion hides moving shutters so all specimen plates render fully open and static. (d) Deterministic Teardown: {@attach} cleanup unsubscribes Tempus, pauses Tempus, reverts gsap.context(), kills all ScrollTriggers, clears globalTimeline, sleeps gsap.ticker, destroys Lenis, and detaches visibility/media listeners."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O060",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "brand": "Violet Archive",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "repair_archetype": "glsl_uniform_sync",
+  "broken_snippet_summary": "ERROR: 0:16: 'constructor' : too many arguments",
+  "prompt": "User — I reduced the problem in “Ripple” at Violet Archive to this fragment.\n#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=10.;\n        float d=length(vec2(p.x+.36*sin(p.y*3.+t),p.y));\n        float u=.5+.5*cos(27.*d-t);\n        vec3 dye=mix(vec3(0.235,0.129,0.537),vec3(0.600,0.294,0.867),u);\n        vec3 foil=mix(dye,vec3(1.000,0.392,0.573),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,length(p)+.08*cos(7.*a+t));\n        color=vec3(foil*max(.35,1.-.43*r)*mask,mask);\n      }\nAssistant — What does the fragment compiler log?\nUser — ERROR: 0:16: 'constructor' : too many arguments\nFix the shader and sync uniforms to the backing size on resize. Cap DPR at 2 and provide a fallback if WebGL2 is unavailable. Compose light bending around a winding channel. Let me pause the projection and resume from the same phase. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The output constructor receives too many components. Use matching host uniforms and draw the first frame immediately after sizing.\nRipple stages light bending around a winding channel against OKLCH paper. The shader maps physical pixels into a centered field, then bands the distance with cosine and premultiplies the feathered edge.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a three-part left plate. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners. Delete shader handles and the program, then release the WebGL context."
+}

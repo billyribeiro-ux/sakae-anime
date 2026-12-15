@@ -1,0 +1,19 @@
+{
+  "id": "SFT-14-O167",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "brand": "Ash Reed Lab",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "gsap",
+    "lenis"
+  ],
+  "repair_archetype": "lifecycle_teardown",
+  "broken_snippet_summary": "ScrollTrigger Plume retained=true, Lenis on root=true",
+  "prompt": "User — Repair the Ash Reed Lab process notes. The piece is called “Plume”.\nconst expanded = new Lenis({autoRaf:true});\nconst camera = ScrollTrigger.create({trigger:\"canvas\", id:\"Plume\"});\nfunction dispose(){ document.querySelector(\"canvas\").remove() }\nAssistant — What survives removal in your test?\nUser — ScrollTrigger Plume retained=true, Lenis on root=true\nOwn the drawing clock, stop it offscreen and when hidden, and clean up on removal. Drive the scroll effect via Lenis progress without a second scheduler. Keep the entrance in a reversible GSAP context. Compose a shoal following a curl field. Let me open an inline technical note and collapse it without losing focus. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "Removing the target leaves the scroll trigger and Lenis alive. Replace the trigger with Lenis progress on the drawing clock and destroy the controller.\nPlume stages a shoal following a curl field against OKLCH paper. Bend each short streamline according to the local phase gradient. Rotate the scene behind a round aperture.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses a wide plate under the title. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners. Revert the scoped tween. Destroy Lenis."
+}

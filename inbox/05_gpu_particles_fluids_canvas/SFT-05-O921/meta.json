@@ -1,0 +1,18 @@
+{
+  "id": "SFT-05-O921",
+  "department": "05_gpu_particles_fluids_canvas",
+  "title": "Six lights",
+  "brand": "Sixlights Glassworks",
+  "collection": "glass",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "35mm_cinema_noir",
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "ogl"
+  ],
+  "prompt": "Compose “Six lights” for Sixlights Glassworks at the Midnight Fair. Show a faceted amethyst cut in the shape of a star. Add a “Fire” switch. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Fold the azimuth into six planes, then slope the girdle toward a sharp pavilion. Refract an environment of vertical lamp strips through the cut. Stack the controls and stage within 390×844 and use a split between typography and art at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

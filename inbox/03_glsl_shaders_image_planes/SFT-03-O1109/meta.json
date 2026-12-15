@@ -1,0 +1,17 @@
+{
+  "id": "SFT-03-O1109",
+  "department": "03_glsl_shaders_image_planes",
+  "collection": "swarms",
+  "title": "First snow",
+  "brand": "First snow Studio",
+  "tier": "T3",
+  "visual_world": "aerospace_telemetry_hud",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Create “First snow” in Svelte 5.61.0. Compose a cinematic interactive WebGL study. A mountain rises through a blizzard of blue glass. Vary the thaw with a live range input. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Arrange 3400 instanced quads as a mountain rises through a blizzard of blue glass. Shape each silhouette in local coordinates and advance its phase from the instance index. Normalize by the shorter canvas side. Advance the phase with capped delta time and release the context on exit. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

@@ -1,0 +1,23 @@
+{
+  "id": "SFT-03-O407",
+  "department": "03_glsl_shaders_image_planes",
+  "collection": "media",
+  "title": "Cypress",
+  "brand": "Cypress Editions",
+  "tier": "T3",
+  "visual_world": "iridescent_chromatic_light",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans"
+  ],
+  "prompt": "Create “Cypress” in Svelte 5.61.0. Sample the supplied plate through a bank of pivoting mirrors and let me control refraction strength. Use plate.ts and credit Vincent van Gogh. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Fit the image texture with aspect-correct UVs. Offset UVs independently within sixteen columns. Keep the original under the canvas and release the frame, texture, program and context. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion.",
+  "media": {
+    "source": "https://www.metmuseum.org/art/collection/search/436535",
+    "credit": "Vincent van Gogh",
+    "title": "Wheat Field with Cypresses",
+    "access": "The Met Open Access, CC0"
+  }
+}

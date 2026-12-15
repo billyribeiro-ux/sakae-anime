@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N031",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "gemini-neon",
+  "brand": "Kartografie Graubünden",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Muddy low-contrast pale-grey-on-white elevation table (2.5:1 ratio failing WCAG AA/APCA)",
+    "Washed-out topographic contour isolines lacking visual focal contrast",
+    "Unaligned summit meter elevations and 1:25,000 map scale ratios missing tabular-nums"
+  ],
+  "prompt": "Audit the rendered screenshot of Kartografie Graubünden's Swiss alpine relief map archive. Diagnose the muddy 2.5:1 pale-grey-on-white elevation tables, faint contour graphics, and unaligned summit elevations. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH Swiss cartographic print styling (15.8:1 carbon ink on warm rag paper), Archivo + JetBrains Mono tabular elevations, animated SVG contour relief, 54px sheet tabs, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP contour motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The prior topographic archive uses washed-out pale grey ink (2.5:1) on stark white, obscuring summit heights and contour intervals. (b) Metaphor & OKLCH/Typography Upgrade: Rebuild the archive as a Swiss Federal Topographic sheet on warm rag paper (oklch(0.965 0.007 88)) with deep carbon ink (oklch(0.13 0.01 260)) and signal vermilion summit contours (oklch(0.54 0.22 27)), pairing Archivo Variable with tabular JetBrains Mono elevations. (c) Responsive & Reduced-Motion Architecture: Mobile-first 54px sheet tabs and 3-column elevation matrix hold 0px overflow at 390x844 and split 2-column at 1200px+; prefers-reduced-motion halts contour stroke draws. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

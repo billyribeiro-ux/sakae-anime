@@ -1,0 +1,17 @@
+{
+  "id": "SFT-05-O422",
+  "department": "05_gpu_particles_fluids_canvas",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "swiss_editorial_print",
+  "title": "Pulse",
+  "brand": "Pulse Systems",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo"
+  ],
+  "collection": "gpu",
+  "prompt": "Give “Pulse” a distinct silhouette in the Pulse Systems collection. The subject is a red sun rippling through a printed page. Propagate disturbances using a damped wave equation with two time levels. Let a touch disturb the surface. Include a keyboard-accessible “Make waves” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "Use a changing circular radius as the wave source. Alternating fields of high and low slope leave a screen-printed red and yellow silhouette. Keep type above the subject and controls below it at both 390×844 and 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Delete the wave textures, framebuffers and linked program, then release the context."
+}

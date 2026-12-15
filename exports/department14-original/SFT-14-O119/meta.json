@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O119",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Apogee Folio",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "missing_asset_honesty",
+  "broken_snippet_summary": "ENOENT — static/plates/section-119.jpg is missing from the harness",
+  "prompt": "Designer — In Apogee Folio’s orbit table, Spiral shows a planetary cloud of glass beads. Keep the radius slider, live percentage and a reversible view of all 134 elements. This is the failing extract.\n<img src=\"/plates/section-119.jpg\" alt=\"section study\">\nDeveloper — Which part fails before the artwork appears or responds?\nDesigner — ENOENT — static/plates/section-119.jpg is missing from the harness\nDo not guess the missing artwork. Label an offline SVG replacement and distinguish checked paths from untested ones. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "ENOENT — static/plates/section-119.jpg is missing from the harness. Show the missing source explicitly and draw an offline alternative.\nSpiral draws 134 elements using a variable-angle spiral with a hollow core. The radius input updates geometry in local state. A 4s ease-in-out rocks the complete assembly.\nAt 390×844 the controls sit below the plate. At 768×1024 the drawing grows to 51dvh. At 1440×900 the controls sit on the left. Reduced motion leaves the slider usable. The probe covers the supplied fragment only.\nUnmount removes the CSS animation and native listeners with their elements."
+}

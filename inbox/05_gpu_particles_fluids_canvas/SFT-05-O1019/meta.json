@@ -1,0 +1,18 @@
+{
+  "id": "SFT-05-O1019",
+  "department": "05_gpu_particles_fluids_canvas",
+  "title": "Radius",
+  "brand": "Radius City Works",
+  "collection": "generative",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "aerospace_telemetry_hud",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk",
+    "ogl"
+  ],
+  "prompt": "I want a poster in motion for Radius City Works. Stage a revolving polar map with alternating rings of city blocks and name it “Radius”. Let visitors adjust “Density” with a slider and see the result as a percentage. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Index angular parcels by circumference and manage gaps with local edge distances. A rotating arc marks the transit ring. Stack the controls and stage within 390×844 and use a split between typography and art at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

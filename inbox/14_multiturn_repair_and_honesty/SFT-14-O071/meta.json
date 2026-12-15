@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O071",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Nightjar Office",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "repair_archetype": "strict_types",
+  "broken_snippet_summary": "TS2307: Cannot find module './speeds.js' or its corresponding type declarations.",
+  "prompt": "User — I reduced the problem in “Airlock” at Nightjar Office to this fragment.\nexport interface Cue8 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue8[] = [{id:1,label:\"Motion score\",amount:0}];\nimport type { Speed } from \"./speeds.js\";\nAssistant — Which error does strict type checking report first?\nUser — TS2307: Cannot find module './speeds.js' or its corresponding type declarations.\nDefine a strict cue contract in a companion module and key the visible list by ID. Compose a spiral staircase viewed from above. Let me choose a playback rate while keeping the motion continuous. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The speed type import points to a missing file. Export Cue8 in the companion file and key the display by id.\nAirlock stages a spiral staircase viewed from above against OKLCH paper. Join adjacent polar samples to form tapered steps.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses an arched left frame. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-05-O431",
+  "department": "05_gpu_particles_fluids_canvas",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "35mm_cinema_noir",
+  "title": "Geode",
+  "brand": "Geode Systems",
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "ogl"
+  ],
+  "collection": "gpu",
+  "prompt": "Our Geode Systems exhibit needs a moving plate titled “Geode”. It should evoke an opened basalt orb studded with amber. Raymarch a signed distance field, estimate its normal with finite differences and allow a section cut. Include a keyboard-accessible “Cross section” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "Use a thin spherical shell as the starting distance. Subtract a repeated array of spherical pits before cutting the whole specimen in section. Stack the arched image above its label at 390×844. Place the label on the right at 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Remove the distance-field program, free the screen triangle and release the context."
+}

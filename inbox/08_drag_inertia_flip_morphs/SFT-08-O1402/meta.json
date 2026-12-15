@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O1402",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Astrolabe",
+  "brand": "Astrolabe Pieces",
+  "collection": "puzzles",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Build Astrolabe for the puzzles collection. Move the first tile to the second position in a numbered picture puzzle. Provide drag and keyboard play, a hint and restart. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Astrolabe takes the form of a orbital puzzle exhibit. Slice one vector scene into exact logical viewports. Key each fragment by tile identity and animate its inverse layout transform with quintOut over 470ms. Enter via scaleY(.57) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.67fr minmax(318px,1fr) columns at 1440×900."
+}

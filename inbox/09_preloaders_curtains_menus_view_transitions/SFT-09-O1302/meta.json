@@ -1,0 +1,18 @@
+{
+  "id": "SFT-09-O1302",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "title": "Feather Room",
+  "brand": "Feather Room Editions",
+  "collection": "portals",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "gsap"
+  ],
+  "prompt": "Build Feather Room for the portals collection. Expand a color plate and compare the three flying cranes compositions. Use GSAP Flip and restore the initial stack. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Feather Room takes the form of a flying cranes exhibit. Measure before reflow, synchronously change plate geometry, and draw from the old bounds with Flip. Skip the measuring pass for reduced motion. Enter via translateY(50px) rotate(7deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into minmax(345px,1fr) 1.6fr columns at 1440×900."
+}

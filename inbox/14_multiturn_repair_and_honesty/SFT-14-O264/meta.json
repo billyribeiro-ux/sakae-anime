@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O264",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "kinetic_brutalism",
+  "brand": "Yell Audio",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo"
+  ],
+  "repair_archetype": "lifecycle_teardown",
+  "prompt": "User — I reduced the problem in “Shred” at Yell Audio to this fragment.\nlet id; function drawSafe(){ id=requestAnimationFrame(drawSafe) }\ndrawSafe(); drawSafe();\nfunction dispose(){cancelAnimationFrame(id)}\nAssistant — What survives removal in your test?\nUser — drawSafe after dispose, one simulated frame: 1 fired and 1 pending\nOwn the drawing clock, stop it offscreen and when hidden, and clean up on removal. Compose a torn typographic billboard. Let me show thirds, center marks or an unmarked image. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "drawSafe after dispose, one simulated frame: 1 fired and 1 pending",
+  "think": "The second loop overwrites the first frame handle. Let the attachment own a single pending frame.\nShred pairs a torn typographic billboard with scoped OKLCH colors. Slice the word into scan lines and displace each band with a delayed kick.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses a right print. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

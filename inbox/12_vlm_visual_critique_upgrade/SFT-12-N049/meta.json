@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N049",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "aerospace_telemetry_hud",
+  "teacher_model": "gemini-neon",
+  "brand": "IonThruster Bremen",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Generic AI SaaS slop aesthetic: centered purple pill CTAs and blurry rounded glass cards clashing with propulsion telemetry",
+    "Symmetric filler cards hiding Hall-effect specific impulse, millinewton thrust, and anode voltage specs",
+    "Unaligned Isp seconds and discharge volts lacking tabular-nums"
+  ],
+  "prompt": "Audit the rendered screenshot of IonThruster Bremen's Hall-effect xenon propulsion test stand. Diagnose the generic SaaS purple pills, blurry symmetric glass cards, and hidden specific-impulse specs. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH xenon-plasma aerospace HUD styling, Space Grotesk + JetBrains Mono tabular telemetry, sharp 0px instrument borders, animated xenon plume chamber, 54px throttle tabs, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP plume motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The prior thruster console wraps vacuum-chamber propulsion specs in purple SaaS pills and blurry rounded cards. (b) Metaphor & OKLCH/Typography Upgrade: Re-architect the test stand on deep avionics graphite (oklch(0.1 0.015 252)) with electric xenon-blue accents (oklch(0.8 0.16 225)), 0px instrument borders, an animated xenon plume visualizer, and tabular Isp/thrust/voltage cells. (c) Responsive & Reduced-Motion Architecture: Mobile-first 54px throttle tabs and 3-column metrics hold 0px overflow at 390x844 and split 2-column at 1200px+; prefers-reduced-motion settles the plume statically. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

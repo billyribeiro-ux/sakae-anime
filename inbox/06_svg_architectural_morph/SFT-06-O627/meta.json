@@ -1,0 +1,17 @@
+{
+  "id": "SFT-06-O627",
+  "department": "06_svg_architectural_morph",
+  "collection": "wildlife",
+  "title": "Bream",
+  "brand": "Bream Woodcut",
+  "tier": "T2",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Create “Bream” in Svelte 5.61.0. Animate a vector plate inspired by Bream. Gold scales catch the morning. Add a button labeled “Shift tide”. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Move the constituent pieces of Bream like layered cutouts pinned at the center. Use a 3 degree arc with a smooth alternate easing, then separate the layers along their local axes. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-03-O1115",
+  "department": "03_glsl_shaders_image_planes",
+  "collection": "swarms",
+  "title": "Spore print",
+  "brand": "Spore print Studio",
+  "tier": "T3",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Create “Spore print” in Svelte 5.61.0. Compose a cinematic interactive WebGL study. A forest of fruiting bodies leans into the light. Vary the bend with a live range input. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Arrange 1650 instanced quads as a forest of fruiting bodies leans into the light. Shape each silhouette in local coordinates and advance its phase from the instance index. Normalize by the shorter canvas side. Advance the phase with capped delta time and release the context on exit. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-11-O510",
+  "department": "11_cross_domain_experimental_mashups",
+  "collection": "sound",
+  "title": "Halo",
+  "brand": "Halo Woodcut",
+  "tier": "T2",
+  "visual_world": "iridescent_chromatic_light",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque",
+    "Web Audio"
+  ],
+  "prompt": "Create “Halo” in Svelte 5.61.0. Animate a glass harmonica as a playable instrument with pitch adjustment and a silent preview. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Visualize a glass harmonica with a slow oscillation and superimposed analyser energy. Shape the eight notes at 365 ms intervals using a 21 ms onset and exponential decay. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

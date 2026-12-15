@@ -1,0 +1,21 @@
+{
+  "id": "SFT-10-U035",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T1",
+  "visual_world": "zero_trust_command",
+  "brand": "Onyx Security",
+  "workflow": "incident_triage_sla_console",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte@5.61.0",
+    "@sveltejs/kit@3.5.2",
+    "bits-ui@2.24.0",
+    "runed@0.38.0",
+    "svelte-sonner@1.2.3",
+    "mode-watcher@1.1.0",
+    "@sveltejs/enhanced-img@1.0.1",
+    "phosphor-svelte@3.1.1",
+    "@iconify/svelte@5.2.5"
+  ],
+  "prompt": "Build an enterprise Incident Triage & SLA Console workflow for Onyx Security (zero-trust enclave auditing) in Svelte 5.61.0 + SvelteKit 3.5.2 using Bits UI (Dialog, Switch, Tabs), Runed (Debounced, PressedKeys), Mode-Watcher, Svelte-Sonner, Phosphor Svelte, @iconify/svelte, @sveltejs/enhanced-img, and Vanilla Scoped CSS (oklch, @property, @starting-style, container queries, 44x44px tap targets, prefers-reduced-motion)."
+}

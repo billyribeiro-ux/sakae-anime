@@ -1,0 +1,19 @@
+{
+  "id": "SFT-14-N082",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T1",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "gemini-neon",
+  "brand": "Messing Werk",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "@fontsource-variable/jetbrains-mono",
+    "gsap"
+  ],
+  "repair_archetype": "broken_runes_and_fictional_api",
+  "broken_snippet_summary": "Invalid let $query = $derived(''), reassigned $derived gain, destructured $state, fictional svelte/reactivity.js import, and invalid <button {adjustTrim}> in Messing Werk.",
+  "prompt": "User — Messing Werk (35mm_cinema_noir) fails Svelte 5.61.0 compilation:\n```svelte\n<script lang=\"ts\">\n  import { ReactiveStore } from 'svelte/reactivity.js';\n  let $query = $derived('');\n  const { trim } = $state({ trim: 0 });\n  const gain = $derived(trim + 1);\n  function bump() { gain = gain + 0.15; }\n</script>\n<button {bump}>Bump</button>\n```\nAssistant — Share the diagnostics and responsive targets.\nUser — `rune_invalid_name`, `constant_assignment`, `Cannot find module 'svelte/reactivity.js'`, and `attribute_invalid_name`. Repair Messing Werk cleanly for Svelte 5.61.0 + Vite+ (`vp 1.10.0`) + scoped OKLCH CSS + `{@attach}` GSAP motion across 390×844 → 768×1024 → 1440×900.",
+  "think": "This 35mm cinema noir (reversed rail-first) repair renders Messing Werk through a silver-halide contact strip under tungsten safelight, locking Instrument Serif proportions into dark low-glare OKLCH registers.\n(a) Exact root causes: In Messing Werk, invalid rune declarations, mutating read-only derived values, destructuring reactive state into dead local bindings, and importing nonexistent reactivity modules break compilation and reactivity.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Replaced with valid `$state()` primitives, pure `$derived()` projections, real `svelte/attachments` hooks, and clean svelte 5.60.2 event bindings, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a full-bleed mobile viewport at 390×844 scaling smoothly across 768×1024 tablet and 1440×900 desktop with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: local component source and browser verification apply solely to this scene; no external backend or unshown repo files were modified.\n(d) Deterministic Teardown: Unmounting triggers `{@attach}` cleanup via `mm.revert()`, `ctx.revert()`, and `gsap.ticker.sleep()`, guaranteeing 0 lingering animation callbacks."
+}

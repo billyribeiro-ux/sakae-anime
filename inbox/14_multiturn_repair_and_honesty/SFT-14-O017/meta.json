@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O017",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "brand": "Ash Reed Bureau",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "repair_archetype": "strict_types",
+  "broken_snippet_summary": "TS2339: Property 'grain' does not exist on type 'Cue14'.",
+  "prompt": "User — “Petal” broke in our material study at Ash Reed Bureau. Here is the isolated case.\nexport interface Cue14 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue14[] = [{id:1,label:\"Material study\",amount:0}];\nrows[0].amount && rows[0].grain;\nAssistant — Which error does strict type checking report first?\nUser — TS2339: Property 'grain' does not exist on type 'Cue14'.\nDefine a strict cue contract in a companion module and key the visible list by ID. Compose a filament tracing a complex bloom. Let me toggle the grain and contour treatments independently. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "Grain belongs to local controls. Export Cue14 in the companion file and key the display by id.\nPetal stages a filament tracing a complex bloom against OKLCH paper. Move the pen along a rose curve with an exponentially fading tail. Crop three separate time samples into vertical panels.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses a wide plate under the title. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

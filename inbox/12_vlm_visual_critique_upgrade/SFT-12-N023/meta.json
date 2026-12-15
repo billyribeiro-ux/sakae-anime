@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N023",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "museum_warm_alabaster",
+  "teacher_model": "gemini-neon",
+  "brand": "Museo della Carta",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Cramped 1.3x H1-to-body ratio flattening archival watermark exhibition hierarchy",
+    "Unbounded 96-character paragraphs fatiguing museum reading flow on desktop",
+    "Unaligned century and brass-mould millimeter columns missing tabular-nums"
+  ],
+  "prompt": "Audit the rendered screenshot of Museo della Carta's Fabriano medieval watermark archive. Diagnose the 1.3x flat H1/body hierarchy, 96ch unbounded prose lines, and unaligned mould measurements. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH warm alabaster styling, 4.4x Cormorant Garamond display scale, 52ch reading measure, backlit SVG watermark plate, tabular JetBrains Mono filigrana index, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44x44px tap targets, GSAP entrance motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The prior museum catalog flattens its headline to 1.3x body size, stretches prose to 96ch, and misaligns century and mould dimensions. (b) Metaphor & OKLCH/Typography Upgrade: Reframe the archive as a backlit Fabriano laid-rag sheet on warm alabaster (oklch(0.955 0.014 82)) with umber ink and ochre accents, 4.4x Cormorant Garamond display type, 52ch measure, and a tabular filigrana ledger. (c) Responsive & Reduced-Motion Architecture: Mobile-first 58px watermark rows hold 0px overflow at 390x844 and expand to a 4-column ledger at 768px and 2-column monograph at 1200px+; prefers-reduced-motion skips GSAP entrances. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O029",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Apogee House",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "svelte_5_migration",
+  "broken_snippet_summary": "slot_snippet_conflict — Cannot use `<slot>` syntax and `{@render ...}` tags in the same component. Migrate towards `{@render ...}` tags completely",
+  "prompt": "User — My Apogee House study “Rain” needs its chapter player restored.\n<script>let act = $state(0);</script>{#snippet byline()}Chapter player{/snippet}{@render byline()}<slot/>\nAssistant — What does the Svelte compiler report?\nUser — slot_snippet_conflict — Cannot use `<slot>` syntax and `{@render ...}` tags in the same component. Migrate towards `{@render ...}` tags completely\nComplete the migration. Accept a heading and optional byline snippet with a fallback. Compose a rain of luminous vertical streaks. Let me advance through three acts and restart after the finale. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "Slot content and a render tag use incompatible projection models. Use an optional typed snippet with a local fallback.\nRain stages a rain of luminous vertical streaks against OKLCH paper. Wrap each streak after traversing the stage and fade its tail. Crop three separate time samples into vertical panels.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses the print on the right. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

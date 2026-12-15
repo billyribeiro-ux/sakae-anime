@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N003",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "museum_warm_alabaster",
+  "teacher_model": "gemini-neon",
+  "brand": "Curatoris Vault",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build a fine art provenance and institutional loan registry console for Curatoris Vault in a museum warm alabaster visual world. Use warm alabaster stone tones, terracotta ochre accents, Cormorant Garamond + Plus Jakarta Sans + JetBrains Mono typography, a sticky 60px topbar with Cmd+K palette, a live d3-shape gallery micro-climate RH% telemetry spline with GSAP-animated conservation sensor meters, filterable loan dossiers with guarded View Transitions, and an @starting-style provenance drawer with conservation switches. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A quiet European museum registrar's desk clad in warm alabaster stone and archival linen where institutional loans and gallery micro-climates are governed with scholarly precision. (b) Kinematics & Math: d3-scale and d3-shape plot 12-hour relative-humidity stability while a scoped GSAP context gently pulses vault sensor indicators, sweeps the conservation chart cursor, and modulates gallery hygrometer bars. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the artwork registry and environmental console with 44px touch controls; desktop opens an editorial two-column registrar view; prefers-reduced-motion settles all ambient telemetry. (d) Deterministic Teardown: {@attach} cleanup unbinds keyboard shortcuts, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-07-O1236",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Bent ray",
+  "brand": "Bentray Lumen Studio",
+  "collection": "lightfields",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "swiss_editorial_print",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo",
+    "three"
+  ],
+  "prompt": "Imagine a sheet of red laser lines refracted through a triangular aperture for the lightfields collection. Title it “Bent ray” and caption it “Red optics”. Let visitors adjust “Depth” with a slider and see the result as a percentage. Apply a spring and exponential drag to pointer movement. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Split the projected line slope at a narrow crossing plane. Offset a bank of independent luminous strands in the vertex shader, bowing the local depth near the cursor. Stack the controls and stage within 390×844 and use a wide central frame at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

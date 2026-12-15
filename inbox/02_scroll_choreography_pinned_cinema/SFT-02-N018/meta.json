@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N018",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "gemini-neon",
+  "brand": "Mycelium Press",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis"],
+  "prompt": "Build a botanical spore dispersal atlas for Mycelium Press featuring a scroll-scrubbed Canvas2D particle morph (scroll.canvas-particle-morph-scrub) interpolating 360 spores across phyllotaxis spiral, radial dispersal cloud, and concentric mycelial rings. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker + Lenis + ScrollTrigger sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: A Gothenburg botanical research atlas where 360 luminous spores drift and morph between golden-angle phyllotaxis spirals, wind clouds, and concentric mycelial rings. (b) Kinematics & Math: One gsap.ticker loop drives Lenis and a ResizeObserver-sized Canvas2D renderer linearly interpolating 360 precomputed coordinate triplets across two scroll-scrubbed morph segments with subtle sinusoidal micro-drift. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the header and particle stage with 44px controls; tablet unlocks a 3-column stage ledger; desktop frames a 100dvh 2-column spread; prefers-reduced-motion hides the animated canvas. (d) Deterministic Teardown: {@attach} cleanup disconnects ResizeObserver, removes gsap.ticker, reverts GSAP context, kills and disables ScrollTrigger with syncInterval disabled, destroys Lenis, and sleeps gsap.ticker."
+}

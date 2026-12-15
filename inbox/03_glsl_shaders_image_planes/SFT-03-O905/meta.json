@@ -1,0 +1,17 @@
+{
+  "id": "SFT-03-O905",
+  "department": "03_glsl_shaders_image_planes",
+  "collection": "tunnels",
+  "title": "Broadcast",
+  "brand": "Broadcast Pavilion",
+  "tier": "T3",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Create “Broadcast” in Svelte 5.61.0. Direct a full-bleed WebGL light show. A signal washing over a vinyl sea. Let the viewer travel inside it with a slider. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Construct the illusion in the fragment shader. Use inverse height to space perspective gridlines in front of a sliced sun. Use a short-edge coordinate system, subpixel grain and a capped clock. Release the context and callbacks on unmount. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

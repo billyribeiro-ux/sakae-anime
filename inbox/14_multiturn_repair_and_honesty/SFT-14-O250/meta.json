@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O250",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "brand": "Solara Lab",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque",
+    "@sveltejs/kit"
+  ],
+  "repair_archetype": "kit_3_imports",
+  "prompt": "User — “Lightbox” broke in our focusing screen at Solara Lab. Here is the isolated case.\nimport { focusSpec } from \"$lib/candidate/focusSpec250.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(focusSpec.printKey)\nAssistant — What does TypeScript say about that import?\nUser — TS2307: Cannot find module '$lib/candidate/focusSpec250.ts' or its corresponding type declarations.\nExport focusSpec from the companion file, use the current Kit imports and let ?focus=mono make the print monochrome. Compose translucent sheets of colored glass. Let me compare the original with a soft lens or a diffusion filter. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "TS2307: Cannot find module '$lib/candidate/focusSpec250.ts' or its corresponding type declarations.",
+  "think": "The old alias cannot resolve the local focus specification. Use #lib/candidate and read the URL reactively through $app/state.\nLightbox pairs translucent sheets of colored glass with scoped OKLCH colors. Turn offset optical filters at different speeds and multiply the overlapping light.\n390×844 overlays the caption, 768×1024 opens the margins and 1440×900 uses a lower right title. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

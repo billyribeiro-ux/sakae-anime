@@ -1,0 +1,86 @@
+{
+  "packed_at_utc": "2026-12-13T23:53:21.361Z",
+  "total_verified": 5210,
+  "total_target": 2000,
+  "train_count": 4643,
+  "valid_count": 567,
+  "skipped_count": 1,
+  "skipped": [
+    {
+      "scene": "03_glsl_shaders_image_planes/_preview",
+      "reason": "missing meta.json or verdict.json"
+    }
+  ],
+  "quota_progress": {
+    "01_kinetic_typography": {
+      "verified": 400,
+      "target": 130,
+      "remaining": 0
+    },
+    "02_scroll_choreography_pinned_cinema": {
+      "verified": 420,
+      "target": 150,
+      "remaining": 0
+    },
+    "03_glsl_shaders_image_planes": {
+      "verified": 480,
+      "target": 200,
+      "remaining": 0
+    },
+    "04_3d_worlds_camera_flights_postprocessing": {
+      "verified": 400,
+      "target": 160,
+      "remaining": 0
+    },
+    "05_gpu_particles_fluids_canvas": {
+      "verified": 400,
+      "target": 130,
+      "remaining": 0
+    },
+    "06_svg_architectural_morph": {
+      "verified": 420,
+      "target": 100,
+      "remaining": 0
+    },
+    "07_micro_interactions_pointer_physics": {
+      "verified": 400,
+      "target": 120,
+      "remaining": 0
+    },
+    "08_drag_inertia_flip_morphs": {
+      "verified": 400,
+      "target": 95,
+      "remaining": 0
+    },
+    "09_preloaders_curtains_menus_view_transitions": {
+      "verified": 420,
+      "target": 95,
+      "remaining": 0
+    },
+    "10_enterprise_admin_ui_ux_workflows": {
+      "verified": 420,
+      "target": 160,
+      "remaining": 0
+    },
+    "11_cross_domain_experimental_mashups": {
+      "verified": 400,
+      "target": 160,
+      "remaining": 0
+    },
+    "12_vlm_visual_critique_upgrade": {
+      "verified": 50,
+      "target": 200,
+      "remaining": 150
+    },
+    "13_sveltekit_3_5_motion_shells": {
+      "verified": 0,
+      "target": 200,
+      "remaining": 200
+    },
+    "14_multiturn_repair_and_honesty": {
+      "verified": 600,
+      "target": 100,
+      "remaining": 0
+    }
+  }
+}

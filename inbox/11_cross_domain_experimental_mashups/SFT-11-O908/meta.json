@@ -1,0 +1,17 @@
+{
+  "id": "SFT-11-O908",
+  "department": "11_cross_domain_experimental_mashups",
+  "title": "Cathedral",
+  "brand": "Cathedral Cabinet",
+  "collection": "oddities",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader"
+  ],
+  "prompt": "Build Cathedral for the Midnight Fair. Let visitors reshape acoustic arches, reverse the image and restore the original impression. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Cathedral takes the form of a acoustic arches exhibit. Construct mirrored vaults that close toward a single central seam. Enter via rotateX(45deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 2fr 3fr columns at 1440×900."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O125",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Silvered Assembly",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk",
+    "@sveltejs/kit"
+  ],
+  "repair_archetype": "kit_3_imports",
+  "broken_snippet_summary": "Node package resolution in harness: MODULE_NOT_FOUND — Cannot find module '$lib/study.svelte'",
+  "prompt": "User — Preserve the two exposures of Slate for Silvered Assembly. I need a full-bleed title sequence with mountain silhouettes receding into mist and no external requests.\nAssistant — Which fragment and diagnostic should the repair target?\nUser — Here is the reduced case.\nimport { study } from \"$lib/study.svelte\";\n// old config: import { defineConfig } from \"vite\";\nNode package resolution in harness: MODULE_NOT_FOUND — Cannot find module '$lib/study.svelte'\nPort this to Kit 3 with the current URL selecting the second side when study=2. Include any missing local data. Explain the config boundary. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The old alias has no module in this harness. Provide the named data in #lib/candidate with an explicit extension. Keep defineConfig from vite-plus in vite.config.ts and tests under vite-plus/test. No host config changes are included.\nSlate uses mountain silhouettes receding into mist. Seven ridgelines combine broad sine peaks and fine cosine detail. The foreground drifts over 5.8 seconds with an alternating ease-in-out.\nKeep the disc near the center at 390×844. Widen the header at 768×1024 and separate title and controls at 1440×900. Reduced motion locks the foreground. The diagnostic comes from the reduced case only.\nUnmount removes the CSS animation and native listeners with their elements."
+}

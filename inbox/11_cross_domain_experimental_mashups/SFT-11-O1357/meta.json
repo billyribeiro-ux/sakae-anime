@@ -1,0 +1,17 @@
+{
+  "id": "SFT-11-O1357",
+  "department": "11_cross_domain_experimental_mashups",
+  "collection": "colorwheels",
+  "title": "Votive",
+  "brand": "Votive Studio",
+  "tier": "T2",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans"
+  ],
+  "prompt": "Create “Votive” in Svelte 5.61.0. Create an interactive canvas poster. Little flames gather around a glass reliquary. Add a range control for radius. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Little flames gather around a glass reliquary. Sweep conic highlights along closed vector paths and composite layers around a fixed center. Cap the frame step and redraw on resize. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

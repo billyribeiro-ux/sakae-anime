@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O162",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "brand": "Raster Lab",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo"
+  ],
+  "repair_archetype": "strict_types",
+  "broken_snippet_summary": "TS2488: Type 'Cue19' must have a '[Symbol.iterator]()' method that returns an iterator.",
+  "prompt": "User — My Raster Lab study “Tide” needs its chapter player restored.\nexport interface Cue19 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue19[] = [{id:1,label:\"Chapter player\",amount:0}];\nconst [chapter] = rows[0];\nAssistant — Which error does strict type checking report first?\nUser — TS2488: Type 'Cue19' must have a '[Symbol.iterator]()' method that returns an iterator.\nDefine a strict cue contract in a companion module and key the visible list by ID. Compose a shoal following a curl field. Let me advance through three acts and restart after the finale. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "A cue is an object without an iterator. Export Cue19 in the companion file and key the display by id.\nTide stages a shoal following a curl field against OKLCH paper. Bend each short streamline according to the local phase gradient. Place two staggered impressions on a diagonal.\n390×844 overlays the caption, 768×1024 opens the margins and 1440×900 uses a full-bleed backdrop. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

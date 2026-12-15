@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O1009",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Stage Ops",
+  "brand": "Stage Ops Studio IX",
+  "collection": "enterprise",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Build Stage Ops for Beyond Reality. Edit a shared pool of 150 crew across North South Park Tent Dock. Surface over-allocation, block invalid saves and restore the last committed values. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Stage Ops takes the form of a festival · crew calls exhibit. Encode allocations by dot count. Clone arrays at each commit boundary to keep edits reversible. Enter via translateY(50px) rotate(7deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.64fr 1fr columns at 1440×900."
+}

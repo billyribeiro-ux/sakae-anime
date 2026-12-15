@@ -1,0 +1,52 @@
+{
+  "pulse": {
+    "name": "Ida Vale",
+    "role": "Live drums",
+    "base": "London",
+    "accent": "#ff592b",
+    "bpm": 106,
+    "bio": "Ida writes with two microphones and a wooden room. A low kick carries the verse, then the snare opens into the rafters. Her live set leaves the stage mics running between pieces so you hear the room settle.",
+    "links": [],
+    "cover": ""
+  },
+  "brush": {
+    "name": "Leon Orr",
+    "role": "Jazz drums",
+    "base": "Montréal",
+    "accent": "#efa66f",
+    "bpm": 84,
+    "bio": "Leon grew up playing behind a piano in a café. He still works at a volume that lets you hear the pedal lift. A wire brush moving across a coated head is often the first sound in his trio sets.",
+    "links": [],
+    "cover": ""
+  },
+  "break": {
+    "name": "Mika Sol",
+    "role": "Session drums",
+    "base": "Osaka",
+    "accent": "#c1f761",
+    "bpm": 122,
+    "bio": "Mika records short takes to tape and cuts them into uneven loops. On stage a floor tom sits next to a small sampler, with the acoustic kit taking over wherever the tape runs out.",
+    "links": [],
+    "cover": ""
+  },
+  "thunder": {
+    "name": "Ash Moss",
+    "role": "Touring drums",
+    "base": "Manchester",
+    "accent": "#eea2ff",
+    "bpm": 142,
+    "bio": "Ash builds a set around the distance from the riser to the back wall. Long cymbal trails fill the open spaces. At the loudest point, the band drops away for a single floor tom.",
+    "links": [],
+    "cover": ""
+  },
+  "clave": {
+    "name": "Rio Luna",
+    "role": "Percussion",
+    "base": "Recife",
+    "accent": "#ffc657",
+    "bpm": 98,
+    "bio": "Rio works with hand drums, found metal and a circle of players. Each player carries a short phrase. Move around the circle and a different part of the rhythm comes forward.",
+    "links": [],
+    "cover": ""
+  }
+}

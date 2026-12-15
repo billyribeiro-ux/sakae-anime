@@ -1,0 +1,17 @@
+{
+  "id": "SFT-05-O646",
+  "department": "05_gpu_particles_fluids_canvas",
+  "title": "Sand viper",
+  "brand": "Sandviper Ecological Optics",
+  "collection": "ecology",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "architectural_concrete_brass",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "For the Sandviper Ecological Optics series “Reptile scales”, stage a chain of nested copper diamonds. Keep the title “Sand viper” legible. Give the viewer a continuous “Diamond cut” slider. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Use an L1 metric for diamonds. Sample the coarse field on a finer repeating scale for the skin detail. At 390×844, place the subject and control within one viewport. At 1440×900, use a side-by-side composition. Approach the selected state with 1 − exp(−7Δt) and settle immediately for reduced motion. Cancel the frame, disconnect both observers, abort listeners and release the WebGL resources."
+}

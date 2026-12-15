@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N041",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "gemini-neon",
+  "brand": "Uhrenfabrik Schaffhausen",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Horizontal overflow on 390x844 mobile from a rigid 7-column COSC rate-deviation table",
+    "Undersized 32px thermal chamber filter chips violating 44x44px touch targets",
+    "Sticky certificate bar clipping the chronometer headline on mobile viewports"
+  ],
+  "prompt": "Audit the rendered mobile and desktop screenshots of Uhrenfabrik Schaffhausen's COSC chronometer rate certificate ledger. Diagnose the horizontal overflow on 390x844 mobile, 32px thermal chips failing touch targets, and the sticky bar clipping the H1 title. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH Swiss editorial print styling, Archivo + JetBrains Mono tabular daily-rate and amplitude metrics, 48px chamber filters, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP entrance motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: On 390x844 mobile, the 7-column chronometer rate table bleeds horizontally, thermal filter chips shrink to 32px, and a sticky header obscures the H1. (b) Metaphor & OKLCH/Typography Upgrade: Reframe the page as a Swiss ISO 3159 chronometer certificate on warm archival paper (oklch(0.965 0.006 90)) with carbon ink and signal vermilion rate deviations, using Archivo Variable and tabular JetBrains Mono readouts. (c) Responsive & Reduced-Motion Architecture: Flow-based header, 48px thermal filters, and stacked position tiles hold 0px overflow at 390x844 and expand to 3 columns at 768px and 2-column split at 1200px+; prefers-reduced-motion skips GSAP entrances. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

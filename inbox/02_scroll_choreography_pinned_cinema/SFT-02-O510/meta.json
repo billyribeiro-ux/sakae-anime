@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O510",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T3",
+  "title": "Lens Array",
+  "collection": "journeys",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Lens Array Observatory",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Direct an interactive depth journey called Lens Array. Project a cascade of glass slabs into receding planes. Travel from Raw light through Mirror stack to Image plane as the visitor scrolls. Include an alternate way to advance. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Treat a cascade of glass slabs as scenery photographed through a moving lens. Depth increases by 0.142 per plane. Reciprocal depth controls projection with a near clip and opacity ramp. The 390×844 stacked stage shifts to an offset wide composition at 1440×900. Pause the idle dolly when motion is reduced."
+}

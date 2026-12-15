@@ -1,0 +1,97 @@
+{
+ "src/lib/Stage.svelte": {
+  "sig": "7ca60c97b3030f2cb69aa8ecb3b68b793aadbf8dc4678ea4c4aefb6fc984f697",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "src/routes/+page.svelte": {
+  "sig": "c95730c85073e8e8d1f9415d8d4e3bfa0a2ac9530c96c461256f776db752452d",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "You are calling the function `wake` inside an $effect. Please check if the function is reassigning a stateful variable because that's considered malpractice and check if it could use  `$derived` instead. Ignore this suggestion if you are sure this function is not assigning any stateful variable or if you can't check if it does.",
+    "The stateful variable \"score\" is assigned inside an $effect which is generally consider a malpractice. Consider using $derived if possible.",
+    "The stateful variable \"status\" is assigned inside an $effect which is generally consider a malpractice. Consider using $derived if possible.",
+    "The stateful variable \"progress\" is assigned inside an $effect which is generally consider a malpractice. Consider using $derived if possible.",
+    "The stateful variable \"time\" is assigned inside an $effect which is generally consider a malpractice. Consider using $derived if possible.",
+    "The stateful variable \"paused\" is assigned inside an $effect which is generally consider a malpractice. Consider using $derived if possible.",
+    "You are calling the function `cancelAnimationFrame` inside an $effect. Please check if the function is reassigning a stateful variable because that's considered malpractice and check if it could use  `$derived` instead. Ignore this suggestion if you are sure this function is not assigning any stateful variable or if you can't check if it does.",
+    "You are calling the function `requestAnimationFrame` inside an $effect. Please check if the function is reassigning a stateful variable because that's considered malpractice and check if it could use  `$derived` instead. Ignore this suggestion if you are sure this function is not assigning any stateful variable or if you can't check if it does.",
+    "You are calling the function `scrollTo` inside an $effect. Please check if the function is reassigning a stateful variable because that's considered malpractice and check if it could use  `$derived` instead. Ignore this suggestion if you are sure this function is not assigning any stateful variable or if you can't check if it does.",
+    "The stateful variable \"status\" is assigned inside an $effect which is generally consider a malpractice. Consider using $derived if possible.",
+    "You are calling a function inside an $effect. Please check if the function is reassigning a stateful variable because that's considered malpractice and check if it could use  `$derived` instead. Ignore this suggestion if you are sure this function is not assigning any stateful variable or if you can't check if it does.",
+    "You are calling a function inside an $effect. Please check if the function is reassigning a stateful variable because that's considered malpractice and check if it could use  `$derived` instead. Ignore this suggestion if you are sure this function is not assigning any stateful variable or if you can't check if it does.",
+    "The stateful variable \"status\" is assigned inside an $effect which is generally consider a malpractice. Consider using $derived if possible.",
+    "You are calling a function inside an $effect. Please check if the function is reassigning a stateful variable because that's considered malpractice and check if it could use  `$derived` instead. Ignore this suggestion if you are sure this function is not assigning any stateful variable or if you can't check if it does.",
+    "The stateful variable \"score\" is assigned inside an $effect which is generally consider a malpractice. Consider using $derived if possible.",
+    "You are calling a function inside an $effect. Please check if the function is reassigning a stateful variable because that's considered malpractice and check if it could use  `$derived` instead. Ignore this suggestion if you are sure this function is not assigning any stateful variable or if you can't check if it does.",
+    "You are calling a function inside an $effect. Please check if the function is reassigning a stateful variable because that's considered malpractice and check if it could use  `$derived` instead. Ignore this suggestion if you are sure this function is not assigning any stateful variable or if you can't check if it does.",
+    "You are calling the function `fetch` inside an $effect. Please check if the function is reassigning a stateful variable because that's considered malpractice and check if it could use  `$derived` instead. Ignore this suggestion if you are sure this function is not assigning any stateful variable or if you can't check if it does.",
+    "You are calling the function `file` inside an $effect. Please check if the function is reassigning a stateful variable because that's considered malpractice and check if it could use  `$derived` instead. Ignore this suggestion if you are sure this function is not assigning any stateful variable or if you can't check if it does.",
+    "You are calling a function inside an $effect. Please check if the function is reassigning a stateful variable because that's considered malpractice and check if it could use  `$derived` instead. Ignore this suggestion if you are sure this function is not assigning any stateful variable or if you can't check if it does.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"active\" on the `button` element, e.g. `class={['wide', { active: volume===7&&!shelf }]}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"active\" on the `button` element, e.g. `class={['wide', { active: volume===i&&!shelf }]}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"active\" on the `button` element, e.g. `class={{ active: shelf }}`.",
+    "The usage of `bind:this` can often be replaced with an easier to read `action` or even better an `attachment`. Consider using the latter if possible."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/routes/+layout.svelte": {
+  "sig": "4c340413ba8b55b032ef7bd4394e26616a7f572acf81556675b0fcaac2d2b559",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "src/lib/atelier/Scene.svelte": {
+  "sig": "d782e8212ee1a73289e343a27e50d4b435d2ec9e459995c98bb9dfc27c37cfc5",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "You are calling the function `untrack` inside an $effect. Please check if the function is reassigning a stateful variable because that's considered malpractice and check if it could use  `$derived` instead. Ignore this suggestion if you are sure this function is not assigning any stateful variable or if you can't check if it does.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"night\", \"clean\" on the `section` element, e.g. `class={['slab '+cat+' l'+s.layout, { night, clean }]}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"long\" on the `div` element, e.g. `class={['caption', { long: heading.length>12 }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/studio/Scene.svelte": {
+  "sig": "6dda84e80a632358f0bbb303fb2dbe7c17cffffc3f6d6cfce024979af167f87f",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "You are calling the function `untrack` inside an $effect. Please check if the function is reassigning a stateful variable because that's considered malpractice and check if it could use  `$derived` instead. Ignore this suggestion if you are sure this function is not assigning any stateful variable or if you can't check if it does.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"serif\" on the `section` element, e.g. `class={['studio '+cat, { serif: s.form%2===0 }]}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"active\" on the `b` element, e.g. `class={{ active: i===pick }}`.",
+    "The usage of `bind:this` can often be replaced with an easier to read `action` or even better an `attachment`. Consider using the latter if possible."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/director/Scene.svelte": {
+  "sig": "a20b0c6cb3c92b44681835c1e87222134cfc83c9cf87a2307528362bd649fcaa",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "You are calling a function inside an $effect. Please check if the function is reassigning a stateful variable because that's considered malpractice and check if it could use  `$derived` instead. Ignore this suggestion if you are sure this function is not assigning any stateful variable or if you can't check if it does.",
+    "You are trying to update the stateful variable \"controller\" using \"update\". stateful variables should be updated with a normal assignment/mutation, do not use methods to update them. However I can't verify if \"controller\" is a state variable of an object or a class with a \"update\" method on it. Please verify that before updating the code to use a normal assignment"
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/prism/Scene.svelte": {
+  "sig": "4e5ed1b3edac8fea1cb76c764b502d35e5485fae880ab05e8d809513bb9585ac",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "You are calling a function inside an $effect. Please check if the function is reassigning a stateful variable because that's considered malpractice and check if it could use  `$derived` instead. Ignore this suggestion if you are sure this function is not assigning any stateful variable or if you can't check if it does."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ }
+}

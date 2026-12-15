@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O229",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Ionos Research",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "responsive_overflow",
+  "prompt": "User — “Flyby” broke in our time base at Ionos Research. Here is the isolated case.\n<section style=\"min-width:558px\"><button style=\"min-width:36px;height:21px\">Time base</button></section>\nAssistant — What did Chromium measure at 390px?\nUser — beat width=77.75px, height=21px, overflow=168px\nKeep every action reachable on a phone. Prevent overflow at the source. Compose a perspective runway with tracking brackets. Let me jog phase forward or backward one eighth of a cycle with wraparound. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "beat width=77.75px, height=21px, overflow=168px",
+  "think": "The section uses min-width:558px against a 390px viewport. Its control is only 21px tall. Use flexible tracks and reserve at least 44px for each target.\nFlyby pairs a perspective runway with tracking brackets with scoped OKLCH colors. Project regular depth intervals towards the horizon using reciprocal distance.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses a right print. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

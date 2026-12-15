@@ -1,0 +1,190 @@
+{
+ "scenes": 10000,
+ "worlds": [
+  "35mm cinema noir",
+  "Swiss editorial print",
+  "Museum warm alabaster",
+  "Kinetic brutalism",
+  "Liquid chrome optics",
+  "Architectural concrete brass",
+  "Japanese wabi sabi",
+  "Organic botanical fluid",
+  "Aerospace telemetry hud",
+  "Iridescent chromatic light"
+ ],
+ "departments": {
+  "01": "Kinetic type",
+  "02": "Scroll cinema",
+  "03": "Shaders & image planes",
+  "04": "3D worlds",
+  "05": "GPU & canvas",
+  "06": "SVG motion",
+  "07": "Pointer physics",
+  "08": "Drag & inertia",
+  "09": "Transitions & reveals",
+  "10": "Enterprise workflows",
+  "11": "Cross-domain",
+  "14": "Repair studies"
+ },
+ "cells": {
+  "01": [
+   84,
+   84,
+   84,
+   84,
+   83,
+   83,
+   83,
+   83,
+   83,
+   83
+  ],
+  "02": [
+   83,
+   83,
+   83,
+   83,
+   84,
+   84,
+   84,
+   83,
+   83,
+   83
+  ],
+  "03": [
+   84,
+   84,
+   84,
+   84,
+   83,
+   83,
+   83,
+   83,
+   83,
+   83
+  ],
+  "04": [
+   84,
+   84,
+   84,
+   84,
+   83,
+   83,
+   83,
+   83,
+   83,
+   83
+  ],
+  "05": [
+   83,
+   83,
+   83,
+   83,
+   84,
+   84,
+   84,
+   83,
+   83,
+   83
+  ],
+  "06": [
+   83,
+   83,
+   83,
+   83,
+   83,
+   83,
+   83,
+   84,
+   84,
+   84
+  ],
+  "07": [
+   83,
+   83,
+   83,
+   83,
+   83,
+   83,
+   83,
+   84,
+   84,
+   84
+  ],
+  "08": [
+   83,
+   83,
+   83,
+   83,
+   84,
+   84,
+   84,
+   83,
+   83,
+   83
+  ],
+  "09": [
+   83,
+   83,
+   83,
+   83,
+   83,
+   83,
+   83,
+   84,
+   84,
+   84
+  ],
+  "10": [
+   84,
+   84,
+   84,
+   84,
+   83,
+   83,
+   83,
+   83,
+   83,
+   83
+  ],
+  "11": [
+   83,
+   83,
+   83,
+   83,
+   84,
+   84,
+   84,
+   83,
+   83,
+   83
+  ],
+  "14": [
+   83,
+   83,
+   83,
+   83,
+   83,
+   83,
+   83,
+   84,
+   84,
+   84
+  ]
+ },
+ "new": {
+  "scroll": 3655,
+  "scenes": 5200,
+  "cls": 0.04934931079670889,
+  "motion": 0.0235,
+  "minScroll": 0.8906,
+  "heads": 826,
+  "reduce": 0.0216,
+  "gl": 1301,
+  "manual": 0
+ },
+ "closestNew": {
+  "desktop": 0.8499413132667542,
+  "phone": 0.8499702215194702
+ }
+}

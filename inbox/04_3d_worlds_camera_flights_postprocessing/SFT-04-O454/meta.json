@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O454",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "museum_warm_alabaster",
+  "title": "Colony",
+  "brand": "Colony Atelier",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader",
+    "three"
+  ],
+  "collection": "3d",
+  "prompt": "I want to see a field of globular crystal nodules clustered on a sphere in motion. Title the piece “Colony” and use the art direction of “Microstructure”. Use a seeded point cloud with a custom vertex shader. Bend it near the pointer and let the viewer disperse the formation. Include a keyboard-accessible “Disperse” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "Place 34 nodule centers along a spherical spiral, then form a small satellite shell around each. The dispersed form reveals the underlying scatter volume. Put the title first at 390×844, then move the caption to the left column at 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Release the point buffer, custom material, renderer and context."
+}

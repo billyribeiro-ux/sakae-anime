@@ -1,0 +1,17 @@
+{
+  "id": "SFT-05-O744",
+  "department": "05_gpu_particles_fluids_canvas",
+  "title": "Pink salt",
+  "brand": "Pinksalt Chromatic House",
+  "collection": "pigments",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "kinetic_brutalism",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/syne"
+  ],
+  "prompt": "Build an interactive plate named “Pink salt”. Our subject is a pink coupe rim powdered with salt. Give the viewer a continuous “Sugar” slider. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Use a fine stochastic threshold for an uneven rim. Dissolve the adjacent pink surface into a dark radial mixture. At 390×844, place the subject and control within one viewport. At 1440×900, use a framed composition. Approach the selected state with 1 − exp(−7Δt) and settle immediately for reduced motion. Cancel the frame, disconnect both observers, abort listeners and release the WebGL resources."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O429",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "iridescent_chromatic_light",
+  "title": "Zephyr",
+  "brand": "Zephyr Atelier",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque",
+    "three"
+  ],
+  "collection": "3d",
+  "prompt": "Give “Zephyr” a distinct silhouette in the Zephyr Atelier collection. The subject is a luminous flag rippling under turbulent wind. Deform a subdivided plane in three dimensions and update its normals after each pose change. Include a keyboard-accessible “Overhead” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "Layer a long cloth wave and a shorter, faster fold. Increase the horizontal displacement toward the exposed edge to preserve a calmer seam. Reserve space for the footer at 390×844 and allow a wider composition at 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Dispose the indexed grid, material, renderer and context."
+}

@@ -1,0 +1,61 @@
+<script lang="ts">
+  import '@fontsource-variable/fraunces';
+  import {scaleLinear} from 'd3-scale';
+  const colors=["#f0ce57", "#81d34e", "#e66945", "#e383c4"];
+  const names=["Gold", "Lime", "Red", "Plum"];
+  const records=[90, 46, 64, 29];
+  const rate=scaleLinear().domain([0,100]).range([0,1]).clamp(true);
+  let focus=$state(0);
+  let values=$state([...records]);
+  let benchmark=$state(0);
+  let summary=$derived(Math.round((values[focus]/records[benchmark]-1)*100)+'% vs '+names[benchmark]);
+</script>
+
+<main>
+  <article>
+    <header><span>Bulb trials</span><h1>Root Index</h1></header>
+    <figure>
+<output>{names[focus]} · {values[focus]} buds</output><span>{summary}</span><svg viewBox="0 0 600 480" fill="none" stroke-linecap="round" role="img" aria-label="Bulb trials">
+<rect width="600" height="480" fill="#20473b"/>
+{#each values as value,i(i)}
+  {const h = $derived(rate(value))}
+  {const ink = $derived(colors[i%colors.length])}
+  <g opacity={focus===i?1:.67}>
+  <ellipse transform="rotate({i*90+45} 300 240)" cx="300" cy={139-43*h} rx={h*135} ry="117" fill={ink}/></g>
+{/each}
+</svg>
+    </figure>
+    <aside>
+<table>
+  <thead><tr><th>Label</th><th>buds</th><th>Index</th></tr></thead>
+  <tbody>{#each values as value,i(i)}
+  <tr><th><button aria-pressed={focus===i} onclick={()=>focus=i}>{names[i]}</button></th><td>{value}</td><td>{Math.round(100*value/records[benchmark])}%</td></tr>
+  {/each}</tbody></table>
+<button class="go" disabled={focus===benchmark} onclick={()=>{benchmark=focus}}>Set reference</button>
+<button onclick={()=>{values=[...records];focus=0;benchmark=0}}>Restore original</button>
+    </aside>
+  </article>
+</main>
+
+<style>
+  main{--paper:#e3e4c7;--ink:#233327;--key:#235542;--on:#f8f8e1;--wash:#d5923d;--alt:#7e995d;--line:color-mix(in oklch,var(--ink) 28%,transparent);--tint:color-mix(in oklch,var(--key) 12%,var(--paper));color:var(--ink);background:var(--paper);min-height:100dvh;padding:clamp(20px,4vw,58px);display:grid;place-items:center;font:500 clamp(15px,1.15vw,18px)/1.4 system-ui,sans-serif}
+  article{width:min(100%,1240px);display:grid;align-items:center;gap:clamp(18px,2.5vw,38px);grid-template-areas:"h" "f" "a";min-width:0}
+  article>*{min-width:0}
+  header{grid-area:h}
+  h1{font:490 clamp(41px,5.5vw,80px)/.98 'Fraunces Variable',serif;letter-spacing:-.04em;margin:.16em 0 0;overflow-wrap:anywhere}
+  span{font:600 clamp(12px,1vw,16px) monospace;letter-spacing:.09em;text-transform:uppercase}
+  figure{margin:0;grid-area:f;overflow:hidden}
+  figure{animation:arrive 1.46s cubic-bezier(.19,.76,.22,1) both}
+  @keyframes arrive{from{opacity:.18;transform:scale(.62) rotate(-12deg)}}
+  aside{grid-area:a;display:grid;gap:15px}
+  button{font:inherit;line-height:1.16;cursor:pointer;border:1px solid var(--line);min-width:46px;min-height:46px;background:var(--paper);color:inherit;padding:.54em .59em;transition:transform .18s}
+  button[aria-pressed=true],.go{color:var(--on);background:var(--key);border-color:var(--key)}
+  button:disabled{opacity:.52;cursor:default}
+  button:active{transform:scale(.96)}
+  button:focus-visible{outline:3px solid var(--ink);outline-offset:3px}
+  @media (hover: hover) and (pointer: fine){button:enabled:hover{transform:translateY(-3px)}}
+  @media(min-width:900px){article{grid-template-areas:"f h" "f a";grid-template-columns:1.6fr 1fr}header{align-self:end}aside{align-self:start}}
+  article{border-top:8px double currentColor;border-bottom:8px double currentColor;padding-block:28px}header{text-align:center}aside{align-self:center}button{border:1px solid;border-radius:7px}h1{font-style:italic}figure{background:radial-gradient(var(--line) .7px,transparent .9px) 0 0/18px 18px}
+  table{border-spacing:5px;width:100%;font-variant-numeric:tabular-nums}td{text-align:center;padding:4px}th button{width:100%}thead{font-size:12px;text-transform:uppercase}svg{width:100%;max-height:54dvh;display:block}output{font:540 clamp(24px,2.55vw,43px) Georgia,serif;display:block}g{transition:opacity .3s}svg{margin-top:16px}figure{text-align:center}tbody tr:nth-child(even){background:var(--tint)}table{border-block:3px solid}
+  @media(prefers-reduced-motion:reduce){main :global(*){animation:none!important;transition:none!important}}
+</style>

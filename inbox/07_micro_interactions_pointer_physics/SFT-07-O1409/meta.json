@@ -1,0 +1,17 @@
+{
+  "id": "SFT-07-O1409",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Midnight Tile",
+  "brand": "Midnight Tile Workshop",
+  "collection": "craft",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Build Midnight Tile for the craft collection. Drag for sixfold symmetry with an interactive enamel brush. Change brush scale and pigment, undo one gesture or restore. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Midnight Tile takes the form of a enamel exhibit. Map input to a 600 by 520 drawing. Sample at a minimum spatial interval and stamp at the local stroke angle. Limit to 96 anchor points. Enter via translateX(-32px) scale(.85) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.9fr 1fr columns at 1440×900."
+}

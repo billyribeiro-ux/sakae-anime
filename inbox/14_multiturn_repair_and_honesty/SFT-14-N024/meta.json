@@ -1,0 +1,19 @@
+{
+  "id": "SFT-14-N024",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "gemini-neon",
+  "brand": "Kino Dunkel",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "@fontsource-variable/jetbrains-mono",
+    "gsap"
+  ],
+  "repair_archetype": "mobile_390_overflow_and_cls",
+  "broken_snippet_summary": "Fixed 1080px grid width, 28px filter buttons, and unguarded hover shifts in Kino Dunkel failed 390×844 horizontalOverflowPx=0 and smallTapTargets checks.",
+  "prompt": "User — Kino Dunkel (35mm_cinema_noir) failed Playwright mobile verification:\n```css\n.grid { width: 1080px; }\n.tab { height: 28px; }\n.tab:hover { transform: translateY(-4px); }\n```\nAssistant — Paste the exact verifier gates.\nUser — `390x844 horizontalOverflowPx=690 (> 0)`, `mobile tap targets < 44x44px`, and `CLS=0.11`. Repair Kino Dunkel mobile-first from 390×844 → 768×1024 → 1440×900 with `0px` overflow, `CLS <= 0.05`, `>= 44×44px` tap targets, `@media (hover: hover) and (pointer: fine)`, scoped OKLCH CSS, `{@attach}` GSAP motion, and Svelte 5.61.0 + Vite+ (`vp 1.10.0`).",
+  "think": "This 35mm cinema noir (stage-leading) repair frames Kino Dunkel like a cast-iron broadsheet locked in a chase frame, anchoring Instrument Serif display lines against dark low-glare OKLCH surfaces.\n(a) Exact root causes: In Kino Dunkel, hard-coded pixel widths, unguarded horizontal grids, and unreserved hero geometry cause horizontal bleed at 390px and layout shift during font load.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Rebuilt mobile-first with `minmax(0, 1fr)` grids, `overflow-x: clip`, `100dvh`, reserved header geometry, `>= 44×44px` tap targets, and pointer-guarded hover rules, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a compact touch-first column at 390×844 expanding into a wide split workbench at 768×1024 and 1440×900 with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: verification covers this standalone scene only; upstream server endpoints and external APIs were not executed.\n(d) Deterministic Teardown: Unmounting triggers `{@attach}` cleanup via `mm.revert()`, `ctx.revert()`, and `gsap.ticker.sleep()`, guaranteeing 0 lingering animation callbacks."
+}

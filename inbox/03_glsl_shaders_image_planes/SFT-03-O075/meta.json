@@ -1,0 +1,16 @@
+{
+  "id": "SFT-03-O075",
+  "department": "03_glsl_shaders_image_planes",
+  "tier": "T3",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "openai",
+  "brand": "Marl Refractive Works",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "three",
+    "gsap"
+  ],
+  "prompt": "Build Lens Field, the optics test for Marl Refractive Works. An array of tiny liquid lenses brings toolmarks into focus at different depths. Use a refractive normal field with IOR-separated samples over straight mirror toolmarks as the visual centerpiece. Make index of refraction adjustable with a keyboard-operable slider and include a separate hold/run control. Use 390×844 mobile-first, 768×1024 tablet and 1440×900 desktop checks, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px controls, 100dvh framing, clamp() typography and @media (hover: hover) and (pointer: fine) guards. Use one Three.js canvas, one GSAP ticker, scoped OKLCH CSS, procedural assets, DPR ≤ 2, a calm reduced-motion frame, accessible poster fallback, restoration and deterministic teardown.",
+  "think": "Optics: An array of tiny liquid lenses brings toolmarks into focus at different depths. Math: use a refractive normal field with IOR-separated samples over straight mirror toolmarks. Use a full window layout at 768×1024 and 1440×900 after stacking at 390×844. Tween index of refraction with power3.out and retain a fixed optical state for reduced motion. Back the canvas with an accessible poster for context loss. Dispose the plane, shader and renderer, release the context, remove the GSAP ticker and tweens and disconnect both observers and all event listeners."
+}

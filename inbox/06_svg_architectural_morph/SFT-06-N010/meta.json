@@ -1,0 +1,12 @@
+{
+  "id": "SFT-06-N010",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "visual_world": "iridescent_chromatic_light",
+  "teacher_model": "gemini-neon",
+  "brand": "Prisma Werk",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build an iridescent chromatic light exhibition showcase for Prisma Werk featuring a Dichroic Facet Spline Morph. Use GSAP MorphSVGPlugin to morph layered dichroic glass facets across Octahedral Prism, Calcite Rhomb, and Hyperbolic Ribbon sculptures with luminous magenta-cyan-gold OKLCH gradients, DrawSVGPlugin for refracted ray splines, and MotionPathPlugin to sweep spectral light beads along the facet perimeter. Enforce Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, zero CLS across 390x844, 768x1024, and 1440x900, >=44px tap targets, hover-capable pointer guards, settled prefers-reduced-motion support, and deterministic RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A daylight pearl-white Viennese optical pavilion displaying a suspended dichroic glass sculpture whose thin-film facets split incident light into shifting cyan, magenta, and gold splines. (b) Kinematics & Math: GSAP MorphSVGPlugin morphs three translucent overlapping facet planes and a sweeping refracted ribbon spline across three crystallographic forms while MotionPathPlugin orbits dual chromatic light nodes around the primary facet boundary and a subtle breath scale keeps the sculpture alive. (c) Responsive 390->768->1440 + reduced-motion: Fixed 60px topbar with layout containment, responsive 1-to-2 column layout at 1024px, fixed 740/520 aspect-ratio SVG stage for zero CLS, and instant settled SVG attributes under prefers-reduced-motion. (d) Deterministic Teardown: {@attach} cleanup removes event listeners, reverts gsap.context(), clears gsap.globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker immediately and via queueMicrotask."
+}

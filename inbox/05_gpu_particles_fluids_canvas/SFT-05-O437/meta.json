@@ -1,0 +1,18 @@
+{
+  "id": "SFT-05-O437",
+  "department": "05_gpu_particles_fluids_canvas",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "japanese_wabi_sabi",
+  "title": "Shale",
+  "brand": "Shale Systems",
+  "libraries": [
+    "svelte",
+    "@fontsource/cormorant-garamond",
+    "ogl"
+  ],
+  "collection": "gpu",
+  "prompt": "Our Shale Systems exhibit needs a moving plate titled “Shale”. It should evoke a pierced river pebble broken into a checker of rounded cubes. Raymarch a signed distance field, estimate its normal with finite differences and allow a section cut. Include a keyboard-accessible “Cross section” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "Intersect a rounded cube lattice with a compressed sphere. The small separate faces scatter the light across a single pebble silhouette. Keep the lower caption within the frame as the surface widens from 390×844 to 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Remove the distance-field program, free the screen triangle and release the context."
+}

@@ -1,0 +1,2457 @@
+[
+ {
+  "id": "01-0",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "01-0 new",
+  "found": 13,
+  "count": 13
+ },
+ {
+  "id": "01-0 original",
+  "found": 27,
+  "count": 27
+ },
+ {
+  "id": "01-1",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "01-1 new",
+  "found": 13,
+  "count": 13
+ },
+ {
+  "id": "01-1 original",
+  "found": 27,
+  "count": 27
+ },
+ {
+  "id": "01-2",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "01-2 new",
+  "found": 13,
+  "count": 13
+ },
+ {
+  "id": "01-2 original",
+  "found": 27,
+  "count": 27
+ },
+ {
+  "id": "01-3",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "01-3 new",
+  "found": 13,
+  "count": 13
+ },
+ {
+  "id": "01-3 original",
+  "found": 27,
+  "count": 27
+ },
+ {
+  "id": "01-4",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "01-4 new",
+  "found": 13,
+  "count": 13
+ },
+ {
+  "id": "01-4 original",
+  "found": 27,
+  "count": 27
+ },
+ {
+  "id": "01-5",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "01-5 new",
+  "found": 18,
+  "count": 18
+ },
+ {
+  "id": "01-5 original",
+  "found": 22,
+  "count": 22
+ },
+ {
+  "id": "01-6",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "01-6 new",
+  "found": 18,
+  "count": 18
+ },
+ {
+  "id": "01-6 original",
+  "found": 22,
+  "count": 22
+ },
+ {
+  "id": "01-7",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "01-7 new",
+  "found": 18,
+  "count": 18
+ },
+ {
+  "id": "01-7 original",
+  "found": 22,
+  "count": 22
+ },
+ {
+  "id": "01-8",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "01-8 new",
+  "found": 18,
+  "count": 18
+ },
+ {
+  "id": "01-8 original",
+  "found": 22,
+  "count": 22
+ },
+ {
+  "id": "01-9",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "01-9 new",
+  "found": 18,
+  "count": 18
+ },
+ {
+  "id": "01-9 original",
+  "found": 22,
+  "count": 22
+ },
+ {
+  "id": "02-0",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "02-0 new",
+  "found": 18,
+  "count": 18
+ },
+ {
+  "id": "02-0 original",
+  "found": 22,
+  "count": 22
+ },
+ {
+  "id": "02-1",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "02-1 new",
+  "found": 18,
+  "count": 18
+ },
+ {
+  "id": "02-1 original",
+  "found": 22,
+  "count": 22
+ },
+ {
+  "id": "02-2",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "02-2 new",
+  "found": 18,
+  "count": 18
+ },
+ {
+  "id": "02-2 original",
+  "found": 22,
+  "count": 22
+ },
+ {
+  "id": "02-3",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "02-3 new",
+  "found": 18,
+  "count": 18
+ },
+ {
+  "id": "02-3 original",
+  "found": 22,
+  "count": 22
+ },
+ {
+  "id": "02-4",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "02-4 new",
+  "found": 18,
+  "count": 18
+ },
+ {
+  "id": "02-4 original",
+  "found": 22,
+  "count": 22
+ },
+ {
+  "id": "02-5",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "02-5 new",
+  "found": 16,
+  "count": 16
+ },
+ {
+  "id": "02-5 original",
+  "found": 24,
+  "count": 24
+ },
+ {
+  "id": "02-6",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "02-6 new",
+  "found": 16,
+  "count": 16
+ },
+ {
+  "id": "02-6 original",
+  "found": 24,
+  "count": 24
+ },
+ {
+  "id": "02-7",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "02-7 new",
+  "found": 16,
+  "count": 16
+ },
+ {
+  "id": "02-7 original",
+  "found": 24,
+  "count": 24
+ },
+ {
+  "id": "02-8",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "02-8 new",
+  "found": 16,
+  "count": 16
+ },
+ {
+  "id": "02-8 original",
+  "found": 24,
+  "count": 24
+ },
+ {
+  "id": "02-9",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "02-9 new",
+  "found": 16,
+  "count": 16
+ },
+ {
+  "id": "02-9 original",
+  "found": 24,
+  "count": 24
+ },
+ {
+  "id": "03-0",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "03-0 new",
+  "found": 24,
+  "count": 24
+ },
+ {
+  "id": "03-0 original",
+  "found": 16,
+  "count": 16
+ },
+ {
+  "id": "03-1",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "03-1 new",
+  "found": 24,
+  "count": 24
+ },
+ {
+  "id": "03-1 original",
+  "found": 16,
+  "count": 16
+ },
+ {
+  "id": "03-2",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "03-2 new",
+  "found": 24,
+  "count": 24
+ },
+ {
+  "id": "03-2 original",
+  "found": 16,
+  "count": 16
+ },
+ {
+  "id": "03-3",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "03-3 new",
+  "found": 23,
+  "count": 23
+ },
+ {
+  "id": "03-3 original",
+  "found": 17,
+  "count": 17
+ },
+ {
+  "id": "03-4",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "03-4 new",
+  "found": 23,
+  "count": 23
+ },
+ {
+  "id": "03-4 original",
+  "found": 17,
+  "count": 17
+ },
+ {
+  "id": "03-5",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "03-5 new",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "03-5 original",
+  "found": 15,
+  "count": 15
+ },
+ {
+  "id": "03-6",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "03-6 new",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "03-6 original",
+  "found": 15,
+  "count": 15
+ },
+ {
+  "id": "03-7",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "03-7 new",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "03-7 original",
+  "found": 15,
+  "count": 15
+ },
+ {
+  "id": "03-8",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "03-8 new",
+  "found": 26,
+  "count": 26
+ },
+ {
+  "id": "03-8 original",
+  "found": 14,
+  "count": 14
+ },
+ {
+  "id": "03-9",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "03-9 new",
+  "found": 26,
+  "count": 26
+ },
+ {
+  "id": "03-9 original",
+  "found": 14,
+  "count": 14
+ },
+ {
+  "id": "04-0",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "04-0 new",
+  "found": 4,
+  "count": 4
+ },
+ {
+  "id": "04-0 original",
+  "found": 36,
+  "count": 36
+ },
+ {
+  "id": "04-1",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "04-1 new",
+  "found": 4,
+  "count": 4
+ },
+ {
+  "id": "04-1 original",
+  "found": 36,
+  "count": 36
+ },
+ {
+  "id": "04-2",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "04-2 new",
+  "found": 4,
+  "count": 4
+ },
+ {
+  "id": "04-2 original",
+  "found": 36,
+  "count": 36
+ },
+ {
+  "id": "04-3",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "04-3 new",
+  "found": 5,
+  "count": 5
+ },
+ {
+  "id": "04-3 original",
+  "found": 35,
+  "count": 35
+ },
+ {
+  "id": "04-4",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "04-4 new",
+  "found": 5,
+  "count": 5
+ },
+ {
+  "id": "04-4 original",
+  "found": 35,
+  "count": 35
+ },
+ {
+  "id": "04-5",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "04-5 new",
+  "found": 5,
+  "count": 5
+ },
+ {
+  "id": "04-5 original",
+  "found": 35,
+  "count": 35
+ },
+ {
+  "id": "04-6",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "04-6 new",
+  "found": 4,
+  "count": 4
+ },
+ {
+  "id": "04-6 original",
+  "found": 36,
+  "count": 36
+ },
+ {
+  "id": "04-7",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "04-7 new",
+  "found": 5,
+  "count": 5
+ },
+ {
+  "id": "04-7 original",
+  "found": 35,
+  "count": 35
+ },
+ {
+  "id": "04-8",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "04-8 new",
+  "found": 5,
+  "count": 5
+ },
+ {
+  "id": "04-8 original",
+  "found": 35,
+  "count": 35
+ },
+ {
+  "id": "04-9",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "04-9 new",
+  "found": 4,
+  "count": 4
+ },
+ {
+  "id": "04-9 original",
+  "found": 36,
+  "count": 36
+ },
+ {
+  "id": "05-0",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "05-0 new",
+  "found": 2,
+  "count": 2
+ },
+ {
+  "id": "05-0 original",
+  "found": 38,
+  "count": 38
+ },
+ {
+  "id": "05-1",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "05-1 new",
+  "found": 2,
+  "count": 2
+ },
+ {
+  "id": "05-1 original",
+  "found": 38,
+  "count": 38
+ },
+ {
+  "id": "05-2",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "05-2 new",
+  "found": 2,
+  "count": 2
+ },
+ {
+  "id": "05-2 original",
+  "found": 38,
+  "count": 38
+ },
+ {
+  "id": "05-3",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "05-3 new",
+  "found": 2,
+  "count": 2
+ },
+ {
+  "id": "05-3 original",
+  "found": 38,
+  "count": 38
+ },
+ {
+  "id": "05-4",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "05-4 new",
+  "found": 2,
+  "count": 2
+ },
+ {
+  "id": "05-4 original",
+  "found": 38,
+  "count": 38
+ },
+ {
+  "id": "05-5",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "05-5 new",
+  "found": 3,
+  "count": 3
+ },
+ {
+  "id": "05-5 original",
+  "found": 37,
+  "count": 37
+ },
+ {
+  "id": "05-6",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "05-6 new",
+  "found": 3,
+  "count": 3
+ },
+ {
+  "id": "05-6 original",
+  "found": 37,
+  "count": 37
+ },
+ {
+  "id": "05-7",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "05-7 new",
+  "found": 3,
+  "count": 3
+ },
+ {
+  "id": "05-7 original",
+  "found": 37,
+  "count": 37
+ },
+ {
+  "id": "05-8",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "05-8 new",
+  "found": 3,
+  "count": 3
+ },
+ {
+  "id": "05-8 original",
+  "found": 37,
+  "count": 37
+ },
+ {
+  "id": "05-9",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "05-9 new",
+  "found": 3,
+  "count": 3
+ },
+ {
+  "id": "05-9 original",
+  "found": 37,
+  "count": 37
+ },
+ {
+  "id": "06-0",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "06-0 new",
+  "found": 9,
+  "count": 9
+ },
+ {
+  "id": "06-0 original",
+  "found": 31,
+  "count": 31
+ },
+ {
+  "id": "06-1",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "06-1 new",
+  "found": 9,
+  "count": 9
+ },
+ {
+  "id": "06-1 original",
+  "found": 31,
+  "count": 31
+ },
+ {
+  "id": "06-2",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "06-2 new",
+  "found": 9,
+  "count": 9
+ },
+ {
+  "id": "06-2 original",
+  "found": 31,
+  "count": 31
+ },
+ {
+  "id": "06-3",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "06-3 new",
+  "found": 9,
+  "count": 9
+ },
+ {
+  "id": "06-3 original",
+  "found": 31,
+  "count": 31
+ },
+ {
+  "id": "06-4",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "06-4 new",
+  "found": 9,
+  "count": 9
+ },
+ {
+  "id": "06-4 original",
+  "found": 31,
+  "count": 31
+ },
+ {
+  "id": "06-5",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "06-5 new",
+  "found": 15,
+  "count": 15
+ },
+ {
+  "id": "06-5 original",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "06-6",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "06-6 new",
+  "found": 15,
+  "count": 15
+ },
+ {
+  "id": "06-6 original",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "06-7",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "06-7 new",
+  "found": 15,
+  "count": 15
+ },
+ {
+  "id": "06-7 original",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "06-8",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "06-8 new",
+  "found": 15,
+  "count": 15
+ },
+ {
+  "id": "06-8 original",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "06-9",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "06-9 new",
+  "found": 15,
+  "count": 15
+ },
+ {
+  "id": "06-9 original",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "07-0",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "07-0 new",
+  "found": 19,
+  "count": 19
+ },
+ {
+  "id": "07-0 original",
+  "found": 21,
+  "count": 21
+ },
+ {
+  "id": "07-1",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "07-1 new",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "07-1 original",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "07-2",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "07-2 new",
+  "found": 19,
+  "count": 19
+ },
+ {
+  "id": "07-2 original",
+  "found": 21,
+  "count": 21
+ },
+ {
+  "id": "07-3",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "07-3 new",
+  "found": 18,
+  "count": 18
+ },
+ {
+  "id": "07-3 original",
+  "found": 22,
+  "count": 22
+ },
+ {
+  "id": "07-4",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "07-4 new",
+  "found": 19,
+  "count": 19
+ },
+ {
+  "id": "07-4 original",
+  "found": 21,
+  "count": 21
+ },
+ {
+  "id": "07-5",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "07-5 new",
+  "found": 21,
+  "count": 21
+ },
+ {
+  "id": "07-5 original",
+  "found": 19,
+  "count": 19
+ },
+ {
+  "id": "07-6",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "07-6 new",
+  "found": 19,
+  "count": 19
+ },
+ {
+  "id": "07-6 original",
+  "found": 21,
+  "count": 21
+ },
+ {
+  "id": "07-7",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "07-7 new",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "07-7 original",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "07-8",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "07-8 new",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "07-8 original",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "07-9",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "07-9 new",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "07-9 original",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "08-0",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "08-0 new",
+  "found": 16,
+  "count": 16
+ },
+ {
+  "id": "08-0 original",
+  "found": 24,
+  "count": 24
+ },
+ {
+  "id": "08-1",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "08-1 new",
+  "found": 19,
+  "count": 19
+ },
+ {
+  "id": "08-1 original",
+  "found": 21,
+  "count": 21
+ },
+ {
+  "id": "08-2",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "08-2 new",
+  "found": 19,
+  "count": 19
+ },
+ {
+  "id": "08-2 original",
+  "found": 21,
+  "count": 21
+ },
+ {
+  "id": "08-3",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "08-3 new",
+  "found": 16,
+  "count": 16
+ },
+ {
+  "id": "08-3 original",
+  "found": 24,
+  "count": 24
+ },
+ {
+  "id": "08-4",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "08-4 new",
+  "found": 17,
+  "count": 17
+ },
+ {
+  "id": "08-4 original",
+  "found": 23,
+  "count": 23
+ },
+ {
+  "id": "08-5",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "08-5 new",
+  "found": 22,
+  "count": 22
+ },
+ {
+  "id": "08-5 original",
+  "found": 18,
+  "count": 18
+ },
+ {
+  "id": "08-6",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "08-6 new",
+  "found": 19,
+  "count": 19
+ },
+ {
+  "id": "08-6 original",
+  "found": 21,
+  "count": 21
+ },
+ {
+  "id": "08-7",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "08-7 new",
+  "found": 17,
+  "count": 17
+ },
+ {
+  "id": "08-7 original",
+  "found": 23,
+  "count": 23
+ },
+ {
+  "id": "08-8",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "08-8 new",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "08-8 original",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "08-9",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "08-9 new",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "08-9 original",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "09-0",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "09-0 new",
+  "found": 22,
+  "count": 22
+ },
+ {
+  "id": "09-0 original",
+  "found": 18,
+  "count": 18
+ },
+ {
+  "id": "09-1",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "09-1 new",
+  "found": 22,
+  "count": 22
+ },
+ {
+  "id": "09-1 original",
+  "found": 18,
+  "count": 18
+ },
+ {
+  "id": "09-2",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "09-2 new",
+  "found": 22,
+  "count": 22
+ },
+ {
+  "id": "09-2 original",
+  "found": 18,
+  "count": 18
+ },
+ {
+  "id": "09-3",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "09-3 new",
+  "found": 22,
+  "count": 22
+ },
+ {
+  "id": "09-3 original",
+  "found": 18,
+  "count": 18
+ },
+ {
+  "id": "09-4",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "09-4 new",
+  "found": 22,
+  "count": 22
+ },
+ {
+  "id": "09-4 original",
+  "found": 18,
+  "count": 18
+ },
+ {
+  "id": "09-5",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "09-5 new",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "09-5 original",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "09-6",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "09-6 new",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "09-6 original",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "09-7",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "09-7 new",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "09-7 original",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "09-8",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "09-8 new",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "09-8 original",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "09-9",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "09-9 new",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "09-9 original",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "10-0",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "10-0 new",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "10-0 original",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "10-1",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "10-1 new",
+  "found": 15,
+  "count": 15
+ },
+ {
+  "id": "10-1 original",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "10-2",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "10-2 new",
+  "found": 16,
+  "count": 16
+ },
+ {
+  "id": "10-2 original",
+  "found": 24,
+  "count": 24
+ },
+ {
+  "id": "10-3",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "10-3 new",
+  "found": 19,
+  "count": 19
+ },
+ {
+  "id": "10-3 original",
+  "found": 21,
+  "count": 21
+ },
+ {
+  "id": "10-4",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "10-4 new",
+  "found": 17,
+  "count": 17
+ },
+ {
+  "id": "10-4 original",
+  "found": 23,
+  "count": 23
+ },
+ {
+  "id": "10-5",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "10-5 new",
+  "found": 13,
+  "count": 13
+ },
+ {
+  "id": "10-5 original",
+  "found": 27,
+  "count": 27
+ },
+ {
+  "id": "10-6",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "10-6 new",
+  "found": 18,
+  "count": 18
+ },
+ {
+  "id": "10-6 original",
+  "found": 22,
+  "count": 22
+ },
+ {
+  "id": "10-7",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "10-7 new",
+  "found": 17,
+  "count": 17
+ },
+ {
+  "id": "10-7 original",
+  "found": 23,
+  "count": 23
+ },
+ {
+  "id": "10-8",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "10-8 new",
+  "found": 13,
+  "count": 13
+ },
+ {
+  "id": "10-8 original",
+  "found": 27,
+  "count": 27
+ },
+ {
+  "id": "10-9",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "10-9 new",
+  "found": 17,
+  "count": 17
+ },
+ {
+  "id": "10-9 original",
+  "found": 23,
+  "count": 23
+ },
+ {
+  "id": "11-0",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "11-0 new",
+  "found": 5,
+  "count": 5
+ },
+ {
+  "id": "11-0 original",
+  "found": 35,
+  "count": 35
+ },
+ {
+  "id": "11-1",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "11-1 new",
+  "found": 6,
+  "count": 6
+ },
+ {
+  "id": "11-1 original",
+  "found": 34,
+  "count": 34
+ },
+ {
+  "id": "11-2",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "11-2 new",
+  "found": 6,
+  "count": 6
+ },
+ {
+  "id": "11-2 original",
+  "found": 34,
+  "count": 34
+ },
+ {
+  "id": "11-3",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "11-3 new",
+  "found": 7,
+  "count": 7
+ },
+ {
+  "id": "11-3 original",
+  "found": 33,
+  "count": 33
+ },
+ {
+  "id": "11-4",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "11-4 new",
+  "found": 7,
+  "count": 7
+ },
+ {
+  "id": "11-4 original",
+  "found": 33,
+  "count": 33
+ },
+ {
+  "id": "11-5",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "11-5 new",
+  "found": 12,
+  "count": 12
+ },
+ {
+  "id": "11-5 original",
+  "found": 28,
+  "count": 28
+ },
+ {
+  "id": "11-6",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "11-6 new",
+  "found": 11,
+  "count": 11
+ },
+ {
+  "id": "11-6 original",
+  "found": 29,
+  "count": 29
+ },
+ {
+  "id": "11-7",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "11-7 new",
+  "found": 10,
+  "count": 10
+ },
+ {
+  "id": "11-7 original",
+  "found": 30,
+  "count": 30
+ },
+ {
+  "id": "11-8",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "11-8 new",
+  "found": 11,
+  "count": 11
+ },
+ {
+  "id": "11-8 original",
+  "found": 29,
+  "count": 29
+ },
+ {
+  "id": "11-9",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "11-9 new",
+  "found": 10,
+  "count": 10
+ },
+ {
+  "id": "11-9 original",
+  "found": 30,
+  "count": 30
+ },
+ {
+  "id": "14-0",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-0 new",
+  "found": 0,
+  "count": 0
+ },
+ {
+  "id": "14-0 original",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-1",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-1 new",
+  "found": 0,
+  "count": 0
+ },
+ {
+  "id": "14-1 original",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-2",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-2 new",
+  "found": 0,
+  "count": 0
+ },
+ {
+  "id": "14-2 original",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-3",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-3 new",
+  "found": 0,
+  "count": 0
+ },
+ {
+  "id": "14-3 original",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-4",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-4 new",
+  "found": 0,
+  "count": 0
+ },
+ {
+  "id": "14-4 original",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-5",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-5 new",
+  "found": 0,
+  "count": 0
+ },
+ {
+  "id": "14-5 original",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-6",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-6 new",
+  "found": 0,
+  "count": 0
+ },
+ {
+  "id": "14-6 original",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-7",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-7 new",
+  "found": 0,
+  "count": 0
+ },
+ {
+  "id": "14-7 original",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-8",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-8 new",
+  "found": 0,
+  "count": 0
+ },
+ {
+  "id": "14-8 original",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-9",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "14-9 new",
+  "found": 0,
+  "count": 0
+ },
+ {
+  "id": "14-9 original",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "SVG mask",
+  "found": 100,
+  "count": 100
+ },
+ {
+  "id": "GL instancing",
+  "found": 75,
+  "count": 75
+ },
+ {
+  "id": "Three.js data textures",
+  "found": 65,
+  "count": 65
+ },
+ {
+  "id": "Canvas as texture",
+  "found": 50,
+  "count": 50
+ },
+ {
+  "id": "CSS motion path",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Conic paint",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "GSAP ScrollTo",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Line segments",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Pixel buffers",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "SVG displacement",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Three.js point clouds",
+  "found": 15,
+  "count": 15
+ },
+ {
+  "id": "Typed CSS properties",
+  "found": 79,
+  "count": 79
+ },
+ {
+  "id": "Video",
+  "found": 29,
+  "count": 29
+ },
+ {
+  "id": "GSAP SplitText",
+  "found": 55,
+  "count": 55
+ },
+ {
+  "id": "Table",
+  "found": 55,
+  "count": 55
+ },
+ {
+  "id": "View Transitions API",
+  "found": 55,
+  "count": 55
+ },
+ {
+  "id": "GSAP ScrambleText",
+  "found": 30,
+  "count": 30
+ },
+ {
+  "id": "Anime.js",
+  "found": 29,
+  "count": 29
+ },
+ {
+  "id": "SVG path sampling",
+  "found": 56,
+  "count": 56
+ },
+ {
+  "id": "GSAP DrawSVG",
+  "found": 33,
+  "count": 33
+ },
+ {
+  "id": "CSS mask",
+  "found": 34,
+  "count": 34
+ },
+ {
+  "id": "Svelte FLIP",
+  "found": 55,
+  "count": 55
+ },
+ {
+  "id": "Motion",
+  "found": 36,
+  "count": 36
+ },
+ {
+  "id": "GPU transform feedback",
+  "found": 35,
+  "count": 35
+ },
+ {
+  "id": "ScrollTrigger",
+  "found": 30,
+  "count": 30
+ },
+ {
+  "id": "GSAP Flip",
+  "found": 20,
+  "count": 20
+ },
+ {
+  "id": "Three.js custom shading",
+  "found": 58,
+  "count": 58
+ },
+ {
+  "id": "Lenis",
+  "found": 39,
+  "count": 39
+ },
+ {
+  "id": "SVG clipping",
+  "found": 29,
+  "count": 29
+ },
+ {
+  "id": "Matter.js",
+  "found": 40,
+  "count": 40
+ },
+ {
+  "id": "Three ShaderMaterial variants",
+  "found": 68,
+  "count": 68
+ },
+ {
+  "id": "CSS blend",
+  "found": 47,
+  "count": 47
+ },
+ {
+  "id": "Image",
+  "found": 46,
+  "count": 46
+ },
+ {
+  "id": "Lathe geometry",
+  "found": 68,
+  "count": 68
+ },
+ {
+  "id": "SVG turbulence",
+  "found": 50,
+  "count": 50
+ },
+ {
+  "id": "2D compositing",
+  "found": 55,
+  "count": 55
+ },
+ {
+  "id": "Three.js instancing",
+  "found": 96,
+  "count": 96
+ },
+ {
+  "id": "Tube geometry",
+  "found": 87,
+  "count": 87
+ },
+ {
+  "id": "Path2D",
+  "found": 63,
+  "count": 63
+ },
+ {
+  "id": "D3",
+  "found": 90,
+  "count": 90
+ },
+ {
+  "id": "CSS scroll timelines",
+  "found": 150,
+  "count": 150
+ },
+ {
+  "id": "Framebuffers or render targets",
+  "found": 80,
+  "count": 80
+ },
+ {
+  "id": "GLSL ray marching",
+  "found": 81,
+  "count": 81
+ },
+ {
+  "id": "Textures",
+  "found": 210,
+  "count": 210
+ },
+ {
+  "id": "GSAP timeline",
+  "found": 90,
+  "count": 90
+ },
+ {
+  "id": "GSAP",
+  "found": 256,
+  "count": 256
+ },
+ {
+  "id": "Web Animations API",
+  "found": 221,
+  "count": 221
+ },
+ {
+  "id": "Web Audio",
+  "found": 154,
+  "count": 154
+ },
+ {
+  "id": "Pointer capture",
+  "found": 336,
+  "count": 336
+ },
+ {
+  "id": "Svelte motion",
+  "found": 554,
+  "count": 554
+ },
+ {
+  "id": "Three.js",
+  "found": 765,
+  "count": 765
+ },
+ {
+  "id": "Canvas 2D",
+  "found": 659,
+  "count": 659
+ },
+ {
+  "id": "Navigation",
+  "found": 985,
+  "count": 985
+ },
+ {
+  "id": "Pointer handlers",
+  "found": 1363,
+  "count": 1363
+ },
+ {
+  "id": "WebGL (manual context)",
+  "found": 1580,
+  "count": 1580
+ },
+ {
+  "id": "Scroll observer",
+  "found": 1534,
+  "count": 1534
+ },
+ {
+  "id": "CSS keyframes",
+  "found": 2398,
+  "count": 2398
+ },
+ {
+  "id": "SVG",
+  "found": 2467,
+  "count": 2467
+ },
+ {
+  "id": "Custom motion preferences",
+  "found": 4800,
+  "count": 4800
+ },
+ {
+  "id": "Postprocessing",
+  "found": 4,
+  "count": 4
+ },
+ {
+  "id": "SvelteKit navigation",
+  "found": 5,
+  "count": 5
+ },
+ {
+  "id": "Motion paths",
+  "found": 10,
+  "count": 10
+ },
+ {
+  "id": "Tempus",
+  "found": 10,
+  "count": 10
+ },
+ {
+  "id": "Simplex noise",
+  "found": 17,
+  "count": 17
+ },
+ {
+  "id": "Svelte transitions",
+  "found": 30,
+  "count": 30
+ },
+ {
+  "id": "OGL",
+  "found": 193,
+  "count": 193
+ },
+ {
+  "id": "Dialog or popover",
+  "found": 225,
+  "count": 225
+ },
+ {
+  "id": "Facet Studio",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Botanical motion",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Paper Cuts",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Material Craft",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Image Warps",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Jewellery vault",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Moving Poetry",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Kinetic Puzzles",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Rolling Screens",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Fabrication desk",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Thresholds",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Travel Journals",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Moving Windows",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Impossible hybrids",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Field Dispatches",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Market Operations",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Atmospheric Almanac",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Kinetic sculptures",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Drawing Machines",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Matter Labs",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Crystal Optics",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Furniture gallery",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Imprints",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Play Machines",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Ancient Earth",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Sculpture lab",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Word Rhythm",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Optical Portals",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Chromatic Objects",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Ceramic works",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Deep Landscapes",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Analyst Workspaces",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Particle Currents",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Miniature habitats",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Liquid Prints",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Design Studios",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Prismatic Studies",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Light fields",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Poster House",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Motion Sports",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Deep Voyages",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Digital geology",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Type Foundry",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Dispatch Desks",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Cut & Reveal",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Textile studio",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Travel Press",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Data Art",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Choreographed Swarms",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Living shoals",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Mask Worlds",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Playable Instruments",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Light Drawings",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Stardust",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Moving Atlas",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Tactile Sorting",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Optical Cinema",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Elastic forces",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Letter Physics",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Boutique Transitions",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Pixel Cinema",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Ancient relics",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Longform",
+  "found": 25,
+  "count": 25
+ },
+ {
+  "id": "Interactive Workbooks",
+  "found": 25,
+  "count": 25
+ }
+]

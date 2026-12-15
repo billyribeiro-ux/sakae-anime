@@ -1,0 +1,18 @@
+{
+  "id": "SFT-02-O434",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "title": "Spin",
+  "collection": "scroll",
+  "teacher_model": "openai",
+  "visual_world": "kinetic_brutalism",
+  "brand": "Spin Journal",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/unbounded",
+    "gsap"
+  ],
+  "prompt": "Build a sticky scroll story for Spin Journal about a spinning record against an electric square label. Sequence “Needle down”, “Side A” and “Locked groove” with GSAP ScrollTrigger. Include a progress line and a button that advances chapters or returns to the opening. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Layer a spinning record against an electric square label. Scrub a GSAP scene from the sticky start to the final page, easing the foreground in the second half. Preserve a static plate and legible chapters for reduced motion. Stack the title and drawing at 390×844, allowing a wider stage at 1440×900. Release the trigger and its scoped timeline, then retire the ticker if idle."
+}

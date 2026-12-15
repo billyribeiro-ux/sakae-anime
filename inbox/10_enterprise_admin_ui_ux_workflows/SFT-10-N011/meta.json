@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N011",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "gemini-neon",
+  "brand": "VaultIngest 35",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build an archival 35mm film ingest and optical QC pipeline console for VaultIngest 35 in a 35mm cinema noir visual world. Use darkroom charcoal surfaces, warm silver-nitrate cream typography, safelight crimson-amber accents, Instrument Serif + Rethink Sans + JetBrains Mono typography, a sticky 60px topbar with Cmd+K palette, a live d3-shape optical-density waveform with GSAP-animated sprocket transport scanline and scanner bay meters, filterable ingest reels with guarded View Transitions, and an @starting-style wet-gate QC drawer. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A nocturnal film-archive digitization darkroom illuminated by safelight crimson-amber telemetry where fragile 35mm nitrate and acetate reels pass through wet-gate optical scanners. (b) Kinematics & Math: d3-scale and d3-shape trace real-time optical density stability while a scoped GSAP context animates scanner bay transport bars, a sprocket-frame scan cursor, and safelight lock beacons. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the ingest ledger and densitometer telemetry with 44px controls; desktop expands into a 2-column archive desk; prefers-reduced-motion settles ambient loops. (d) Deterministic Teardown: {@attach} cleanup unregisters keydown listeners, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

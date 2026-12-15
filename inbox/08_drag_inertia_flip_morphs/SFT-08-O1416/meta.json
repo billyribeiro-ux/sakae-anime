@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O1416",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Red Tile",
+  "brand": "Red Tile Pieces",
+  "collection": "puzzles",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader"
+  ],
+  "prompt": "Build Red Tile for the puzzles collection. Slide a tile across its neighbours in a numbered picture puzzle. Provide drag and keyboard play, a hint and restart. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Red Tile takes the form of a textile grid exhibit. Slice one vector scene into exact logical viewports. Key each fragment by tile identity and animate its inverse layout transform with quintOut over 470ms. Enter via translateX(-32px) scale(.85) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.9fr 1fr columns at 1440×900."
+}

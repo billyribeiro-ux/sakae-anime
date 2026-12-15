@@ -1,0 +1,18 @@
+{
+  "id": "SFT-06-O409",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "title": "Apsis",
+  "collection": "svg",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Apsis Folios",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono",
+    "gsap"
+  ],
+  "prompt": "Illustrate a synchronised bundle of satellite orbits for Apsis Folios. Title the folio “Apsis” with a orbital frame caption and an invert-print button. Draw genuine scalable paths. Orbit paired tracers on sampled curves with each path’s transform preserved. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "A synchronised bundle of satellite orbits sets the silhouette. Orbit paired tracers on sampled curves with each path’s transform preserved. Fit a square viewBox between the text blocks on 390×844 and recompose the grid for 1440×900. The motion query leaves clean outlines at rest and reverting its context removes tweens and the listener."
+}

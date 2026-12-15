@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N020",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "iridescent_chromatic_light",
+  "teacher_model": "gemini-neon",
+  "brand": "RenderFlow Studio",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build a live shader pipeline and GPU render-graph profiler console for RenderFlow Studio in an iridescent chromatic light visual world. Use obsidian-prism darkroom glass, chromatic cyan-violet-rose spectrum accents, Bricolage Grotesque + Space Grotesk + JetBrains Mono typography, a sticky 60px topbar with Cmd+K palette, a live d3-shape frame-budget pass curve with GSAP-animated GPU timeline cursor and SM occupancy meters, filterable render-graph passes with guarded View Transitions, and an @starting-style shader pass optimization drawer. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A real-time GPU frame profiler darkroom lit by iridescent cyan-to-rose chromatic spectrum bars where compute, raster, and post-processing passes compete within an 8.33 ms 120Hz budget. (b) Kinematics & Math: d3-scale and d3-shape plot per-frame GPU pass timings while a scoped GSAP context sweeps a timeline playhead cursor, animates SM-occupancy meters, and pulses the 120 FPS sync diode. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks render passes and GPU telemetry with 44px controls; desktop expands into a two-column profiler workbench; prefers-reduced-motion settles ambient motion. (d) Deterministic Teardown: {@attach} cleanup unregisters keydown listeners, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

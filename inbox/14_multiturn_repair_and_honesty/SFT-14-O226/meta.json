@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O226",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "Union Architecture",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans"
+  ],
+  "repair_archetype": "svelte_5_migration",
+  "prompt": "User — I reduced the problem in “Arcadea” at Union Architecture to this fragment.\n<script>export let heading = \"Arcadea\"; let guide = $state(0);</script><slot/><button on:click={() => guide += 1}>Safe areas</button>\nAssistant — What does the Svelte compiler report?\nUser — legacy_export_invalid — Cannot use `export let` in runes mode — use `$props()` instead\nComplete the migration. Accept a heading and optional byline snippet with a fallback. Compose a sunlit arcade seen in projection. Let me show thirds, center marks or an unmarked image. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "legacy_export_invalid — Cannot use `export let` in runes mode — use `$props()` instead",
+  "think": "A legacy exported heading conflicts with runes mode. Read heading and optional byline from typed props.\nArcadea pairs a sunlit arcade seen in projection with scoped OKLCH colors. Repeat a semicircular cut in solid masonry and translate each depth plane at its own speed.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses an oval left print. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

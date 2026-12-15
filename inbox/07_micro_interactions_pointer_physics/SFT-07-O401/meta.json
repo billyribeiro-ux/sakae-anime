@@ -1,0 +1,18 @@
+{
+  "id": "SFT-07-O401",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Brassfall",
+  "brand": "Oxbow Brass",
+  "collection": "physics",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans",
+    "matter-js"
+  ],
+  "prompt": "Design “Brassfall” for Oxbow Brass. Simulate a pile of brass rings in Matter.js with a disturbance field and a reset impulse. Make the stage respond to touch or pointer input. Include a keyboard-accessible “Set loose” command. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Use a pile of brass rings as the physical metaphor. Clamp integration to 1/60 s, use 0.67 restitution and scale the outward force by mass and proximity. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Cancel the animation frame, disconnect the observer, remove listeners and clear the Matter engine."
+}

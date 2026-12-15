@@ -1,0 +1,17 @@
+{
+  "id": "SFT-09-O902",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "title": "Paper Flight",
+  "collection": "backstage",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "brand": "Paper Flight at Nightfall",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/cormorant-garamond"
+  ],
+  "prompt": "Build a tiny backstage theatre for Paper Flight. Invite players to move between Fold, Lift, Land. Illustrate the three acts: A letter from shore. Wings of paper. An island in the mist. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Cut a paper theatre with a keyed reveal through circle(1% at 50% 50%). Move the hero toward rotate(-14deg) translateY(-29px) independently. Shift from one column at 390×844 to a 1440×900 theatre grid. Native buttons expose selected state. Keyed CSS animations need no event listeners and stay off for reduced motion."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O428",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "swiss_editorial_print",
+  "title": "Slalom",
+  "brand": "Slalom Atelier",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo",
+    "three"
+  ],
+  "collection": "3d",
+  "prompt": "For the Slalom Atelier series “Winter sports”, compose a looping checker ribbon with a traveling kink. Set the title “Slalom” as real type. Deform a subdivided plane in three dimensions and update its normals after each pose change. Include a keyboard-accessible “Overhead” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "Carry a two-color checker around a ring and rotate its cross section twice along the path. A second traveling wave pushes its edges above the shared plane. Keep type above the subject and controls below it at both 390×844 and 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Dispose the indexed grid, material, renderer and context."
+}

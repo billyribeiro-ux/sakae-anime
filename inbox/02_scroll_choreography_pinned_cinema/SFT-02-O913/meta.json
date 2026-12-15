@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O913",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "title": "Book Barque",
+  "collection": "processions",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "brand": "Book Barque at Nightfall",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader"
+  ],
+  "prompt": "Build a scrolling parade scene for Book Barque. Show a paper boat carrying an open storybook moving through Library, Stone steps, Dock. Use layered parallax and a button for advancing through the stops. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Anchor the main float between the foreground and drifting horizon. Drive horizontal travel with -120+245*t and pitch with 10*Math.sin(t*6.28) degrees over two screens. Scale the puppet at 390×844 and expand to 1440×900. Snap between poses in reduced motion and detach the media observer."
+}

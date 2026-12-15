@@ -1,0 +1,12 @@
+{
+  "id": "SFT-06-N017",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "visual_world": "japanese_wabi_sabi",
+  "teacher_model": "gemini-neon",
+  "brand": "Origata Studio",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build a Japanese wabi-sabi paper architecture showcase for Origata Studio featuring an Origami Fold-Line SVG Morph. Use GSAP DrawSVGPlugin to reveal mountain and valley crease patterns on unbleached washi paper, MorphSVGPlugin to morph the crease geometry across Miura-ori Tessellation, Tsuru Crane Base, and Kabuto Ceremonial Fold patterns, and MotionPathPlugin to guide an indigo bone-folder stylus along the primary fold ridge. Enforce Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, zero CLS across 390x844, 768x1024, and 1440x900, >=44px tap targets, hover-capable pointer guards, settled prefers-reduced-motion support, and deterministic RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Kanazawa ceremonial paper-wrapping (origata) pattern folio printed on warm unbleached kozo washi in sumi charcoal, indigo aizome valley dashes, and persimmon mountain folds. (b) Kinematics & Math: GSAP DrawSVGPlugin strokes the square sheet perimeter and crease diagonals; selecting a fold pattern invokes MorphSVGPlugin on the mountain-fold polygon, valley-fold network, and folded silhouette while MotionPathPlugin glides a subtle bone-folder stylus marker along the primary mountain ridge. (c) Responsive 390->768->1440 + reduced-motion: Fixed 60px topbar with layout containment, responsive 1-to-2 column split at 1024px, fixed 640/540 aspect-ratio SVG plate preventing CLS, and settled static fold lines under prefers-reduced-motion. (d) Deterministic Teardown: {@attach} cleanup removes event listeners, kills the stylus tween, reverts gsap.context(), clears gsap.globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker immediately and via queueMicrotask."
+}

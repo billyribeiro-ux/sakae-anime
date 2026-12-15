@@ -1,0 +1,17 @@
+{
+  "id": "SFT-11-O904",
+  "department": "11_cross_domain_experimental_mashups",
+  "title": "Tunnel 9",
+  "brand": "Tunnel 9 Cabinet",
+  "collection": "oddities",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Build Tunnel 9 for the Midnight Fair. Let visitors reshape endless corridor, reverse the image and restore the original impression. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Tunnel 9 takes the form of a endless corridor exhibit. Contract each arch exponentially and advance its rotation by a constant angle. Enter via scaleY(.57) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1fr 1.6fr columns at 1440×900."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-07-O1122",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Bounce",
+  "brand": "Bounce Timbre",
+  "collection": "instruments",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/inter",
+    "animejs"
+  ],
+  "prompt": "Build Bounce for the instruments collection. Create a four-key elastic cane instrument with audible synthesized notes, detune and gesture-driven Anime.js animation. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Bounce takes the form of a elastic cane exhibit. Tie the attack and exponential release of a Web Audio oscillator to a single mallet action. Replace any previous animation and close the context on destroy. Enter via translateY(-55px) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into minmax(307px,1fr) 1.55fr columns at 1440×900."
+}

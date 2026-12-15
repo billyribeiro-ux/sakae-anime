@@ -1,0 +1,17 @@
+{
+  "id": "SFT-09-O1017",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "title": "Contact Eight",
+  "collection": "analog",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "brand": "Contact Eight Novalith",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo"
+  ],
+  "prompt": "Create a simulated darkroom study for Contact Eight. Eight stamped frames in the tray Use a tactile moving grain pattern. Provide three selectable processes covering Proof, Back, Red. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Layer procedural grain above a hand-cut negative. Drift the film toward rotate(7deg) scale(.88), stepping noise at six intervals per .62s. Alternate views shift contrast or colour (invert(1), sepia(.8) saturate(3) hue-rotate(-22deg)). Let the frame crop vertically on 390×844 and open into a landscape at 1440×900. CSS stops on reduced motion or removal."
+}

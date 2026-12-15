@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N039",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "aerospace_telemetry_hud",
+  "teacher_model": "gemini-neon",
+  "brand": "CryoPropulsion Kourou",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Horizontal bleed on 390x844 mobile from a rigid 8-column cryogenic valve matrix",
+    "Undersized 32px purge/chill filter toggles violating 44x44px touch targets",
+    "Overlapping sticky pad-status bar clipping the hero heading on mobile viewports"
+  ],
+  "prompt": "Audit the rendered mobile and desktop screenshots of CryoPropulsion Kourou's LCH4/LOX chilldown console. Diagnose the horizontal bleed from an 8-column valve matrix on 390x844 mobile, 32px purge toggles failing touch ergonomics, and the sticky bar clipping the H1 title. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH aerospace HUD styling, Space Grotesk + JetBrains Mono tabular Kelvin and bar readouts, 48px valve state filters, semantic OPEN/CHILL/PURGE badges, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP entrance motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: On 390x844 mobile, the 8-column valve table bleeds horizontally, purge toggles shrink to 32px, and a sticky bar obscures the H1. (b) Metaphor & OKLCH/Typography Upgrade: Re-architect the console as a Kourou cryogenic chilldown deck on deep avionics slate (oklch(0.11 0.015 248)) with semantic emerald/cyan/amber valve badges and tabular Kelvin/bar readouts. (c) Responsive & Reduced-Motion Architecture: Flow-based header, 48px filters, and stacked valve cards keep 0px overflow at 390x844 and expand to 3 columns at 768px and 2-column hero at 1200px+; prefers-reduced-motion skips GSAP entrances. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

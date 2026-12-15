@@ -1,0 +1,20 @@
+note: You are running `vp check` as a Vite+ built-in command. If you meant to run the check npm script, use `vpr check` instead.
+error: Formatting issues found
+src/app.html (2ms)
+src/edition.test.ts (2ms)
+src/lib/depth/studio.ts (2ms)
+src/lib/depth/troika.d.ts (1ms)
+src/lib/depth/wings.ts (2ms)
+src/lib/lab/curtains.d.ts (1ms)
+src/lib/lab/fields.ts (2ms)
+src/lib/lab/film.ts (1ms)
+src/lib/lab/lenses.ts (1ms)
+src/lib/lab/music.ts (1ms)
+src/lib/lab/optics.ts (2ms)
+src/lib/lab/survey.ts (2ms)
+src/lib/press/plate.ts (2ms)
+src/lib/workflow/paint.ts (2ms)
+src/lib/workflow/record.ts (1ms)
+src/routes/+layout.ts (1ms)
+
+Found formatting issues in 16 files (328ms, 28 threads). Run `vp check --fix` to fix them.

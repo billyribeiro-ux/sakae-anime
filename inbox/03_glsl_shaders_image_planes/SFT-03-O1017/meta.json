@@ -1,0 +1,17 @@
+{
+  "id": "SFT-03-O1017",
+  "department": "03_glsl_shaders_image_planes",
+  "collection": "cinema",
+  "title": "Descent",
+  "brand": "Descent Studio",
+  "tier": "T3",
+  "visual_world": "japanese_wabi_sabi",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Create “Descent” in Svelte 5.61.0. Compose a cinematic interactive WebGL study. Reentry lights a thin planetary horizon. Vary the dolly with a live range input. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Curve the atmosphere around a large sphere and fade its emission exponentially. Normalize by the shorter canvas side. Advance the phase with capped delta time and release the context on exit. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

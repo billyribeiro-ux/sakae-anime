@@ -1,0 +1,19 @@
+{
+  "id": "SFT-14-N197",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "gemini-neon",
+  "brand": "Arita Kammer",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque",
+    "@fontsource-variable/jetbrains-mono",
+    "gsap"
+  ],
+  "repair_archetype": "vite_plus_and_sveltekit_3_5_config",
+  "broken_snippet_summary": "Stale SvelteKit 2 / Vite 5 config and import paths in Arita Kammer tripped the Dec 2026 Vite+ 1.10.0 static scan.",
+  "prompt": "User — Arita Kammer (architectural_concrete_brass) failed the Vite+ 1.10.0 static leak verifier due to legacy bundler, store, alias, and CLI references.\nAssistant — Share the exact migration targets.\nUser — Migrate to `vite.config.ts` from `'vite-plus'`, `#lib/*`, `$app/state`, `'vite-plus/test'`, and `pnpm`/`vp` without emitting forbidden legacy syntax, with `{@attach}` GSAP motion, scoped OKLCH CSS, and 390×844 → 768×1024 → 1440×900 responsive compliance.",
+  "think": "This architectural concrete brass (stage-leading) repair presents Arita Kammer as a monochrome photogravure plate with hairline register, marrying Bricolage Grotesque precision with dark low-glare OKLCH clarity.\n(a) Exact root causes: In Arita Kammer, obsolete SvelteKit 2 aliases and store imports, standalone legacy Svelte config files, plain Vite or Vitest imports, and legacy package-manager commands fail the Vite+ 1.10.0 static verifier.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Migrated every documented target to `#lib/*`, `$app/state`, unified `vite.config.ts` via `'vite-plus'`, `'vite-plus/test'`, and strict `pnpm` + `vp` workflows without emitting legacy literals, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a single-column stack at 390×844 opening into a balanced 2-column stage at 768×1024 and 1440×900 with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: verification covers this standalone scene only; upstream server endpoints and external APIs were not executed.\n(d) Deterministic Teardown: The `{@attach}` teardown calls `mm.revert()` to invoke `ctx.revert()` and pauses `gsap.ticker.sleep()`, leaving 0 leaked rafs after unmount."
+}

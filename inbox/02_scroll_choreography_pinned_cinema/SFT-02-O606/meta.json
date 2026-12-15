@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O606",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T3",
+  "title": "Whale Road",
+  "collection": "expeditions",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Whale Road Reserve",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Make a three-position scroll expedition through Whale Road, with handmade silhouettes of a diving whale. Name the stops Surface, Tail fluke and Sounding. Support stepping and returning without a wheel. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Frame a diving whale as a moving diorama. Scroll advances a camera with a 51% push. Shift the sky and foreground in opposition and let the closest details drift on an independent ease. Use a central crop at 390×844 and a wide scene at 1440×900."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N007",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "japanese_wabi_sabi",
+  "teacher_model": "gemini-neon",
+  "brand": "Kobo Supply",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build a calm ceramic studio kiln scheduler and craft supply ledger for Kobo Supply in a Japanese wabi-sabi visual world. Use unbleached washi paper, warm stoneware clay, sumi ink, persimmon-rust kiln accents, Newsreader + Plus Jakarta Sans + JetBrains Mono typography, a sticky 60px topbar with Cmd+K palette, a live d3-shape cone-10 firing temperature curve with GSAP-animated kiln ember glow and thermocouple meters, filterable firing batches with guarded View Transitions, and an @starting-style kiln damper inspector drawer. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A quiet Mashiko pottery workshop logbook on unbleached washi paper where wood-ash and gas-reduction kilns breathe through a 14-hour firing cycle. (b) Kinematics & Math: d3-scale and d3-shape plot the Cone-10 pyrometer curve up to 1,285°C while a scoped GSAP context gently pulses the kiln ember indicator, sweeps the soak-time marker, and modulates chamber thermocouple bars. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks firing batches and pyrometer curves with generous 44px touch targets; desktop frames a calm asymmetrical workshop view; prefers-reduced-motion settles ambient breathing loops. (d) Deterministic Teardown: {@attach} cleanup removes keyboard shortcuts, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

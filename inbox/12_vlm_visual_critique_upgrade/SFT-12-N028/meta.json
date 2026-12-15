@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N028",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "gemini-neon",
+  "brand": "Fjord Kelp Works",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Horizontal overflow on 390x844 mobile from a fixed-width harvest depth strip",
+    "Undersized 34px tide-window filter buttons failing 44x44px touch targets",
+    "Sticky marine navigation bar overlapping the conservatory headline on narrow viewports"
+  ],
+  "prompt": "Audit the rendered mobile and desktop screenshots of Fjord Kelp Works' Bergen marine macroalgae observatory. Diagnose the horizontal overflow on 390x844 mobile, 34px tide-window filters failing touch ergonomics, and the sticky bar clipping the H1 title. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH deep-fjord botanical styling, Fraunces + JetBrains Mono tabular harvest telemetry, animated SVG tide waves, 48px touch filters, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: On 390x844 mobile, the depth strip bleeds horizontally, tide filters shrink to 34px, and a sticky bar obscures the H1. (b) Metaphor & OKLCH/Typography Upgrade: Reframe the observatory as a cold-water Bergen fjord telemetry log on deep marine teal (oklch(0.14 0.026 196)) with luminous kelp green (oklch(0.78 0.1 154)), Fraunces italic species titles, and tabular buoy yield metrics. (c) Responsive & Reduced-Motion Architecture: Flow-based masthead and 48px tide filters keep 0px overflow at 390x844 and expand to 3 buoy cards at 768px and 2-column split at 1200px+; prefers-reduced-motion halts the SVG tide wave. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

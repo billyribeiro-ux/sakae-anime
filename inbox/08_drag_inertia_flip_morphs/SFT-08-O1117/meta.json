@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O1117",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Cha House",
+  "brand": "Cha House Shuffle Works",
+  "collection": "sorting",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Build Cha House for the sorting collection. Arrange Jade, Gold, Amber, White for the tea flight. Move the selected piece to the top or bottom, sort alphabetically. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Cha House takes the form of a tea flight exhibit. Each object has a stable identity and a separate passing rank. Capture the displacement with Svelte FLIP, then interpolate to zero via quintic easing. Enter via scale(.62) rotate(-12deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.6fr 1fr columns at 1440×900."
+}

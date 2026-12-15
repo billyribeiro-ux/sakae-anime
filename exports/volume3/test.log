@@ -1,0 +1,11 @@
+note: You are running `vp test` as a Vite+ built-in command. If you meant to run the test npm script, use `vpr test` instead.
+4:22:34 PM [vite-plugin-svelte:inspector] The `inspector` option is deprecated and will be removed in the next major version. The inspector now lives in `@sveltejs/vite-devtools-svelte`. See https://www.npmjs.com/package/@sveltejs/vite-devtools-svelte
+
+ RUN  v5.1.2 /Users/billyribeiro/sakae-anime/exports/volume3
+
+
+ Test Files  1 passed (1)
+      Tests  1 passed (1)
+   Start at  16:22:34
+   Duration  686ms (tests 96%, transform 2%, import 1%)
+

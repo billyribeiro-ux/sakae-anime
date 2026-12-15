@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O066",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "Portico Room",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans"
+  ],
+  "repair_archetype": "rune_contract",
+  "broken_snippet_summary": "rune_invalid_arguments — `$props.id` cannot be called with arguments",
+  "prompt": "User — Repair the Portico Room session log. The piece is called “Braid”.\n<script>const draft=$props.id(1)</script>\nAssistant — Which compiler diagnostic comes first?\nUser — rune_invalid_arguments — `$props.id` cannot be called with arguments\nReplace the broken declaration or binding with a supported reactive contract. Compose a woven knot on a torus. Let me add a short local annotation and allow it to be cleared. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "A component ID takes no argument. Keep draft writable and compute the rendering response separately.\nBraid stages a woven knot on a torus against OKLCH paper. Project a parametric knot and shade the front crossings by depth. Rotate the scene behind a round aperture.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses the print on the right. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

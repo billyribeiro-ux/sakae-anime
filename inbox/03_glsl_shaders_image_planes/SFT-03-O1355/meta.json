@@ -1,0 +1,17 @@
+{
+  "id": "SFT-03-O1355",
+  "department": "03_glsl_shaders_image_planes",
+  "collection": "epochs",
+  "title": "Steps of Ur",
+  "brand": "Steps of Ur Studio",
+  "tier": "T3",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans"
+  ],
+  "prompt": "Create “Steps of Ur” in Svelte 5.61.0. Compose a cinematic interactive WebGL study. A sun-baked ziggurat rises from drifting clouds of sand. Vary the clouds with a live range input. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Build the atmosphere from a reproducible byte texture. Layer five octaves with a rotated basis and bend the second field using the first. A sun-baked ziggurat rises from drifting clouds of sand. Normalize by the shorter canvas side. Advance the phase with capped delta time and release the context on exit. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

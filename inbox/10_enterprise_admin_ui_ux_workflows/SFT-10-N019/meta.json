@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N019",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "aerospace_telemetry_hud",
+  "teacher_model": "gemini-neon",
+  "brand": "GroundTrack HQ",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build a LEO/MEO satellite ground-station pass scheduling matrix for GroundTrack HQ in an aerospace telemetry HUD visual world. Use orbital deep-navy HUD surfaces, electric teal dish-azimuth accents, amber-gold downlink indicators, Archivo + JetBrains Mono typography, a sticky 60px topbar with Cmd+K palette, a live d3-shape elevation-arc pass curve with GSAP-animated orbital AOS/LOS cursor and dish-slew meters, filterable antenna passes with guarded View Transitions, and an @starting-style X-band handover drawer. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A global satellite ground-network operations matrix in orbital deep navy with electric-teal elevation arcs and X-band downlink scheduling controls. (b) Kinematics & Math: d3-scale and d3-shape plot the parabolic horizon-to-horizon elevation pass curve while a scoped GSAP context sweeps the AOS-to-LOS orbital marker, animates antenna dish-slew bars, and pulses the carrier-lock diode. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks ground-station passes and elevation telemetry with 44px controls; desktop reveals a two-column orbital ops matrix; prefers-reduced-motion settles ambient loops. (d) Deterministic Teardown: {@attach} cleanup unregisters keydown listeners, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

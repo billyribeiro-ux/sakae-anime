@@ -1,0 +1,17 @@
+{
+  "id": "SFT-06-O1021",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "title": "Root Vault",
+  "collection": "ecosystems",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "Root Vault Novalith",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Illustrate a responsive living system called Root Vault. An underground forest threads a buried vault. Animate the individual units of a procedural SVG and add a descend control. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Treat the specimen as repeated living units. Phase their movement toward rotate(-13deg) scaleY(1.47) over 2.34s and bring the structure into translateY(-89px) scale(1.16) when activated. Scale a central study at 390×844 and open the frame across 1440×900. No timers, CSS media gating for reduced motion."
+}

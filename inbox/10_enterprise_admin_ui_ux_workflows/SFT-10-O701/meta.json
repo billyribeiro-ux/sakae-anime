@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O701",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Bau kite",
+  "brand": "Bau kite Maison",
+  "collection": "atelier",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Design “Bau kite” for Bau kite Maison. Style a silk kite with three independently dyed parts. Select a part, apply an ink, swap across parts and return to the original palette. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Bau kite treats silk kite as a stage for direct manipulation. Stretch a circular crest across a horizontal seam. Store palette indices separately from the selected part. Use a cubic lift for the initial reveal. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave transitions and animation lifetimes to the owning DOM elements."
+}

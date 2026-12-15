@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O290",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "brand": "Radiant Lab",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "repair_archetype": "svelte_5_migration",
+  "prompt": "User — “Ultraviolet” broke in our light meter at Radiant Lab. Here is the isolated case.\n<script>import { writable } from \"svelte/store\"; const light = writable(0); let heading = $state(\"Ultraviolet\"); $: print = $light;</script><slot/>{print}\nAssistant — What does the Svelte compiler report?\nUser — legacy_reactive_statement_invalid — `$:` is not allowed in runes mode, use `$derived` or `$effect` instead\nComplete the migration. Accept a heading and optional byline snippet with a fallback. Compose luminous strands of refracted light. Let me choose among daylight, dusk and night lighting presets. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "legacy_reactive_statement_invalid — `$:` is not allowed in runes mode, use `$derived` or `$effect` instead",
+  "think": "Subscribing to a store does not make a reactive statement legal in runes mode. Keep the control state local and derive the response.\nUltraviolet pairs luminous strands of refracted light with scoped OKLCH colors. Delay each wave by its refractive index and fade the outer rays.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a tilted print. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

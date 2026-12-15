@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N017",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "japanese_wabi_sabi",
+  "teacher_model": "gemini-neon",
+  "brand": "Shizuka Ship",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build a minimalist calm release and canary deployment console for Shizuka Ship in a Japanese wabi-sabi visual world. Use calm stone-linen paper, quiet slate cards, charcoal sumi ink, aizome indigo-dye accents, Newsreader + Inter + JetBrains Mono typography, a sticky 60px topbar with Cmd+K palette, a live d3-shape p99 latency and error-budget spline with GSAP-animated canary-ring meters and gentle sweep cursor, filterable release rings with guarded View Transitions, and an @starting-style rollout governance drawer. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A zero-noise Japanese stone-linen deployment desk dyed in quiet aizome indigo where production canary rings advance only when error budgets remain serene. (b) Kinematics & Math: d3-scale and d3-shape chart p99 edge latency while a scoped GSAP context gently pulses the health beacon, sweeps the rollout observation line, and breathes regional canary progress bars. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks release rings and latency curves with 44px controls; desktop reveals a calm two-column release console; prefers-reduced-motion settles ambient breathing motion. (d) Deterministic Teardown: {@attach} cleanup unregisters keydown listeners, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

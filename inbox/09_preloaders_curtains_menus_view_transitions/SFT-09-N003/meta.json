@@ -1,0 +1,12 @@
+{
+  "id": "SFT-09-N003",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "visual_world": "museum_warm_alabaster",
+  "teacher_model": "gemini-neon",
+  "brand": "Galleria Marmo",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build a sculptural marble gallery for Galleria Marmo featuring a specular diagonal light-sweep scene transition (transition.light-sweep) that glides across honed stone plates to swap museum wings. Use Svelte 5.61.0 runes + {@attach}, GSAP light-beam timeline, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: A Carrara sculpture gallery where an oblique clerestory sunbeam sweeps diagonally across travertine arches to transition between exhibition wings. (b) Kinematics & Math: GSAP translates a 112-degree specular gradient beam from xPercent -130% to 0% (power2.in), swaps the reactive gallery room at peak luminance, and exits to +140% (power3.out). (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the header and plate cleanly with 44px wing buttons; desktop frames a 100dvh 2-column spread; prefers-reduced-motion hides the sweeping beam for instant wing selection. (d) Deterministic Teardown: {@attach} cleanup reverts GSAP context, clears globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker."
+}

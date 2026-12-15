@@ -1,0 +1,17 @@
+{
+  "id": "SFT-07-O826",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Airmail",
+  "brand": "Airmail Continuum",
+  "collection": "metropolis",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "prompt": "Design “Airmail” for Airmail Continuum. Animate a postal glider on a closed route in a fictional city. Let visitors scrub the loop, preview one lap and change convoy size from one to four. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Airmail frames postal glider as a speculative desktop instrument. Cross at the center of a folded cloud route. Sample a path at normalized distances and compute headings from a short forward tangent. Use a linear tween for constant speed. Bring the display up with a brief cubic easing curve. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave transitions and animation lifetimes to the owning DOM elements."
+}

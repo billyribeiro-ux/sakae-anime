@@ -1,0 +1,18 @@
+{
+  "id": "SFT-11-O437",
+  "department": "11_cross_domain_experimental_mashups",
+  "collection": "hybrid",
+  "title": "Arbor",
+  "brand": "Arbor Editions",
+  "tier": "T3",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque",
+    "simplex-noise"
+  ],
+  "prompt": "Create “Arbor” in Svelte 5.61.0. Turn a typographic symbol into the eye of a canopy. Steer particles by pointer and tune turbulence with the keyboard. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Advect 680 tracers in a simplex vector field with softened inverse-square attraction and translucent history. Remove pointer and visibility hooks with the frame. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

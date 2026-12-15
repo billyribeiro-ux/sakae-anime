@@ -1,0 +1,17 @@
+{
+  "id": "SFT-05-O419",
+  "department": "05_gpu_particles_fluids_canvas",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "aerospace_telemetry_hud",
+  "title": "Beacon",
+  "brand": "Beacon Systems",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "collection": "gpu",
+  "prompt": "Our Beacon Systems exhibit needs a moving plate titled “Beacon”. It should evoke a rectangular perimeter of pulsing blue beacons. Evolve two reaction and diffusion channels in alternating framebuffers. Make the pointer deposit a little extra pigment. Include a keyboard-accessible “Add pigment” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "Gate the sides of a square perimeter with an angular pulse. Shade the gradients along its interior as a coiled luminous guide. Reserve space for the footer at 390×844 and allow a wider composition at 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Delete the program and both texture and framebuffer pairs before releasing the context."
+}

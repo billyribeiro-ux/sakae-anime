@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N014",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "kinetic_brutalism",
+  "teacher_model": "gemini-neon",
+  "brand": "Rasterwerk",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis", "ogl"],
+  "prompt": "Build a halftone lithography showcase for Rasterwerk featuring a scroll-scrubbed OGL pixelate-to-sharp quantizer shader (scroll.pixelate-to-sharp-scrub) that resolves coarse brutalist bitmap blocks into crisp lithographic proofs with velocity-driven RGB ink offset. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker + Lenis + ScrollTrigger sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, static fallback, and full WebGL + RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Stuttgart risograph and lithography press where scroll scrubs a procedural poster plate from coarse 10-cell halftone blocks into sharp 260-line overprint registration. (b) Kinematics & Math: One gsap.ticker loop drives Lenis and an OGL fragment shader sampling a procedural CanvasTexture with quantized floor(uv * cells)/cells coordinates and velocity-scaled RGB horizontal offset. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the brutalist hero and OGL stage with 44px controls; tablet unlocks a 3-column edition grid; desktop frames a 100dvh 2-column spread; prefers-reduced-motion hides WebGL and shows the static fallback. (d) Deterministic Teardown: {@attach} cleanup disconnects ResizeObserver, removes gsap.ticker, disposes OGL program, texture, and geometry, invokes WEBGL_lose_context, reverts GSAP context, kills and disables ScrollTrigger with syncInterval disabled, destroys Lenis, and sleeps gsap.ticker."
+}

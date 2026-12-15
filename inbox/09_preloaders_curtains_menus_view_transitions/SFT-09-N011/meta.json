@@ -1,0 +1,12 @@
+{
+  "id": "SFT-09-N011",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "gemini-neon",
+  "brand": "Ciné-Club Renoir",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build a Parisian 35mm repertory cinema showcase for Ciné-Club Renoir featuring a circular iris-diaphragm clip-path transition (menu.noir-aperture-iris) paired with an @starting-style fullscreen programme overlay. Use Svelte 5.61.0 runes + {@attach}, GSAP iris aperture tweening, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: A classic Parisian cinema iris shutter that constricts to a pinhole and dilates open between repertory 35mm screenings. (b) Kinematics & Math: GSAP tweens a reactive irisRadius proxy (6%->72%) bound to CSS clip-path: circle(r% at 50% 50%), paired with an @starting-style fullscreen programme overlay. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the header and circular projection stage with 44px showtime controls; desktop frames a 100dvh 2-column spread; prefers-reduced-motion removes clip-path constriction. (d) Deterministic Teardown: {@attach} cleanup reverts GSAP context, clears globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker."
+}

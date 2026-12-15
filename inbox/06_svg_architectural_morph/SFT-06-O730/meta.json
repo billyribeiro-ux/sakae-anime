@@ -1,0 +1,17 @@
+{
+  "id": "SFT-06-O730",
+  "department": "06_svg_architectural_morph",
+  "collection": "buildings",
+  "title": "Dawn",
+  "brand": "Dawn Woodcut",
+  "tier": "T2",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Create “Dawn” in Svelte 5.61.0. Animate a vector plate inspired by Dawn. A corner bakery. Add a button labeled “Come closer”. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Move the constituent pieces of Dawn like layered cutouts pinned at the center. Use a 6 degree arc with a smooth alternate easing, then separate the layers along their local axes. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

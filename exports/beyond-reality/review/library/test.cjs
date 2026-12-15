@@ -1,0 +1,58 @@
+const assert=require('node:assert/strict')
+const {chromium}=require('./workers/100/verifiers/harness/node_modules/playwright-core')
+const base='http://127.0.0.1:4320/'
+const rows=require('./records.json').map(([r])=>r)
+;(async()=>{
+ const browser=await chromium.launch()
+ try{
+ for(const [width,height] of [[1440,900],[390,844],[768,1024]]){
+   const page=await browser.newPage({viewport:{width,height},reducedMotion:'reduce',hasTouch:width<900})
+   const errors=[]
+   page.on('pageerror',e=>{errors.push(e.message);console.log(e.message)})
+   page.on('response',r=>{if(r.status()>=400)errors.push(r.url())})
+   page.setDefaultTimeout(18000)
+   await page.goto(base+(width===768?'compare.html':''))
+   const g=page.frameLocator('iframe')
+   await g.locator('#grid article').last().waitFor({state:'attached'})
+   const grid=g.locator('#grid')
+   const count=()=>grid.evaluate(x=>x.querySelectorAll('article:not([hidden])').length)
+   assert.equal(await count(),3200)
+   assert.equal(await grid.evaluate(x=>new Set([...x.querySelectorAll('article a')].map(a=>a.href)).size),3200)
+   assert.equal(await g.locator('body').evaluate(e=>e.scrollWidth-innerWidth),0)
+   await grid.locator('img').first().evaluate(e=>e.decode())
+   await page.waitForTimeout(350)
+   await page.screenshot({path:'gallery'+width+'.png'})
+   console.log(width,'3200 visible, zero overflow')
+   const select=g.locator('#volume')
+   for(let v=9;v>=1;v--){
+      await select.selectOption(''+v)
+      assert.equal(await count(),v<3?200:400)
+      await grid.locator('article:not([hidden]) img').first().evaluate(e=>e.decode())
+   }
+   await g.locator('[data-size=phone]').click()
+   await grid.locator('article:not([hidden]) img').first().evaluate(e=>e.decode())
+   await g.locator('#clear').click()
+   assert.equal(await count(),3200)
+   await g.locator('input').fill('SFT-14-O001')
+   assert.equal(await count(),1)
+   await grid.locator('article:not([hidden]) aside button').first().click()
+   await g.locator('pre').filter({hasText:'<script'}).waitFor()
+   await g.locator('#close').click()
+   await g.locator('#clear').click()
+   const target=width===1440?399:width===390?2999:3199
+   await grid.locator('article a').nth(target).click()
+   const scene=async i=>page.locator('[data-study="'+rows[i%3200].id+'"]').waitFor({state:'attached'})
+   await scene(target);await page.keyboard.press('ArrowRight');await scene(target+1)
+   await page.keyboard.press('ArrowLeft');await scene(target)
+   await page.keyboard.press('Escape')
+   await g.locator('#grid article').last().waitFor({state:'attached'})
+   assert.equal(await count(),3200)
+   await page.goto(base+'?volume=9')
+   await g.locator('#grid article').last().waitFor({state:'attached'})
+   assert.equal(await count(),400)
+   assert.deepEqual(errors,[])
+   console.log(width,'all volumes, filter, source, playback, cross-volume keys, return, latest 400 verified')
+   await page.close()
+ }
+ }finally{await browser.close()}
+})().catch(e=>{console.error(e);process.exitCode=1})

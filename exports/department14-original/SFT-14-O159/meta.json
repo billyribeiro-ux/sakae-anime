@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O159",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Apogee Gallery",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "responsive_overflow",
+  "broken_snippet_summary": "Chromium 390×844: scrollWidth=795, button height=38px",
+  "prompt": "User — Preserve the two exposures of Aurora for Apogee Gallery. I need a full-bleed title sequence with a curtain of atmospheric light and no external requests.\nAssistant — Which fragment and diagnostic should the repair target?\nUser — Here is the reduced case.\n<section style=\"width:795px\"><button style=\"height:38px\">Switch cue</button></section>\nChromium 390×844: scrollWidth=795, button height=38px\nRestore a stable phone composition and a touch-safe switch. No scroll masking. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "An absolute section width exceeds the phone. The fixed button height also fails the 44px minimum. Use flexible tracks and intrinsic padding.\nAurora uses a curtain of atmospheric light. Translucent curves taper to a sinusoidal lower edge. The foreground drifts over 7.6 seconds with an alternating ease-in-out.\nKeep the disc near the center at 390×844. Widen the header at 768×1024 and separate title and controls at 1440×900. Reduced motion locks the foreground. The diagnostic comes from the reduced case only.\nUnmount removes the CSS animation and native listeners with their elements."
+}

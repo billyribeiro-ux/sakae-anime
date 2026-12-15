@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O018",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Fernwood Bureau",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "repair_archetype": "accessible_widget",
+  "broken_snippet_summary": "Chromium role query: 0 named buttons",
+  "prompt": "User — The Fernwood Bureau frame for “Eclipse” needs a repair. Keep a moon dissolving into scan lines as the focal point of this field drawing.\n<button aria-label=\"\"><svg aria-hidden=\"true\"></svg></button>\nAssistant — Can you share the first diagnostic or measurement?\nUser — Chromium role query: 0 named buttons\nRequire confirmation before flipping. Support Tab, Enter, Escape and polite change announcements. Apply commits the change and Cancel keeps the previous side. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "An empty label leaves the control unnamed. A native action opens a modal with explicit cancel and apply. A polite status reports the committed choice.\nFernwood Bureau frames a moon dissolving into scan lines through circular chord lengths, with a 4s cubic-bezier(.7,0,.3,1) movement toward scale(.91) rotate(-8deg). The paper and ink share a scoped OKLCH mix.\n390×844 stacks the composition, 768×1024 widens the art and 1440×900 uses wide heading over a left-hand study. Reduced motion holds the still. The reported failure only covers the supplied probe.\nUnmount removes the CSS animation and native listeners with their elements."
+}

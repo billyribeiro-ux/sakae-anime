@@ -1,0 +1,12 @@
+{
+  "id": "SFT-06-N013",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "visual_world": "museum_warm_alabaster",
+  "teacher_model": "gemini-neon",
+  "brand": "Atrio Marmo",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build a museum warm alabaster architectural blueprint showcase for Atrio Marmo featuring a Colonnade Elevation Blueprint. Use GSAP DrawSVGPlugin to reveal the stylobate steps, fluted marble shafts, and entablature cornice, MorphSVGPlugin to morph the classical pediment and intercolumniation proportion across Doric Paestum, Ionic Erechtheion, and Palladian Villa orders, and MotionPathPlugin to sweep a golden proportion plumb-marker across the tympanum pitch. Enforce Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, zero CLS across 390x844, 768x1024, and 1440x900, >=44px tap targets, hover-capable pointer guards, settled prefers-reduced-motion support, and deterministic RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Vicenza marble atelier orthographic elevation printed on warm travertine alabaster in sepia bronze and gilded ochre ink, measuring entasis column ratios and pediment pitch across three classical orders. (b) Kinematics & Math: GSAP DrawSVGPlugin draws the stepped stylobate, four fluted shafts, and architrave; switching classical orders runs MorphSVGPlugin on the triangular pediment roofline and inner tympanum arch while MotionPathPlugin glides a gilded surveyor plumb-point along the pediment raking cornice. (c) Responsive 390->768->1440 + reduced-motion: Fixed 60px topbar with layout containment, responsive 1-to-2 column split at 1024px, explicit 780/500 aspect-ratio SVG plate for zero CLS, and settled static paths under prefers-reduced-motion. (d) Deterministic Teardown: {@attach} cleanup removes event listeners, reverts gsap.context(), clears gsap.globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker immediately and via queueMicrotask."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-N193",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T3",
+  "visual_world": "museum_warm_alabaster",
+  "teacher_model": "gemini-neon",
+  "brand": "Seto Archiv",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource/cormorant-garamond",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "repair_archetype": "leaked_raf_and_webgl_teardown",
+  "broken_snippet_summary": "Unbounded requestAnimationFrame inside $effect for Seto Archiv leaked RAF ticks after unmount and never invoked WEBGL_lose_context.",
+  "prompt": "User — Our Seto Archiv (museum_warm_alabaster) WebGL2 scene failed the unmount audit:\n```svelte\n<script lang=\"ts\">\n  let canvas: HTMLCanvasElement;\n  $effect(() => {\n    const gl = canvas.getContext('webgl2');\n    const loop = (t: number) => { draw(gl, t); requestAnimationFrame(loop); };\n    requestAnimationFrame(loop);\n  });\n</script>\n<canvas bind:this={canvas}></canvas>\n```\nAssistant — Share the exact verifier error and viewport/motion requirements.\nUser — `Unmount RAF leak detected: rafTicksAfterUnmount > 0` and leaked WebGL buffers. Repair Seto Archiv with `{@attach}`, single tracked RAF loop with `cancelAnimationFrame`, `document.hidden` pause, `Math.min(dpr, 2)`, `ResizeObserver`, `WEBGL_lose_context`, `prefers-reduced-motion: reduce` static frame, OKLCH poster fallback, Svelte 5.61.0 + Vite+ (`vp 1.10.0`) + `pnpm`, and 390×844 → 768×1024 → 1440×900 zero-overflow compliance.",
+  "think": "This museum warm alabaster (reversed rail-first) repair presents Seto Archiv as a anodized instrument bezel with knurled vernier, marrying Cormorant Garamond precision with luminous paper-toned OKLCH clarity.\n(a) Exact root causes: In Seto Archiv, untracked animation loops and undisposed WebGL2 buffers, shaders, programs, and contexts persist after unmount and leak active RAF callbacks.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Consolidated into a single `{@attach}` lifecycle owning `requestanimationframe`, `document.hidden` pause, `resizeobserver`, gl resource deletion, and `webgl_lose_context`, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a single-column stack at 390×844 opening into a balanced 2-column stage at 768×1024 and 1440×900 with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: local component source and browser verification apply solely to this scene; no external backend or unshown repo files were modified.\n(d) Deterministic Teardown: The `{@attach}` cleanup flips the disposal flag, cancels any pending raf handle, disconnects `resizeobserver`, removes pointer and visibility listeners, deletes vbo/program/shaders, and invokes `webgl_lose_context`."
+}

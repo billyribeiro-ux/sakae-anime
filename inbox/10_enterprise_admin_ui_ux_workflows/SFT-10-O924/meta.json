@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O924",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Air Gate",
+  "brand": "Air Gate Pavilion",
+  "collection": "tickets",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "prompt": "Build Air Gate for the Midnight Fair. Admit or defer each fixture guest. Mark occupied passes, show the line and reset after processing all six. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Air Gate takes the form of a entry desk exhibit. Route local arrivals to one of two desk stacks, preserving the order in which decisions were made. Enter via rotateY(50deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.3fr 1fr columns at 1440×900."
+}

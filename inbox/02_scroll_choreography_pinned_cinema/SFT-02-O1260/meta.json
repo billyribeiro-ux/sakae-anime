@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O1260",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "collection": "voyages",
+  "title": "Fire dance",
+  "brand": "Fire dance Studio",
+  "tier": "T3",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Create “Fire dance” in Svelte 5.61.0. Compose a cinematic interactive WebGL study. Sparks spiral around a spinning Catherine wheel. Vary the speed with a live range input. Add a pinned scroll journey with a progress indicator. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Stack 47 optical planes to create the impression of travel. Sparks spiral around a spinning Catherine wheel. Stagger recycled layers by fractional depth and use a seeded anchor per plane. Pin the stage for 160dvh of travel and map scroll progress to eight seconds of phase. Normalize by the shorter canvas side. Advance the phase with capped delta time and release the context on exit. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

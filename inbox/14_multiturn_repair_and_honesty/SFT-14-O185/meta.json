@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O185",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Silvered Studies",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk",
+    "gsap"
+  ],
+  "repair_archetype": "lifecycle_teardown",
+  "broken_snippet_summary": "query tweens retained after removal=1",
+  "prompt": "User — My Silvered Studies study “Transit” needs its motif library restored.\nconst query = document.querySelector(\"canvas\");\ngsap.to(query,{rotation:90,duration:3,repeat:-1});\nfunction dispose(){ query.remove() }\nAssistant — What survives removal in your test?\nUser — query tweens retained after removal=1\nOwn the drawing clock, stop it offscreen and when hidden, and clean up on removal. Keep the entrance in a reversible GSAP context. Compose a miniature solar system. Let me filter named studies by text and report the count, including an empty result. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The global timeline still holds a tween on a detached canvas. Scope the entrance to a GSAP context and revert it during teardown.\nTransit stages a miniature solar system against OKLCH paper. Integrate orbital angle more slowly on each outer ellipse. Spin three offset copies about a common axis.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses a vaulted right frame. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners. Revert the scoped tween."
+}

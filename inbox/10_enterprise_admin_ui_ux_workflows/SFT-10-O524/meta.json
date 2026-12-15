@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O524",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Cutaways",
+  "brand": "Cutaways Apparatus",
+  "collection": "consoles",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Design “Cutaways” for Cutaways Apparatus. Design a professional sheet stock instrument. Build a composite proof with independently switchable Board, Grooves, Bores, Dimensions layers. Include solo base and restore all actions. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Cutaways turns an abstract parameter into a physical proof. The visibility mask drives each plate independently, with a short opacity fade. The proof eases in with a short cubic Bézier lift. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave transitions and animation lifetimes to the owning DOM elements."
+}

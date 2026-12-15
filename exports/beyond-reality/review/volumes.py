@@ -1,0 +1,2 @@
+categories=dict(science='Science',architecture='Cinematic architecture',commerce='Luxury commerce',cinema='Cinematic landscapes',type='Kinetic type',automotive='Automotive',ecosystems='Ecosystems',audio='Sound worlds',fashion='Couture',materials='Living materials',narrative='Interactive stories',generative='Generative cities',physics='Physics',analog='Analog processes',enterprise='Workspaces',impossible='Impossible experiments')
+vols=[categories]

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-08-O1153",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Wing seal",
+  "brand": "Wingseal Antiquarium",
+  "collection": "relics",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "liquid_chrome_optics",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque",
+    "three"
+  ],
+  "prompt": "Imagine a turquoise scarab with raised gold feet and oval wing cases for the relics collection. Title it “Wing seal” and caption it “Temple scarab”. Let visitors adjust “Turn” with a slider and see the result as a percentage. Support captured drag rotation and decaying inertia. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Place paired oval wing shells over a dark back and articulate three pairs of gold feet. Stack the controls and stage within 390×844 and use a split between typography and art at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

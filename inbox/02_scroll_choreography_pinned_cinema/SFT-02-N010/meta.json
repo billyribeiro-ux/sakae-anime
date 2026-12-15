@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N010",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "iridescent_chromatic_light",
+  "teacher_model": "gemini-neon",
+  "brand": "SpectraGlass",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis", "ogl"],
+  "prompt": "Build a dichroic architectural glassworks showcase for SpectraGlass combining a scroll-driven OKLCH chromatic background gradient shift (scroll.gradient-shift-background) with a real-time OGL refractive liquid glass and RGB caustics shader. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker + Lenis + ScrollTrigger sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, static fallback, and full WebGL + RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Vienna and Murano dichroic glass pavilion where architectural commissions shift ambient OKLCH spectral hues while an OGL liquid-caustic lens refracts RGB light bands. (b) Kinematics & Math: One gsap.ticker loop drives Lenis and the OGL caustic shader (4-octave domain-warped interference with pointer ripple and RGB IOR offsets) while scroll progress continuously modulates the root OKLCH hue variable. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the hero and glass canvas with 44px city tabs; tablet lays out a 3-column commission grid; desktop frames a 100dvh 2-column spread; prefers-reduced-motion hides WebGL and disables transitions. (d) Deterministic Teardown: {@attach} cleanup removes gsap.ticker, disposes OGL program and triangle geometry, invokes WEBGL_lose_context, reverts GSAP context, kills and disables ScrollTrigger with syncInterval disabled, destroys Lenis, and sleeps gsap.ticker."
+}

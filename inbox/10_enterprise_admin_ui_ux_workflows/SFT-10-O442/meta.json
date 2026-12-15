@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O442",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Collection",
+  "brand": "Ecru Studio",
+  "collection": "enterprise",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader"
+  ],
+  "prompt": "Design “Collection” for Ecru Studio. Make a three-step quote builder for editions. Switch among Folio, Canvas, Giclée, edit quantity, inspect the total, confirm a local estimate and reset. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Translate the current selection into a miniature Scale print above the estimate. Introduce the pattern in 43ms steps and keep the estimate derived from quantity and grade. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave transitions and animation lifetimes to the owning DOM elements."
+}

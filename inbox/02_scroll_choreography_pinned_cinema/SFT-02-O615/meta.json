@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O615",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T3",
+  "title": "Sea Fan",
+  "collection": "expeditions",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "brand": "Sea Fan Reserve",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Make a three-position scroll expedition through Sea Fan, with handmade silhouettes of a colony of glowing jellyfish. Name the stops Low sun, Blue hour and Bioluminescence. Support stepping and returning without a wheel. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Frame a colony of glowing jellyfish as a moving diorama. Scroll advances a camera with a 37% push. Shift the sky and foreground in opposition and let the closest details drift on an independent ease. Use a central crop at 390×844 and a wide scene at 1440×900."
+}

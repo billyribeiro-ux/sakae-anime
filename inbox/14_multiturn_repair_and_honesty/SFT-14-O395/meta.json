@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O395",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Claro Optics",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk",
+    "@sveltejs/kit"
+  ],
+  "repair_archetype": "kit_3_imports",
+  "prompt": "User — My Claro Optics study “Wavelengths” needs its viewfinder restored.\nimport { eastSpec } from \"$lib/candidate/eastSpec395.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(eastSpec.printKey)\nAssistant — What does TypeScript say about that import?\nUser — TS2307: Cannot find module '$lib/candidate/eastSpec395.ts' or its corresponding type declarations.\nExport eastSpec from the companion file, use the current Kit imports and let ?east=mono make the print monochrome. Compose a rippling wall of silver pipes. Let me shift the horizontal and vertical origin independently. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "TS2307: Cannot find module '$lib/candidate/eastSpec395.ts' or its corresponding type declarations.",
+  "think": "The old alias cannot resolve the local east specification. Use #lib/candidate and read the URL reactively through $app/state.\nWavelengths pairs a rippling wall of silver pipes with scoped OKLCH colors. Shift the reflected ceiling across cylindrical strips with a traveling phase.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses an asymmetric left plate. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

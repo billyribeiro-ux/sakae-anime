@@ -1,0 +1,17 @@
+{
+  "id": "SFT-07-O906",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Sugar Coil",
+  "brand": "Sugar Coil Patisserie",
+  "collection": "treats",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/inter"
+  ],
+  "prompt": "Build Sugar Coil for the Midnight Fair. Illustrate Sugar Coil. Adjust spiral turns and switch among three complementary glazes. Include reset. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Sugar Coil takes the form of a hand-pulled lollipop exhibit. Sample 241 points of an Archimedean spiral. Vary stripe width inversely with turn count. Enter via translateX(-32px) scale(.85) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.45fr 1fr columns at 1440×900."
+}

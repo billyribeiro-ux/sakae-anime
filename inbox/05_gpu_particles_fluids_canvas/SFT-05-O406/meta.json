@@ -1,0 +1,18 @@
+{
+  "id": "SFT-05-O406",
+  "department": "05_gpu_particles_fluids_canvas",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "architectural_concrete_brass",
+  "title": "Filings",
+  "brand": "Filings Systems",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans",
+    "ogl"
+  ],
+  "collection": "gpu",
+  "prompt": "Build “Filings” for Filings Systems. Frame a shifting floor of brass filings gathering into channels beneath the caption “Magnetic pull”. Advect fresh dye through a pair of OGL render targets. A pointer should deposit a second trail. Include a keyboard-accessible “Reverse flow” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "Inject a lattice of round marks. Cross the horizontal cosine and vertical sine currents to spin neighboring cells in opposite directions. Protect the header at 390×844 and use the wider stage for the image at 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Remove both shader programs, the shared triangle, both feedback textures and their framebuffers, then release the context."
+}

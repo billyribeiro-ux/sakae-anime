@@ -1,0 +1,19 @@
+{
+  "id": "SFT-14-N004",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "visual_world": "kinetic_brutalism",
+  "teacher_model": "gemini-neon",
+  "brand": "Stahlwerk Dispatch",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/unbounded",
+    "@fontsource-variable/jetbrains-mono",
+    "gsap"
+  ],
+  "repair_archetype": "mobile_390_overflow_and_cls",
+  "broken_snippet_summary": "Fixed `width: 1120px` table container, unguarded `:hover` transform sticking on touch, 28px filter pills, and late-loaded height jumps causing `390x844 horizontalOverflowPx=730` and `smallTapTargets` failures.",
+  "prompt": "User — Our Stahlwerk Dispatch industrial bay board failed the mobile 390×844 audit:\n```css\n.board { width: 1120px; }\n.chip { height: 28px; padding: 2px 6px; }\n.chip:hover { transform: translate(-4px, -4px); }\n```\nAssistant — Please paste the exact Playwright viewport failures.\nUser — `390x844 horizontalOverflowPx=730 (> 0)`, `390x844 mobile tap targets < 44x44px`, and `CLS=0.14 (> 0.05)` from unreserved header metrics. Rebuild in Svelte 5.61.0 + Vite+ (`vp 1.10.0`) + scoped OKLCH kinetic brutalism CSS with mobile-first 390×844 → 768×1024 → 1440×900, `0px` horizontal overflow, `CLS ≤ 0.05`, `>= 44×44px` tap targets, `@media (hover: hover) and (pointer: fine)` hover guards, `100dvh`, `{@attach}` GSAP hazard stripe motion, `prefers-reduced-motion: reduce`, and explicit honesty boundaries.",
+  "think": "This kinetic brutalism (stage-leading) repair stages Stahlwerk Dispatch as a cast-iron broadsheet locked in a chase frame, pairing JetBrains Mono typography with luminous paper-toned OKLCH contrast.\n(a) Exact root causes: In Stahlwerk Dispatch, hard-coded pixel widths, unguarded horizontal grids, and unreserved hero geometry cause horizontal bleed at 390px and layout shift during font load.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Rebuilt mobile-first with `minmax(0, 1fr)` grids, `overflow-x: clip`, `100dvh`, reserved header geometry, `>= 44×44px` tap targets, and pointer-guarded hover rules, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a compact touch-first column at 390×844 expanding into a wide split workbench at 768×1024 and 1440×900 with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: local component source and browser verification apply solely to this scene; no external backend or unshown repo files were modified.\n(d) Deterministic Teardown: Unmounting triggers `{@attach}` cleanup via `mm.revert()`, `ctx.revert()`, and `gsap.ticker.sleep()`, guaranteeing 0 lingering animation callbacks."
+}

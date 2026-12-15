@@ -1,0 +1,17 @@
+{
+  "id": "SFT-09-O1101",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "title": "Caravan",
+  "brand": "Caravan Collection House",
+  "collection": "transitions",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans"
+  ],
+  "prompt": "Build Caravan for the transitions collection. Design a local luggage boutique for Carry Cabin Check. Enlarge a product with native View Transitions, save favorites and return to the collection. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Caravan takes the form of a luggage exhibit. Assign an individual view-transition-name to each product and synchronously commit the detail view. Skip transitions on reduced motion or unsupported browsers. Enter via rotateX(45deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.4fr 1fr columns at 1440×900."
+}

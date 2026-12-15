@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N010",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T3",
+  "visual_world": "iridescent_chromatic_light",
+  "teacher_model": "gemini-neon",
+  "brand": "Diffrakta Photonics",
+  "requires_webgl": true,
+  "libraries": ["svelte", "ogl", "gsap"],
+  "visual_defects_diagnosed": [
+    "Undersized 50% WebGL viewport failing >=60% canvas coverage and lacking pointer-driven spectral dispersion",
+    "Washed-out pastel lavender typography on dark background failing WCAG AA/APCA legibility over iridescent shader bands",
+    "Missing CSS chromatic poster fallback and unthrottled interference animation under prefers-reduced-motion: reduce"
+  ],
+  "prompt": "Audit the rendered screenshot of Diffrakta Photonics' spectral diffraction grating lab. Diagnose the 50% boxed WebGL canvas, low-contrast pastel text over iridescent interference bands, missing poster fallback, and unthrottled motion under prefers-reduced-motion. Rebuild it in Svelte 5.61.0 using OGL with a full-field thin-film chromatic interference shader responsive to pointer movement, high-contrast scrimmed OKLCH graphite/pearl HUD, Syne + JetBrains Mono optical typography, interactive grating pitch selector, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44x44px tap targets, single-frame reduced-motion lock, and full WebGL teardown.",
+  "think": "(a) Visual Diagnosis: The prior optical bench confines its shader to half the stage, overlays washed-out pastel labels directly on bright spectral fringes, omits a fallback poster, and ignores reduced-motion preferences. (b) Metaphor & OKLCH/Typography Upgrade: Expand the interferometer into a full-aperture OGL thin-film diffraction grating on graphite (oklch(0.1 0.015 275)) with crisp pearl ink (oklch(0.97 0.008 265)), spectral cyan highlights (oklch(0.84 0.14 205)), Syne Variable headlines, and a 90%-opacity lower scrim for unambiguous legibility. (c) Responsive & Reduced-Motion Architecture: Mobile-first single-column pitch selector at 390x844 scales to 3 columns at 768px+ with >=82px touch height and 0px overflow; prefers-reduced-motion renders a single static diffraction frame with zero active RAFs. (d) Deterministic Teardown: Attachment cleanup cancels RAF, disconnects ResizeObserver, removes OGL geometry/program, calls WEBGL_lose_context, removes pointer listeners, and reverts GSAP."
+}

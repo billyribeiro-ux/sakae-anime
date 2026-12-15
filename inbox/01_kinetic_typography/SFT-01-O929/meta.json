@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O929",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Kilo Hertz",
+  "collection": "printshop",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Kilo Hertz at Nightfall",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "prompt": "Design a motion print for Kilo Hertz on Electric blue. Build tight SVG type, acid chartreuse layers and an accessible button for the print notes. A tuning fork and its afterimage create a graph of sound. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Simulate fresh ink with moving separations. Move display lettering by translateX(140px) and pivot a plate using skewX(-19deg) scaleX(.85). Stack a slim masthead above the 390×844 sheet and reset the imposition at 1440×900. CSS-only loops release on removal and stop for reduced motion."
+}

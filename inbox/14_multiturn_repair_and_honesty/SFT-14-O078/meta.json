@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O078",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Fernwood Office",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "repair_archetype": "glsl_uniform_sync",
+  "broken_snippet_summary": "ERROR: 0:7: '-' : wrong operand types - no operation '-' exists that takes a left-hand operand of type 'highp 2-component vector of float' and a right operand of type 'uniform highp 3-component vector of float' (or there is no acceptable conversion)",
+  "prompt": "User — “Resonance” broke in our edition archive at Fernwood Office. Here is the isolated case.\n#version 300 es\n      precision highp float;\n      uniform vec3 size;\n      uniform float t, control;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=12.;\n        float d=abs(length(p+vec2(.14*cos(t),0.))-.42)+.06*sin(a*k);\n        float u=.5+.5*cos(31.*d-t);\n        vec3 dye=mix(vec3(0.137,0.459,0.518),vec3(0.404,0.867,0.686),u);\n        vec3 foil=mix(dye,vec3(0.961,0.918,0.525),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,length(vec2(abs(p.x)-.37,p.y))*1.65);\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }\nAssistant — What does the fragment compiler log?\nUser — ERROR: 0:7: '-' : wrong operand types - no operation '-' exists that takes a left-hand operand of type 'highp 2-component vector of float' and a right operand of type 'uniform highp 3-component vector of float' (or there is no acceptable conversion)\nFix the shader and sync uniforms to the backing size on resize. Cap DPR at 2 and provide a fallback if WebGL2 is unavailable. Compose a corrugated ring on polished glass. Let me step between three editions with wraparound. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The resolution vector has a third component. Use matching host uniforms and draw the first frame immediately after sizing.\nResonance stages a corrugated ring on polished glass against OKLCH paper. The shader maps physical pixels into a centered field, then bands the distance with cosine and premultiplies the feathered edge.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses a wide plate under the title. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners. Delete shader handles and the program, then release the WebGL context."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O1103",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Hatchery",
+  "brand": "Hatchery Records",
+  "collection": "workbooks",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Build Hatchery for the workbooks collection. Build a local bird census workbook in nests with real table semantics, illustrated selection and totals. Sort rows by decreasing quantity and restore input order. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Hatchery takes the form of a bird census exhibit. Retain stable identifiers for all four rows, derive the active value independently from the sorted order and synchronize the illustration. Enter via translateY(50px) rotate(7deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into minmax(345px,1fr) 1.6fr columns at 1440×900."
+}

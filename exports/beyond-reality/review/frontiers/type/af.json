@@ -1,0 +1,2402 @@
+{
+  "SFT-06-O1101": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "934d4560e22a95ea9943ce64f47760e0f98a5dfccc689b8f8308f1b9d9fc31f0"
+  },
+  "SFT-06-O1102": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "4a188db0917f6b7fb7b4004982f6fa56c72d4504e5ccf163ca927e4f421e3c32"
+  },
+  "SFT-06-O1103": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "a801ed8bbb5eadacbbfaf04aaa34915b280d00815a50559cb341684ef78e2e36"
+  },
+  "SFT-06-O1104": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "96ec4ce72c4e29af468af81451c1d640a0b384c373f88dfec588f6f8d3a52b42"
+  },
+  "SFT-06-O1105": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "27c225d8861e12982d4f2ea243b9ee94453c9e9f12ea146ae968108c9e707398"
+  },
+  "SFT-06-O1106": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "6315ebf7e5e5e177f9b9403559979edf0f75e01ba312f5523992d31492ecc436"
+  },
+  "SFT-06-O1107": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "f8c30b724d33d414184a9645f36e31a2e814df09100833e7790daacc1c49ad4e"
+  },
+  "SFT-06-O1108": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "f72cf8cc88b5a21839569f6428c44d226110ba139df7d0ad5eabda44393cf7f2"
+  },
+  "SFT-06-O1109": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3ffc8d536561eee22071148c56bf2626ac903d997d89d5f70e68c075ead43398"
+  },
+  "SFT-06-O1110": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "c45971f063d0ad42fac54e72985bfc827e8f8225c9c7e8ea1af16f2374dce197"
+  },
+  "SFT-06-O1111": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "cbc256c5b349b249bc3ee92ff287e685db800ab5218ff7d752b034cb3d04ff8c"
+  },
+  "SFT-06-O1112": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "49238551866f0361cbd7561ceeb5db03b75c02cf77c8ad6d3f4373f6ddbd27e9"
+  },
+  "SFT-06-O1113": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "237a2845815dd7ffd21f6689379fbfee55624968a151cd7704be1e7bd839abc6"
+  },
+  "SFT-06-O1114": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "76128654b4a328314d73ad97137badc2fc07028a9aeb0352bc94ec97164ecf0b"
+  },
+  "SFT-06-O1115": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "4c06c9d37ce01f5fd511300044da5c7dd1fcc00e28efb13f43f10a503919d799"
+  },
+  "SFT-06-O1116": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "9663e173cee7ad3da3c35027f84edfc4b8e49693c4603f07e93abd50638ea1f5"
+  },
+  "SFT-06-O1117": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3be8dcdb44a6426308d41ba10ffd7de8a35ad5fcd0fed767651f10c66ff82f0f"
+  },
+  "SFT-06-O1118": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "0e5b28a2e50530698119a51e42cad4e015d1dbad74a578b915f00da635a1350f"
+  },
+  "SFT-06-O1119": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "90dc0ad8070ff554dc66efd6067d5b416866d48591e80d37530ebd6685bb0609"
+  },
+  "SFT-06-O1120": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3b8a2668d867475487a4519e20fa3b6aff4566f3c30b1d1c85f666fbda5f2778"
+  },
+  "SFT-06-O1121": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "313f39f15585d6230a2709a0276a9a48205a0161cbbd200c53f7d8231e8a03f8"
+  },
+  "SFT-06-O1122": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3044f0aedfda263132c322c001f0e6222693e9ec93ad255963ad6f9873b1c14b"
+  },
+  "SFT-06-O1123": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "e0e410e5eb79edaaa3f440b94fc5df5833d7b2bd98f5c6647ca5f5517fe427e6"
+  },
+  "SFT-06-O1124": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "cc2cad43d55dddf7f29d608c3e0c2658f4b0f3c71860ac9f28bd803ee0ed4310"
+  },
+  "SFT-06-O1125": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "38356905003e83f0c01ce7b3413f0f3173930aa9045db8418127b3b48c582eaf"
+  },
+  "SFT-06-O1126": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "485f4ab09697aa5d417569c88612b79ad6de107f433cc6e2d93d65cfa832cbbb"
+  },
+  "SFT-06-O1127": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "59ebf914ee74ba152e68001d1f5049efb78b8b386fa613bb6587670ffbe8bb56"
+  },
+  "SFT-06-O1128": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "cd8d12e0024f28f958f10f65964ece9dc43c356f041e7c6171ca6211b2aaf109"
+  },
+  "SFT-06-O1129": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "baf5475dc287681ac469cd1e1aaa89bc22dcf90b0eaa4f9285628aeec09cbbff"
+  },
+  "SFT-06-O1130": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "283a1748c03d43b99bc4c6fea94366fec0f79264a1d583d56e6ee048a301e8a1"
+  },
+  "SFT-06-O1131": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "f46e005f8d9f42f138bfac1878ae52c315f164fe09140ebe2f6d78a35d7d58f4"
+  },
+  "SFT-06-O1132": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "ef75f884e2fe01f9449e462796a7cb12796b2bf558ac515cebc83ba95947db45"
+  },
+  "SFT-06-O1133": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "272b963b0af40cc6fe6a6e2645b0b3e268002c54cc019dd891294bd9ae4ed599"
+  },
+  "SFT-06-O1134": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "6e3ea5bb60871908b4962bd8726affb55a82d783056a2dc7a4d5640e9e90d7cb"
+  },
+  "SFT-06-O1135": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "68bf3cffcf1b60b32b85066bf84ec1e17c2fac95db6e26cf1f913613a24e7b09"
+  },
+  "SFT-06-O1136": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "2fb4784b8adfc21b4bd93acf70a1efa0644e6b5db8fd50d280c90a5012425fd7"
+  },
+  "SFT-06-O1137": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "02d56cca171c9a635b14abfdb45b2c826941524070e3141583af0cc88d9b937d"
+  },
+  "SFT-06-O1138": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "8e5340b2f76ff1edcaf05db86fe76ed21bee6af2de23d279e9a6290e46e060de"
+  },
+  "SFT-06-O1139": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "93497d9c20eebd077b53c1152e92b74ef5dacc9d2d7f208d54a25136fcd3dbb2"
+  },
+  "SFT-06-O1140": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "866ba0f7ff8463d99d9d7f92ebb6d9b1d04bbd69f14ab6368ae4dee4eeb8fc15"
+  },
+  "SFT-06-O1141": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "94a12d2e577b79f055b8d67ef3b0990f870a1f27bafbdaac072ebd3d56411f47"
+  },
+  "SFT-06-O1142": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "82f67b6f56c5611742c7dfa4d1d08fc39dee566325580976bb71663d51f91fc7"
+  },
+  "SFT-06-O1143": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "5be8c3b8b48e41321ed25b61bcef6c5a52de4b39c5247219ca4b7131cf1f1dac"
+  },
+  "SFT-06-O1144": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "914a2ba70f00d6394f6bb4fb48a6f8912494d4a968ae9042b36c02c392dd0f6b"
+  },
+  "SFT-06-O1145": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "6a2617b7af26a7c3e45f4552a746050cc8dcfc1b52d528710a8a8106a5785064"
+  },
+  "SFT-06-O1146": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "389020af360639b553b98a2d3e807fbc6bfa3d788ce8ddee8eeff7ce7c952b99"
+  },
+  "SFT-06-O1147": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "2c12c4217470e33e4f571e49c29a9ae1f84b07cb3243683cebdb1c2e9c77a4fa"
+  },
+  "SFT-06-O1148": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "965dedd5ab209c7072bd5a0070aee8f051464399c2c583775a6b90388ff0e747"
+  },
+  "SFT-06-O1149": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "73bea1c9865fd873e0b8d6bc9fc3a7ec08000b4807c6145c875fab0d17f84688"
+  },
+  "SFT-06-O1150": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "043967ff81501b927c477235818059e71ac61447bdc25ae9064407b1d7e3d05c"
+  },
+  "SFT-01-O1101": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "a8c255a157b9614d6b893e29bb4785c7549bd84791e01ea59220044534bb2ee0"
+  },
+  "SFT-01-O1102": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "98e3511cb4e9f2c0f6d03e5cccd9d322487ebab509271eae508d48c0da639080"
+  },
+  "SFT-01-O1103": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "9feaf76a3ab478bc82204474ac784736bf0f69c3940e7cda4d29db9c6526043e"
+  },
+  "SFT-01-O1104": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "a49d541c91c689123f4006cc384bd15a2bf8a3df07ee140edba925a6ba0cb1ea"
+  },
+  "SFT-01-O1105": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "2f8f365292e1113b250976f09e2cf5e96c4830a677147c4bc7bea81486f8cf99"
+  },
+  "SFT-01-O1106": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "404e67a6f837b6cc2b0e88a1d95313054d5cbb89d73d20bb1358f68ef30a96b1"
+  },
+  "SFT-01-O1107": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "e839460e5250b6568efe4d66d4d3fa44d1f82f9eb4f9c9eb0e0e13c9da1395ac"
+  },
+  "SFT-01-O1108": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "8728eda8a69956602d9fb46069570cb095c32be4d2b621a899692506020ed772"
+  },
+  "SFT-01-O1109": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "aca0594572a11eb8c8edc02ffa43270e5f3aa5c50ad6ebb1bce570c51b4e6a3a"
+  },
+  "SFT-01-O1110": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "04365fe3239458ba95819f14f1ce4b58eefbab2bf8c902b99331f2abd041654b"
+  },
+  "SFT-01-O1111": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "b64059dc864e750a2cb06f0b1c636eebb7c9c005bc8d734c4c524e7f872718ec"
+  },
+  "SFT-01-O1112": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "9ccb8602b49e0c04e4b1b8f1e5fe1f3b2527bf75bf7ef37a4a03f76429c9aaa1"
+  },
+  "SFT-01-O1113": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "6e7ea832d2304be7c6eef675733f63e751342d9d2443235dbe8f6fe9dfa27c22"
+  },
+  "SFT-01-O1114": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "80813efa9bfd690376b9d25c9f4c195ff08249275415354a3a0faa443a6e1f4b"
+  },
+  "SFT-01-O1115": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "1c9e315c2444c881c63ff4a27c20ce1257a4e2545b27cc574966691dfbcfe335"
+  },
+  "SFT-01-O1116": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "8112ee0a01bfcc409be63c17af7f3be0268dbe95c9f9b4f22477849da5092729"
+  },
+  "SFT-01-O1117": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "e26ffa6c5b1aba6a65094161b2438466c153793ced24cb42d18c3407cf1bb595"
+  },
+  "SFT-01-O1118": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "e0fe3e81c1bcf424a4fb51f6c0a7b6eab9d0a77160191a9892ed1e0c46d297e6"
+  },
+  "SFT-01-O1119": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "09fe3c9883c4fb212bf395f7b3a4acba39fb02e6cefa784bba11dd39e2429a45"
+  },
+  "SFT-01-O1120": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "9b2e77b1fc91e3beb87e5c7ebfb6f5edb031e61e27460f12aa83f601916247f8"
+  },
+  "SFT-01-O1121": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "e389bfaf5ff76c77c8173cc316b269d95bef5b290f62e85a034b1568362a3892"
+  },
+  "SFT-01-O1122": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "468fcbee7ca6d7a617a3e74922924c33885bbdb3a39202ec0b27c582013f94e7"
+  },
+  "SFT-01-O1123": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "f57b6c918153a3029a9d0c4ae9a7d5dacad00b72982b59ff59b967a405a99d6c"
+  },
+  "SFT-01-O1124": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "ee2399ecb957f5d3ce1aae6d0c8f2a62032a37d6e3c94f84c64ec6c44b72a077"
+  },
+  "SFT-01-O1125": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "6d38ffe386e93047d67b630954d864d8e88cd93828f2284943056ddddeeee33f"
+  },
+  "SFT-02-O1101": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "1f04944345afb359c86888e7a7273600d8a00162cc8ed5663c92e56eb38fb693"
+  },
+  "SFT-02-O1102": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "be5c5335c18953c83bd8940cdc1cf13e7536b5135500db35b20b8743c0996d70"
+  },
+  "SFT-02-O1103": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "1222f0b6aefc107481a5e29e5fe0c60e3aeb829a79cbb62c39cd88260f75255d"
+  },
+  "SFT-02-O1104": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "9f282c3483204b344d2e3fe13759a36839d038dfb6cdf49608519ad415f2f778"
+  },
+  "SFT-02-O1105": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "61c2e7dc88a9dfcd973cc387aa99053e4a4f24194ad567a9c3c14199254e3ba0"
+  },
+  "SFT-02-O1106": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "54807f63e4caf10cef9d3e835e2d1468f5c4740a60a6fc7b8e9766bd3c276765"
+  },
+  "SFT-02-O1107": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "b26edeb0b84a1517712d65178cf56e9f4dfa9e4cf66bff7f3e5cddbae7818f9c"
+  },
+  "SFT-02-O1108": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "4acb5844d6d137983e888fefe80afa57f2e29fef811e1aca3f6ec444fba14e32"
+  },
+  "SFT-02-O1109": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "2e9efa8017932d1f003687e83ff631429725cc1d6981e23bf55a9c95af70cccf"
+  },
+  "SFT-02-O1110": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "6627afbccb8a71ca95cccbddf44e895619d633be4c005421af7e33e7d5c93084"
+  },
+  "SFT-02-O1111": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "ec89596e9938a2ec2249c894fa14920172a97e688a1e312617a3160a06e698e1"
+  },
+  "SFT-02-O1112": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "7e5fb20d135b9c21e58784456b8bc1e86e263a584a0062138fc817ff259c3759"
+  },
+  "SFT-02-O1113": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "d035bf32ab5d5b3b476e09a487f702aaa8e453833955669e794b1c5365353eeb"
+  },
+  "SFT-02-O1114": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "51b8d0f4ac0064ad0700e4dee84c81fbfd62eaca491228409f83350763e32876"
+  },
+  "SFT-02-O1115": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "bbe64ac8aa402962ef8446941a74ccaf63e4726dee6fec15a7254018a6ae9478"
+  },
+  "SFT-02-O1116": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "06003af7fa9dadc9221b9c36849ee40001cd4f6e0e062a8bba46eb46347c36d9"
+  },
+  "SFT-02-O1117": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "2456757d5b3a6abc8f922eaa0d724079d40afd4ca7b5b263577a9dbffe2d571b"
+  },
+  "SFT-02-O1118": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "d1795476627cb1e5a4d0b442f16cce191eaf031e39af35b59b799829b20ec1ef"
+  },
+  "SFT-02-O1119": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "05f44453950a2899540b0b864981d424f2b96f4737e684f269765964a14c960b"
+  },
+  "SFT-02-O1120": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "d068f07519d34857359804d36d1204b1101ca2c7cbfdb8769d48e6a891385262"
+  },
+  "SFT-02-O1121": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "f660aa20015d433eb79b602517ad323b986b1bd6b1533744f32922787371c1a8"
+  },
+  "SFT-02-O1122": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "54bef51d448ccd1ac48e0eb9bd7fe961b0a13a4f31cea7b1110980e1e56eed55"
+  },
+  "SFT-02-O1123": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "ee50db82ff10440ba7bafa9f86079a1bec6706be63bf404f10ef25f291f0a7fe"
+  },
+  "SFT-02-O1124": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "4783973308dd330be4d259ee0d9ea3e71a9ead0d41f60d24273421f7f50f4eff"
+  },
+  "SFT-02-O1125": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "9507eb70a712518643a8c24a5dbbe20c1648a368d8ade06f7754ce88ef145760"
+  },
+  "SFT-06-O1201": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "172bb1ca9219e623d454686af4be65823e1d6977717fb936a19d3d43fbd4942f"
+  },
+  "SFT-06-O1202": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "33432041b9e85597a77e4f76ece9f985bc48f90abf5642962e1b269098c69a7a"
+  },
+  "SFT-06-O1203": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "f67c47aa77d0c41cf396199a0df317d9068032335a686f9dadcf50f5373964a4"
+  },
+  "SFT-06-O1204": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "d8c5c37b6efdc048c87eb1e47dd6c352e592c7171432e14b9aeece852e3491b5"
+  },
+  "SFT-06-O1205": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "be1215fdeffc5d556bc29af7ede6b012fc15effc1cf27b128c58bf9a0b68edc3"
+  },
+  "SFT-06-O1206": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "e36d2cf615d10eb9ad6ce766412d62b073029aaa5babb019b698d33f86a8c63a"
+  },
+  "SFT-06-O1207": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "38f1ddb2fed089401674f3327c8dfb65983709918a90949d99c289da36f3a16c"
+  },
+  "SFT-06-O1208": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "67e729f066c72f4e7b212c7e436505a8e582f75e83144212c5c66b1a606b77dc"
+  },
+  "SFT-06-O1209": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "8cde297517dab99f82ae6c7244d58b68a4c438674a249c27a8eda0efd104627f"
+  },
+  "SFT-06-O1210": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "894e17899e6b00176bb2dc45e8f844dd82b180eb4bc86dceaa5a0ccd684773a8"
+  },
+  "SFT-06-O1211": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "03a30e52be25be3cb0ef57246407d1950ec1a0407f01955f9c7e3b98d2dad7f0"
+  },
+  "SFT-06-O1212": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "a1ca0f98e731054236f0830aab70c760c4498213c16cf52b56bb0bd55322f873"
+  },
+  "SFT-06-O1213": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "040a209b1ad3db479e41b2ac65208014be695fd6e2df48fc62346f403ef45165"
+  },
+  "SFT-06-O1214": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "1618829b9b9a3019a17e95c33876acda5cb0613c67007b53d3f15b0d8b43f471"
+  },
+  "SFT-06-O1215": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "4146bc6b7df5b0725ddac2c98f450057c2fedb412d916bb72d6d9c4b89f25407"
+  },
+  "SFT-06-O1216": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "5b65a32f9be12b54f7df220b7e62368dc6a1850690ead27014b843ab2ef4c426"
+  },
+  "SFT-06-O1217": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "80ca3dbc934660d038744e51d2e81736bb43a7708b983f63240bf2d454450503"
+  },
+  "SFT-06-O1218": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "5f73938f26367d8ef2f8d51960fd317c6a0cf1f03b70b25c82c9f5ca274b73f2"
+  },
+  "SFT-06-O1219": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "e1ff863c3d1b35ecf704c16ebfa582cc90f309f8435523c3eb766f170e4a71aa"
+  },
+  "SFT-06-O1220": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "2df2427790f85c60189c3f381d36d9c798527b1f65546e212fd40ce299c745ea"
+  },
+  "SFT-06-O1221": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "09fb96062e9683f8f9508240f6f6f47cebf5c0d720bb30f175c2922278c8df74"
+  },
+  "SFT-06-O1222": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "7f335f81314025252db0e0ac1000e9cfad958cee0f252d346fad27cdc54cd7e3"
+  },
+  "SFT-06-O1223": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "a87a49ebe7d804e441e105db157b4848455830299c85b87c5d285bc8195a8cfd"
+  },
+  "SFT-06-O1224": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "549d123ede806fa846c6d432d78515e95e93ee5be84dd1414f6ef545a5747c68"
+  },
+  "SFT-06-O1225": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "ecc1208511272312850981e1f98fc6ed00198e2fa700c0f358133e6690c3da6d"
+  },
+  "SFT-01-O1201": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "65f169f3d7cbd2e0655be2052bc6a84bfce26f91eb5f93be695cebb30599071c"
+  },
+  "SFT-01-O1202": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "838b727b1f425a76378416934d66be9a930b0e8281868a2289c745ca2c235188"
+  },
+  "SFT-01-O1203": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "9483a8bbbb8f55ac1d9b0b5dae71ef8bb337cec189cfc0a63fa2a80d03911eaf"
+  },
+  "SFT-01-O1204": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "84979b953275692b954dab6bf503dc78003325600645f40247d2c6a60cfc7cc3"
+  },
+  "SFT-01-O1205": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "9e861525a807e189ace48fafa519bcaa028dbe0fd925d2c08e4873500d622f65"
+  },
+  "SFT-01-O1206": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "600406ad332f46701804fa142f78f37cd72afe8f4d54b960ce7d38921424e0d6"
+  },
+  "SFT-01-O1207": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "f86d2c259df0927349f83bb4d4808d98951126fd731d19f88525b9c7bc31e247"
+  },
+  "SFT-01-O1208": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3460226aaff12c54468bbc22ba01bddd5e502db95bf20d44e666235084cba651"
+  },
+  "SFT-01-O1209": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "c2271fe2464095e4efdf0a44922e4263f1072efe06aaad695ec53c3ced13c17b"
+  },
+  "SFT-01-O1210": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "50597c9ba23287d314dc19d02e83665a7b1943fd744008652d7d1c2b99eca900"
+  },
+  "SFT-01-O1211": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "e3a8021bf4c8f83fd2fa5a79947447692267fbf21e8fda84cd91d70f634acf37"
+  },
+  "SFT-01-O1212": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "8049a49dbd7c2d6cbafd0aeac725186761eaefaac30570708f69b7f5ef4a918e"
+  },
+  "SFT-01-O1213": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "8bba1cf780f149d396e139c6e9d483877aa1e86f58810e32898ea8c87f9c5a4c"
+  },
+  "SFT-01-O1214": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "fa275ba09f180da1a920757595463b8e7e894533669faebb7be43560f8734f95"
+  },
+  "SFT-01-O1215": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "dce8b537f4779358003fff6ab94881bce085ef9df7f869c8b0bb60db7beb3126"
+  },
+  "SFT-01-O1216": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "a4f86e8ff287bee880c70c0fdb494593459c6b7690380b536837a0715b054c3d"
+  },
+  "SFT-01-O1217": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "c43f189872182dc43213bef89e72e3370c585002a877f261517ce3c2fb41e42f"
+  },
+  "SFT-01-O1218": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3ce09786e5b9ae4976730618b3b48dff037b579fedea0f61352a57b242b4166c"
+  },
+  "SFT-01-O1219": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "d29d731961a53f69aa245094711c38d4536fd15c038605992bf9e8e53734fedf"
+  },
+  "SFT-01-O1220": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "e371003a6526e23b58648b89d2bce7b5586a756e76b78be01b2ce52f57e85287"
+  },
+  "SFT-01-O1221": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "ad5a4257e2a1a9c59b94f6c07860e5d5ce3886f0742278c0e6bd4f7de0583c01"
+  },
+  "SFT-01-O1222": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "1cb4fb9de77982d80b97bc3642a8fa13ab66b80455b945012b3d4635aa6bc56b"
+  },
+  "SFT-01-O1223": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "08ebbccb42a020a7d9568254c0ab61b1c672bb93840493765280dbb802a830bf"
+  },
+  "SFT-01-O1224": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "6622319eb7177742dc403a5e4035f666639ae8d082debdfe662fd4b8784f2f2f"
+  },
+  "SFT-01-O1225": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "47d792316c24df3cace230119709e2ddff3bd74a34c3232dbca03c81f1bbd48f"
+  },
+  "SFT-01-O1226": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "e2735d4ce899f3b27561958b10cbb5106028781aa9653afc5def69399afd08b0"
+  },
+  "SFT-01-O1227": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "6ce8473f9a46509b47fa944eb8d13224a6fa13302a9625ac15dde5d5e1dc0e0f"
+  },
+  "SFT-01-O1228": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "a558a9bf26e7867d09bc0aa9d918b1f97065e4a9fc3f4115c691b3765c9246f1"
+  },
+  "SFT-01-O1229": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "58df4504f84fa1bba1f7983a093307198fd68e466d29a438c17b9dedc78c0e28"
+  },
+  "SFT-01-O1230": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "2caa77c605fd48d4b900ce384a5c18d8a8934209bdc5f31b643ade19e835698a"
+  },
+  "SFT-01-O1231": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "4decff062a3eb767174f1bc6ba12ba397a8d4c482cd6b99a851c8ce51664d9c7"
+  },
+  "SFT-01-O1232": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "bbb9835f87508e8a1fc708e19b2cae136c9c3f239331c10b1a57977c4c3db881"
+  },
+  "SFT-01-O1233": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "05b91c4a8d72c482b1cf5e0230cb8407e32be8beb5f211c7106be47692542e53"
+  },
+  "SFT-01-O1234": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "aa3b1915b88a7b86931746232b5114053585a5b01e037679083e70580050a272"
+  },
+  "SFT-01-O1235": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "da21f06d19b545afb06004c8c517eb029135ae86ef6497f6b78e478ccb12b70c"
+  },
+  "SFT-01-O1236": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "506eed4727054be185ae5eea06f9063734c563505b5e36ac8cf07439715bc764"
+  },
+  "SFT-01-O1237": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "5a3dc1cce05bca5872f9efdbd7fec4cd3f4b69785ede248c6da81a45cab8237b"
+  },
+  "SFT-01-O1238": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "ebb18cbc37b5ad6522291cfdce08947cb985b84ce359c115b9d9aa2bbbb7d8b1"
+  },
+  "SFT-01-O1239": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "ccef7cd2320fc4747e46052f9175e91c98c06d53317c4dfad8e78ff9d116a112"
+  },
+  "SFT-01-O1240": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "17b01b2fc3d0ed9ce0c0b96085da5a2ec2edb4ee972b2c357adc719eac3c90b8"
+  },
+  "SFT-01-O1241": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "8b3c66893a4ffa336e5c8a855eb94444f9e7a5506442d6105910c4a4cf8b9169"
+  },
+  "SFT-01-O1242": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "b2150d786a3d0e988b10e2ed01a7ef18e4b03f30c02ce7a11aac8d6191d817b7"
+  },
+  "SFT-01-O1243": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3651172f41c515faeab8838d07c0f7fd4cf3d32f96147779c37ef841a57e2ac7"
+  },
+  "SFT-01-O1244": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "f67aad2223cb6d782fe0b18dc1597eca476136ad6fed6b10c62f065c05fc2c03"
+  },
+  "SFT-01-O1245": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "36d9d256e027e00e5abf9f6135cbc6523040796a0e89b7bc6bead74ee45e64b8"
+  },
+  "SFT-01-O1246": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "e0879e83c37121f9fa189ef880333718f7ad03319acf18660ff3c948628fcbb6"
+  },
+  "SFT-01-O1247": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3e7d65cb3236dfc5a4d011c1a71da0664301db0ba96e4402b3748a9f1197c474"
+  },
+  "SFT-01-O1248": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "db3eb9a495ec713a50b773d25d7f1ace35049b49504678e95871e4ac3df06005"
+  },
+  "SFT-01-O1249": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3f85148cc91204a3f0ad88ca7c6fc1021fc0717606b836579c4596362fc0a3c0"
+  },
+  "SFT-01-O1250": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "5670b9777859b68ce972df67b85489c64c1a42b0f4b83ba32136583cb4b14843"
+  },
+  "SFT-02-O1201": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "4c8219e14b1925fafed1b9603a9f6ed26e926f1ec80efbc2e1a3dec0fc7f3f00"
+  },
+  "SFT-02-O1202": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "7fc0fd126647162c2eb5f2baa87ccb8ae3b77116d6c7b3e89127f77a53f8b8c1"
+  },
+  "SFT-02-O1203": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "e4fcdd6f68969683f745287ae2310d036c7882ca17bc4a328201cf14ce0b068f"
+  },
+  "SFT-02-O1204": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "d14c608dd268850064df428fd4b6bffe8557abe5489e95d01a6eb5c8dccfabc0"
+  },
+  "SFT-02-O1205": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "cd4c2939684dd025f6c485a029e54924bb1bed6064e20746e4bd6c0668c615b8"
+  },
+  "SFT-02-O1206": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "b9bd1aede43a5c679b0ab59dc81405ccc10ff717d666c62aece232989b24aa6a"
+  },
+  "SFT-02-O1207": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "ed7e08ba147e9e0cdb722c73a4a41379f6c60361a65fd3ef53fcc09a90acb4f5"
+  },
+  "SFT-02-O1208": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "7b2acdc75429c536b940be4c8ac9fae316f043a35ebb9c96406ab2cf499a5b0a"
+  },
+  "SFT-02-O1209": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "a6d560356eb6aff9499905a21b4b3229b76e4cc4564645dfd91d04633d0eae9c"
+  },
+  "SFT-02-O1210": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "6c85f38d66ea1c37490cbe0637a24d0381f35a16e05f6d104735075d695bd98f"
+  },
+  "SFT-02-O1211": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "ca35f8cf1342b9b30aa9b536f71c41c979a3ee015c804ac48fa220a34deb81de"
+  },
+  "SFT-02-O1212": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "05d0e22e491f1c8e4506f6edf0bd299e046498eaed8d3b1e66d9960ef50ff63a"
+  },
+  "SFT-02-O1213": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "f2a82ec32cc38d9510c5221e3c00d5619bbfdb8f12e3712d42a78ac32f14ab8e"
+  },
+  "SFT-02-O1214": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "34ece25e1c84e4188ac708ddd1cc93f3df85fe8bcba06ab5b8ea374c4b3f4492"
+  },
+  "SFT-02-O1215": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "6a21833ff91f05f47c94ade29b4b2c961848e205ad0d26a06f74fcd05754675c"
+  },
+  "SFT-02-O1216": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "09a75563b0cd4a8e8ab80353cbb536104a39a32feb4aef768d7a97756a025258"
+  },
+  "SFT-02-O1217": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "5999d232d8b1abc1e72e4f15a9eb1b1083d91a68303dd3ba2813e7709631018a"
+  },
+  "SFT-02-O1218": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "af4778901cf78760dde35dfc9b14d20a01dee43031c2b901ff9f12df86a034d4"
+  },
+  "SFT-02-O1219": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "910ad4e1c45d83357cd2925c228ec579fb9ba60fa14ee7065052e441a13218ab"
+  },
+  "SFT-02-O1220": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "a75cd96e937d8674ca0206c41011fd83eb81ac20d67fbd0989e5ec18bdcc1259"
+  },
+  "SFT-02-O1221": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "2bc6cb23618bba2f7e7b73354a0117826524d5fe012842303c9dbe8fe258db39"
+  },
+  "SFT-02-O1222": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "662b748b3711c80e1a0d14faec097dce9d438d2ba923aeca447467044b586dad"
+  },
+  "SFT-02-O1223": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "bf094bb8428bead5ee5c31b01d0d72b80d104accc3a8bf5757809bb478d0867a"
+  },
+  "SFT-02-O1224": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "ef499eef74bed770a6d9d604d815492a845226575312e59866e7092d86e90195"
+  },
+  "SFT-02-O1225": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "c37a421822b2ccba20356c67a406eed1da86f9ba2ec198672ffae654a1f3cb83"
+  },
+  "SFT-06-O1301": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "0096afaf2b8575f1d53f1cc7290a0595f5b5997464b84e373d86f9c1e7d4791c"
+  },
+  "SFT-06-O1302": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "73d5fd84d68e3d3bce44790b9b88c30ef1027d00845d93edc1c32d2e45b6b9a5"
+  },
+  "SFT-06-O1303": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "70180747ae256e41be5d3968d873d3381cad96577c0f0c3b6fce9c013f0ae96e"
+  },
+  "SFT-06-O1304": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "508588fe736c7966768dbb4698ecb28ac46ff3f2418ed0d650d4d13d324486e1"
+  },
+  "SFT-06-O1305": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "37935f2a0d183f40b84cb91d0fbb8d6658b7f15954db8f5891981b918b2cade2"
+  },
+  "SFT-06-O1306": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "00b640252c4835de456f7b6a1dd3ba8cbb1c743a55bb6da20472553c4025957f"
+  },
+  "SFT-06-O1307": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "f55623648efb88b598ca70bbe26e2177f36c8ffaf83891ba27612fc5293958c0"
+  },
+  "SFT-06-O1308": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "a8060a38ffdf119c116e8c9cde0fb04eb234790e562c52aea92703164778111c"
+  },
+  "SFT-06-O1309": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "4e4a0fbd936f1e10722b44e0ce68a2bff8f92e4c74c90b87cf29a94789287e96"
+  },
+  "SFT-06-O1310": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "50396592f34c4166c091cf673a1840806d9695d4bb7bb4124d7a53213d1cad30"
+  },
+  "SFT-06-O1311": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "7ac5b786b20d65230e24534881ce47062d94a91ce6e418a6f30b7aaf96082c1e"
+  },
+  "SFT-06-O1312": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "faef2a786e14b8f2d5871cc6ddfa58c8d46f3958541f8126fbcd383a9a96e4de"
+  },
+  "SFT-06-O1313": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "9743a6bd74e703289ec136f20cf39813ce93d1b6597bf4a04e4b99df36c90b0f"
+  },
+  "SFT-06-O1314": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "5e5c0272449ef378d1c6bbdadbef66de780bf76ccfea6bb5ff8d6ab382023a15"
+  },
+  "SFT-06-O1315": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "0f292aba2cbc565d08f8ab7b5e12707b7585fd2072ffd093e60d2e29f4084a44"
+  },
+  "SFT-06-O1316": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "1f7ed246a27bb6ddf5401a8fc65130b61a5ce33641936dcec88a369888b669f0"
+  },
+  "SFT-06-O1317": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "e32703dfd668a31740fb8fceb330d3b877528af5ff582b0900f3d9a113be5768"
+  },
+  "SFT-06-O1318": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "ace3fc45652b68a05e588a49fb38dfdb1ae914ae110d3478f2880f0aaf934bf3"
+  },
+  "SFT-06-O1319": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "35b037e8b1ecec348fdd498040a27b10617b570da09f6a7202ddc742535f6905"
+  },
+  "SFT-06-O1320": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3e2bedc5178a27bf33f5296d345bb70269b1423b6d95351395aad404cbd5f97d"
+  },
+  "SFT-06-O1321": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "b43823672047770746d644ada0467b14f5d956370fb1d179afce66aadbfc86ed"
+  },
+  "SFT-06-O1322": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "6c60fee1dc471c0295bae6c928eb0cb4f36ac0a7069750ec72477b79d181ac63"
+  },
+  "SFT-06-O1323": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "4665e093383aa7a42ae7c025a5905ec68fde7a4cf494924cec24c5050f4aad67"
+  },
+  "SFT-06-O1324": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "cd2891f6f11c6e94df2da09f2b8fa530c88437c66c5a726c169a10a5f6a3d4bd"
+  },
+  "SFT-06-O1325": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "2c2c6293364daeb33a8c3aceeffb842f97cf61b97b0d4398f221271e60e1562a"
+  },
+  "SFT-01-O1301": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "8fa683bc49b1cfa300329286bc65fdfa75f53058073ac166b5b0eda872004e54"
+  },
+  "SFT-01-O1302": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "a1e0fb4bf03bffbc6d011fe6f6d459febeaf8d0b4619782ca4f5803d54f07b85"
+  },
+  "SFT-01-O1303": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "83de1d8d8a62ec3230cfb6dbb522947d8110bbc687af4cc92d4865449cfa1036"
+  },
+  "SFT-01-O1304": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "6a7fbe2f20b3b3dec8c471eb9cfcf48fe3c6691ef57f84ffdfc329c312c0d3b1"
+  },
+  "SFT-01-O1305": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "4ae704037c1011f6b3a195dcb1dae24d1a22d8a7743e2ed4b52937618dcdca83"
+  },
+  "SFT-01-O1306": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "5e4b58e7b9b5aaa873cdcbfdd70d07e44effdaa51fb99633691fdac2a615ac26"
+  },
+  "SFT-01-O1307": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "076d4ff71574f979ded98346a75185d598510a84d06266c8fa2eb41122c54bba"
+  },
+  "SFT-01-O1308": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "0f10a34e50784dfe14737899a348ad6bdf90537f0c40f9c7e3a3e79d8644ce96"
+  },
+  "SFT-01-O1309": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "c0a222363244cf5e209d7a9c13a95c3b2300ae3a956ea934411725bd10206f4f"
+  },
+  "SFT-01-O1310": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "99c576b0cd18f6cb72f88b2b2535f5c7f6d5132710c0ec55df9c5b8e965a6e1b"
+  },
+  "SFT-01-O1311": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "357418e02e05af5685e1a43bee3193dd05071aae64dfe0758a996e36f095ccdf"
+  },
+  "SFT-01-O1312": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "be04357fc4352dd67dd873e75fce9bf44fcd24d785b16ac13b0a767d2eb74b1b"
+  },
+  "SFT-01-O1313": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "60f75b7cc64b8a952499790783a4df9071d07df1691f7ebd16398532b2921fb8"
+  },
+  "SFT-01-O1314": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "c245d4e6999047d201d4a87861c5cdf9bec5bafdd85ca8b4ee271b1f5d139ad8"
+  },
+  "SFT-01-O1315": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "7b8b77b18036e398a05c8d7337abc12b6eae5c808bb609dce5ebaf45a91b507a"
+  },
+  "SFT-01-O1316": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "9734c631b2333d4bcf702bdba4a71173be9657d07024ab98181a84ac7c87867c"
+  },
+  "SFT-01-O1317": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "aec983ea65b4ab7fb9b6c7a8ead31df3b77bb918742736e6919b1027a6f1d168"
+  },
+  "SFT-01-O1318": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "e8691319e15dc2c875508e6df6304efaf00b35814710df89bba389b5f882bca2"
+  },
+  "SFT-01-O1319": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "45527b486b5cb38d48a9f6e4256531a1251cbb0db9ed82c88836f109b1418fa4"
+  },
+  "SFT-01-O1320": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "a079fe674273ccf2bdf943a2d6b9b58841849e40807578f2e7e3f75d6efddb35"
+  },
+  "SFT-01-O1321": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "dddcbf197c08c4a13fa51b76cc6b6657294147053b67cff23896d6afa733dd84"
+  },
+  "SFT-01-O1322": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "529ff93ebcd64c2c05bf6d7a4c26c3a0fea5faf6d3e9ebfc3def2559d6811bd8"
+  },
+  "SFT-01-O1323": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "198609497c780aaddaa9f28bbdb194a083d42e2d3f708fbebb30a4b8a9d5099a"
+  },
+  "SFT-01-O1324": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "1e6b935ac47f55075688ad20cec7893ff30db709c490055038ee55c5e0016e2a"
+  },
+  "SFT-01-O1325": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "f85771e2891d6c8dcacb783f74a5617922bb991e65168a33abbe1600ee817fa0"
+  },
+  "SFT-01-O1326": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "86ada5da5621e0e4b100e2c3562f3d11f302c6de560f154f461d3680a25f0a00"
+  },
+  "SFT-01-O1327": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "900f084256edf7185d48f7d79964b1db6dc2b34c3364633678cd9c3a6cf9a021"
+  },
+  "SFT-01-O1328": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "ede6eaedda43f0e3389abe688573a6d524d49dbc141b19e9570a285a33c7035c"
+  },
+  "SFT-01-O1329": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "76b191ffbb8185aa624aa13daba9a013eb6fdec60ff87b145777e62f321699ba"
+  },
+  "SFT-01-O1330": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "930c019598cc653468c276f8e3eb31be340bfc67ea5fbcf1433a52dbfb6193b2"
+  },
+  "SFT-01-O1331": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3debf8d4149792b88aee3b7e6101d9458557bf5ebcce49b7adf007c4b1b59818"
+  },
+  "SFT-01-O1332": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "bdab5461ba7de9dc014155cfac56f5306a5d15e4ded67a829e6c17fe2536f52e"
+  },
+  "SFT-01-O1333": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "16040d8b3e9d0b1333a16614790f61ca5c3625af0add61358c3663580436a941"
+  },
+  "SFT-01-O1334": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "1d87b1cfd42f42db9ecd9ef1aae4cfcda19b41fa25313894bde1da135220e9b0"
+  },
+  "SFT-01-O1335": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "7ebd02d3180f96e5891dbbf379b1b372aac183ee523b9d726fe334fc3e0fa97f"
+  },
+  "SFT-01-O1336": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "d8afe41398858b7d33c8b50f881a8695c77918697c2d15038c68f13a95926442"
+  },
+  "SFT-01-O1337": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "dc0b99bf5a05d1921a4c16ccb46ccae657e94496cc4928dd900747ffcad12e84"
+  },
+  "SFT-01-O1338": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "46ac559d5df8cbdebcd6a3bb0c06df7ce0acb0d0bfca73410b14df95d4cf409c"
+  },
+  "SFT-01-O1339": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3af00d0c5d20075cc912eefda45cf54db8a54f8f2ac7f998f906d32a6ec9e36e"
+  },
+  "SFT-01-O1340": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "974f91aad5b951b58c559da2e7e9fc9224730fbd7fd71bc5df72c44601975089"
+  },
+  "SFT-01-O1341": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "35764bd6e2f79504415c79c50df8f9802dd079c206ffb93a8b26ed8eb37d2459"
+  },
+  "SFT-01-O1342": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "1cdca1a326f009547fbb787ae060c4b454f990c45bf805c9106112a0a17c389b"
+  },
+  "SFT-01-O1343": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "2daad36cc3f359393f3ebc545761c8a0352082ba9869b0cb17d8c6f4c95fb29d"
+  },
+  "SFT-01-O1344": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "a6a8f458250fb6c3182709d47b843fbbbaf942ebdf947da7fa58c962533e998e"
+  },
+  "SFT-01-O1345": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3115a8ffb82652238a49d5baf89e29abaaed4fd908ca5ac7cf3b69501e15e4fc"
+  },
+  "SFT-02-O1301": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3827eee092807b6d87c27175cb647fe700ef7df655a467a5cef6ef15207b4c4d"
+  },
+  "SFT-02-O1302": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "da1229f6e65c16087cedd2cb61b2e8e6dad29d72fead7a79bc4f122b09cc286b"
+  },
+  "SFT-02-O1303": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "f16aa2e78a9be7ff6fbf9213fef19dc8da3b75873d4ebcc322fc74d2edb693a0"
+  },
+  "SFT-02-O1304": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "c1f1980d984907b06eca5c89366a6ea1730642268aaf34fdafdfd99f8a84d5a4"
+  },
+  "SFT-02-O1305": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "c283591f48d8ced598934ace83fff23c9d03fb2a4d3c645fbbf88ef2351cf2ce"
+  },
+  "SFT-02-O1306": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "b04ca3da613b8f714507b54479086738fb4d06fcb50bff0c8fc8e4c9c5b8fedc"
+  },
+  "SFT-02-O1307": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "c94ff4d80f5aad3c9507ea49831b20d30939a417b5e1ebf31c5a03035cfa9364"
+  },
+  "SFT-02-O1308": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "f3907b12a2ba77b33fd93f4cf7c0d67eef2fa3ed7f82208fee8725d4c347df56"
+  },
+  "SFT-02-O1309": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "ad60ad3b8181b5796d4a4b3c3dbc43758cbe649d84e4ab06ec4b44ca475bda44"
+  },
+  "SFT-02-O1310": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "d4248d72260941778fd3744c9a567d87205b61f1db570fe9d7dfc724e7ef9ad7"
+  },
+  "SFT-02-O1311": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "92e82f3b1f48d6de8adfd6514dc081dd16f3f6e4857a14aafbcb8668b10f759f"
+  },
+  "SFT-02-O1312": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "662a4d8683514f48f8c168522ebced1c7acf03eda2d6d48ced971e2435c369ae"
+  },
+  "SFT-02-O1313": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3190cb06490baca7b0649b15708913ae9fdacd1757ffbcfec2e0a738466faf72"
+  },
+  "SFT-02-O1314": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "9d6bbad86bf385df63b350bc8e68c1b871b232c2c181e4b66dcb25b746412ae5"
+  },
+  "SFT-02-O1315": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "2379c058edd1032bdc2618755d0686441ef2ec038b668325468eb658cb8a6237"
+  },
+  "SFT-02-O1316": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "353d22d234bb2323513ee90fb212a40b78492c721314e19369a18cecc239686c"
+  },
+  "SFT-02-O1317": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "b321240af51578eecf7bae8b542ce971b7854752061526889cc50419a37456e1"
+  },
+  "SFT-02-O1318": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "85e0f690181708be2dea58f0682ba87ff1cf09ef5fe7da3e1f41cedb9dfb6773"
+  },
+  "SFT-02-O1319": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "b2b61ec67e1c64521ceb3913bb476dc04b4776abb2e3e34afbd5aea09a762b73"
+  },
+  "SFT-02-O1320": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3b7faad9a361f12260143e6c43cc669445aa6403c74bed0a37b358cfd1268d32"
+  },
+  "SFT-02-O1321": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "049ed77fbc7916f8c90ca1494ca0c8c8a0d00e245476c7bba35c9cf6d20111ec"
+  },
+  "SFT-02-O1322": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "90f6ce6d71bf1baec7356f4bf7d8a6549c25aaf0780bf25511af3bd677c19d69"
+  },
+  "SFT-02-O1323": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "8edf9b899004a3f8bb0d2c4f26a459983df5c0272e686e023ca6ab12173d5418"
+  },
+  "SFT-02-O1324": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "bdc75bd33db4ac9f0ce61b2f6b6093ef780a746e86c9c1f769c71349a0069f9f"
+  },
+  "SFT-02-O1325": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "9837ae649a4d88dbe07d10222795a71495f1988bbf60626188001f10ad90da51"
+  },
+  "SFT-02-O1326": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "130ebcb65ca8d18bb35cc3612854125230c1158ae78e1a0c4594ceb78ce29f36"
+  },
+  "SFT-02-O1327": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "034e41d33b4aae4ca9a2085015154c0fe9282db9165d42fbc9861734cdf06b85"
+  },
+  "SFT-02-O1328": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "efbea3c30bc482d045abbc5e8ef8632e530da49715508bdec85c20ca0cffc273"
+  },
+  "SFT-02-O1329": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "8d66ae0918480eda39ab9b041f69ce6d429c495b87c2a09705ffc6b2043b2dbb"
+  },
+  "SFT-02-O1330": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "bb79ebfabdeeed20ae6625db5aecd8c0e38fb94de9a1a1543de215cc3182b598"
+  },
+  "SFT-01-O1401": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "74368fa3810714aea91f291ca75212587e13e2b52f1716d47a8105c98128b0f3"
+  },
+  "SFT-01-O1402": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "2b1150fb2f3cdaaa7ba866cf17190b58e9efb1158ab399fb3a72a8bd887374f6"
+  },
+  "SFT-01-O1403": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "e6cc3d3fef9e70cae44e2e92766a93410461655414c46e83cd87eacc89568b95"
+  },
+  "SFT-01-O1404": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "17448577007632a86255f9b07774eb871f7d086a77985561b0f078b06f01e971"
+  },
+  "SFT-01-O1405": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3e92492cdcd06d51f9501a4b87368efe3e811154f579d4ad94f4ef25fc237d93"
+  },
+  "SFT-06-O1401": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "e5b241142ad9c626c4176ceed7db80e5371ad09aff7c77a316143744f1f17260"
+  },
+  "SFT-06-O1402": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "8076737e20932bbb899dfcf811df546027f8f7ac85cd5cfe4efb08e314de7bf6"
+  },
+  "SFT-06-O1403": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "eab4e76b26f71a4828d8df6a7a8ef977f06b1bac1f6c253269884bc8a0ede3e9"
+  },
+  "SFT-06-O1404": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "0d9268c5721e66dbbda19330a50e6acecc223ac9b802fcb2077d9d36440a910d"
+  },
+  "SFT-06-O1405": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "79fe6e7475e0f1774632d7a0a4e047aedf262116cfd1ed556a20b45fd5d5ade6"
+  },
+  "SFT-06-O1406": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "1ead50f53d0087f7f28f2c6f7b4924be746507788356eabee0f99be034bbc395"
+  },
+  "SFT-06-O1407": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "c62fd5022b8aa240acb1f9a633bf2cb789603ee1b9ea4ab897812e3509a7b7f1"
+  },
+  "SFT-06-O1408": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "ea8cd4411e8bc04cce1628bcf25845b1cbbb2f8e4fbf6492c374dd77930d8636"
+  },
+  "SFT-06-O1409": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "65be9bb82682ea0f22ce031836819fec9ee82b7719ec7051e0b06c50c6142c58"
+  },
+  "SFT-06-O1410": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "4167bd8643661eba9569a33b3070e66292746efa6717c52dd3cb47f90ea7f2f8"
+  },
+  "SFT-06-O1411": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "43d3f2168f2048350db65fbc9dcd21b9ee6082dca04cdf59bf86aa6bd11d4493"
+  },
+  "SFT-06-O1412": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "500948fc5204cc3c73e9744b60dc64a79dc7161bc00ae013c84affe331a92caa"
+  },
+  "SFT-06-O1413": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "25d97539ef26626512b95e75224ad0dd4cb5e87481305b2fda3b37a1f313d5a8"
+  },
+  "SFT-06-O1414": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "cf844b78830d5b711bc6712531d9524a4a3f3d06274086392ae4c9e779d652b3"
+  },
+  "SFT-06-O1415": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "e16251dca801cffeb97d054e5f998b463c4be32e3a37f78f45117872ce6ca6ac"
+  },
+  "SFT-06-O1416": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "d6818599d67a4165cec63c4be42cdace94687d490e7e28b23c1d82cecf0fffd4"
+  },
+  "SFT-06-O1417": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "d90f3a9dcbb42cea6ffc1565d2f07aa3a84c3b5b111769b3a03a5ca5d19b0eca"
+  },
+  "SFT-06-O1418": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "9349bc30275bfb8fd9b7edc38a088711c9e09b4e647bd2d930391bb2d68404a0"
+  },
+  "SFT-06-O1419": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "d393c1c82b7178643a0d3052123a74d9688a1636e3e7db2ada3736f36f0e2551"
+  },
+  "SFT-06-O1420": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "562b36f95d17273108339ff64086c3fdabea2c68e15d1313e2ce5fe40543a71e"
+  },
+  "SFT-01-O1406": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "d85b090d6a19ce3229e3542d7bc1f008b7f808f1681f5b8759c6a53ce79e4e36"
+  },
+  "SFT-01-O1407": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "b23528aae5bd26f34b44941548b763789d315184669073bbeffaad4fc7036b70"
+  },
+  "SFT-01-O1408": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "2dc07a6ff74edb9f2af84acf96b9f6aa72db37bb751a95c7c087e118d9e7fe93"
+  },
+  "SFT-01-O1409": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "cf2bc898ff849ec9574e14b60ea3cd2ff93ea0804b56bff31f93d2667439c55b"
+  },
+  "SFT-01-O1410": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "ed4b877196298efcddf7dc155b2b547f3fc451de820cf9f239ae76360938cbd0"
+  },
+  "SFT-01-O1411": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "638fb8212e14145ea8cde4b82f11eaf5fce00fb43c876ac39bc997c4a6380dde"
+  },
+  "SFT-01-O1412": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "0db1f063c191ece81846aa7637f9c1891874e90125274b73ee46966ec0a70a39"
+  },
+  "SFT-01-O1413": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "49f1a6685619115e505468dae3355c65ec0770cc55a476223ed3009995ff1d14"
+  },
+  "SFT-01-O1414": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "c685479ab4d91536ec13298243805400a557f699689e652cabfd27ef9e5407a3"
+  },
+  "SFT-01-O1415": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "fcd990d8e22d799fc2ffa7fa8a5708b464ecd1af7cfe7b5d69ec71ebd05317c0"
+  },
+  "SFT-01-O1416": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "ba72622de980b860ad6f26e15089437f209676262988aaa88f6fdbf5b33c09c1"
+  },
+  "SFT-01-O1417": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "4b1ef327862ba0b0bfe9dbc7f56aa31feb724547a1b37457b6d7bca20f340bde"
+  },
+  "SFT-01-O1418": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "d495821e42da133f9867dbfb4db1563136b743b6ceff7ea6d17dfae1e76caaa2"
+  },
+  "SFT-01-O1419": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "1e52e484efa1b9b658ee788e4a8298ae67785afd984cc531e40817b0e88f27f2"
+  },
+  "SFT-01-O1420": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "5d0fabf6b561de17180f56f7b0a877fbff96456638fbd87d6e3af46fa987b241"
+  },
+  "SFT-01-O1421": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "c13808b723fda55e312b2bba8bafac47501114913ca81c7f4f71026b45c213c9"
+  },
+  "SFT-01-O1422": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "c91994011129e85a69a8574732ebe5111713c91756539b6472285991a59e0fe8"
+  },
+  "SFT-01-O1423": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "0b19816b0d2f14e120e68d03fe0c2934cc1843b29166aaaf2508cf6182b7c8e4"
+  },
+  "SFT-01-O1424": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "5510b2576ff7340022c9984ee3d15f355191863fec33da0a57ad48a9b04b7357"
+  },
+  "SFT-01-O1425": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "90819c98cee43069d859f5cb1c8af150169bf2c445743ea608f8f9213a35e1d9"
+  },
+  "SFT-01-O1426": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "aa11082c26ed751f3ab576d8722217cfdcd856b41b150d2da960602db3509a62"
+  },
+  "SFT-01-O1427": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "7c27c17231e8a87de44e902848b625c8347810f7742b0c0d40d9680f27a44aa3"
+  },
+  "SFT-01-O1428": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "ff257f9cf9af7da8fac945df92155f5e1869ce16c2c016f81fe3c8e08b9e9a44"
+  },
+  "SFT-01-O1429": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "4ea977acf155990f6e5f6889853cee949ba686f04285cf10d3e0e160e920caa8"
+  },
+  "SFT-01-O1430": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "aa552abdb479070cf41b7ee900467379838e9a99869263d68b926d35c10dbdc0"
+  },
+  "SFT-01-O1431": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3a4e62228f08bc49f088e6252e26abe60f814ad9bd1d45f44d77ab2e4afad96d"
+  },
+  "SFT-01-O1432": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "7e9234246a40787dc3bf76adffbe6a4a237aea8bb5d1a31f54f7bf917e5f7c48"
+  },
+  "SFT-01-O1433": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "922a2ca8aba367f8a321ce719f0a9579255a61c7ae7e2a77ecb99aa4624c022c"
+  },
+  "SFT-01-O1434": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "1faf57b2fd2e4e6ebdfb63da76fd9a6e7e4a48165ca6fec93a29980f0826f338"
+  },
+  "SFT-01-O1435": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "1a05b6aa6de269330c1bb77dc5d3e5b38612b02fa15e379829f01fa4b01f87f3"
+  },
+  "SFT-02-O1401": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "def5916a7542c88da9dd219db1d4c820f473b596b8873bc1838a77fa8fb7cb4a"
+  },
+  "SFT-02-O1402": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "1b92a399455b8a8758bd8147c42bec8c896dd42650aa7b2c464bc6766404ccf4"
+  },
+  "SFT-02-O1403": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "c2497750ca1f2f34eee44c4efb856c75dd4e37ade22accb6f915deb32dafcf1d"
+  },
+  "SFT-02-O1404": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "24d5982d8b3077699e3e16026ba2fd019396d9014e581b4babd22e052acfedcc"
+  },
+  "SFT-02-O1405": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "bc815ace1c8cd1debe1bec22468d260cf4f44dc36436508b9c069165b1f0461b"
+  },
+  "SFT-02-O1406": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "24db8aee67f56949aa01dda57d1c0d5258206224bddc9e180ee53ec771874cdc"
+  },
+  "SFT-02-O1407": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "35ecdfb8aa8459090dd27fc7ea7d07e0b7ff021c82707c3fe7668d6a84443c8d"
+  },
+  "SFT-02-O1408": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "f1120298066c5524377d600aca41dc68d2b805918e044ccec151fe3efb3fa60e"
+  },
+  "SFT-02-O1409": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "0f6f221a86be75840678a0f6b63c37a96e510bee1c426700256c75c7e0130f33"
+  },
+  "SFT-02-O1410": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "8a893917e1a7dae3e1b9bd268e3c71a99923e55f88e0406914503bffac3fcda2"
+  },
+  "SFT-02-O1411": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "e8f9594012990335e40b77795075ec542907fce986a39d55823906f5dfff8437"
+  },
+  "SFT-02-O1412": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "cead5a0a7825475b90269bb1fe3557884cc63facd4416a5535301db2a142dacd"
+  },
+  "SFT-02-O1413": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "f2b7609d5c16ebf6b1cf9217daaad597eb7b57df575625fc0a77d743cfa4efd8"
+  },
+  "SFT-02-O1414": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "806a793b5dbf723fea83c7efddba6d087c2664d49a28fe01a6c921cb5ea8c3d3"
+  },
+  "SFT-02-O1415": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "6a6cadb5f61484e8eb830a266b6e9a3a61a416edb16ab7d5779781eb963234d0"
+  },
+  "SFT-02-O1416": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "f3859c949ab9860dc4807df6ccfda5d836a10311a2acc74a404a3eb46f1c2628"
+  },
+  "SFT-02-O1417": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "14f1dca6170138b1efd4cfba797b7b60fa27b53bbec4507f03606b2dc9d37c3a"
+  },
+  "SFT-02-O1418": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "6d37734f133c62eac89a94f0f44ddf00c862dd2703fc7cfb70e4251d8cc0e361"
+  },
+  "SFT-02-O1419": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "0903d5de6c77aab4e8e446191e6d6617638edf30c9132a64a54dec3f90706005"
+  },
+  "SFT-02-O1420": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "bf18e0ca9549daca33d01cc5edbbc14f25e03822e07cf9e334390442826c3ffc"
+  },
+  "SFT-02-O1421": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "f59970b4aad5707b093e527fee3ac0a1d0bf606eb160f7baaa26cd011d0e1c30"
+  },
+  "SFT-02-O1422": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "59ebbe02f1bbfdac8a0a801c7a764058ca8410740689f8988c084979513b0c61"
+  },
+  "SFT-02-O1423": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "2dd9049cc8b7451c8b502d4e3a5bf8096e141279c73bb9dcae899c522be6814c"
+  },
+  "SFT-02-O1424": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "09793b4d45746f1e1871f934289b2795751040cf3d96a7e78e83e5a09d1ea9d8"
+  },
+  "SFT-02-O1425": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "91b94280098e465a4da9f7fde5777f00bc815fc3e7eee5c4f80652898cde2da7"
+  },
+  "SFT-02-O1426": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "2497c5df828db15bedd16d6c2e3b9395538bf73649bcf7b4ef4f25d03220fd43"
+  },
+  "SFT-02-O1427": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "d5fd51abb0bd51cc317d6ee4374094208ab1772c18574c3f1be4a2940baed711"
+  },
+  "SFT-02-O1428": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "16ff00bef3a3e62af46b183448dd76e056f01d92f4bc46c695c8ba5b947d2196"
+  },
+  "SFT-02-O1429": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "113ff5840371175b368309603f80711746cea914b51fbc343039fde60e5427fb"
+  },
+  "SFT-02-O1430": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "6301f47f2c9850e6e3487881842a90614f726fcfdfb7c95d138b461c4b791424"
+  },
+  "SFT-02-O1431": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "d54ffdf51563a1d744182a970b1693c93dd14cbaaf6ef745d11f49b446618db3"
+  },
+  "SFT-02-O1432": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "15b680ce7921200e88a06ad99885913eafc4947ecfe52f5ac934dc827df4c620"
+  },
+  "SFT-02-O1433": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "3dc3482bdc4fbcb1688e0d47c9bd48d921dacac40fe1298e63f4435acb99e801"
+  },
+  "SFT-02-O1434": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "b2907347791f8636c02ced45739588b81a887926b53e65d102f7bd4d9129cabb"
+  },
+  "SFT-02-O1435": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "2f59ecff12e22db4b4ca5f6983387957b74477554f488ff32306621922c04a44"
+  },
+  "SFT-02-O1436": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "1ee3f5777f557213bef80093d417cecff500d0fe12f8bdab44e77f6a16f99b3f"
+  },
+  "SFT-02-O1437": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "627530b8a410dca5d2b3780bafae6180c7eaa0b92a3c4a2ccda4db4cbfa1bd06"
+  },
+  "SFT-02-O1438": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "66e69c7d5930bccd9ee7631f662bc4a51f114edff144ceca567a0ec19d59be52"
+  },
+  "SFT-02-O1439": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "39fe83a1fcb841996bedd45087779fd86f46574b28f7fcb7a492b5f04303f31f"
+  },
+  "SFT-02-O1440": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "6c557b151091c636d9e4194f11c14b0467da52e404279ad0eb2df52e15b607ab"
+  },
+  "SFT-02-O1441": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "c91d196c789a9924d0a5e3d4cc81fd7ec3b0c8adb58aa043a98176ea480d52fc"
+  },
+  "SFT-02-O1442": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "78babc14bb9325ef2efcd723901080de051239e04e242df6ea77129d7b69da59"
+  },
+  "SFT-02-O1443": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "f43afce22c27b4d892df41d312f2c016b842d585d4854690f887fe49b40c84f9"
+  },
+  "SFT-02-O1444": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "31137752e3292a29a2f6be91fecee85dcacb41f9586636ece230d789775f1705"
+  },
+  "SFT-02-O1445": {
+    "issues": [],
+    "suggestions": [],
+    "require_another_tool_call_after_fixing": false,
+    "sha": "204a7b056b996a3c6b3a79cdcbcad7f9d33cab2fac1d8113486542587e9a7aba"
+  }
+}

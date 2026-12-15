@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O025",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Silvered House",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk",
+    "@sveltejs/kit"
+  ],
+  "repair_archetype": "kit_3_imports",
+  "broken_snippet_summary": "TS2307: Cannot find module '$lib/candidate/lensSpec25.ts' or its corresponding type declarations.",
+  "prompt": "User — My Silvered House study “Delta” needs its lens selector restored.\nimport { lensSpec } from \"$lib/candidate/lensSpec25.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(lensSpec.printKey)\nAssistant — What does TypeScript say about that import?\nUser — TS2307: Cannot find module '$lib/candidate/lensSpec25.ts' or its corresponding type declarations.\nExport lensSpec from the companion file, use the current Kit imports and let ?lens=mono make the print monochrome. Compose an estuary seen through fog. Let me compare three focal lengths with a native radio group. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The old alias cannot resolve the local lens specification. Use #lib/candidate and read the URL reactively through $app/state.\nDelta stages an estuary seen through fog against OKLCH paper. Drift overlapping ridgelines at distinct rates to suggest parallax.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses a vaulted right frame. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

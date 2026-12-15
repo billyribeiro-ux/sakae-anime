@@ -1,0 +1,18 @@
+{
+  "id": "SFT-08-O402",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Optics",
+  "brand": "Cristal Loft",
+  "collection": "transitions",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans",
+    "gsap"
+  ],
+  "prompt": "Design “Optics” for Cristal Loft. Design an optician’s light tests with four interactive variants. Use GSAP Flip to expand a selected work in place and collapse it on a second click. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Treat an optician’s light tests as physical plates that trade places with the primary exhibit. Measure each button before reflow and interpolate its inverse transform over 0.85 seconds with expo.out. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Revert the local GSAP context, sleeping the ticker only when empty."
+}

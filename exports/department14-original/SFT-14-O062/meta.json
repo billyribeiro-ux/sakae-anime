@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O062",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "brand": "Raster Room",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo"
+  ],
+  "repair_archetype": "strict_types",
+  "broken_snippet_summary": "TS2322: Type 'number' is not assignable to type 'string'.",
+  "prompt": "User — The Raster Room phase for “Orbit” needs a repair. Keep a necklace of luminous planets as the focal point of this offset print.\ntype Plate = { id: number; title: string };\nconst phase: Plate[] = [{ id: 0, title: \"A\" }, { id: 1, title: \"B\" }];\nconst selected: string = phase[0].id;\nAssistant — Can you share the first diagnostic or measurement?\nUser — TS2322: Type 'number' is not assignable to type 'string'.\nSupply a local Plate contract and key the controls by numeric id. No unsafe casts. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "IDs are numeric. Keep the selection numeric through the click and comparison.\nRaster Room frames a necklace of luminous planets through geometric bead sizes on a circular rail, with a 3s cubic-bezier(.45,0,.25,1) movement toward translateY(17px). The paper and ink share a scoped OKLCH mix.\n390×844 stacks the composition, 768×1024 widens the art and 1440×900 uses a right-hand object and a low caption. Reduced motion holds the still. The reported failure only covers the supplied probe.\nUnmount removes the CSS animation and native listeners with their elements."
+}

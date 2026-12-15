@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O273",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "brand": "Perla Museum",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader",
+    "gsap"
+  ],
+  "repair_archetype": "lifecycle_teardown",
+  "prompt": "User — My Perla Museum study “Frieze” needs its seating plan restored.\nconst distance = document.querySelector(\"canvas\");\ngsap.to(distance,{y:90,duration:3,repeat:-1});\nfunction dispose(){ distance.remove() }\nAssistant — What survives removal in your test?\nUser — distance tweens retained after removal=1\nOwn the drawing clock, stop it offscreen and when hidden, and clean up on removal. Keep the entrance in a reversible GSAP context. Compose a set of stone reliefs on a low plinth. Let me cycle between near, middle and distant views using native radio buttons. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "distance tweens retained after removal=1",
+  "think": "The global timeline still holds a tween on a detached canvas. Scope the entrance to a GSAP context and revert it during teardown.\nFrieze pairs a set of stone reliefs on a low plinth with scoped OKLCH colors. Reveal a raised edge with a translated silhouette under a grazing key light.\n390×844 overlays the caption, 768×1024 opens the margins and 1440×900 uses a centered caption. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners. Revert the scoped tween."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O442",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "swiss_editorial_print",
+  "title": "Freight",
+  "brand": "Freight Atelier",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo",
+    "three"
+  ],
+  "collection": "3d",
+  "prompt": "I want to see a field of primary-color containers under a gantry crane in motion. Title the piece “Freight” and use the art direction of “Cargo terminal”. Run the perspective camera along a closed arc-length path. Use a moving key light and real cast shadows. Include a keyboard-accessible “Plan view” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "Translate one suspended container across the stacks and couple the horizontal coordinate of the cable to it. Reserve the near lane for the moving load. Protect the header at 390×844 and use the wider stage for the image at 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Dispose the shared forms and pigments, the directional shadow map, the renderer and its context."
+}

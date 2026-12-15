@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O035",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Silvered Studio",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "strict_types",
+  "broken_snippet_summary": "TS2322: Type 'number | undefined' is not assignable to type 'number'.",
+  "prompt": "User — I reduced the problem in “Cut” at Silvered Studio to this fragment.\nexport interface Cue12 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue12[] = [{id:1,label:\"Sequence editor\",amount:0}];\nconst frame: number = rows.find(r=>r.id===1)?.amount;\nAssistant — Which error does strict type checking report first?\nUser — TS2322: Type 'number | undefined' is not assignable to type 'number'.\nDefine a strict cue contract in a companion module and key the visible list by ID. Compose an endless strip of exposed film. Let me set an in-point and prevent an out-point from passing it. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "Lookup can return undefined. Export Cue12 in the companion file and key the display by id.\nCut stages an endless strip of exposed film against OKLCH paper. Wrap a row of miniature landscapes along a sloping film rail. Spin three offset copies about a common axis.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a tipped print on the right. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

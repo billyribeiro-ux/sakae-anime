@@ -1,0 +1,17 @@
+{
+  "id": "SFT-09-O526",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "title": "Open Quarry",
+  "collection": "portals",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "Open Quarry Junction",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Make a three-view stone finder for Open Quarry, with independent scenes for Onyx, Basalt, Granite. The menu transforms the image using a rotating billboard. Keep all views accessible with a keyboard. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "A rotating billboard reveals a new drawing and caption on each choice. Key the artwork and copy only so the selected control keeps focus. A cubic curve with an early peak eases into slow alternating offsets across 28 pieces. Keep the 390×844 menu within thumb reach and set controls next to the work at 1440×900."
+}

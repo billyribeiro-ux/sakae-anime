@@ -1,0 +1,12 @@
+{
+  "id": "SFT-09-N016",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "gemini-neon",
+  "brand": "Stahl & Stein",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build an architectural practice showcase for Stahl & Stein featuring an @starting-style fullscreen blueprint grid menu (menu.architectural-blueprint) paired with an animated brass elevation section scanline. Use Svelte 5.61.0 runes + {@attach}, GSAP scanline datum motion, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and zero leaked RAFs.",
+  "think": "(a) Physical/Visual Metaphor: A Frankfurt architectural practice where a fullscreen brass-grid blueprint overlay opens smoothly over a live concrete elevation section drawing. (b) Kinematics & Math: Native CSS @starting-style drives the overlay fade while GSAP sweeps a calibrated datum scanline across the SVG elevation. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the header and blueprint stage with 44px controls; desktop frames a 100dvh 2-column spread; prefers-reduced-motion locks the scanline static. (d) Deterministic Teardown: {@attach} cleanup reverts GSAP context, clears globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker."
+}

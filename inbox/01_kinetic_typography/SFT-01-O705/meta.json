@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O705",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Slow Melt",
+  "collection": "playbills",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Slow Melt Editions",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Art direct a typographic concert bill for Slow Melt, ambient performance at Iceworks. Make the print feel like a rotating sign, at 90 beats per minute. Include a programme with the two pieces Winter light and Thaw in blue. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Use a rotating sign as the movement score. Three beats at 90 BPM define the alternate phase with half beat offsets. Design the fixed physical bill in SVG before stretching it between a portrait 390×844 sheet and a 1440×900 marquee. Pause animations for reduced motion and cancel on removal."
+}

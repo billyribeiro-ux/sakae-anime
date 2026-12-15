@@ -1,0 +1,17 @@
+{
+  "id": "SFT-07-O529",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Concertina",
+  "brand": "Concertina Apparatus",
+  "collection": "craft",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Design “Concertina” for Concertina Apparatus. Create a hands-on design tool. Design a pleated fan as a reusable vector pattern. Vary density, line width and foreground. Offer a local SVG download of the exact artwork. Include keyboard alternatives to gestures. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Concertina uses pleated cloth as the working medium. Vary the upper crest with cosine and return each rib to a shared center. Serialize the same stroke path and solid backdrop into a data URI. The working surface fades and scales into view on an asymmetric cubic easing curve. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave transitions and animation lifetimes to the owning DOM elements."
+}

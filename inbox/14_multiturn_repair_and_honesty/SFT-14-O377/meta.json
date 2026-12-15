@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O377",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "brand": "Nara Paper",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "@sveltejs/kit"
+  ],
+  "repair_archetype": "kit_3_imports",
+  "prompt": "User — Repair the Nara Paper grade memory. The piece is called “Snowfall”.\nimport { gradeSpec } from \"$lib/candidate/gradeSpec377.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(gradeSpec.printKey)\nAssistant — What does TypeScript say about that import?\nUser — TS2307: Cannot find module '$lib/candidate/gradeSpec377.ts' or its corresponding type declarations.\nExport gradeSpec from the companion file, use the current Kit imports and let ?grade=mono make the print monochrome. Compose a glowing paper lantern in drifting snow. Let me save a contrast setting, change it and restore the saved value. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "TS2307: Cannot find module '$lib/candidate/gradeSpec377.ts' or its corresponding type declarations.",
+  "think": "The old alias cannot resolve the local grade specification. Use #lib/candidate and read the URL reactively through $app/state.\nSnowfall pairs a glowing paper lantern in drifting snow with scoped OKLCH colors. Tie the lantern to a drifting suspension cord and layer the snow by velocity.\n390×844 overlays the caption, 768×1024 opens the margins and 1440×900 uses a full-bleed stage. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

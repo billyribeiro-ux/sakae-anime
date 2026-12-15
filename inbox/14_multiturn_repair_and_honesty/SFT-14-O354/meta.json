@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O354",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "kinetic_brutalism",
+  "brand": "Hammerhead Audio",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo"
+  ],
+  "repair_archetype": "rune_contract",
+  "prompt": "User — Repair the Hammerhead Audio color proof. The piece is called “Split”.\n<script>let chroma = $state.raw(0, {})</script>\nAssistant — Which compiler diagnostic comes first?\nUser — rune_invalid_arguments_length — `$state.raw` must be called with zero or one arguments\nReplace the broken declaration or binding with a supported reactive contract. Compose a torn ribbon of saw teeth. Let me change saturation and snap back to the source color. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "rune_invalid_arguments_length — `$state.raw` must be called with zero or one arguments",
+  "think": "Raw state also takes one initial value. Keep chroma writable and compute the rendering response separately.\nSplit pairs a torn ribbon of saw teeth with scoped OKLCH colors. Pin a row of triangles to each edge and sweep the depth of the bite.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a tilted print. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

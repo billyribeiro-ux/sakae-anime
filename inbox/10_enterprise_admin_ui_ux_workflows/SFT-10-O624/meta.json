@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O624",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Toadstool",
+  "brand": "Toadstool Outpost",
+  "collection": "fieldnotes",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader"
+  ],
+  "prompt": "Design “Toadstool” for Toadstool Outpost. Build a field identification viewer for a stylized toadstool. Move a sighting ring among the parts. Include a hide and reveal study mode. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Toadstool is an interactive natural history plate about fruiting body. Fan the gill lines beneath a spotted arch. Anchor each annotation to its own point and hide the reading during recall. Ease in the illustration with a gentle cubic rise. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave transitions and animation lifetimes to the owning DOM elements."
+}

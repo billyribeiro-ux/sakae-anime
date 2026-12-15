@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O923",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Light Loft",
+  "brand": "Light Loft Midway",
+  "collection": "arcade",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/inter"
+  ],
+  "prompt": "Build Light Loft for the Midnight Fair. Solve the six-switch theatre lamps puzzle. Light every pair and allow undo. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Light Loft takes the form of a theatre lamps exhibit. Construct a solvable bit pattern by undoing three paired changes from the all-on goal. Apply the same operation to reverse moves. Enter via translateY(-55px) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.6fr 1fr columns at 1440×900."
+}

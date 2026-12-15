@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O922",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Passbook",
+  "brand": "Passbook Pavilion",
+  "collection": "tickets",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/inter"
+  ],
+  "prompt": "Build Passbook for the Midnight Fair. Build a remittance envelope from four voucher values, remove the last and seal it. Respect a 30-token limit. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Passbook takes the form of a carnival credit exhibit. Stack vouchers with reduced overlap as the total increases and translate the envelope flap into place. Enter via translateY(-55px) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.6fr 1fr columns at 1440×900."
+}

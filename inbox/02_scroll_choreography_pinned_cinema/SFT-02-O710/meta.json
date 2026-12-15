@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O710",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "title": "Blown Bowl",
+  "collection": "workshops",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Blown Bowl Makers",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Invent a scroll assembly workshop on glass blowing titled Blown Bowl. Use three named steps, Gather, Expansion and Lip. Raise the finishing layer and add a button for direct progression. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Treat the glass blowing drawing as a pair of transparent overlays. Close a 17 degree gap with the cubic smoothstep polynomial. The master and finishing pass oppose one another until registration. Keep each layer legible in the 390×844 sheet and reframe the studio for 1440×900."
+}

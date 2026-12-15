@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O414",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "First frost",
+  "brand": "Keiko & Co",
+  "collection": "enterprise",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Design “First frost” for Keiko & Co. Present a linked plan of Ginkgo, Maple, Birch, Chestnut, Cedar. Let operators inspect, complete and reopen any station while preserving a visual indication of progress. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Think of the Plant care display as a signal passing from point to point. Reveal a pathLength of one, then switch radii to localize the chosen point. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave transitions and animation lifetimes to the owning DOM elements."
+}

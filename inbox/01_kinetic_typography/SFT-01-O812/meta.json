@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O812",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Merge",
+  "collection": "dispatches",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "brand": "Merge Telegraph",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo"
+  ],
+  "prompt": "Create a motion dispatch for the future street studio about “Streets become a plaza”. Set Merge in an animated sign, include an explanatory diagram and allow readers to reveal the dispatch. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Individual moving sign leaves echo street studio hardware. Phase every character by 180 ms, with an eased move to a half-cycle hold. Give the headline its own 390×844 row and pair text and illustration beneath or above it at 1440×900."
+}

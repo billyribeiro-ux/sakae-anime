@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O1115",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Night Bus",
+  "brand": "Night Bus Shuffle Works",
+  "collection": "sorting",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Build Night Bus for the sorting collection. Arrange Hill, Park, Arcade, Wharf for the city loop. Tap to promote a step, flip order and reset. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Night Bus takes the form of a city loop exhibit. Each object has a stable identity and a separate passing rank. Capture the displacement with Svelte FLIP, then interpolate to zero via quintic easing. Enter via rotateY(50deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.47fr 1fr columns at 1440×900."
+}

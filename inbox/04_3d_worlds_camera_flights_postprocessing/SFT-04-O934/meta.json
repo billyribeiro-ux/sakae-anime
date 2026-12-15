@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O934",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "title": "Balloon pup",
+  "brand": "Balloonpup Fairground Editions",
+  "collection": "souvenirs",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "kinetic_brutalism",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/syne",
+    "three"
+  ],
+  "prompt": "Imagine a purple balloon puppy standing on four rounded paws for our fair. Title it “Balloon pup” and caption it “Twist toy”. Add a “Turn piece” switch. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Join inflated capsule segments at rounded knots. Let the long balloon ears and the muzzle follow a curious head tilt. Stack the controls and stage within 390×844 and use a split between typography and art at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N007",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "japanese_wabi_sabi",
+  "teacher_model": "gemini-neon",
+  "brand": "Shigaraki Kiln",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis"],
+  "prompt": "Build a Japanese wabi-sabi wood-fired stoneware archive for Shigaraki Kiln featuring scroll-scrubbed inner-image parallax apertures (scroll.scrub-image-inner-parallax) where ceramic plates glide inside clipped timber-proportioned frames. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker + Lenis + ScrollTrigger sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: A quiet Shiga anagama pottery archive where raw washi paper frames hold wood-fired stoneware apertures that glide in gentle counter-parallax as the reader scrolls. (b) Kinematics & Math: One gsap.ticker loop drives Lenis and ScrollTrigger; each clipped frame scrubs its interior stoneware plate from yPercent -16% to +16% while easing scale from 1.22 to 1.06. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the hero and apertures with 44px kanji tabs; desktop locks a 100dvh 2-column atelier spread; prefers-reduced-motion removes transforms for still contemplation. (d) Deterministic Teardown: {@attach} cleanup removes gsap.ticker, reverts GSAP context, kills and disables ScrollTrigger with syncInterval disabled, destroys Lenis, and sleeps gsap.ticker."
+}

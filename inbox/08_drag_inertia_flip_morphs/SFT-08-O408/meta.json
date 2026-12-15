@@ -1,0 +1,18 @@
+{
+  "id": "SFT-08-O408",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Trajectories",
+  "brand": "Orbit Yard",
+  "collection": "transitions",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono",
+    "@sveltejs/kit"
+  ],
+  "prompt": "Design “Trajectories” for Orbit Yard. Design a bank of path diagrams with four interactive variants. Use native shared-element View Transitions, SvelteKit shallow routing and the orbit query for shareable state. Keep back navigation useful. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Treat a bank of path diagrams as physical plates that trade places with the primary exhibit. Carry each plate’s transition name across the thumbnail and display. Resolve the URL and a rendering tick before measuring the end position. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave snapshot cleanup to the browser and bypass animation for reduced motion."
+}

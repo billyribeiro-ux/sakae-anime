@@ -1,0 +1,19 @@
+{
+  "id": "SFT-10-O402",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Daily output",
+  "brand": "Minoa Mill",
+  "collection": "enterprise",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader",
+    "d3-shape",
+    "d3-scale"
+  ],
+  "prompt": "Design “Daily output” for Minoa Mill. Let a manager compare finished cloth from Twill, Crepe, Canvas, Poplin. Select a source, switch the observation window and show last reading, mean and peak. Draw an original D3 graph. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Use a recording needle to trace finished cloth for the selected channel. D3 maps the sample index and value into chart space with curveStepAfter. Animate the path by one normalized stroke length. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave transitions and animation lifetimes to the owning DOM elements."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O149",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Apogee Index",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "lifecycle_teardown",
+  "broken_snippet_summary": "drawLens after dispose, one simulated frame: 1 fired and 1 pending",
+  "prompt": "User — My Apogee Index study “Weave” needs its lens selector restored.\nlet id; function drawLens(){ id=requestAnimationFrame(drawLens) }\ndrawLens();\nfunction dispose(){cancelAnimationFrame(id+1)}\nAssistant — What survives removal in your test?\nUser — drawLens after dispose, one simulated frame: 1 fired and 1 pending\nOwn the drawing clock, stop it offscreen and when hidden, and clean up on removal. Compose a woven knot on a torus. Let me compare three focal lengths with a native radio group. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The disposer cancels a different frame ID. Let the attachment own a single pending frame.\nWeave stages a woven knot on a torus against OKLCH paper. Project a parametric knot and shade the front crossings by depth. Spin three offset copies about a common axis.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a tipped print on the right. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O065",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Silvered Room",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "svelte_5_migration",
+  "broken_snippet_summary": "legacy_reactive_statement_invalid — `$:` is not allowed in runes mode, use `$derived` or `$effect` instead",
+  "prompt": "User — My Silvered Room study “Pivot” needs its collection desk restored.\n<script>import { writable } from \"svelte/store\"; const selected = writable(0); let heading = $state(\"Pivot\"); $: print = $selected;</script><slot/>{print}\nAssistant — What does the Svelte compiler report?\nUser — legacy_reactive_statement_invalid — `$:` is not allowed in runes mode, use `$derived` or `$effect` instead\nComplete the migration. Accept a heading and optional byline snippet with a fallback. Compose a rippling screen of split discs. Let me sort three pieces and preserve the active selection by identifier. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "Subscribing to a store does not make a reactive statement legal in runes mode. Keep the control state local and derive the response.\nPivot stages a rippling screen of split discs against OKLCH paper. Rotate paired semicircles with a delay based on grid coordinates. Crop three separate time samples into vertical panels.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses a wide plate under the title. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

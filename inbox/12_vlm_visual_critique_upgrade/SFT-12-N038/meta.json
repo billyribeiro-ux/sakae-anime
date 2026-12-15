@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N038",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T3",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "gemini-neon",
+  "brand": "AlgaeFlow Bergen",
+  "requires_webgl": true,
+  "libraries": ["svelte", "ogl", "gsap"],
+  "visual_defects_diagnosed": [
+    "Undersized 42% boxed WebGL bioreactor viewport failing >=60% canvas coverage",
+    "Unreadable raw white biomass telemetry laid directly over bright green fluid waves without a dark scrim",
+    "Continuous fluid oscillation jitter under prefers-reduced-motion: reduce and missing CSS poster fallback"
+  ],
+  "prompt": "Audit the rendered screenshot of AlgaeFlow Bergen's phototrophic bioreactor canopy. Diagnose the 42% boxed WebGL canvas, unscrimmed biomass telemetry colliding with bright green shader waves, missing poster fallback, and unthrottled motion under prefers-reduced-motion. Rebuild it in Svelte 5.61.0 using OGL with a full-field phototrophic fluid wave shader, high-contrast scrimmed OKLCH HUD, Fraunces italic taxonomy + JetBrains Mono tabular biomass metrics, interactive culture switcher, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44x44px tap targets, single-frame reduced-motion lock, and full WebGL teardown.",
+  "think": "(a) Visual Diagnosis: The prior bioreactor UI confines its WebGL fluid to 42% of the frame, overlays unscrimmed white numbers onto bright chlorophyll highlights, omits a poster fallback, and ignores reduced-motion preferences. (b) Metaphor & OKLCH/Typography Upgrade: Expand the shader into a full-aperture OGL bioreactor column on deep marine green (oklch(0.12 0.022 162)) with a 90%-opacity lower scrim, Fraunces italic Latin strain names, and tabular biomass readouts. (c) Responsive & Reduced-Motion Architecture: Mobile-first 82px culture buttons stack cleanly at 390x844 and expand to 3 columns at 768px and split HUD bar at 1200px+ with 0px overflow; prefers-reduced-motion renders a single static fluid frame with zero active RAFs. (d) Deterministic Teardown: Attachment cleanup cancels RAF, disconnects ResizeObserver, deletes OGL geometry/program, invokes WEBGL_lose_context, removes pointer listeners, reverts GSAP, and sleeps gsap.ticker."
+}

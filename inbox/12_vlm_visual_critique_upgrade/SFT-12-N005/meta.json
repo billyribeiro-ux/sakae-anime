@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N005",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T3",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "gemini-neon",
+  "brand": "Speculum Optics",
+  "requires_webgl": true,
+  "libraries": ["svelte", "ogl", "gsap"],
+  "visual_defects_diagnosed": [
+    "Undersized 42% boxed WebGL canvas wasting viewport real estate and failing the >=60% host coverage gate",
+    "Unreadable raw white lens telemetry floating directly over specular chrome shader highlights without a dark scrim",
+    "Missing CSS metallic poster fallback and jarring continuous shader oscillation under prefers-reduced-motion: reduce"
+  ],
+  "prompt": "Audit the rendered screenshot of Speculum Optics' anamorphic lens calibration lab. Diagnose the tiny 42% boxed WebGL canvas, unreadable telemetry HUD floating over bright specular highlights without a scrim, missing poster fallback, and unthrottled motion under prefers-reduced-motion. Rebuild it in Svelte 5.61.0 using OGL with a custom liquid-chrome Fresnel dispersion fragment shader covering 100% of a prominent hero optical bench, high-contrast scrimmed OKLCH HUD, interactive lens calibration switcher, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44x44px tap targets, single-frame reduced-motion lock, and full GPU/RAF teardown.",
+  "think": "(a) Visual Diagnosis: The prior WebGL surface occupies only 42% of its stage, telemetry text washes out against bright metallic reflections, there is no poster fallback, and reduced-motion users experience continuous shader motion. (b) Metaphor & OKLCH/Typography Upgrade: Re-architect the lab as a full-aperture liquid-chrome optical bench in OGL with a custom FBM normal-mapped Fresnel dispersion shader, deep darkroom graphite ground (oklch(0.11 0.012 255)), glacial cyan calibration accents (oklch(0.84 0.08 225)), Space Grotesk display type, and a graded dark scrim guaranteeing >10:1 telemetry contrast. (c) Responsive & Reduced-Motion Architecture: Mobile-first single-column selector at 390x844 expands to a 3-column calibration bar at 768px and split HUD bar at 1200px+ with 0px overflow and >=44px targets; prefers-reduced-motion renders one crisp static optical frame with zero active RAFs. (d) Deterministic Teardown: Attachment cleanup cancels RAF, disconnects ResizeObserver, removes OGL geometry/program, calls WEBGL_lose_context, removes pointer listeners, and reverts the GSAP context."
+}

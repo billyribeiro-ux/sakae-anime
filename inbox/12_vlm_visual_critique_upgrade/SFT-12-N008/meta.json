@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N008",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T3",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "gemini-neon",
+  "brand": "Herbarium Verdigris",
+  "requires_webgl": true,
+  "libraries": ["svelte", "ogl", "gsap"],
+  "visual_defects_diagnosed": [
+    "Tiny floating 38% WebGL widget boxed off to the corner instead of a full-bleed botanical cellular stage",
+    "Unreadable dark-green Latin binomial specimen labels overlaid on un-scrimmed chlorophyll shader noise",
+    "Jarring continuous domain-warp jitter under prefers-reduced-motion: reduce with no CSS botanical poster fallback"
+  ],
+  "prompt": "Audit the rendered screenshot of Herbarium Verdigris's alpine bryophyte observatory. Diagnose the undersized 38% corner WebGL widget, illegible dark-green Latin labels over shader noise, missing poster fallback, and unthrottled motion under prefers-reduced-motion. Rebuild it in Svelte 5.61.0 using OGL with a full-bleed organic venation fluid fragment shader, high-contrast scrimmed OKLCH botanical palette, Fraunces Variable + JetBrains Mono specimen taxonomy, interactive slide selector, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44x44px tap targets, single-frame reduced-motion lock, and full WebGL teardown.",
+  "think": "(a) Visual Diagnosis: The original observatory traps its WebGL fluid inside a 38% widget, lays low-contrast green text over busy shader ridges, omits a poster fallback, and ignores prefers-reduced-motion. (b) Metaphor & OKLCH/Typography Upgrade: Expand the shader into a full-aperture botanical microscope stage in OGL with domain-warped cellular venation, deep forest ground (oklch(0.14 0.022 158)), cream specimen ink (oklch(0.95 0.018 112)), sage telemetry (oklch(0.79 0.075 138)), Fraunces italic binomials, and a protective vertical scrim. (c) Responsive & Reduced-Motion Architecture: Mobile-first single-column specimen slides at 390x844 scale to 3 columns at 768px+ with >=82px touch height and 0px overflow; prefers-reduced-motion renders a single static cellular frame with zero active RAFs. (d) Deterministic Teardown: Attachment cleanup cancels RAF, disconnects ResizeObserver, removes OGL geometry/program, invokes WEBGL_lose_context, removes pointermove listeners, and reverts GSAP."
+}

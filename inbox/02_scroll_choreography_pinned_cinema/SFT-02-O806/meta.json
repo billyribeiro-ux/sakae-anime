@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O806",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T3",
+  "title": "Last Cinema",
+  "collection": "orbits",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Last Cinema Projections",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Build a scroll-controlled camera for Last Cinema, a conceptual skyline screen. Render a solid orthographic model with visible tops and differently lit sides. Include the views Entrances, Seats and Screen with direct navigation. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Stage a tabletop skyline screen in an orthographic camera sweep. Compose sine and cosine projections, depth-sort the blocks and fit their projected bounds with margin. Lift the pitch on a half sine during the 2.5 radian orbit. Shift from a 390×844 stacked exhibit to a 1440×900 presentation."
+}

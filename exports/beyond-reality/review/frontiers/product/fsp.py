@@ -1,0 +1,3 @@
+from fix import *
+fix(8,1210,'main{background:#326632;--ink:#ffefac;--paper:#31552d;--key:#ffdfa2;--on:#193429}figure{border:13px double #ffdf76;border-radius:12px}h1{font-size:clamp(59px,7vw,90px)}', [('<path d="M405','{#each Array(5) as _,j(j)}<path transform="translate({77+j*108} 201)" d="M0 60V124" stroke="#825330" stroke-width="7"/><path transform="translate({77+j*108} 201)" d="M0 -68 45 94H-45Z" fill={j%2?"#215935":"#194330"}/>{/each}<path d="M405')])
+fix(8,1224,'main{background:#203944}figure{border:11px solid #c78243;border-radius:0}',[('fill="#4b5618"','fill="#44383b"/>{#each Array(9) as _,i(i)}<path d="M41 {50+i*53}H561" stroke={i%2?"#91724d":"#bf9567"} stroke-width="41"/>{/each}<path d="M160 110H472V424H160Z" fill="#526a26"')])

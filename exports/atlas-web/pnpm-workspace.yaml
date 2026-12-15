@@ -1,0 +1,6 @@
+allowBuilds:
+  "@vgpu/adapter-node": set this to true or false
+  webgpu: set this to true or false
+minimumReleaseAgeExclude:
+  - playwright-core@1.66.0
+  - ultra-text@1.5.0

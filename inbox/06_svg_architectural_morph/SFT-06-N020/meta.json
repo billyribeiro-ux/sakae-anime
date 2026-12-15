@@ -1,0 +1,12 @@
+{
+  "id": "SFT-06-N020",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "visual_world": "iridescent_chromatic_light",
+  "teacher_model": "gemini-neon",
+  "brand": "Fresnel Pavillon",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build an iridescent chromatic light optical bench showcase for Fresnel Pavillon featuring a Spectral Dispersion Ray Diagram. Use GSAP DrawSVGPlugin to reveal the collimated white incident beam and five refracted spectral wavelength rays (650nm Red through 420nm Violet), MorphSVGPlugin to morph the dispersing prism medium and exit refraction fan across Crown Glass BK7, Dense Flint SF11, and Synthetic Diamond optical cuts, and MotionPathPlugin to sweep chromatic photon pulses continuously through the prism. Enforce Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, zero CLS across 390x844, 768x1024, and 1440x900, >=44px tap targets, hover-capable pointer guards, settled prefers-reduced-motion support, and deterministic RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A dark optical-pavilion dispersion bench where a collimated white light ray strikes a faceted glass prism and fans into five luminous OKLCH spectral bands governed by Cauchy dispersion. (b) Kinematics & Math: GSAP DrawSVGPlugin sweeps the incident white beam and five exit rays on mount; selecting an optical glass medium runs MorphSVGPlugin on the prism triangle and all five refracted ray paths to reflect increasing Abbe dispersion angles while MotionPathPlugin continuously streams chromatic photon beads along the red, green, and violet rays. (c) Responsive 390->768->1440 + reduced-motion: Fixed 60px topbar with layout containment, responsive 1-to-2 column split at 1024px, fixed 780/480 aspect-ratio SVG stage preventing CLS, and instant settled SVG attributes under prefers-reduced-motion. (d) Deterministic Teardown: {@attach} cleanup removes event listeners, kills photon tweens, reverts gsap.context(), clears gsap.globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker immediately and via queueMicrotask."
+}

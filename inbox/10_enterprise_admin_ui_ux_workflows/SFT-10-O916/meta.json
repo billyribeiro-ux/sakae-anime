@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O916",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Polar Post",
+  "brand": "Polar Post Pavilion",
+  "collection": "tickets",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Build Polar Post for the Midnight Fair. Stamp a local ice pass with six stops. Track stamps, allow undo before redemption and issue the next booklet. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Polar Post takes the form of a ice pass exhibit. Align a dedicated seal with each stop, retaining visit order to reverse the last impression. Enter via translateX(-32px) scale(.85) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.45fr 1fr columns at 1440×900."
+}

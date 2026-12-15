@@ -1,0 +1,17 @@
+{
+  "id": "SFT-09-O905",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "title": "Disco Fruit",
+  "collection": "backstage",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "brand": "Disco Fruit at Nightfall",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Build a tiny backstage theatre for Disco Fruit. Invite players to move between Cut, Spin, Pour. Illustrate the three acts: A mirror ball orange. Eight bright wedges. A glass of light. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Cut a paper theatre with a keyed reveal through inset(99% 0 0 0). Move the hero toward rotate(49deg) independently. Shift from one column at 390×844 to a 1440×900 theatre grid. Native buttons expose selected state. Keyed CSS animations need no event listeners and stay off for reduced motion."
+}

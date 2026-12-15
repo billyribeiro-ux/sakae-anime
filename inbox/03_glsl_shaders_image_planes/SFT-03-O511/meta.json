@@ -1,0 +1,17 @@
+{
+  "id": "SFT-03-O511",
+  "department": "03_glsl_shaders_image_planes",
+  "collection": "lenses",
+  "title": "Flare",
+  "brand": "Flare Woodcut",
+  "tier": "T3",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Create “Flare” in Svelte 5.61.0. Build an interactive print of a solar exposure with an optical focus slider driving the shader. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Let a solar exposure emerge like an image developing on paper. Focus changes both the phase and spatial scale. Normalize the coordinates by the short edge, add screen-space grain and halt time at rest. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

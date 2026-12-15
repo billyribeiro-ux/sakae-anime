@@ -1,0 +1,19 @@
+{
+  "id": "SFT-01-O1234",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Blue Hour",
+  "collection": "foundry",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Blue Hour Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "gsap",
+    "gsap/ScrambleTextPlugin"
+  ],
+  "prompt": "Create an animated foundry proof called Blue Hour. Mechanically decode night into light using GSAP ScrambleText, with a toggle for negative film. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "The metal proof shifts beneath the word as isolated symbols settle into a legible second state. Use skewX(-16deg) and a sinusoidal reveal in 390×844 and 1440×900 arrangements. Pin both strings in the accessible label."
+}

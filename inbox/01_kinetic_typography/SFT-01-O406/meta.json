@@ -1,0 +1,18 @@
+{
+  "id": "SFT-01-O406",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Angle",
+  "collection": "type",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "Angle Atelier",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans",
+    "gsap"
+  ],
+  "prompt": "Create a kinetic specimen for Angle Atelier with “ANGLE” as the hero and “Drawn out of stone” as its caption. A moving pin pulls an embossed stack of letters into a single ink impression. Keep the word near the bottom like a lintel, with one brass plane catching the light above it. Give it a replay action and retain readable copy when motion is reduced. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "A moving pin pulls an embossed stack of letters into a single ink impression. Stack sixteen outlines, offset each from its neighbour by 1.2% on x and −4% on y, then rotate about the baseline. Scale the word to the narrower limit of width and height from 390×844 to 1440×900. Keep a static composition for reduced motion and revert the scoped context on replay and removal."
+}

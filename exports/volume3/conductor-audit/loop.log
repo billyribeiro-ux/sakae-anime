@@ -1,0 +1,35 @@
+time, position, frames, visibility, paused 1683.3020000000001,1.68,102,visible,false
+time, position, frames, visibility, paused 3699.902,3.7,223,visible,false
+time, position, frames, visibility, paused 5716.502,5.72,344,visible,false
+time, position, frames, visibility, paused 7733.102,7.73,465,visible,false
+time, position, frames, visibility, paused 9749.702,9.75,586,visible,false
+time, position, frames, visibility, paused 11766.202,11.77,707,visible,false
+time, position, frames, visibility, paused 13782.802,13.78,828,visible,false
+time, position, frames, visibility, paused 15799.402,15.8,949,visible,false
+time, position, frames, visibility, paused 17816.001999999997,17.82,1070,visible,false
+time, position, frames, visibility, paused 19832.602,19.83,1191,visible,false
+time, position, frames, visibility, paused 21849.201999999997,21.85,1312,visible,false
+time, position, frames, visibility, paused 23865.802,23.87,1433,visible,false
+time, position, frames, visibility, paused 25882.402,25.88,1554,visible,false
+time, position, frames, visibility, paused 27899.001999999997,27.9,1675,visible,false
+time, position, frames, visibility, paused 29915.501999999997,29.92,1796,visible,false
+time, position, frames, visibility, paused 31932.102,31.93,1917,visible,false
+time, position, frames, visibility, paused 33948.702000000005,33.95,2038,visible,false
+time, position, frames, visibility, paused 35965.302,35.97,2159,visible,false
+time, position, frames, visibility, paused 37981.902,37.98,2280,visible,false
+time, position, frames, visibility, paused 39998.502,40,2401,visible,false
+time, position, frames, visibility, paused 42015.002,42.02,2522,visible,false
+{
+  result: {
+    wallTime: 44015.002,
+    position: 44,
+    now: 0.02,
+    frames: 2642,
+    p50: 16.69999999999709,
+    p95: 16.700000000004366,
+    p99: 16.80000000000291,
+    max: 16.80000000000291,
+    above25ms: 0
+  },
+  errors: []
+}

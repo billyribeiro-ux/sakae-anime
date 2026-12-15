@@ -1,0 +1,17 @@
+{
+  "id": "SFT-09-O1263",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "collection": "collages",
+  "title": "Cavern",
+  "brand": "Cavern Studio",
+  "tier": "T2",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans"
+  ],
+  "prompt": "Create “Cavern” in Svelte 5.61.0. Design a moving art edition. A tiny climber looks down through a limestone opening. A button must open and close the print. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "A tiny climber looks down through a limestone opening. Place an original vector image behind two apertures. Animate the clipping path with an asymmetric cubic curve, then extend the typed radial mask to expose the corners. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

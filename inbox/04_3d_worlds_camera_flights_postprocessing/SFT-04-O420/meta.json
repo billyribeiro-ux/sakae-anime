@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O420",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "architectural_concrete_brass",
+  "title": "Flume",
+  "brand": "Flume Atelier",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans",
+    "three"
+  ],
+  "collection": "3d",
+  "prompt": "Our Flume Atelier exhibit needs a moving plate titled “Flume”. It should evoke a stepped flume of ribbed brass pipes. Carry tube sections along centripetal Catmull–Rom splines and animate their relative windings. Include a keyboard-accessible “Unwind” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "Fold the overall course around a shallow bend and inset a faster four-lobe corrugation. Look down over its edge from an oblique camera. Protect the header at 390×844 and use the wider stage for the image at 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Free the tube geometries and their materials, then dispose the renderer and release the context."
+}

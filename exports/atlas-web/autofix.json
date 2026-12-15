@@ -1,0 +1,147 @@
+{
+ "src/lib/Gallery.svelte": {
+  "sig": "432991247588fd108fa1f4d5b7018a1ec3320ed533f601604b06e4d146a04ab0",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "src/routes/+page.svelte": {
+  "sig": "4af95dc4a11a70780d81e85296c3a02a65a01e4d01165367da354c1b316e5308",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"open\" on the `div` element, e.g. `class={['switcher', { open }]}`.",
+    "The usage of `bind:this` can often be replaced with an easier to read `action` or even better an `attachment`. Consider using the latter if possible."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/racing/Page.svelte": {
+  "sig": "c9e8eb7d48abca10b66c02f1d0199c9e29db4088b7b5abadf8c4d752c3fee7b1",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"right\", \"boxed\" on the `div` element, e.g. `class={['race', { right: s.variant%3===1, boxed: s.variant%3===2 }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/field/Page.svelte": {
+  "sig": "ccf84f67d1985f2d46c865729e391f090cb6de86d0d741b4cef4a90485c5f0fc",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"long\", \"flip\", \"middle\" on the `div` element, e.g. `class={[`field ${s.group}`, { long: Math.max(...words.map(word=>word.length))>=7, flip: v%2===1, middle: v%3===2 }]}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"playing\" on the `div` element, e.g. `class={['levels', { playing }]}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"rounded\" on the `div` element, e.g. `class={['piece', { rounded: v%3===1 }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/object/Page.svelte": {
+  "sig": "0ada0d9de3b81204e5dc86af192de520bafeeb8b6232bb4b9befa8ea6244dec3",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"reverse\", \"narrow\", \"feature\" on the `article` element, e.g. `class={[g, { reverse: v%2===1, narrow: v%3===2, feature: story }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/culture/Flora.svelte": {
+  "sig": "a7a29795f13b735259f4446c5a41407a9447c0500f3485673659257294325f7e",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"rect\", \"round\", \"mirror\" on the `div` element, e.g. `class={['press', { rect: v%3===1, round: v%3===2, mirror: v%2===1 }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/culture/Sound.svelte": {
+  "sig": "8f1240b57375cef15209e7bf457f2fa5ed3f92aea2c2318432fe69cd5dd99211",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"flip\", \"cut\", \"reverse\" on the `div` element, e.g. `class={['poster', { flip: v%2===1, cut: v%3===0, reverse: v%4===2 }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/culture/Page.svelte": {
+  "sig": "aa4dc20acbd8de88650b39dc73f32621ab64da6a454042967b1767833b966e0b",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "src/lib/culture/City.svelte": {
+  "sig": "992ef66be26087a2f078b53c503117eb65d11c79cd71fdf74f8c6b63d29bb4e4",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"centre\", \"right\", \"italic\" on the `div` element, e.g. `class={['journal', { centre: v%3===1, right: v%3===2, italic: v%2===0 }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/culture/Flight.svelte": {
+  "sig": "397780f576597e2a92a10b6358700e768c21d7ab494320b2469aeb83e4c403fa",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"switch\", \"window\" on the `div` element, e.g. `class={['pass', { switch: v%2===1, window: v%3===0 }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/culture/Dining.svelte": {
+  "sig": "e21118dae792c511edd65d8f0a4e07c78fa19c8f691c4bea14e291f51dcad6e8",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"inverse\", \"arched\", \"inset\" on the `div` element, e.g. `class={['book', { inverse: v%3===1, arched: v%2===0, inset: v%3===2 }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/encore/Page.svelte": {
+  "sig": "433ceebe6464b50af9a02dcf2de2830dd4027752e18c3fa81131fcc5c873341b",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"inverse\", \"detail\" on the `div` element, e.g. `class={['edition l'+layout+' f'+face, { inverse: i%2===1, detail: story }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/encore/Study.svelte": {
+  "sig": "15f81bdd9bef7be84a58508035c460209fc166f11cd512f0871cd75a9647b9da",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "src/lib/encore/Studio.svelte": {
+  "sig": "3dd10e0e07dccbdbe5be9078acc3000a36721aac0e5cf835b0ec2e95137d9753",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "src/lib/encore/Beat.svelte": {
+  "sig": "714e3813c4aa164ace9c57d98653532367826bcbf30ceabf37183e90180e1baf",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"hit\" on the `button` element, e.g. `class={{ hit: k===beat }}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ }
+}

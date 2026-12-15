@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N016",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "gemini-neon",
+  "brand": "Tragwerk Acoustic",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-scale", "d3-shape"],
+  "visual_defects_diagnosed": [
+    "Dead static hero fold leaving 46% empty grey header void on 1440x900 desktop",
+    "Static un-choreographed reverberation data lacking an interactive octave-band RT60 curve",
+    "Missing tabular alignment on hall volume, seat capacity, and decay seconds"
+  ],
+  "prompt": "Audit the rendered screenshot of Tragwerk Acoustic's Vienna concert hall reverberation consultancy. Diagnose the 46% empty hero void, static un-choreographed acoustic specs, and missing tabular alignment. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH architectural concrete and brushed brass styling, Bricolage Grotesque + JetBrains Mono typography, interactive D3 octave-band RT60 curve and hall switcher, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44x44px tap targets, GSAP entrance motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: Nearly half of the desktop fold is empty concrete header padding, while reverberation data sits as static unformatted copy. (b) Metaphor & OKLCH/Typography Upgrade: Pair the architectural manifesto directly above the fold with a live D3 RT60 decay chart on board-formed concrete (oklch(0.19 0.008 85)) and brushed brass (oklch(0.76 0.12 82)), using Bricolage Grotesque and tabular JetBrains Mono readouts. (c) Responsive & Reduced-Motion Architecture: Mobile-first 54px hall tabs and full-width RT60 chart stack cleanly at 390x844 and split 2-column at 1200px+ with 0px overflow; prefers-reduced-motion hides the acoustic wave sweep. (d) Deterministic Teardown: Attachment cleanup reverts the GSAP context with zero leaked RAFs."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-10-O1442",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Manifold",
+  "brand": "Manifold Model Works",
+  "collection": "fabworks",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "liquid_chrome_optics",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque",
+    "three"
+  ],
+  "prompt": "I want a poster in motion for Manifold Model Works. Stage a machined manifold with three swept tubes linking opposing fittings and name it “Manifold”. Include three inspection presets, an angle slider and a reversible local approval decision. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Join offset pairs of raised fittings via round elbows and vary the overhead route height to reveal layered clearances. Stack the controls and stage within 390×844 and use a split between typography and art at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

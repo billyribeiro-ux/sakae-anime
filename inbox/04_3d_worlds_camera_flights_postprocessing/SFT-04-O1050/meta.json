@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O1050",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "title": "Pulse rail",
+  "brand": "Pulserail Automobili",
+  "collection": "automotive",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "iridescent_chromatic_light",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/unbounded",
+    "three"
+  ],
+  "prompt": "Imagine a dramatic sweep of pink brake lights diffusing through smoked lenses for Beyond Reality. Title it “Pulse rail” and caption it “Tail signature”. Let visitors adjust “Examine” with a slider and see the result as a percentage. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Form two staggered light banks from tapered angled tiles. Run a sequential traveling highlight from center to edge. Stack the controls and stage within 390×844 and use an edge-to-edge stage at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O743",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "title": "Croissant",
+  "brand": "Croissant Culture Bureau",
+  "collection": "cultural",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "museum_warm_alabaster",
+  "libraries": [
+    "svelte",
+    "@fontsource/cormorant-garamond",
+    "three"
+  ],
+  "prompt": "I want a pleated paper sculpture in a crescent shape in motion. Title the piece “Croissant” and set “Pleated paper” as its caption. Provide a “Orbit” toggle. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Roll successive sheets in a half-circle. Place the fold along the tangent to the curved spine. At 390×844, place the subject and control within one viewport. At 1440×900, use a side-by-side composition. Approach the selected state with 1 − exp(−7Δt) and settle immediately for reduced motion. Cancel the frame, disconnect both observers, abort listeners and release the WebGL resources."
+}

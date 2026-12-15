@@ -1,0 +1,18 @@
+{
+  "id": "SFT-11-O423",
+  "department": "11_cross_domain_experimental_mashups",
+  "collection": "hybrid",
+  "title": "Horizon",
+  "brand": "Horizon Editions",
+  "tier": "T3",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "animejs"
+  ],
+  "prompt": "Create “Horizon” in Svelte 5.61.0. Build a three-dimensional optical sculpture from arches. Scrub the viewing angle and ripple rotation through the stack using Anime.js. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Place each aperture eight pixels deeper in CSS perspective and stagger its sine rotation. Revert the scoped animation and detach observers at rest. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

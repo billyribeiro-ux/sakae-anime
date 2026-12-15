@@ -1,0 +1,17 @@
+{
+  "id": "SFT-11-O923",
+  "department": "11_cross_domain_experimental_mashups",
+  "title": "Sky Wire",
+  "brand": "Sky Wire Cabinet",
+  "collection": "oddities",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans"
+  ],
+  "prompt": "Build Sky Wire for the Midnight Fair. Arrange a cable web in a touchable miniature stage. Support direct placement, keyboard addition, undo and one global shape control. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Sky Wire takes the form of a cable web exhibit. Convert client coordinates through the inverse SVG screen matrix and clamp each new anchor to the drawing area. Connect each new pin to every preceding pin using a fan of sagging cables. Enter via rotateY(50deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.3fr 1fr columns at 1440×900."
+}

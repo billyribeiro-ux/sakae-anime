@@ -1,0 +1,19 @@
+{
+  "id": "SFT-10-O1001",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Pulse",
+  "brand": "Pulse Studio IX",
+  "collection": "enterprise",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono",
+    "d3-scale",
+    "d3-shape"
+  ],
+  "prompt": "Build Pulse for Beyond Reality. Latency crossing monitor. Switch channels, scrub samples and tune a warning threshold. Highlight crossings, report counts and reset the view. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Pulse takes the form of a network · 12 hour window exhibit. Use D3 linear scales for time and magnitude. Recompute markers from one selected series and compare every value to a shared upper bound. Enter via translateY(50px) rotate(7deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.64fr 1fr columns at 1440×900."
+}

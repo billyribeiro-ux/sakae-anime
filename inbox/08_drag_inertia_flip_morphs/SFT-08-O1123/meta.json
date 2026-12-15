@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O1123",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Clay Club",
+  "brand": "Clay Club Shuffle Works",
+  "collection": "sorting",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader"
+  ],
+  "prompt": "Build Clay Club for the sorting collection. Arrange Throw, Trim, Glaze, Fire for the workshop. Rotate left and right or move one card to the end. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Clay Club takes the form of a workshop exhibit. Each object has a stable identity and a separate passing rank. Capture the displacement with Svelte FLIP, then interpolate to zero via quintic easing. Enter via scale(.62) rotate(-12deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.6fr 1fr columns at 1440×900."
+}

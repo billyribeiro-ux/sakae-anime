@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N014",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "kinetic_brutalism",
+  "teacher_model": "gemini-neon",
+  "brand": "Kranbau Werk",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Muddy low-contrast dark slate load specification table (2.4:1 mid-grey text on dark slate failing WCAG AA)",
+    "Faint illegible tonnage badges and indistinct active crane model selection state",
+    "Static structural schematic with zero kinetic feedback and undersized 36px model selector buttons"
+  ],
+  "prompt": "Audit the rendered screenshot of Kranbau Werk's Rotterdam maritime crane specification portal. Diagnose the muddy 2.4:1 grey-on-slate contrast, illegible tonnage readouts, and undersized 36px model buttons. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH kinetic brutalism styling (pitch black, safety orange, 15:1 white ink), Unbounded + JetBrains Mono tabular tonnage matrix, animated SVG gantry trolley schematic, 54px touch tabs, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The prior load portal sinks into 2.4:1 grey-on-slate contrast, washing out critical safe-working-load tonnage figures and shrinking model tabs to 36px. (b) Metaphor & OKLCH/Typography Upgrade: Re-forge the interface as a Rotterdam port gantry steel spec sheet in pitch graphite (oklch(0.11 0.006 250)), crisp high-contrast white (oklch(0.97 0.005 90)), and safety orange (oklch(0.68 0.21 40)), pairing Unbounded Variable with an animated SVG crane trolley and tabular load matrix. (c) Responsive & Reduced-Motion Architecture: Mobile-first 54px crane buttons and 2x2 load matrix fit 390x844 at 0px overflow and expand to a 2-column split at 1200px+; prefers-reduced-motion parks the trolley statically. (d) Deterministic Teardown: Attachment cleanup reverts the GSAP context with zero leaked RAFs."
+}

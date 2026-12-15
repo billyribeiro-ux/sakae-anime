@@ -1,0 +1,153 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<base target="_top"><title>Motion atlas · Sakae Anime</title>
+<style>
+*{box-sizing:border-box}
+:root{--paper:#f6f5ee;--ink:#1a1c1a;--hot:#f2431b;--line:#b8b9b2;color:var(--ink);background:var(--paper);font:15px/1.4 -apple-system,BlinkMacSystemFont,"Segoe UI",system-ui,sans-serif;min-height:100dvh}
+body{margin:auto;max-width:2240px;padding:0 4vw 5rem}
+a,button,input,select {color:inherit;min-height:46px;font:inherit;min-width:0}
+button,select{cursor:pointer}
+a,button{display:inline-flex;align-items:center;justify-content:center;gap:.45rem;text-underline-offset:.22em}
+a{text-decoration:none}
+button{background:transparent;border:none;padding:0}
+:focus-visible{outline:3px solid #0e66ca;outline-offset:3px}
+header,nav,section,footer,.tools,form,aside{display:flex;align-items:center;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+header{border-bottom:1px solid var(--ink);padding:.9rem 0}
+strong{font-size:1.23rem;letter-spacing:-.056em;display:flex;gap:.7rem;align-items:center}
+header nav{gap:1.6rem}
+.badge{width:40px;height:32px;background:repeating-linear-gradient(108deg,var(--hot) 0 5px,transparent 5px 8px);clip-path:polygon(24% 0,100% 0,76% 100%,0 100%)}
+.eyebrow,small,output{font:500 clamp(.69rem,.8vw,.82rem)/1.45 ui-monospace,monospace;letter-spacing:.045em;text-transform:uppercase}
+.shelf{display:flex;align-items:flex-end;justify-content:space-between;gap:1.3rem;flex-wrap:wrap;margin:clamp(2rem,4vw,5rem) 0}
+h1{font-size:clamp(3rem,12.8vw,18rem);font-weight:540;letter-spacing:-.066em;line-height:.95;margin:0 0 0 -.045em}
+em{font-family:"Baskerville","Times New Roman",serif;font-weight:400;letter-spacing:-.056em}
+.intro{padding-bottom:.4vw;max-width:22rem}
+p{margin:0} .intro p{font-size:1.06rem;line-height:1.48;letter-spacing:-.015em;margin:.75rem 0 .6rem}
+#shuffle{background:var(--ink);color:#fff;border-radius:32px;padding:0 1.4rem}
+#shuffle span{color:#fa7755;font-size:1.45rem}
+form{display:grid;grid-template-columns:1fr 1fr;gap:10px;padding:1.3rem 0;border-block:1px solid var(--line)}
+input,select{background:transparent;border:1px solid var(--line);border-radius:4px;padding:.5rem .9rem;max-width:100%}
+input{grid-column:span 2}
+.tools{margin:1rem 0;gap:.3rem}
+.tools button{font-size:.94rem;text-decoration:underline;text-underline-offset:4px;min-width:44px}
+#device{display:flex;gap:1rem}
+#device button[aria-pressed=false]{opacity:.6;text-decoration:none}
+#grid{display:grid;gap:2.3rem 1.4vw;grid-template-columns:repeat(auto-fill,minmax(min(100%,390px),1fr))}
+article{min-width:0;border-top:1px solid var(--ink)}
+article[hidden],#blank[hidden]{display:none}
+article>a{display:block}
+article section{margin:0 0 .25rem;gap:6px}
+figure{margin:0;overflow:hidden;aspect-ratio:1.6;background:#ddddd5;position:relative}
+figure img{display:block;width:100%;height:100%;object-fit:contain}
+h2{font-size:clamp(1.6rem,2.2vw,3.4rem);margin:.75rem .15rem .8rem 0;letter-spacing:-.055em;line-height:1;font-weight:540}
+aside{font-size:.89rem;gap:1rem;line-height:1}
+aside button{gap:6px}
+aside small{color:#595d58;letter-spacing:0}
+#grid.phone{grid-template-columns:repeat(auto-fill,minmax(min(42%,218px),1fr))}
+.phone figure{aspect-ratio:390/844}.phone h2{font-size:1.4rem}
+.phone aside small{display:none}
+#blank{padding:5rem 0;font-size:1.6rem}
+dialog{background:var(--paper);color:var(--ink);border:0;width:min(96vw,1080px);max-height:94dvh;padding:clamp(1.2rem,3vw,3.6rem)}
+dialog::backdrop{background:#070806cc}
+dialog p{font-size:1rem;line-height:1.65;max-width:76ch}
+dialog pre{tab-size:2;overflow:auto;font:13px/1.6 ui-monospace,monospace;padding:1rem;background:#181a17;color:#f5f3e8;max-height:48dvh}
+dialog a,.intro a{text-decoration:underline}
+dialog article{padding-top:1.3rem}
+dialog button{min-width:52px}
+footer{border-top:1px solid;padding-block:1rem;margin-top:3rem}
+@media(min-width:810px){form{grid-template-columns:1.5fr 1fr 1fr 1fr auto}input{grid-column:span 1}#shuffle{min-width:133px}}
+@media(max-width:809px){header nav{gap:1rem;font-size:.86rem}.shelf{margin:1.2rem 0;gap:.85rem}.intro p{font-size:.94rem;margin:.3rem 0}header{padding:.25rem 0}form{padding:.8rem 0}.tools{margin:.5rem 0}header{gap:.1rem}body{padding-inline:5vw}.intro{max-width:none}form{font-size:.9rem}.phone section small{font-size:.6rem}.tools{font-size:.9rem}.tools output{width:100%}}
+@media(hover:hover) and (pointer:fine){a:hover,button:hover{color:#af2a0a}#shuffle:hover{background:#393e37}article>a:hover figure:after{content:'Play ↗';position:absolute;right:12px;bottom:12px;background:var(--paper);border-radius:3rem;padding:.8rem 1.2rem;color:var(--ink)}}
+</style>
+</head>
+<body>
+<header><strong><span class="badge"></span>Sakae Anime</strong><nav><a href="http://127.0.0.1:4314/">Volume I ↗</a><a href="http://127.0.0.1:4315/">Volume II ↗</a><a href="evidence.html">Evidence ↗</a></nav></header>
+<div class="shelf"><h1>Motion <em>atlas</em></h1><div class="intro"><span class="eyebrow">Volume III　/　400 works</span><p>Open a study to play it. Use ← and → to move between works, or Esc to return. Sound starts only when you press Listen.</p></div></div>
+<form onsubmit="return false">
+<input type="search" aria-label="Search" placeholder="Search title, library, studio or ID">
+<select aria-label="Collection" id="collection"><option value="">All collections</option></select>
+<select aria-label="Visual world" id="world"><option value="">All visual worlds</option></select>
+<select aria-label="Library" id="library"><option value="">All libraries</option></select>
+<button type="button" id="shuffle"><span>✳</span> Surprise me</button>
+</form>
+<div class="tools"><output aria-live="polite"></output><div id="device"><button aria-pressed="true" data-size="desktop">Desktop</button><button aria-pressed="false" data-size="phone">Phone</button></div><button id="clear">Clear filters</button></div>
+<main id="grid"></main>
+<p id="blank" hidden>No matching studies. Try another filter.</p>
+<dialog aria-labelledby="study"><section><span class="eyebrow" id="identity"></span><button id="close">Close ×</button></section><h2 id="study"></h2><article><p id="description"></p></article><nav id="resources"></nav><pre tabindex="0" aria-label="Component source"></pre></dialog>
+<footer><a href="verification.json">Verification data ↗</a><a href="similarity.json">Visual comparisons ↗</a><a href="credits.html">Media credits ↗</a></footer>
+<script>
+const works=DATAROWS
+const $=s=>document.querySelector(s)
+const grid=$('#grid'),dialog=$('dialog'),q=$('input'),col=$('#collection'),world=$('#world'),lib=$('#library')
+function choices(el,items){ for(const s of [...new Set(items)].sort())el.append(new Option(s,s)) }
+choices(col,works.map(r=>r.category))
+choices(world,works.map(r=>r.world))
+choices(lib,works.flatMap(r=>r.libs))
+let current,phone=false
+const store=()=>sessionStorage.setItem('atlas',JSON.stringify([q.value,col.value,world.value,lib.value,phone,scrollY]))
+const old=JSON.parse(sessionStorage.getItem('atlas')||'null')
+if(old)[q.value,col.value,world.value,lib.value,phone]=old
+function card(r){
+ const el=document.createElement('article')
+ el.innerHTML='<a><section><h2></h2><small></small></section><figure><img loading="lazy"></figure></a><aside><small></small><button>Inspect +</button></aside>'
+ const a=el.querySelector('a')
+ a.href='/?scene='+r.id
+ a.onclick=store
+ el.querySelector('h2').textContent=r.title
+ el.querySelector('small').textContent=r.category
+ el.querySelector('aside small').textContent=r.id
+ el.querySelector('img').alt=r.title+' · '+r.category
+ el.querySelector('button').onclick=()=>inspect(r)
+ grid.append(el)
+ return el
+}
+const cards=works.map(card)
+function render(){
+ const term=q.value.trim().toLowerCase()
+ current=[]
+ works.forEach((r,i)=>{
+  const el=cards[i]
+  el.hidden=!(r.search.includes(term)&&(!col.value||r.category===col.value)&&(!world.value||r.world===world.value)&&(!lib.value||r.libs.includes(lib.value)))
+  if(el.hidden)return
+  current.push(r)
+  const img=el.querySelector('img'),src='thumbs/'+r.id+(phone?'-m':'')+'.webp'
+  if(img.getAttribute('src')!==src)img.src=src
+ })
+ $('#blank').hidden=!!current.length
+ $('output').value=current.length+' / '+works.length+' studies'
+ grid.classList.toggle('phone',phone)
+ for(const b of document.querySelectorAll('[data-size]'))b.setAttribute('aria-pressed',String((b.dataset.size==='phone')===phone))
+ $('#shuffle').disabled=!current.length
+}
+function link(path,title){
+ const anchor=document.createElement('a')
+ anchor.href=path;anchor.textContent=title+' ↗';$('#resources').append(anchor)
+}
+async function inspect(r){
+ const dir='scenes/'+r.id+'/'
+ $('#study').textContent=r.title
+ $('#identity').textContent=r.category+'　/　'+r.id
+ $('#resources').replaceChildren()
+ link('/?scene='+r.id,'Play')
+ link(dir+'renders/enterprise_desktop_1440x900_t1500.png','Desktop')
+ link(dir+'renders/mobile_390x844_t600.png','Phone')
+ link(dir+'meta.json','Brief')
+ link(dir+'verdict.json','Verdict')
+ link(dir+'CandidateScene.svelte','Source')
+ if(r.category==='Media')link(dir+'plate.ts','Asset')
+ $('#description').textContent=r.summary
+ $('pre').textContent='Loading…'
+ dialog.showModal()
+ const code=await fetch(dir+'CandidateScene.svelte').then(r=>r.text())
+ if($('#identity').textContent.endsWith(r.id))$('pre').textContent=code
+}
+$('#close').onclick=()=>dialog.close()
+$('form').oninput=render
+$('#clear').onclick=()=>{$('form').reset();render()}
+$('#shuffle').onclick=()=>{store();window.top.location.href='/?scene='+current[Math.floor(Math.random()*current.length)].id}
+for(const b of document.querySelectorAll('[data-size]'))b.onclick=()=>{phone=b.dataset.size==='phone';render()}
+render()
+if(old)requestAnimationFrame(()=>scrollTo(0,old[5]))
+</script>
+</body></html>

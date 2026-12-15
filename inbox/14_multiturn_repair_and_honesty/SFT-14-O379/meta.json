@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O379",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Cobalt Research",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "accessible_widget",
+  "prompt": "User — Repair the Cobalt Research print label. The piece is called “Telemetry”.\n<span role=\"button\" onclick=\"void 0\">Print label</span>\nAssistant — Where does Tab land in the broken fragment?\nUser — stamp tab target=BODY, aria-hidden=null, visible label=\"Print label\"\nRestore keyboard operation, visible focus and meaningful state announcements. Compose a calibrated compass card in a banked turn. Let me edit a short print label, preview it on the artwork and clear it. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "stamp tab target=BODY, aria-hidden=null, visible label=\"Print label\"",
+  "think": "A role alone does not put a span in the tab order. Use labeled native controls with a visible focus ring and expose changes to assistive technology.\nTelemetry pairs a calibrated compass card in a banked turn with scoped OKLCH colors. Counter-rotate the degree scale against a fixed pointer and horizon.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses an arched right edge. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

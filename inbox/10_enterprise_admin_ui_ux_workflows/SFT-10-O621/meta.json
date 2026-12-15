@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O621",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "River bark",
+  "brand": "River bark Outpost",
+  "collection": "fieldnotes",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/inter"
+  ],
+  "prompt": "Design “River bark” for River bark Outpost. Inspect an illustrated wood grain sample through a draggable magnifying glass. Provide three focus presets and adjustable magnification. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "River bark is an interactive natural history plate about wood grain. Shift the center of each growth ring. Translate the subject about the selected point, then clip with a circular aperture. Ease in the illustration with a gentle cubic rise. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave transitions and animation lifetimes to the owning DOM elements."
+}

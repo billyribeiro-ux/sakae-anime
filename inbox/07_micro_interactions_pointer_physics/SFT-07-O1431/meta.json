@@ -1,0 +1,18 @@
+{
+  "id": "SFT-07-O1431",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Wheat comb",
+  "brand": "Wheatcomb Conservatory",
+  "collection": "kinflora",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "japanese_wabi_sabi",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader",
+    "three"
+  ],
+  "prompt": "Compose “Wheat comb” for Wheatcomb Conservatory as a study in kinflora. Show a field of grain heads combed in the direction of a passing hand. Add a “Strength” switch. Apply a spring and exponential drag to pointer movement. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Spread stalks in furrows and bend them from the foot as the spring-controlled wind gust crosses the crop. Reuse one instanced geometry and update its transform field from a persistent seed. Stack the controls and stage within 390×844 and use a wide central frame at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

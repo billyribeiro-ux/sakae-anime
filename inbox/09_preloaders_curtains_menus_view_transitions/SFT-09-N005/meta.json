@@ -1,0 +1,12 @@
+{
+  "id": "SFT-09-N005",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "gemini-neon",
+  "brand": "Veloce Optical",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build a high-speed cinema lab showcase for Veloce Optical featuring a liquid-chrome speed-lines wipe transition (transition.speed-lines) that accelerates 64 metallic light trails by 5.5x during preset cuts. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: A Milanese high-speed optical bench where switching shutter presets triggers a 5.5x metallic cyan-silver slipstream wipe. (b) Kinematics & Math: One gsap.ticker loop drives a ResizeObserver-sized Canvas2D trail renderer while a GSAP timeline surges the burst multiplier from 1.0 to 5.5 and settles smoothly back to 1.0. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the header and stage with 44px controls; desktop frames a 100dvh 2-column lab spread; prefers-reduced-motion hides the animated canvas. (d) Deterministic Teardown: {@attach} cleanup disconnects ResizeObserver, removes gsap.ticker, clears globalTimeline, and sleeps gsap.ticker."
+}

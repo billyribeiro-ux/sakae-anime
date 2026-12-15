@@ -1,0 +1,12 @@
+{
+  "id": "SFT-06-N006",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "gemini-neon",
+  "brand": "Brückenbau AG",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build an architectural concrete and brushed brass engineering showcase for Brückenbau AG featuring a Cantilever Elevation Blueprint. Use GSAP DrawSVGPlugin for segmental bridge elevation blueprint draws, MorphSVGPlugin to morph the haunched deck profile across Balanced Box-Girder, Extradosed Cable-Stay, and Maillart Deck-Stiffened Arch elevations, and MotionPathPlugin to animate a brass formwork traveler gliding along the deck soffit. Enforce Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, zero CLS across 390x844, 768x1024, and 1440x900, >=44px tap targets, hover-capable pointer guards, settled prefers-reduced-motion support, and deterministic RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A poured board-formed concrete and brushed brass Swiss civil-engineering elevation plate depicting a high-valley alpine cantilever viaduct in precision section. (b) Kinematics & Math: GSAP DrawSVGPlugin reveals the vertical twin concrete piers, datum lines, and haunched deck contour; switching structural spans triggers MorphSVGPlugin on the lower soffit curve and upper cable/rib geometry while MotionPathPlugin sweeps a brass formwork carriage along the lower cantilever soffit for continuous ambient motion. (c) Responsive 390->768->1440 + reduced-motion: Fixed 60px topbar with layout containment, single-column mobile layout expanding to 5:7 split at 1024px, fixed 800/450 aspect-ratio SVG stage preventing CLS, and static settled elevation paths when prefers-reduced-motion is active. (d) Deterministic Teardown: {@attach} cleanup removes event listeners, reverts gsap.context(), clears gsap.globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker immediately and via queueMicrotask."
+}

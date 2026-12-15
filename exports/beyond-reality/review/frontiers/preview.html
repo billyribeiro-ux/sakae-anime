@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>New Frontiers · Contact sheets</title>
+<style>
+@font-face{font-family:Book;src:url(../beyond.woff2);font-weight:100 900}
+@font-face{font-family:Slant;src:url(../fair-i.woff2)}
+*{box-sizing:border-box}body{margin:0;background:#f6f5ef;color:#14141b;font:500 16px/1.45 Book,system-ui;padding:0 4vw 6vw;min-height:100dvh}
+header,nav,section,figcaption{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:.7em}header{padding:.7rem 0;border-bottom:1px solid #bcbcb4}
+b{font-size:1.3rem;letter-spacing:-.05em}a{color:inherit;text-decoration:none;display:inline-flex;min-height:46px;align-items:center}
+h1{font-size:clamp(2.55rem,8.25vw,10rem);font-weight:580;letter-spacing:-.07em;margin:.33em 0;line-height:1.04}i{font:1.05em Slant;letter-spacing:-.04em}section{margin:1.4rem 0}
+small{font:12px/1.35 monospace;text-transform:uppercase;color:#575762}nav{justify-content:start;display:grid;grid-template-columns:repeat(2,1fr);gap:8px}select,input,button{border:1px solid #cecec8;background:#fff;border-radius:8px;font:inherit;color:inherit;padding:0 12px;height:48px;min-width:0;cursor:pointer}
+button{background:#ff6831;border:0}input{cursor:text;grid-column:span 2}
+progress{width:100%;border:0;height:7px;accent-color:#ff6831}
+main{display:grid;gap:2em 1.45vw;grid-template-columns:repeat(auto-fill,minmax(min(100%,315px),1fr))}
+main.tablet{grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr))}.tablet img{aspect-ratio:3/4}main.motion{grid-template-columns:repeat(auto-fill,minmax(min(100%,620px),1fr))}.motion img{aspect-ratio:1195/422}#format{background:#ff6831;color:#16151a;font-weight:650;border:0}main.phone{grid-template-columns:repeat(auto-fill,minmax(min(46%,180px),1fr))}
+figure{margin:0;min-width:0}figure a{width:100%;display:block}img{display:block;aspect-ratio:1.6;width:100%;border-radius:7px;background:#e2e1db}
+.phone img{aspect-ratio:390/844}.phone figcaption{font-size:1rem}
+figcaption{margin:.5rem 0 .25rem;font-size:1.26rem;font-weight:640;letter-spacing:-.04em;overflow-wrap:anywhere;gap:0 .6rem}p{max-width:53ch;margin:0;font-size:1.03rem}#note{margin-bottom:1.3rem}#up{position:fixed;bottom:1rem;right:1rem;border-radius:50%;width:48px;background:#14141b;color:white}
+@media(min-width:760px){nav{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(hover:hover) and (pointer:fine){a:hover{color:#a93400}button:hover{background:#ff8a55}}
+</style></head>
+<body><header><b>Sakae Anime</b><a href="/">Scene library ↗</a></header>
+<section><h1>New <i>Frontiers</i></h1><p id="note">These previews passed individual browser checks. Artwork can change during review. Open a frame to see it at full preview size.</p></section>
+<progress max="1600" value="0"></progress>
+<section><b id="total">Loading frames…</b><small id="stamp"></small></section>
+<nav><input type="search" aria-label="Search" placeholder="Search by name or ID"><select aria-label="Volume"><option value="">All volumes</option></select><select aria-label="Collection"><option value="">All collections</option></select><select aria-label="World"><option value="">All worlds</option></select><select aria-label="Preview format" id="format"><option value="desktop">Desktop</option><option value="phone">Phone</option></select></nav>
+<section><output></output><small id="help">Select any preview ↗</small></section>
+<main></main><button id="up" aria-label="Scroll to top">↑</button>
+<script>
+const $=s=>document.querySelector(s),grid=$('main'),q=$('input'),[v,c,w]=document.querySelectorAll('select')
+let rows=[],live=false
+function apply(){
+ const shown=rows.filter(([id,name,book,col,world])=>(!v.value||v.value===book)&&(!c.value||c.value===col)&&(!w.value||w.value===world)&&[id,name,book,col,world].join(' ').toLowerCase().includes(q.value.trim().toLowerCase()))
+ const mode=$('#format').value,phone=mode==='phone'
+ grid.className=mode
+ grid.replaceChildren(...shown.map(([id,name,book,col,,sha])=>{
+  const el=document.createElement('figure')
+  el.innerHTML='<a><img loading="lazy"><figcaption></figcaption><small></small></a>'
+  const src=(mode==='tablet'?'tablets/':mode==='motion'?'motion/':'thumbs/')+id+(phone?'-m':'')+'.webp?v='+sha
+  el.firstChild.href=live?'/?scene='+id:src
+  el.querySelector('img').alt=name;el.querySelector('img').src=src
+  el.querySelector('figcaption').textContent=name
+  el.querySelector('small').textContent=book+' / '+col+' · '+id
+  return el
+ }))
+ $('output').value=shown.length.toLocaleString('en-US')+' shown'
+}
+async function update(){
+ const data=await fetch('progress.json',{cache:'no-store'}).then(r=>r.json())
+ rows=data.rows;live=data.live
+ if(live){
+    const format=$('#format')
+    format.add(new Option('Tablet','tablet'))
+    format.add(new Option('Filmstrips','motion'))
+    const mode=new URLSearchParams(location.search).get('format')
+    if(['motion','phone','tablet','desktop'].includes(mode))format.value=mode
+    $('#note').textContent='Switch between desktop, phone, tablet and six-frame filmstrips. Select any preview to play the scene.';$('#help').textContent='Play a scene ↗'}
+ $('#total').textContent=rows.length.toLocaleString('en-US')+' of 1,600 previews'
+ $('progress').value=rows.length
+ $('#stamp').textContent=(live?'Published ':'Updated ')+new Date(data.time*1000).toLocaleTimeString()
+ for(const [idx,el] of [[2,v],[3,c],[4,w]]){
+  const old=el.value
+  el.length=1
+  for(const label of [...new Set(rows.map(r=>r[idx]))].sort())el.add(new Option(label,label))
+  el.value=old
+ }
+ if(live||scrollY<400||!grid.children.length)apply()
+ if(!live)setTimeout(update,60000)
+}
+$('nav').oninput=apply
+$('#up').onclick=()=>{scrollTo(0,0);apply()}
+update()
+</script></body></html>

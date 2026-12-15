@@ -1,0 +1,18 @@
+{
+  "id": "SFT-08-O1001",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Copper Fall",
+  "brand": "Copper Fall Kinetic Lab",
+  "collection": "physics",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans",
+    "matter-js"
+  ],
+  "prompt": "Build Copper Fall for Beyond Reality. Simulate split chute. Tune impulse, apply a scatter, freeze time, step and reset. Support reduced motion with stepped simulation. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Copper Fall takes the form of a split chute exhibit. Integrate rigid bodies in Matter.js with fixed walls and angled obstacles. Inject upward momentum at each center. Run bounded fixed increments of 1/60 second and cancel the frame handle when detached. Enter via translateX(45px) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.45fr 1fr columns at 1440×900."
+}

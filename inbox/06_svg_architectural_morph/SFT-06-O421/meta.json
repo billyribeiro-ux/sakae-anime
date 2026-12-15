@@ -1,0 +1,18 @@
+{
+  "id": "SFT-06-O421",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "title": "Cassette",
+  "collection": "svg",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Cassette Folios",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "gsap"
+  ],
+  "prompt": "Illustrate two counter-rotating reels for Cassette Folios. Title the folio “Cassette” with a film transport caption and an invert-print button. Draw genuine scalable paths. Clock the outlines first, then rotate the dial on its local origin. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Two counter-rotating reels sets the silhouette. Clock the outlines first, then rotate the dial on its local origin. Fit a square viewBox between the text blocks on 390×844 and recompose the grid for 1440×900. The motion query leaves clean outlines at rest and reverting its context removes tweens and the listener."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "SFT-09-N013",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "visual_world": "museum_warm_alabaster",
+  "teacher_model": "gemini-neon",
+  "brand": "Villa Travertino",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build a museum archival preloader for Villa Travertino featuring a 00->100 serif counter shutter preloader (preloader.counter-shutter) whose twin travertine doors part vertically as progress completes. Use Svelte 5.61.0 runes + {@attach}, GSAP counter proxy, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: A Tivoli limestone archive where a monumental Cormorant Garamond counter climbs from 000 to 100 while twin travertine doors glide apart. (b) Kinematics & Math: GSAP tweens a reactive counter proxy from 0 to 100, driving both the tabular readout, bronze progress bar, and opposing translateY shutter doors. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the header and shutter stage with a 44px replay control; desktop frames a 100dvh 2-column gallery spread; prefers-reduced-motion hides the doors and settles at 100%. (d) Deterministic Teardown: {@attach} cleanup reverts GSAP context, clears globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker."
+}

@@ -1,0 +1,2 @@
+note: You are running `vp check` as a Vite+ built-in command. If you meant to run the check npm script, use `vpr check` instead.
+pass: Found no warnings or lint errors in 3349 files (494ms, 28 threads)

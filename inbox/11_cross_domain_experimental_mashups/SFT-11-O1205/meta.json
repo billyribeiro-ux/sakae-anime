@@ -1,0 +1,18 @@
+{
+  "id": "SFT-11-O1205",
+  "department": "11_cross_domain_experimental_mashups",
+  "title": "Lakebed",
+  "brand": "Lakebed Atlas Series",
+  "collection": "dataart",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces",
+    "d3-shape"
+  ],
+  "prompt": "Build Lakebed for the dataart collection. Convert synthetic rain gauges readings to a layered print. Isolate groups, adjust the mapping and resample. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Lakebed takes the form of a rain gauges exhibit. Build 16 paths with D3 curveStepAfter from 9 phase-shifted samples. Sweep the selected traces into view. Enter via rotateY(50deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.47fr 1fr columns at 1440×900."
+}

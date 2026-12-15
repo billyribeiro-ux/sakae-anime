@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O816",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Cloud nine",
+  "brand": "Cloud nine Continuum",
+  "collection": "operations",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader"
+  ],
+  "prompt": "Design “Cloud nine” for Cloud nine Continuum. Manage a fictional air port. Toggle four loads, inspect demand against a fixed supply, and shed all loads. Keep everything local. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Cloud nine frames air port as a speculative desktop instrument. Cross a runway with two terminal branches. Calculate the aggregate from enabled devices and signal over-budget states. Bring the display up with a brief cubic easing curve. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave transitions and animation lifetimes to the owning DOM elements."
+}

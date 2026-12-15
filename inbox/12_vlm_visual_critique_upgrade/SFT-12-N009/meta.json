@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N009",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "aerospace_telemetry_hud",
+  "teacher_model": "gemini-neon",
+  "brand": "Stratoport Dynamics",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "tempus", "d3-scale", "d3-shape"],
+  "visual_defects_diagnosed": [
+    "Cluttered 11-column telemetry table overflowing 390x844 mobile and obscuring critical redline deviations",
+    "Buried primary GO/HOLD flight-director command buttons lacking >=44px touch sizing and visible keyboard focus rings",
+    "Weak status differentiation across NOMINAL, CAUTION, and HOLD subsystems paired with noisy redundant KPI cards"
+  ],
+  "prompt": "Critique the rendered screenshot of Stratoport Dynamics' flight-director telemetry console. Diagnose the cluttered 11-column table overflowing 390x844 mobile, buried GO/HOLD primary actions, missing keyboard focus rings, and weak NOMINAL/CAUTION/HOLD status differentiation. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH aerospace HUD styling, Space Grotesk + JetBrains Mono tabular telemetry, D3 sparkline trend inspector, top-level GO/HOLD command cluster with >=48px buttons and cyan focus-visible rings, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP + Tempus mission countdown, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The prior enterprise ops console crams 11 telemetry columns across the screen, buries GO/HOLD controls below the fold, omits focus rings, and uses indistinguishable grey badges for NOMINAL/CAUTION/HOLD. (b) Metaphor & OKLCH/Typography Upgrade: Re-engineer the console as a disciplined suborbital flight-director bay on deep avionics slate (oklch(0.12 0.014 250)) with semantic OKLCH status channels (emerald GO, amber CAUTION, crimson HOLD), JetBrains Mono tabular readings, and a D3 trend sparkline inspector. (c) Responsive & Reduced-Motion Architecture: Top-level 48px GO/HOLD buttons and 4-channel stacked telemetry rows fit 390x844 at 0px overflow, expanding to a 3-card summary and split ledger/inspector at 768px and 1200px+; prefers-reduced-motion pauses Tempus and hides the radar sweep. (d) Deterministic Teardown: Attachment cleanup unsubscribes Tempus, calls Tempus.pause(), and reverts the GSAP context with zero leaked RAFs."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O1034",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "title": "Lancerra",
+  "brand": "Lancerra Automobili",
+  "collection": "automotive",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "kinetic_brutalism",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/syne",
+    "three"
+  ],
+  "prompt": "Imagine a blue track prototype with tall twin tail fins and a transparent dark cockpit for Beyond Reality. Title it “Lancerra” and caption it “Endurance”. Add a “Orbit” switch. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Sink a tinted dome into a broad flat chassis. Span the elevated fins with a single tall aerodynamic wing. Stack the controls and stage within 390×844 and use a wide central frame at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

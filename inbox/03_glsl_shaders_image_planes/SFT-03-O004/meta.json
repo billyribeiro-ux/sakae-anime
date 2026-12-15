@@ -1,0 +1,16 @@
+{
+  "id": "SFT-03-O004",
+  "department": "03_glsl_shaders_image_planes",
+  "tier": "T3",
+  "visual_world": "kinetic_brutalism",
+  "teacher_model": "openai",
+  "brand": "Anvil Type Foundry",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "three",
+    "gsap"
+  ],
+  "prompt": "Build Slug Force for Anvil Type Foundry. Make a live steel type-casting bench where hot alloy fills a capital A, fed by a visible runner. Provide separate Charge, Pour and Quench phases and a Metal Feed slider that changes the fill geometry. Sculpt the letter and die with carved/extruded SDFs and render the alloy with Fresnel, procedural reflections and a cooler surface after quenching. Use Svelte 5.61.0 with one offline Three.js WebGL2 canvas and one GSAP ticker. Build mobile-first at 390×844, 768×1024 and 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, clamp() typography and scoped OKLCH CSS. Supply a poster fallback, a settled reduced-motion state, DPR ≤ 2, context recovery and deterministic cleanup.",
+  "think": "Metaphor: molten lead-free type alloy fills a recessed capital A in a cold steel die. Math: three segment SDFs form the glyph, a bevelled box minus its extrusion carves the cavity, and intersecting the melt with a feed-dependent meniscus exposes the moving fill. Central differences estimate the normal for reflections. GSAP eases phase and normalized feed with power3.out on one ticker. Responsive: stack the mould and controls at 390×844, then use a split casting bench at 768×1024 and 1440×900. A reduced-motion frame and accessible letterform poster cover static and context-lost states. Teardown: cancel the active tween and ticker callback, abort listeners, stop both observers, dispose the plane, shader and renderer, and release the context."
+}

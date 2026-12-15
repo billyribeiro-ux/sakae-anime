@@ -1,0 +1,18 @@
+{
+  "id": "SFT-05-O510",
+  "department": "05_gpu_particles_fluids_canvas",
+  "title": "Airglow",
+  "brand": "Airglow Colorworks",
+  "collection": "elements",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "iridescent_chromatic_light",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/unbounded",
+    "three"
+  ],
+  "prompt": "For the Airglow Colorworks series “Polar night”, stage billowing ribbons of an aurora suspended above a star field. Keep the title “Airglow” legible. Give the viewer a continuous “Magnetic storm” slider. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Push a narrow curtain through two waves and break its columns with fine noise. Spread an exponential tail only above the lower edge. At 390×844, place the subject and control within one viewport. At 1440×900, use a edge-to-edge composition. Approach the selected state with 1 − exp(−7Δt) and settle immediately for reduced motion. Cancel the frame, disconnect both observers, abort listeners and release the WebGL resources."
+}

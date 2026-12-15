@@ -1,0 +1,18 @@
+{
+  "id": "SFT-05-O432",
+  "department": "05_gpu_particles_fluids_canvas",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "swiss_editorial_print",
+  "title": "Gimbal",
+  "brand": "Gimbal Systems",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo",
+    "ogl"
+  ],
+  "collection": "gpu",
+  "prompt": "Design an interactive cover for “Gimbal”. The art direction at Gimbal Systems calls for a three-axis ring puzzle in primary colors. Raymarch a signed distance field, estimate its normal with finite differences and allow a section cut. Include a keyboard-accessible “Cross section” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "Unite three mutually orthogonal ring distances. Move the object across the view while the section remains in a fixed world-space direction. Protect the header at 390×844 and use the wider stage for the image at 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Remove the distance-field program, free the screen triangle and release the context."
+}

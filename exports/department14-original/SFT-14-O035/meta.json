@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O035",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Silvered Studio",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "strict_types",
+  "broken_snippet_summary": "TS2345: Argument of type 'number' is not assignable to parameter of type 'Plate'.",
+  "prompt": "User — The Silvered Studio proof for “Pulse” needs a repair. Keep a frozen waveform cut into a vinyl plate as the focal point of this optical study.\ntype Plate = { id: number; title: string };\nconst proof: Plate[] = [{ id: 0, title: \"A\" }, { id: 1, title: \"B\" }];\nfunction choose(p: Plate) { return p.id } choose(proof[0].id);\nAssistant — Can you share the first diagnostic or measurement?\nUser — TS2345: Argument of type 'number' is not assignable to parameter of type 'Plate'.\nSupply a local Plate contract and key the controls by numeric id. No unsafe casts. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The callback takes an object. Pass the whole record and extract its id inside.\nSilvered Studio frames a frozen waveform cut into a vinyl plate through sampled beats within a circular envelope, with a 6s ease-in-out movement toward rotate(-18deg). The paper and ink share a scoped OKLCH mix.\n390×844 stacks the composition, 768×1024 widens the art and 1440×900 uses left artwork and right legend. Reduced motion holds the still. The reported failure only covers the supplied probe.\nUnmount removes the CSS animation and native listeners with their elements."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "SFT-09-N012",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "gemini-neon",
+  "brand": "Basler Bogen",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build a Swiss editorial index for Basler Bogen featuring native document.startViewTransition morphs (view-transition.swiss-index) with named view-transition-name cards and graceful reduced-motion fallback. Use Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and zero leaked RAFs.",
+  "think": "(a) Physical/Visual Metaphor: A Basel architectural print catalogue where selecting index entries invokes browser-native View Transitions to morph the specimen plate smoothly. (b) Kinematics & Math: State switches are wrapped in document.startViewTransition() with view-transition-name: bogen-active-card while a subtle GSAP progress rule animates along the baseline. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the index rows and specimen card with >=54px touch targets; desktop frames a 100dvh 2-column spread; prefers-reduced-motion bypasses View Transitions for instant switches. (d) Deterministic Teardown: {@attach} cleanup reverts GSAP context, clears globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker."
+}

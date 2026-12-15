@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N017",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "japanese_wabi_sabi",
+  "teacher_model": "gemini-neon",
+  "brand": "Mino Washi Guild",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Horizontal scroll overflow on 390x844 mobile caused by a rigid horizontal washi paper-swatch strip",
+    "Undersized 34px GSM weight filter chips violating 44x44px touch targets",
+    "Unguarded hover styles sticking permanently on mobile touch screens after tap"
+  ],
+  "prompt": "Audit the rendered mobile and desktop screenshots of Mino Washi Guild's Gifu handmade paper archive. Diagnose the horizontal overflow on 390x844 mobile from rigid swatch strips, 34px GSM filter chips failing touch targets, and stuck hover states on touch screens. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH wabi-sabi indigo and unbleached washi styling, Newsreader + JetBrains Mono typography, 48px touch filters, hover/pointer media guards, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP entrance motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: On 390x844 mobile, the swatch strip overflows horizontally, GSM filter buttons shrink to 34px, and unguarded hover backgrounds stay stuck after taps. (b) Metaphor & OKLCH/Typography Upgrade: Re-architect the catalog as a calm Gifu papermaker's swatch book on warm washi (oklch(0.945 0.014 84)) with fermented sukumo indigo (oklch(0.34 0.07 258)), Newsreader serif titling, and tabular GSM indices. (c) Responsive & Reduced-Motion Architecture: Mobile-first stacked swatch cards and 48px weight filters keep 0px overflow on 390x844 and expand to 3 columns at 768px and 2-column hero at 1200px+ with fine-pointer hover guards; prefers-reduced-motion skips GSAP entrances. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and puts gsap.ticker to sleep with zero leaked RAFs."
+}

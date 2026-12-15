@@ -1,0 +1,12 @@
+{
+  "id": "SFT-06-N008",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "gemini-neon",
+  "brand": "Folia Index",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build an organic botanical fluid herbarium showcase for Folia Index featuring a Phyllotaxis Leaf Venation Morph. Use GSAP MorphSVGPlugin to morph botanical leaf silhouettes and primary vascular rib networks across Ginkgo Biloba, Ficus Lyrata, and Acer Palmatum specimens, DrawSVGPlugin for capillary vein reveals, and MotionPathPlugin to animate glowing sap-flow nutrient beads traveling continuously up the petiole and midrib. Enforce Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, zero CLS across 390x844, 768x1024, and 1440x900, >=44px tap targets, hover-capable pointer guards, settled prefers-reduced-motion support, and deterministic RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A botanical conservatory specimen atlas printed on deep forest-emerald herbarium linen with chlorophyll sage and pollen ochre vascular ink, tracing how leaf venation bifurcates to maximize photosynthetic transport. (b) Kinematics & Math: GSAP DrawSVGPlugin grows the petiole and lateral vascular veins from base to tip; switching specimens runs MorphSVGPlugin on the outer lamina blade contour and branching vein paths while MotionPathPlugin continuously circulates luminous pollen-ochre nutrient drops along the central midrib and lateral capillaries. (c) Responsive 390->768->1440 + reduced-motion: Fixed 60px topbar with layout containment, responsive 1-to-2 column split at 1024px, fixed 700/540 aspect-ratio SVG stage for zero CLS, and settled instant morph states under prefers-reduced-motion. (d) Deterministic Teardown: {@attach} cleanup removes event listeners, reverts gsap.context(), clears gsap.globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker immediately and via queueMicrotask."
+}

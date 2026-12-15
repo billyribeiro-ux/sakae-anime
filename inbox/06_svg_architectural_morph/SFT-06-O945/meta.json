@@ -1,0 +1,17 @@
+{
+  "id": "SFT-06-O945",
+  "department": "06_svg_architectural_morph",
+  "collection": "postcards",
+  "title": "Moonrise",
+  "brand": "Moonrise Pavilion",
+  "tier": "T2",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Create “Moonrise” in Svelte 5.61.0. Compose a moving travel poster. A single rower crosses the bay. Add a pan control for independent depth layers. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Stack painted scenery like a multiplane camera. Multiply pan offsets from 0.31 to 2.6 as the planes approach. Time moving details with an independent periodic cycle. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

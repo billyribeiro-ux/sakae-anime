@@ -1,0 +1,123 @@
+<script lang="ts">
+  import '@fontsource-variable/unbounded';
+  import type {Attachment} from 'svelte/attachments';
+  import * as T from 'three';
+  let dial=$state(0),preset=$state(0),approved=$state(false);
+  let revise:(index:number)=>void=()=>{};
+  function choose(index:number){preset=index;approved=false;revise(index)}
+  let change:(amount:number)=>void=()=>{};
+  const show:Attachment<HTMLCanvasElement>=node=>{
+    const context=node.getContext('webgl2',{antialias:true});
+    if(!context){node.style.opacity='0';return}
+    const gl=context,display=new T.WebGLRenderer({canvas:node,context:gl});
+    const world=new T.Scene(),camera=new T.PerspectiveCamera(39,1,.09,130);
+    world.background=new T.Color(0x160c32);
+    const pen=new T.Vector2();
+    let seed=137;
+    const rand=()=>((seed=Math.imul(seed,1664525)+1013904223>>>0)/4294967296);
+    const {sin,cos,pow,abs,max,min,sqrt,PI}=Math,turn=PI*2;
+    const colors=[0xd62d78,0x6245f3,0x36d8c7,0xffe477,0x402058].map(h=>new T.Color(h).convertLinearToSRGB());
+    const raw=new Uint8Array(256*256*4);
+    for(let i=0;i<65536;i++){
+      const x=(i%256)/256,y=Math.floor(i/256)/256,a=turn*x,b=turn*y;
+      const h=sin(31*b)>.63?2:1;
+      const c=colors[h],f=224+17*sin((x+y)*turn*85)+13*rand();
+      raw.set([c.r*f,c.g*f,c.b*f,255],4*i);
+    }
+    const skin=new T.DataTexture(raw,256,256);
+    skin.wrapS=skin.wrapT=T.RepeatWrapping;
+    skin.magFilter=skin.minFilter=T.LinearFilter;
+    skin.colorSpace=T.SRGBColorSpace;skin.needsUpdate=true;
+    const fabric=new T.PlaneGeometry(1,1,102,69),p=fabric.attributes.position;
+    const mat=new T.MeshStandardMaterial({map:skin,side:T.DoubleSide,roughness:.55,metalness:.09});
+    const sample=new T.Mesh(fabric,mat);
+    const key=new T.DirectionalLight(0xfff1da,3.51);
+    key.position.set(-4,5,4);
+    world.add(sample,key,new T.HemisphereLight(0xf6fdff,0x978075,1.54));
+    function paint(t:number,q:number){
+      const az=.31*sin(t*.47)+pen.x+q*2.5,el=.61+.47*pen.y;
+      camera.position.set(sin(az)*cos(el),sin(el),cos(az)*cos(el))
+        .multiplyScalar((9.68)/min(1,camera.aspect*1.045));
+      camera.lookAt(0,0,0);
+      for(let i=0;i<p.count;i++){
+        const u=i%103/102,v=Math.floor(i/103)/69,x=u-.5,y=.5-v,a=turn*u,b=turn*v;
+        const X=5.51*x,Y=2.54*y+.31*sin(a*3+t),Z=1.01*cos(a+t)*sin(PI*v);
+        p.setXYZ(i,X,Y,Z);
+      }
+      p.needsUpdate=true;fabric.computeVertexNormals();
+      display.render(world,camera);
+    }
+    const policy=matchMedia('(prefers-reduced-motion: reduce)');
+    const controller=new AbortController(), options={signal:controller.signal};
+    let running=false, frame=0, last=0, t=0, goal=0, amount=0;
+    function advance(stamp:number) {
+      const dt=last?Math.min(.06,(stamp-last)*.001):0;
+      t+=dt;last=stamp;
+      amount=policy.matches?goal:goal+(amount-goal)*Math.exp(-7*dt);
+      paint(t,amount);
+      if(!policy.matches) frame=requestAnimationFrame(advance);
+    }
+    function resume(){
+      cancelAnimationFrame(frame);
+      last=0;
+      if(running&&!document.hidden&&!gl.isContextLost()) advance(0);
+    }
+    revise=i=>{skin.repeat.setScalar(i+1);resume()};
+    change=value=>{goal=+value;resume()};
+    function resize(){
+      const w=node.clientWidth,h=node.clientHeight;
+      if(!w||!h)return;
+      const scale=Math.min(devicePixelRatio,1.65,1100/Math.max(w,h));
+      display.setSize(w*scale,h*scale,false);camera.aspect=w/h;camera.updateProjectionMatrix();
+      resume();
+    }
+    const size=new ResizeObserver(resize);
+    const sight=new IntersectionObserver(([item])=>{running=item.isIntersecting;resume()});
+    resize();size.observe(node);sight.observe(node);
+    node.addEventListener('webglcontextlost',()=>{node.style.opacity='0';cancelAnimationFrame(frame)},options);
+    policy.addEventListener('change',resume,options);
+    document.addEventListener('visibilitychange',resume,options);
+    node.addEventListener('pointermove',e=>{
+      if(!policy.matches){pen.x=e.offsetX/node.clientWidth-.5;pen.y=.5-e.offsetY/node.clientHeight}
+    },options);
+    node.addEventListener('pointerleave',()=>{pen.x=pen.y=0},options);
+    return ()=>{
+      cancelAnimationFrame(frame);controller.abort();size.disconnect();sight.disconnect();
+      change=revise=()=>{};
+      skin.dispose();mat.dispose();fabric.dispose();
+      display.dispose();display.forceContextLoss();
+    };
+  };
+</script>
+
+<main>
+  <header><strong>Weave room</strong><span>Sample review</span></header><section><small>study &nbsp; 20/25</small><h1>Crimp</h1></section><form onsubmit={e=>{e.preventDefault();approved=!approved}}>
+    <fieldset><legend>Repeat</legend>
+      {#each ['Single', 'Twin', 'Triple'] as option,i (option)}
+        <button type="button" aria-pressed={preset===i} onclick={()=>choose(i)}>{option}</button>
+      {/each}
+    </fieldset>
+    <label>Angle <input type="range" min="0" max="100" value={dial} oninput={e=>{dial=e.currentTarget.valueAsNumber;change(dial/100)}}/><output>{Math.round(dial*1.43)}°</output></label>
+    <button type="submit">{approved?'Undo':'Approve swatch'}</button>
+    <small aria-live="polite">{approved?'Confirmed':'In review'}</small>
+  </form><figure><canvas {@attach show} aria-label="a broad crinkled band carrying parallel pinstripes"></canvas><figcaption>3D · Selvage test</figcaption></figure>
+</main>
+<style>
+  main{--ink:#fff9ec;--sheet:#160d2b;height:100dvh;background:var(--sheet);color:var(--ink);padding:3dvh 5vw;display:grid;grid-template:"bar" auto "name" auto "art" minmax(0,1fr) "form" auto/100%;gap:clamp(10px,2dvh,28px);font:550 14px/1.3 system-ui}
+  header{grid-area:bar;display:flex;align-items:center;justify-content:space-between;padding-bottom:1rem;border-bottom:1px solid color-mix(in oklch,var(--ink) 32%,transparent)}
+  strong{font-size:1.2rem;letter-spacing:-.05em}strong::before{content:"";display:inline-block;background:#36d8c7;width:.84em;height:.84em;margin-right:.6em;border-radius:2px}
+  section{grid-area:name;align-self:end}
+  h1{margin:.28em 0 0;font:610 clamp(30px,9vw,57px)/1 "Unbounded Variable",sans-serif;letter-spacing:-.05em;overflow-wrap:anywhere}
+  small,figcaption,legend{font-size:11px;text-transform:uppercase;letter-spacing:.12em}
+  figure{grid-area:art;position:relative;overflow:hidden;margin:0;min-height:0;background:radial-gradient(ellipse,#d62d78,#160c32);border-radius:0 56px}
+  canvas{position:absolute;inset:0;width:100%;height:100%}figcaption{position:absolute;bottom:12px;left:12px;background:var(--sheet);padding:.56rem .84rem;border-radius:.55rem}
+  form{grid-area:form;display:grid;grid-template-columns:auto 1fr;gap:13px 14px;align-items:center;align-self:center;min-width:0}
+  fieldset,label{grid-column:1/-1;display:flex;align-items:center;gap:6px;border:0;margin:0;min-width:0;padding:0}legend{margin-bottom:9px}
+  input{min-width:0;flex:1;height:46px;accent-color:#36d8c7}output,small{text-align:right;font-variant-numeric:tabular-nums}
+  button{border:1px solid color-mix(in oklch,var(--ink) 46%,transparent);font:inherit;font-size:13px;flex:1;min-width:44px;min-height:47px;padding-inline:9px;color:inherit;background:transparent;border-radius:6px;cursor:pointer}
+  [aria-pressed=true]{border:2px solid #36d8c7;background:color-mix(in oklch,#36d8c7 12%,transparent)}
+  [type=submit]{background:var(--ink);color:var(--sheet);padding-inline:1.42rem}
+  @media (hover: hover) and (pointer: fine){button:hover{outline:2px solid #36d8c7}}
+  @media(min-width:768px){main{padding:4dvh 6vw}}
+  @media(min-width:1100px){main{grid-template-areas:"bar bar" "art art" "name form";grid-template-columns:1fr 55%;grid-template-rows:auto 1fr auto;gap:4dvh 4vw}h1{font-size:min(5vw,7dvh)}}
+</style>

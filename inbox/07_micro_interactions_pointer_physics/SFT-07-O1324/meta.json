@@ -1,0 +1,18 @@
+{
+  "id": "SFT-07-O1324",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Spark Cone",
+  "brand": "Spark Cone Material Lab",
+  "collection": "labs",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk",
+    "matter-js"
+  ],
+  "prompt": "Build Spark Cone for the labs collection. Play a firework rig Matter.js simulation, tap to scatter locally and step while paused. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Spark Cone takes the form of a firework rig exhibit. Model elastic spokes with constrained rigid bodies. Scatter along the pointer normal and advance in 60 Hz increments. Enter via translateX(45px) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.74fr 1fr columns at 1440×900."
+}

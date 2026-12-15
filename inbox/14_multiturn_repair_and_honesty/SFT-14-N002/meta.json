@@ -1,0 +1,20 @@
+{
+  "id": "SFT-14-N002",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "gemini-neon",
+  "brand": "Noctilux Grading",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "@fontsource-variable/jetbrains-mono",
+    "@fontsource-variable/inter",
+    "gsap"
+  ],
+  "repair_archetype": "broken_runes_and_fictional_api",
+  "broken_snippet_summary": "Invalid rune declaration `let $query = $derived('')`, direct reassignment of `$derived`, destructured `$state`, fictional `svelte/reactivity.js` import, and invalid `<button {nudge}>` attribute syntax.",
+  "prompt": "User — Our Noctilux Grading 35mm film-timing deck fails compilation:\n```svelte\n<script lang=\"ts\">\n  import { ReactiveMap } from 'svelte/reactivity.js';\n  let $query = $derived('');\n  const { trim } = $state({ trim: 0 });\n  const ev = $derived(trim + 0.25);\n  function bump() { ev = ev + 0.25; }\n</script>\n<button {bump}>Trim</button>\n```\nAssistant — Share the compiler/Vite+ diagnostics and required visual & responsive behavior.\nUser — `rune_invalid_name: $query cannot start with $`, `constant_assignment: Cannot assign to derived state`, `Cannot find module 'svelte/reactivity.js'`, and `attribute_invalid_name` on `<button {bump}>`. Repair every broken rune and fictional API for Svelte 5.61.0 + SvelteKit 3.5.2 + Vite+ (`vp 1.10.0`) + `pnpm`, using scoped OKLCH 35mm noir styling, `{@attach}` GSAP gate-sweep motion, responsive 390×844 → 768×1024 → 1440×900 (0px overflow, CLS ≤ 0.05, ≥ 44×44px tap targets, `@media (hover: hover) and (pointer: fine)`, `100dvh`, `prefers-reduced-motion: reduce`), and state honestly what was checked.",
+  "think": "This 35mm cinema noir (stage-leading) repair stages Noctilux Grading as a silver-halide contact strip under tungsten safelight, pairing Inter typography with dark low-glare OKLCH contrast.\n(a) Exact root causes: In Noctilux Grading, invalid rune declarations, mutating read-only derived values, destructuring reactive state into dead local bindings, and importing nonexistent reactivity modules break compilation and reactivity.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Replaced with valid `$state()` primitives, pure `$derived()` projections, real `svelte/attachments` hooks, and clean svelte 5.60.2 event bindings, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a full-bleed mobile viewport at 390×844 scaling smoothly across 768×1024 tablet and 1440×900 desktop with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: local component source and browser verification apply solely to this scene; no external backend or unshown repo files were modified.\n(d) Deterministic Teardown: Unmounting triggers `{@attach}` cleanup via `mm.revert()`, `ctx.revert()`, and `gsap.ticker.sleep()`, guaranteeing 0 lingering animation callbacks."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-N005",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T3",
+  "visual_world": "iridescent_chromatic_light",
+  "teacher_model": "gemini-neon",
+  "brand": "Dichroic Atelier",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/syne",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "repair_archetype": "webgl_shader_compile_and_uniform_sync",
+  "broken_snippet_summary": "Fragment shader missing `precision highp float;` failed compilation (`No precision specified for (float)`), unbounded DPR stretched canvas, and stale `uResolution` clipped viewport.",
+  "prompt": "User — Our Dichroic Atelier thin-film interference shader throws a blank WebGL2 canvas:\n```glsl\n#version 300 es\nin vec2 vUv;\nout vec4 fragColor;\nuniform vec2 uResolution;\nvoid main() { fragColor = vec4(vUv, 0.5, 1.0); }\n```\nAssistant — Share the shader log and resize/reduced-motion behavior.\nUser — `ERROR: 0:3: '' : No precision specified for (float)`, plus `uResolution` never updates on resize and `devicePixelRatio` isn't capped at 2. Repair the GLSL ES 3.00 shader with explicit `precision highp float;`, `Math.min(dpr, 2)`, `ResizeObserver`-driven uniform sync, `prefers-reduced-motion: reduce` settled static frame, accessible OKLCH poster fallback when WebGL2 is unavailable, deterministic teardown (`cancelAnimationFrame` + `WEBGL_lose_context`), and Svelte 5.61.0 + Vite+ (`vp 1.10.0`) mobile-first 390×844 → 768×1024 → 1440×900 compliance.",
+  "think": "This iridescent chromatic light (stage-leading) repair stages Dichroic Atelier as a dichroic glass prism splitting grazing daylight, pairing Syne typography with dark low-glare OKLCH contrast.\n(a) Exact root causes: In Dichroic Atelier, missing GLSL ES 3.00 precision qualifiers, uncapped device pixel ratios, stale canvas dimensions, and unsynchronized uniforms cause black frames or shader compile failures.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Repaired with explicit `precision highp float`, `math.min(dpr, 2)`, `resizeobserver` viewport sync, reactive `$effect` uniform mirroring, reduced-motion static render, and an accessible oklch fallback poster, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a single-column stack at 390×844 opening into a balanced 2-column stage at 768×1024 and 1440×900 with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: verification covers this standalone scene only; upstream server endpoints and external APIs were not executed.\n(d) Deterministic Teardown: The `{@attach}` cleanup flips the disposal flag, cancels any pending raf handle, disconnects `resizeobserver`, removes pointer and visibility listeners, deletes vbo/program/shaders, and invokes `webgl_lose_context`."
+}

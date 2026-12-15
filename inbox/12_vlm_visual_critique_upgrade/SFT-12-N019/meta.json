@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N019",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T3",
+  "visual_world": "aerospace_telemetry_hud",
+  "teacher_model": "gemini-neon",
+  "brand": "Apogee Avionics",
+  "requires_webgl": true,
+  "libraries": ["svelte", "three", "gsap"],
+  "visual_defects_diagnosed": [
+    "Undersized 48% boxed Three.js orbital lidar viewport failing >=60% WebGL host coverage",
+    "Low-contrast cyan altitude text colliding directly with bright wireframe lines without a protective dark scrim",
+    "Missing CSS orbital poster fallback and continuous rotation under prefers-reduced-motion: reduce"
+  ],
+  "prompt": "Audit the rendered screenshot of Apogee Avionics' lunar descent lidar simulator. Diagnose the 48% boxed Three.js canvas, unscrimmed HUD colliding with bright orbital wireframes, missing poster fallback, and continuous spin under prefers-reduced-motion. Rebuild it in Svelte 5.61.0 using Three.js with a full-bleed icosahedron lidar mesh and orbital ring, high-contrast scrimmed OKLCH HUD, Space Grotesk + JetBrains Mono tabular telemetry, interactive descent phase selector, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44x44px tap targets, single-frame reduced-motion lock, and full Three.js disposal.",
+  "think": "(a) Visual Diagnosis: The prior simulator traps its Three.js lidar mesh in a 48% box, places unscrimmed telemetry over bright wireframes, omits a poster fallback, and ignores reduced-motion preferences. (b) Metaphor & OKLCH/Typography Upgrade: Expand the lidar dome into a full-field Three.js orbital attitude bench on deep avionics slate (oklch(0.1 0.015 250)) with dynamic phase-tinted wireframes, 90%-opacity lower scrim, and tabular JetBrains Mono readouts. (c) Responsive & Reduced-Motion Architecture: Mobile-first 82px phase cards stack cleanly at 390x844 and expand to 3 columns at 768px and split HUD bar at 1200px+ with 0px overflow; prefers-reduced-motion renders a single static attitude frame with zero active RAFs. (d) Deterministic Teardown: Attachment cleanup cancels RAF, disconnects ResizeObserver, disposes Three.js geometries, materials, and renderer, removes pointer listeners, reverts GSAP, and sleeps gsap.ticker."
+}

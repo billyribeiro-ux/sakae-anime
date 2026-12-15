@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N002",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "gemini-neon",
+  "brand": "SilverHalide Archive",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis", "tempus"],
+  "visual_defects_diagnosed": [
+    "Muddy low-contrast dark palette (2.8:1 grey-on-charcoal body text and faint 6% opacity dividers failing WCAG AA/APCA)",
+    "Illegible SMPTE screening timecodes floating directly over bright film-frame highlights without a dark optical scrim",
+    "Missing visual distinction for the active reel in the cue sheet and unguarded hover states sticking on mobile touch devices"
+  ],
+  "prompt": "Inspect the rendered screenshot of the SilverHalide Archive 35mm restoration screening room. Diagnose the muddy low-contrast charcoal palette (2.8:1 text contrast), illegible SMPTE timecodes overlaid directly on the film gate without a scrim, invisible hairline dividers, and unguarded hover states. Rebuild it in Svelte 5.61.0 using vanilla scoped OKLCH CSS with 14:1 silver-gelatin contrast, crisp darkroom safelight amber accents, interactive gate aspect masks and reel cue sheet, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44x44px tap targets, GSAP + Lenis + Tempus motion, and settled prefers-reduced-motion support.",
+  "think": "(a) Visual Diagnosis: The original darkroom UI washes out into low-contrast mid-grey on charcoal (2.8:1), timecodes dissolve against highlights inside the projection frame, borders vanish, and active cue rows lack high-contrast selection state. (b) Metaphor & OKLCH/Typography Upgrade: Re-engineer the interface as a 35mm silver-gelatin inspection bay on deep graphite (oklch(0.11 0.008 260)) with nitrate cream ink (oklch(0.95 0.012 88)) achieving 14:1 contrast, safelight amber (oklch(0.78 0.16 70)), Instrument Serif display titles, and JetBrains Mono tabular timecodes anchored over an 84%-opacity optical scrim inside a live aspect-mask aperture. (c) Responsive & Reduced-Motion Architecture: Mobile-first single-column layout at 390x844 keeps 44px+ gate mask buttons and stacked reel rows at 0px overflow, expanding at 768px and 1200px to a two-column screening room and 4-column cue log; prefers-reduced-motion disables the shutter sweep and frame ticker for a clean static print. (d) Deterministic Teardown: Attachment cleanup unsubscribes Tempus, destroys Lenis, removes matchMedia listeners, and reverts the GSAP context with zero leaked RAFs."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N009",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "aerospace_telemetry_hud",
+  "teacher_model": "gemini-neon",
+  "brand": "Kestrel Avionics",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis"],
+  "prompt": "Build an aerospace flight-test telemetry archive for Kestrel Avionics featuring two-phase scroll-scrubbed checkerboard reveals (scroll.checkerboard-reveal) where even and odd 6x4 matrix tiles clear sequentially to unveil supersonic schlieren shockwave plates. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker + Lenis + ScrollTrigger sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: A Mojave flight-test HUD scope where optical telemetry tiles clear in alternating checkerboard parity waves to expose Mach bow-shock instrumentation. (b) Kinematics & Math: One gsap.ticker loop drives Lenis and ScrollTrigger; each sortie scrubs even-parity tiles at timeline offset 0 and odd-parity tiles at offset 0.25 from scale 1/opacity 0.95 to 0.06/0. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the telemetry header and scope with 44px controls; desktop frames a 100dvh 2-column command spread; prefers-reduced-motion hides all checker masks immediately. (d) Deterministic Teardown: {@attach} cleanup removes gsap.ticker, reverts GSAP context, kills and disables ScrollTrigger with syncInterval disabled, destroys Lenis, and sleeps gsap.ticker."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O161",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Nightjar Lab",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "@sveltejs/kit"
+  ],
+  "repair_archetype": "kit_3_imports",
+  "broken_snippet_summary": "TS2307: Cannot find module '$lib/candidate/draftSpec161.ts' or its corresponding type declarations.",
+  "prompt": "User — Repair the Nightjar Lab session log. The piece is called “Radio”.\nimport { draftSpec } from \"$lib/candidate/draftSpec161.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(draftSpec.printKey)\nAssistant — What does TypeScript say about that import?\nUser — TS2307: Cannot find module '$lib/candidate/draftSpec161.ts' or its corresponding type declarations.\nExport draftSpec from the companion file, use the current Kit imports and let ?draft=mono make the print monochrome. Compose a diffraction halo cut with radial ticks. Let me add a short local annotation and allow it to be cleared. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The old alias cannot resolve the local draft specification. Use #lib/candidate and read the URL reactively through $app/state.\nRadio stages a diffraction halo cut with radial ticks against OKLCH paper. Rotate independent segmented rings at inverse angular speeds. Place two staggered impressions on a diagonal.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a three-part left plate. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

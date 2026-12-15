@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O182",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "brand": "Raster Studies",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo"
+  ],
+  "repair_archetype": "missing_asset_honesty",
+  "broken_snippet_summary": "ENOENT — static/exposure-rotor.tif is missing from the harness",
+  "prompt": "User — Repair the Raster Studies exposure desk. The piece is called “Rotor”.\n<img src=\"/exposure-rotor.tif\" alt=\"Rotor\">\nAssistant — Is that asset present in the harness static folder?\nUser — ENOENT — static/exposure-rotor.tif is missing from the harness\nShow an offline drawing and explicitly identify the missing file exposure-rotor.tif. Compose a rippling screen of split discs. Let me scrub the print exposure from −2 to +2 stops. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.\nRotor stages a rippling screen of split discs against OKLCH paper. Rotate paired semicircles with a delay based on grid coordinates. Crop three separate time samples into vertical panels.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a tipped print on the right. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

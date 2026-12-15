@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O136",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "Portico Atelier",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans"
+  ],
+  "repair_archetype": "accessible_widget",
+  "broken_snippet_summary": "paused tab target=BUTTON, aria-hidden=null, visible label=\"\"",
+  "prompt": "User — I reduced the problem in “Bubbles” at Portico Atelier to this fragment.\n<button><svg aria-hidden=\"true\"><title>Projection booth</title></svg></button>\nAssistant — Where does Tab land in the broken fragment?\nUser — paused tab target=BUTTON, aria-hidden=null, visible label=\"\"\nRestore keyboard operation, visible focus and meaningful state announcements. Compose frosted globes at different depths. Let me pause the projection and resume from the same phase. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "All of the label content sits inside a hidden graphic. Use labeled native controls with a visible focus ring and expose changes to assistive technology.\nBubbles stages frosted globes at different depths against OKLCH paper. Sort the spheres by scale and slide the highlight around the local surface normal. Follow one enlarged detail.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses an arched left frame. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

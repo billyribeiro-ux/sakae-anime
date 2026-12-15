@@ -1,0 +1,19 @@
+{
+  "id": "SFT-14-N098",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "gemini-neon",
+  "brand": "Tsubo Archiv",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo",
+    "@fontsource-variable/jetbrains-mono",
+    "gsap"
+  ],
+  "repair_archetype": "strict_typescript_and_contracts",
+  "broken_snippet_summary": "Dangling ./types.js import, : any parameters, as unknown as casts, @ts-ignore, and unkeyed {#each} in Tsubo Archiv broke tsc --noEmit.",
+  "prompt": "User — Tsubo Archiv (swiss_editorial_print) fails `tsc --noEmit` with `TS2307: Cannot find module './types.js'`, `no-explicit-any`, and unkeyed `{#each}`.\nAssistant — Share the required contract behavior.\nUser — Remove all `: any`, `as unknown as`, `@ts-ignore`, and dangling imports; define inline `readonly` interfaces and an exhaustive discriminated-union `switch`; key every `{#each}`; add `{@attach}` GSAP motion and OKLCH styling for Svelte 5.61.0 + Vite+ (`vp 1.10.0`) across 390×844 → 768×1024 → 1440×900.",
+  "think": "This swiss editorial print (reversed rail-first) repair renders Tsubo Archiv through a acoustic spectrogram pulsing inside a darkroom, locking Archivo proportions into luminous paper-toned OKLCH registers.\n(a) Exact root causes: In Tsubo Archiv, untyped escape hatches, unsafe casts, compiler suppressions, dangling relative imports, and unkeyed iteration blocks undermine strict TypeScript 7.1 soundness.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Enforced `readonly` domain interfaces, discriminated unions, narrow type guards, keyed `{#each}` loops, and zero type suppressions, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a full-bleed mobile viewport at 390×844 scaling smoothly across 768×1024 tablet and 1440×900 desktop with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: local component source and browser verification apply solely to this scene; no external backend or unshown repo files were modified.\n(d) Deterministic Teardown: Unmounting triggers `{@attach}` cleanup via `mm.revert()`, `ctx.revert()`, and `gsap.ticker.sleep()`, guaranteeing 0 lingering animation callbacks."
+}

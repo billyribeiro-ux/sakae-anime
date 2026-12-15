@@ -1,0 +1,19 @@
+{
+  "id": "SFT-02-O1411",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "title": "Ferry Window",
+  "collection": "thresholds",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "brand": "Ferry Window Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo",
+    "gsap",
+    "gsap/ScrollTrigger"
+  ],
+  "prompt": "Illustrate a passage named Ferry Window. A break in the fog reveals a pier. Use GSAP ScrollTrigger to move through the aperture over three short chapters, with a reading note and on-screen chapter navigation. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Reveal a private illustration by expanding an inverse mask around an off-center motif. The rear counterweight moves independently with rotate(66deg). Keep the portal clipped and its typography free in both 390×844 and 1440×900 layouts, and release motion when leaving."
+}

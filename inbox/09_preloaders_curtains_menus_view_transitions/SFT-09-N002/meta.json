@@ -1,0 +1,12 @@
+{
+  "id": "SFT-09-N002",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "gemini-neon",
+  "brand": "Edition Kober",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build a Swiss monograph press showcase for Edition Kober featuring a 3D perspective book-flip page transition (transition.book-flip) hinged along a vermilion spine with interactive volume signatures. Use Svelte 5.61.0 runes + {@attach}, GSAP timeline page turns, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: A Basel Swiss monograph press where bound recto signatures pivot around a vermilion spine in 1500px 3D perspective. (b) Kinematics & Math: GSAP tweens rotateY to -90deg (power2.in), swaps the reactive spread index at the edge-on midpoint, and completes the turn from +90deg to 0deg (power3.out). (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the header and folio stage with 44px controls; desktop frames a 100dvh 2-column Swiss spread; prefers-reduced-motion disables 3D turns for instant swaps. (d) Deterministic Teardown: {@attach} cleanup reverts GSAP context, clears globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-09-O1414",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "title": "De Stijl",
+  "brand": "De Stijl Overland",
+  "collection": "journeys",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Build De Stijl for the journeys collection. Page through three framings of gallery trail with named view snapshots. Collect and remove visit marks. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "De Stijl takes the form of a gallery trail exhibit. Zoom the composition by 21 percent per viewpoint. Interpolate via browser snapshot transitions when supported. Enter via scaleY(.57) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.67fr minmax(318px,1fr) columns at 1440×900."
+}

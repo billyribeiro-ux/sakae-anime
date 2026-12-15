@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O166",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "Portico Lab",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans"
+  ],
+  "repair_archetype": "rune_contract",
+  "broken_snippet_summary": "rune_invalid_arguments_length — `$derived` must be called with exactly one argument",
+  "prompt": "User — My Portico Lab study “Petiole” needs its motif library restored.\n<script>let query = $derived(0,1)</script>\nAssistant — Which compiler diagnostic comes first?\nUser — rune_invalid_arguments_length — `$derived` must be called with exactly one argument\nReplace the broken declaration or binding with a supported reactive contract. Compose a crown of translucent leaves. Let me filter named studies by text and report the count, including an empty result. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "A derived expression takes one input. Keep query writable and compute the rendering response separately.\nPetiole stages a crown of translucent leaves against OKLCH paper. Draw two quadratic flanks per leaf along a golden-angle stem. Spin three offset copies about a common axis.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a circular print on the left. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

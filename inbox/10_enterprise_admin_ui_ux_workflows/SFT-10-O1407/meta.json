@@ -1,0 +1,18 @@
+{
+  "id": "SFT-10-O1407",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Juice Stand",
+  "brand": "Juice Stand Supply",
+  "collection": "markets",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "kinetic_brutalism",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo",
+    "animejs"
+  ],
+  "prompt": "Build Juice Stand for the markets collection. Register a batch at the counter. Preview three colors and clear any option. Use local state only. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Juice Stand takes the form of a cold press exhibit. Use the Anime.js outBack easing to settle the new choice. Roll up quantities by variant and preserve all other edits. Enter via scaleY(.57) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.67fr minmax(318px,1fr) columns at 1440×900."
+}

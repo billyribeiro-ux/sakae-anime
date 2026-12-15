@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O807",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Pinwheel",
+  "brand": "Pinwheel Continuum",
+  "collection": "automata",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Design “Pinwheel” for Pinwheel Continuum. Build a continuously moving wind mill. Toggle run state, reverse direction and scrub the phase manually. Leave motion paused initially if reduced motion is preferred. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Pinwheel frames wind mill as a speculative desktop instrument. Pivot a five-blade wind wheel above a tapering tower. Integrate capped frame deltas inside an attachment and cancel on teardown. Bring the display up with a brief cubic easing curve. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave transitions and animation lifetimes to the owning DOM elements."
+}

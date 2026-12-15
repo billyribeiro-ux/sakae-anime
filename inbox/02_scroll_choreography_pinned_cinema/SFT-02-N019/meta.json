@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N019",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "aerospace_telemetry_hud",
+  "teacher_model": "gemini-neon",
+  "brand": "Stratos Launch",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis"],
+  "prompt": "Build an aerospace payload integration showcase for Stratos Launch featuring staggered five-blade scroll-curtain transitions (transition.scroll-curtain) that retract upward to unveil flight-ready fairing and booster bays. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker + Lenis + ScrollTrigger sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: A Kiruna and Vandenberg vertical integration hangar where five steel blast-curtain blades retract upward in sequence to reveal orbital launch bays. (b) Kinematics & Math: One gsap.ticker loop drives Lenis and ScrollTrigger; each bay scrubs five top-anchored curtain blades from scaleY 1 to 0 with 0.08s stagger across scroll progress. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the telemetry header and hangar view with 44px controls; desktop frames a 100dvh 2-column spread; prefers-reduced-motion locks all blades retracted at scaleY 0. (d) Deterministic Teardown: {@attach} cleanup removes gsap.ticker, reverts GSAP context, kills and disables ScrollTrigger with syncInterval disabled, destroys Lenis, and sleeps gsap.ticker."
+}

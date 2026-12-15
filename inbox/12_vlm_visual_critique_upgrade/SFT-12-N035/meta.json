@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N035",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T3",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "gemini-neon",
+  "brand": "Anamorphix Zurich",
+  "requires_webgl": true,
+  "libraries": ["svelte", "ogl", "gsap"],
+  "visual_defects_diagnosed": [
+    "Undersized 45% boxed WebGL anamorphic flare viewport failing >=60% canvas coverage",
+    "Unreadable raw white flare EV gain text over bright specular horizontal streaks without a dark scrim",
+    "Missing CSS poster fallback and unthrottled flare drift under prefers-reduced-motion: reduce"
+  ],
+  "prompt": "Audit the rendered screenshot of Anamorphix Zurich's cylindrical flare calibration bench. Diagnose the 45% boxed WebGL canvas, unscrimmed flare gain text over bright streaks, missing poster fallback, and unthrottled motion under prefers-reduced-motion. Rebuild it in Svelte 5.61.0 using OGL with a full-field anamorphic streak and ghost-reflection shader, high-contrast scrimmed OKLCH HUD, Space Grotesk + JetBrains Mono tabular readouts, interactive coating profile switcher, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44x44px tap targets, single-frame reduced-motion lock, and full WebGL teardown.",
+  "think": "(a) Visual Diagnosis: The prior optical bench shrinks its flare shader to 45%, overlays unscrimmed text onto bright horizontal streaks, omits a fallback poster, and ignores reduced-motion preferences. (b) Metaphor & OKLCH/Typography Upgrade: Expand the shader into a full-aperture OGL anamorphic flare chamber on deep graphite (oklch(0.1 0.012 255)) with a 90%-opacity lower scrim, Space Grotesk display titles, and tabular coating telemetry. (c) Responsive & Reduced-Motion Architecture: Mobile-first 82px coating buttons stack cleanly at 390x844 and expand to 3 columns at 768px and split HUD bar at 1200px+ with 0px overflow; prefers-reduced-motion locks one static flare frame with zero active RAFs. (d) Deterministic Teardown: Attachment cleanup cancels RAF, disconnects ResizeObserver, deletes OGL geometry/program, invokes WEBGL_lose_context, removes pointer listeners, reverts GSAP, and sleeps gsap.ticker."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O128",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Fernwood Assembly",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "repair_archetype": "missing_asset_honesty",
+  "broken_snippet_summary": "ENOENT — static/plates/study-128.avif is missing from the harness",
+  "prompt": "User — Preserve the two exposures of Verdure for Fernwood Assembly. I need a full-bleed title sequence with mountain silhouettes receding into mist and no external requests.\nAssistant — Which fragment and diagnostic should the repair target?\nUser — Here is the reduced case.\n<img src=\"/plates/study-128.avif\" alt=\"study study\">\nENOENT — static/plates/study-128.avif is missing from the harness\nDo not guess the missing artwork. Label an offline SVG replacement and distinguish checked paths from untested ones. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "ENOENT — static/plates/study-128.avif is missing from the harness. Show the missing source explicitly and draw an offline alternative.\nVerdure uses mountain silhouettes receding into mist. Seven ridgelines combine broad sine peaks and fine cosine detail. The foreground drifts over 7.15 seconds with an alternating ease-in-out.\nKeep the disc near the center at 390×844. Widen the header at 768×1024 and separate title and controls at 1440×900. Reduced motion locks the foreground. The diagnostic comes from the reduced case only.\nUnmount removes the CSS animation and native listeners with their elements."
+}

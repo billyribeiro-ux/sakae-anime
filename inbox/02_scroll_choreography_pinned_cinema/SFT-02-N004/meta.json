@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N004",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "kinetic_brutalism",
+  "teacher_model": "gemini-neon",
+  "brand": "Werkstatt 44",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis"],
+  "prompt": "Build a kinetic brutalism vinyl mastering archive for Werkstatt 44 featuring a scroll-scrubbed radial fan of cards (scroll.cards-fan) where five direct-to-metal lathe pressing plates spread across a 56-degree arc as you scroll. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker + Lenis + ScrollTrigger sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: A Berlin direct-to-metal vinyl mastering press where five heavy 180g test-cut plates fan out radially from a central spindle pivot like an engineer's inspection deck. (b) Kinematics & Math: One gsap.ticker loop drives Lenis and ScrollTrigger; desktop scrubs each card around a 50% 130% pivot from -6deg..+6deg to -28deg..+28deg with proportional xPercent and parabolic y arc. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the five plates cleanly with 44px controls, tablet uses a 2-column grid, and 1200px+ unlocks the overlapping radial fan deck; prefers-reduced-motion settles all cards flat without transform motion. (d) Deterministic Teardown: {@attach} cleanup removes gsap.ticker callback, reverts MatchMedia and GSAP context, kills ScrollTriggers, clears globalTimeline, destroys Lenis, and sleeps gsap.ticker."
+}

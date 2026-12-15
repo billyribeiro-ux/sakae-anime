@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O1119",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "title": "Silk House",
+  "collection": "chapters",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Silk House Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Create a visual short story about Silk House. A caterpillar disappears inside silk. Build a three-chapter CSS scroll timeline, an annotation toggle and forward control. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Float the main motif toward scaleX(.56) and let scroll magnify it 1.58× while the backdrop dissolves. Use a stacked 390×844 story frame and 1440×900 magazine grid. Disable movement for reduced motion. Window bindings detach when removed."
+}

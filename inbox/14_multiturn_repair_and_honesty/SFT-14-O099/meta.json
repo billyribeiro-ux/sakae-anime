@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O099",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Apogee Collection",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "strict_types",
+  "broken_snippet_summary": "TS2322: Type 'string' is not assignable to type 'number'.",
+  "prompt": "User — “Conch” broke in our optical alignment at Apogee Collection. Here is the isolated case.\nexport interface Cue6 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue6[] = [{id:1,label:\"Optical alignment\",amount:0}];\nrows.push({id:2,label:\"Turn\",amount:\"45deg\"});\nAssistant — Which error does strict type checking report first?\nUser — TS2322: Type 'string' is not assignable to type 'number'.\nDefine a strict cue contract in a companion module and key the visible list by ID. Compose a spiral shell formed by curved ribs. Let me fine-tune the viewing angle in five-degree increments. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The angle must be numeric. Export Cue6 in the companion file and key the display by id.\nConch stages a spiral shell formed by curved ribs against OKLCH paper. Shrink successive lobes exponentially toward a moving pole. Place two staggered impressions on a diagonal.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses a vaulted right frame. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

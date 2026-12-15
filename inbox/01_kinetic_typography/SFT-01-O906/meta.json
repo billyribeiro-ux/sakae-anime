@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O906",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "High Brass",
+  "collection": "marquee",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "High Brass at Nightfall",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Create an animated illuminated sign for High Brass, playing at Balcony B at 21:00. The brass band plays across the balcony rail. Draw the lettering in SVG with a distinct silhouette and open a playbill from a button. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Treat Balcony B like a street theatre with chasing bulbs. Oscillate a feature toward rotate(-45deg) scale(.8) while the sign lettering travels toward translateX(56px). Center 390×844, spread the lettering at 1440×900. Native popovers, no script listeners. Disable loops for reduced motion."
+}

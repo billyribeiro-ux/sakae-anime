@@ -1,0 +1,17 @@
+{
+  "id": "SFT-07-O912",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Marble Pie",
+  "brand": "Marble Pie Patisserie",
+  "collection": "treats",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Build Marble Pie for the Midnight Fair. Separate and serve the ganache wedge by wedge. Advance the serving fork, return the last slice or refill the plate. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Marble Pie takes the form of a ganache exhibit. Rotate each wedge around the plate origin. Translate the next serving radially outward before lifting it away. Enter via scale(.62) rotate(-12deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into minmax(350px,5fr) 7fr columns at 1440×900."
+}

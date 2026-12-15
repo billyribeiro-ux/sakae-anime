@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O1102",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Mach",
+  "collection": "letters",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Mach Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "prompt": "Build a kinetic lettering study called Mach. Use CSS @property to drive the effect, include a print inversion switch and convey this idea. Air pressure crowds the letters into a dial. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Use Air pressure to motivate the letter movement. A registered number interpolates across 2.60s, staggering transformation and weight. Frame type at 390×844 and reset the print grid at 1440×900. Disable loops for reduced motion, CSS owns disposal."
+}

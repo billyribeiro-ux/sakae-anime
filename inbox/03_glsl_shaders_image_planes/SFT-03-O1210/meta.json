@@ -1,0 +1,17 @@
+{
+  "id": "SFT-03-O1210",
+  "department": "03_glsl_shaders_image_planes",
+  "collection": "currents",
+  "title": "Strata",
+  "brand": "Strata Studio",
+  "tier": "T3",
+  "visual_world": "kinetic_brutalism",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Create “Strata” in Svelte 5.61.0. Compose a cinematic interactive WebGL study. Grains settle into the rifts of a shifting fault. Vary the fault with a live range input. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Advect 11,000 points as grains settle into the rifts of a shifting fault. Feed each updated position into a second vertex buffer and swap the pair on every tick. Reseed expired tracks. Normalize by the shorter canvas side. Advance the phase with capped delta time and release the context on exit. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O1016",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "title": "Echo Gate",
+  "collection": "narrative",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "Echo Gate Novalith",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Build a branching scroll fable called Echo Gate. Begin with “The gate only opens to echoes.” and let readers choose Cross or Knock. Supply three scenes and a return control. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Use three nested sets like a paper theatre. Snap chapters at half-screen thresholds. Move the scenery to scale(1.6) rotate(15deg), then close in on the motif. Stacked at 390×844 and split at 1440×900. Reduced motion snaps the cuts. Window bindings detach automatically."
+}

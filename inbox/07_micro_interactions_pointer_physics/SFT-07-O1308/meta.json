@@ -1,0 +1,18 @@
+{
+  "id": "SFT-07-O1308",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Apogee",
+  "brand": "Apogee Material Lab",
+  "collection": "labs",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono",
+    "matter-js"
+  ],
+  "prompt": "Build Apogee for the labs collection. Play a orbit weights Matter.js simulation, tap to scatter locally and step while paused. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Apogee takes the form of a orbit weights exhibit. Model pinned oscillators with constrained rigid bodies. Scatter along the pointer normal and advance in 60 Hz increments. Enter via scale(.62) rotate(-12deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.6fr 1fr columns at 1440×900."
+}

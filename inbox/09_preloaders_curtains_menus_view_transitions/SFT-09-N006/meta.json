@@ -1,0 +1,12 @@
+{
+  "id": "SFT-09-N006",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "gemini-neon",
+  "brand": "Beton Signal",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "ogl"],
+  "prompt": "Build an architectural broadcast telemetry showcase for Beton Signal featuring a real-time OGL chromatic glitch transition (image.glitch-transition) with horizontal scanline shear and RGB brass interference. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, static fallback, and full WebGL + RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Zürich concrete-and-brass broadcast relay station where channel switches trigger crisp horizontal scanline glitches and RGB chromatic offsets. (b) Kinematics & Math: One gsap.ticker loop drives a ResizeObserver-sized OGL shader while GSAP timelines pulse uGlitch from 0.14 to 1.0 and decay cleanly back. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the header and signal monitor with 44px controls; desktop frames a 100dvh 2-column spread; prefers-reduced-motion hides WebGL for static switching. (d) Deterministic Teardown: {@attach} cleanup disconnects ResizeObserver, removes gsap.ticker, disposes OGL program and geometry, invokes WEBGL_lose_context, reverts GSAP context, clears globalTimeline, and sleeps gsap.ticker."
+}

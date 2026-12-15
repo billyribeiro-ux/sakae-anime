@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N002",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "gemini-neon",
+  "brand": "Helvetia Clear",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build a Swiss treasury clearing ledger and settlement console for Helvetia Clear in a Swiss editorial print visual world. Use archival paper white, hairline 1px black grids, vermilion Swiss red accents, Rethink Sans + JetBrains Mono typography, a sticky 60px topbar with Cmd+K palette, a live d3-shape step-area liquidity chart with GSAP-animated clearing-window sweep and reserve meters, filterable multi-currency settlements with guarded View Transitions, and an @starting-style dual-signoff inspector drawer. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Zurich interbank clearing ledger typeset like a Swiss architectural broadsheet with razor-sharp 1px hairlines and vermilion audit indicators. (b) Kinematics & Math: d3-scale and d3-shape render the intraday liquidity step curve while a scoped GSAP context animates the clearing-window progress marker, settlement pulse dot, and currency-corridor load bars. (c) Responsive 390->768->1440 + reduced-motion: Mobile collapses the broadsheet into a single vertical column with 44px filter pills and compact row stacks; desktop opens a 12-column asymmetric Swiss ledger; prefers-reduced-motion freezes ambient telemetry loops. (d) Deterministic Teardown: {@attach} cleanup unregisters keyboard shortcuts, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-01-O411",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Lucid",
+  "collection": "type",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Lucid Pictures",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "gsap"
+  ],
+  "prompt": "Create a kinetic specimen for Lucid Pictures with “Lucid” as the hero and “A dream in six reels” as its caption. The printing cylinder turns three lines of movable type in alternating directions. Use opposing word rails like the sprocket edges of a film strip. Leave the screen title in italic serif. Give it a replay action and retain readable copy when motion is reduced. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "The printing cylinder turns three lines of movable type in alternating directions. Translate the rails in opposite directions by 18% and ease the title out of perspective. Scale the word to the narrower limit of width and height from 390×844 to 1440×900. Keep a static composition for reduced motion and revert the scoped context on replay and removal."
+}

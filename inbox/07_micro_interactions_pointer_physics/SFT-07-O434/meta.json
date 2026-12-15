@@ -1,0 +1,18 @@
+{
+  "id": "SFT-07-O434",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Bloom",
+  "brand": "Palma Grove",
+  "collection": "physics",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces",
+    "motion"
+  ],
+  "prompt": "Design “Bloom” for Palma Grove. Show a folding flower as a large pressable surface. Transfer pointer displacement into a spring with Motion. Give click and keyboard users a way to reverse the impulse. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Turn a folding flower into a physical resonator. Use stiffness 100 and damping 11 on a scalar and project it into the geometry. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Stop the active spring and remove all input and motion preference listeners."
+}

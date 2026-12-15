@@ -1,0 +1,23 @@
+{
+  "id": "SFT-03-O416",
+  "department": "03_glsl_shaders_image_planes",
+  "collection": "media",
+  "title": "Repast",
+  "brand": "Repast Editions",
+  "tier": "T2",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Create “Repast” in Svelte 5.61.0. Turn a reproduction into a print conservation loupe. Follow touch or pointer, offer keyboard detail stepping and optical zoom. Use plate.ts and credit Henri Rousseau (le Douanier). Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Anchor the enlarged plate to normalized pointer coordinates and clip a circular aperture over a softened backing. Ease the mounting scale and let the browser remove the handlers. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion.",
+  "media": {
+    "source": "https://www.metmuseum.org/art/collection/search/438822",
+    "credit": "Henri Rousseau (le Douanier)",
+    "title": "The Repast of the Lion",
+    "access": "The Met Open Access, CC0"
+  }
+}

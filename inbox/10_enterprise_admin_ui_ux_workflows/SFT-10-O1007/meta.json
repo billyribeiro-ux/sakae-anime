@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O1007",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Stack Plan",
+  "brand": "Stack Plan Studio IX",
+  "collection": "enterprise",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader"
+  ],
+  "prompt": "Build Stack Plan for Beyond Reality. Edit a shared pool of 150 TB across Media Logs Vault Data Cache. Surface over-allocation, block invalid saves and restore the last committed values. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Stack Plan takes the form of a storage · quota exhibit. Encode allocations by isometric layer width. Clone arrays at each commit boundary to keep edits reversible. Enter via translateY(50px) rotate(7deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.64fr 1fr columns at 1440×900."
+}

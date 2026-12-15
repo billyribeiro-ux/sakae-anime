@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O833",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T3",
+  "title": "Flora Gate",
+  "collection": "orbits",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Flora Gate Projections",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Build a scroll-controlled camera for Flora Gate, a conceptual orangery. Render a solid orthographic model with visible tops and differently lit sides. Include the views Supports, Walkway and Roof gardens with direct navigation. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Stage a tabletop orangery in an orthographic camera sweep. Compose sine and cosine projections, depth-sort the blocks and fit their projected bounds with margin. Lift the pitch on a half sine during the 3.84 radian orbit. Shift from a 390×844 stacked exhibit to a 1440×900 presentation."
+}

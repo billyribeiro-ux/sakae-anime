@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O249",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Meridian Research",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "native_oklch",
+  "prompt": "User — I reduced the problem in “Groundwave” at Meridian Research to this fragment.\n<button class=\"flex px-6 h-12 bg-black text-white\"><i class=\"lucide-backwards\"></i>Shuttle</button>\nAssistant — How large is the unstyled control in Chromium?\nUser — backwards width=57.5px, height=21px, overflow=0px\nRemove the utility and icon dependencies. Use native controls and scoped @layer styles. Compose a moving topographic signal with elevation ticks. Let me reverse playback without resetting the clock. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "backwards width=57.5px, height=21px, overflow=0px",
+  "think": "The utility and icon names have no backing rules or assets in the harness. Use scoped layered OKLCH styles and native controls.\nGroundwave pairs a moving topographic signal with elevation ticks with scoped OKLCH colors. Sweep a sampling line across a layered elevation function and annotate its crest.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses an oval left print. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

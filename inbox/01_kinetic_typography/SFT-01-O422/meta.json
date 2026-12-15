@@ -1,0 +1,18 @@
+{
+  "id": "SFT-01-O422",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Akut",
+  "collection": "type",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "brand": "Akut Druck",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo",
+    "gsap"
+  ],
+  "prompt": "Create a kinetic specimen for Akut Druck with “AKUT” as the hero and “Letters on the move” as its caption. Letterforms run on two opposing circular tracks around a sculpted initial. Make a two-colour circular impression, then send its outer type and inner annotation in opposite directions. Give it a replay action and retain readable copy when motion is reduced. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Letterforms run on two opposing circular tracks around a sculpted initial. Move the two glyph paths by −146° and 135° on a 15-second sinusoidal sweep. Scale the word to the narrower limit of width and height from 390×844 to 1440×900. Keep a static composition for reduced motion and revert the scoped context on replay and removal."
+}

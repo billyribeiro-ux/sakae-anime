@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N003",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "museum_warm_alabaster",
+  "teacher_model": "gemini-neon",
+  "brand": "Fondazione Pietra",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Rigid 3-column desktop grid forced onto 390x844 mobile causing 142px horizontal overflow and clipped marble elevation plates",
+    "Undersized 34px historical era provenance filter pills violating 44x44px touch target requirements",
+    "Overlapping fixed sticky header obscuring the exhibition monograph headline on narrow mobile viewports"
+  ],
+  "prompt": "Review the rendered mobile and desktop screenshots of Fondazione Pietra's stone conservation monograph. Diagnose the 142px horizontal overflow from a rigid 3-column grid on 390x844 mobile, 34px era filter pills failing touch ergonomics, and the sticky header clipping the H1 title. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH warm alabaster styling, Cormorant Garamond editorial typography, interactive sculpture plate inspector with SVG architectural elevation, mobile-first 390x844 -> 768x1024 -> 1440x900 responsive grid with 0px overflow, >=44x44px tap targets, GSAP entrance choreography, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: On 390x844 mobile, the prior build leaks 142px horizontally from an uncollapsed 3-column gallery, clips the H1 under an oversized sticky bar, and shrinks era filters to 34px height. (b) Metaphor & OKLCH/Typography Upgrade: Re-architect the page as a calm Venetian museum plinth monograph in warm alabaster (oklch(0.955 0.014 82)), raw umber ink (oklch(0.21 0.015 62)), and terracotta accents (oklch(0.5 0.13 42)), pairing Cormorant Garamond with JetBrains Mono provenance metadata and a crisp SVG sculptural elevation diagram. (c) Responsive & Reduced-Motion Architecture: Flow-based non-overlapping masthead and single-column 390x844 layout expand cleanly to 2 columns at 768px and 4 columns at 1200px with 44px+ buttons and hover/pointer guards; prefers-reduced-motion skips GSAP and renders the static museum plate cleanly. (d) Deterministic Teardown: Attachment cleanup removes the matchMedia listener and reverts the GSAP context so zero RAFs remain active."
+}

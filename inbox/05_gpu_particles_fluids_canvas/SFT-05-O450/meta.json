@@ -1,0 +1,17 @@
+{
+  "id": "SFT-05-O450",
+  "department": "05_gpu_particles_fluids_canvas",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "iridescent_chromatic_light",
+  "title": "Aster",
+  "brand": "Aster Systems",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "collection": "gpu",
+  "prompt": "Design an interactive cover for “Aster”. The art direction at Aster Systems calls for a shower of violet fibers radiating from a star. Integrate damped particle velocity on the GPU using transform feedback and two alternating buffers. Deflect particles near a moving pointer. Include a keyboard-accessible “Repel” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "Quantize the initial angle into 56 spokes. Sweep color along each ray while a changing tangential force opens the bundle of optical fibers. Keep the lower caption within the frame as the surface widens from 390×844 to 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Detach feedback buffers after drawing. Delete both vertex arrays, both buffers and the linked program, then release the context."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O016",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "Portico Bureau",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk",
+    "@sveltejs/kit"
+  ],
+  "repair_archetype": "kit_3_imports",
+  "broken_snippet_summary": "Node package resolution in harness: MODULE_NOT_FOUND — Cannot find module '$app/stores'",
+  "prompt": "User — The Portico Bureau frame for “Transit” needs a repair. Keep orbital paths around a navigation beacon as the focal point of this spatial model.\nimport { page } from \"$app/stores\";\n$: frame = $page.url.searchParams.get(\"frame\");\n// old config: import { defineConfig } from \"vite\";\nAssistant — Can you share the first diagnostic or measurement?\nUser — Node package resolution in harness: MODULE_NOT_FOUND — Cannot find module '$app/stores'\nPort this to Kit 3 with the current URL selecting the second side when frame=2. Include any missing local data. Explain the config boundary. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "A legacy store subscription cannot supply the Kit 3 route value here. Derive it from page.url without mutation. Keep defineConfig from vite-plus in vite.config.ts and tests under vite-plus/test. No host config changes are included.\nPortico Bureau frames orbital paths around a navigation beacon through precession of elliptical ground tracks, with a 4s cubic-bezier(.45,0,.25,1) movement toward scale(.91) rotate(-8deg). The paper and ink share a scoped OKLCH mix.\n390×844 stacks the composition, 768×1024 widens the art and 1440×900 uses a right-hand object and a low caption. Reduced motion holds the still. The reported failure only covers the supplied probe.\nUnmount removes the CSS animation and native listeners with their elements."
+}

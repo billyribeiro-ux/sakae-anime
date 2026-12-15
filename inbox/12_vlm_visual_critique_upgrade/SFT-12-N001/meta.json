@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N001",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "gemini-neon",
+  "brand": "Kantonale Typografie",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis", "tempus"],
+  "visual_defects_diagnosed": [
+    "Weak H1-to-body typographic contrast (1.35x scale) flattening visual hierarchy across the archival ledger hero",
+    "Unaligned numeric specimen columns lacking font-variant-numeric: tabular-nums and overflowing horizontally on 390x844 mobile",
+    "Undersized 32px classification filter chips failing 44x44px touch ergonomics and missing visible keyboard focus indicators"
+  ],
+  "prompt": "Audit the rendered screenshot of the Kantonale Typografie Swiss type foundry specimen ledger. Diagnose the flat 1.35x H1/body hierarchy, unaligned numeric catalog columns missing tabular-nums, horizontal bleed on 390x844 mobile, and undersized 32px filter chips. Rebuild it as a single Svelte 5.61.0 component with vanilla scoped OKLCH CSS, Swiss editorial print craft, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44x44px tap targets, hover/pointer media guards, GSAP + Lenis + Tempus entrance choreography, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The initial screenshot suffers from a collapsed 1.35x headline-to-body ratio, unbounded prose line length, jagged numeric columns without tabular-nums, and 32px filter chips that clip past 390px width. (b) Metaphor & OKLCH/Typography Upgrade: Reframe the page as a Zurich DIN A4 specimen ledger printed on warm archival paper (oklch(0.965 0.008 85)) with deep carbon ink (oklch(0.14 0.01 260)) and Swiss signal vermilion (oklch(0.54 0.22 27)), pairing Archivo Variable at a 4.25x display ratio with JetBrains Mono Variable in tabular-nums. (c) Responsive & Reduced-Motion Architecture: Mobile-first single-column flow at 390x844 with 44px+ filter and ledger buttons scales into a 4-column metric strip and 5-column tabular ledger at 768px and asymmetric 12-column hero split at 1200px+, while prefers-reduced-motion bypasses GSAP/Lenis and renders settled state immediately. (d) Deterministic Teardown: Attachment cleanup removes media-query, scroll, and pointer listeners, unsubscribes Tempus, destroys Lenis, and reverts the GSAP context so zero RAFs leak after unmount."
+}

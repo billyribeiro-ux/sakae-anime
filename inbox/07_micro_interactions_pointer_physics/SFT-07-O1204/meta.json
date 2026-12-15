@@ -1,0 +1,17 @@
+{
+  "id": "SFT-07-O1204",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Shroud",
+  "brand": "Shroud Form Studies",
+  "collection": "studios",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Build Shroud for the studios collection. Configure a stage fabric edition. Change gather and palette, then inspect a local estimate. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Shroud takes the form of a stage fabric exhibit. Preview the chosen finish synchronously. Trigger a cancellable Web Animations API material change and leave the selected dimensions intact. Enter via translateX(-32px) scale(.85) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.9fr 1fr columns at 1440×900."
+}

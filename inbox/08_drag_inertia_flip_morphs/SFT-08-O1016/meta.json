@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O1016",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Gravity Harp",
+  "brand": "Gravity Harp Kinetic Lab",
+  "collection": "physics",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "prompt": "Build Gravity Harp for Beyond Reality. Simulate phase loom. Tune push, apply a swing, freeze time, step and reset. Support reduced motion with stepped simulation. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Gravity Harp takes the form of a phase loom exhibit. Advance each pendulum with angular acceleration proportional to negative sine divided by its arm length, retaining slight bearing friction. Run bounded fixed increments of 1/60 second and cancel the frame handle when detached. Enter via translateY(-55px) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.6fr 1fr columns at 1440×900."
+}

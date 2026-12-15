@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N007",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "japanese_wabi_sabi",
+  "teacher_model": "gemini-neon",
+  "brand": "Kurotani Kiln",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Cramped 4-column Western card grid destroying Japanese ma negative space and crowding ceramic photography",
+    "Flat typographic hierarchy with harsh pure-black borders on stark #FFFFFF background",
+    "Misaligned kiln firing hours and peak chamber temperatures missing font-variant-numeric: tabular-nums"
+  ],
+  "prompt": "Review the rendered screenshot of Kurotani Kiln's Kyoto stoneware archive. Diagnose the cramped Western 4-column grid destroying ma negative space, stark #FFFFFF harsh contrast, and misaligned firing-log temperatures lacking tabular-nums. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH wabi-sabi styling (washi paper, sumi ink, iron-oxide hanko seal), Newsreader Variable serif + JetBrains Mono tabular firing ledger, calm tokonoma vessel alcove, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44x44px tap targets, subtle GSAP entrance motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The prior page packs ceramic vessels into a dense 4-column grid on glaring white with misaligned kiln temperatures, erasing contemplative ma space. (b) Metaphor & OKLCH/Typography Upgrade: Re-compose the archive as a quiet Kyoto tokonoma alcove on warm handmade washi (oklch(0.945 0.015 84)) with sumi charcoal ink (oklch(0.2 0.01 70)) and iron-oxide vermilion (oklch(0.49 0.11 38)), pairing Newsreader Variable with strictly tabular JetBrains Mono firing metrics. (c) Responsive & Reduced-Motion Architecture: Generous breathing margins at 390x844 scale into a balanced 2-column ma split at 1200px+ with 58px touch tabs and fine-pointer hover guards; prefers-reduced-motion settles the kiln glow statically. (d) Deterministic Teardown: Attachment cleanup reverts the GSAP context cleanly with zero leaked RAFs."
+}

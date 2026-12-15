@@ -1,0 +1,18 @@
+{
+  "id": "SFT-11-O1208",
+  "department": "11_cross_domain_experimental_mashups",
+  "title": "Sundial",
+  "brand": "Sundial Atlas Series",
+  "collection": "dataart",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader",
+    "d3-shape"
+  ],
+  "prompt": "Build Sundial for the dataart collection. Convert synthetic shadow length readings to a layered print. Isolate groups, adjust the mapping and resample. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Sundial takes the form of a shadow length exhibit. Build 22 paths with D3 curveBasis from 12 phase-shifted samples. Sweep the selected traces into view. Enter via rotate(-18deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1fr 1.38fr columns at 1440×900."
+}

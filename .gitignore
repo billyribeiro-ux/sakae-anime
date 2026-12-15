@@ -1,0 +1,61 @@
+# OS & Editor
+.DS_Store
+._*
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Dependencies & Package Managers
+node_modules/
+.pnpm-store/
+
+# Build & Framework Artifacts
+.svelte-kit/
+.vite/
+.cache/
+build/
+dist/
+coverage/
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Model Weights, Archives & Binary Arrays
+*.zip
+*.tar
+*.tar.gz
+*.tgz
+*.npy
+*.npz
+*.safetensors
+*.gguf
+*.pt
+*.pth
+*.bin
+
+# Generated Renders, Audits, Static Sites & Exports Artifacts
+inbox/**/renders/
+data/renders/
+exports/*/build/
+exports/*/audit/
+exports/*/site/
+exports/*/edition/
+exports/*/static/
+exports/*/images/
+exports/*/renders/
+exports/coverage-*/
+exports/mlx_candidates/
+
+# Delivery Logs
+.delivery-1215/*.log

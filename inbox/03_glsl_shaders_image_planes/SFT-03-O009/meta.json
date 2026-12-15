@@ -1,0 +1,16 @@
+{
+  "id": "SFT-03-O009",
+  "department": "03_glsl_shaders_image_planes",
+  "tier": "T3",
+  "visual_world": "aerospace_telemetry_hud",
+  "teacher_model": "openai",
+  "brand": "Penfield Star Tracker",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "three",
+    "gsap"
+  ],
+  "prompt": "Build Bearing Mass, the attitude array for Penfield Star Tracker. Floating solder masses model how a sensor reads a shifting centre of mass. Use a three-point attitude sensor with phased radial weights as the visual centerpiece. Make aperture adjustable with a keyboard-operable slider and include a separate hold/run control. Use 390×844 mobile-first, 768×1024 tablet and 1440×900 desktop checks, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px controls, 100dvh framing, clamp() typography and @media (hover: hover) and (pointer: fine) guards. Use one Three.js canvas, one GSAP ticker, scoped OKLCH CSS, procedural assets, DPR ≤ 2, a calm reduced-motion frame, accessible poster fallback, restoration and deterministic teardown.",
+  "think": "Optics: Floating solder masses model how a sensor reads a shifting centre of mass. Math: use a three-point attitude sensor with phased radial weights. Use a instrument console layout at 768×1024 and 1440×900 after stacking at 390×844. Tween aperture with power3.out and retain a fixed optical state for reduced motion. Back the canvas with an accessible poster for context loss. Dispose the plane, shader and renderer, release the context, remove the GSAP ticker and tweens and disconnect both observers and all event listeners."
+}

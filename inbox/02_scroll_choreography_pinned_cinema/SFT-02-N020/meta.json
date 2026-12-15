@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N020",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "iridescent_chromatic_light",
+  "teacher_model": "gemini-neon",
+  "brand": "Heliostat Works",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis", "ogl"],
+  "prompt": "Build a solar prism pavilion showcase for Heliostat Works combining a domain-warped OGL iridescent chromatic liquid-flow shader with a scroll-scrubbed horizontal cinema rail (scroll.pinned-horizontal-cinema). Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker + Lenis + ScrollTrigger sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, static fallback, and full WebGL + RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Seville solar heliostat pavilion where domain-warped liquid prismatic light accompanies a horizontal cinema rail of four solar elevation commissions. (b) Kinematics & Math: One gsap.ticker loop drives Lenis and a ResizeObserver-sized OGL iridescent flow shader while MatchMedia on desktop scrubs the horizontal rail track by xPercent -52% via ScrollTrigger. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the four cards cleanly, tablet uses a 2x2 grid, and 1200px+ unlocks the horizontal cinema track; prefers-reduced-motion hides WebGL and keeps the track static. (d) Deterministic Teardown: {@attach} cleanup disconnects ResizeObserver, removes gsap.ticker, disposes OGL program and geometry, invokes WEBGL_lose_context, reverts MatchMedia and GSAP context, kills and disables ScrollTrigger with syncInterval disabled, destroys Lenis, and sleeps gsap.ticker."
+}

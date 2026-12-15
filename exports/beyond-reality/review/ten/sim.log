@@ -1,0 +1,28 @@
+2026-12-14 12:42:35.000 python3[82226:25870666] 2026-12-14 12:42:35.000850 [W:onnxruntime:Default, telemetry_1ds.cc:613 operator()] Failed to persist telemetry device ID; using an in-memory identifier
+12:42:35 0
+12:43:09 24
+12:43:09 {'desktop': 0.8170953392982483, 'phone': 0.801221489906311} 0 pairs Counter()
+12:43:44 24
+12:43:44 {'desktop': 0.8170953392982483, 'phone': 0.801221489906311} 0 pairs Counter()
+12:44:18 30
+12:44:18 {'desktop': 0.8430712223052979, 'phone': 0.8148214221000671} 0 pairs Counter()
+12:44:52 118
+12:44:55 {'desktop': 0.86739581823349, 'phone': 0.8532633185386658} 2 pairs Counter({'spatial': 2})
+12:45:29 258
+12:45:34 {'desktop': 0.8969713449478149, 'phone': 0.8835256695747375} 14 pairs Counter({'spatial': 8, 'studio': 1})
+12:46:08 398
+12:46:13 {'desktop': 0.901085615158081, 'phone': 0.8835256695747375} 49 pairs Counter({'spatial': 27, 'studio': 1})
+12:46:47 595
+12:46:55 {'desktop': 0.9535414576530457, 'phone': 0.9536665081977844} 214 pairs Counter({'studio': 59, 'spatial': 52})
+12:47:29 905
+12:47:41 {'desktop': 0.9705958962440491, 'phone': 0.9744181036949158} 642 pairs Counter({'studio': 142, 'spatial': 65})
+12:48:15 1323
+12:48:32 {'desktop': 0.9786447286605835, 'phone': 0.9744181036949158} 1627 pairs Counter({'studio': 274, 'spatial': 81, 'type': 17, 'product': 4})
+12:49:06 1900
+12:49:28 {'desktop': 0.9786447286605835, 'phone': 0.9744181036949158} 2179 pairs Counter({'studio': 352, 'spatial': 116, 'product': 48, 'type': 39})
+12:50:03 2600
+12:50:38 {'desktop': 0.9786447286605835, 'phone': 0.9744181036949158} 3113 pairs Counter({'studio': 507, 'product': 132, 'spatial': 92, 'type': 77})
+12:51:13 3337
+12:52:06 {'desktop': 0.9808005094528198, 'phone': 0.9778080582618713} 2532 pairs Counter({'studio': 421, 'type': 165, 'product': 139, 'spatial': 104})
+12:52:40 4263
+12:53:25 {'desktop': 0.9808005094528198, 'phone': 0.9742931723594666} 3483 pairs Counter({'studio': 423, 'type': 247, 'product': 165, 'spatial': 160})

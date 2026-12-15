@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N008",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "gemini-neon",
+  "brand": "Herbarium Lindqvist",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis"],
+  "prompt": "Build a Nordic pressed-flora archive for Herbarium Lindqvist featuring scroll-scrubbed random-blocks mosaic reveals (scroll.random-blocks-reveal) where 24 translucent glassine tiles peel away stochastically to unveil botanical specimen plates. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker + Lenis + ScrollTrigger sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: An Uppsala botanical herbarium where translucent glassine protective tiles dissolve like dappled boreal canopy light to reveal pressed flora plates. (b) Kinematics & Math: One gsap.ticker loop drives Lenis and ScrollTrigger; each 6x4 mosaic scrubs tile scale (1->0.08) and opacity (0.96->0) with GSAP stagger { from: 'random', amount: 0.9 }. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the botanical hero and mosaic plates with 44px controls; 1200px+ expands to a 2-column 100dvh spread; prefers-reduced-motion hides all overlay tiles so specimens render immediately clear. (d) Deterministic Teardown: {@attach} cleanup removes gsap.ticker, reverts GSAP context, kills and disables ScrollTrigger with syncInterval disabled, destroys Lenis, and sleeps gsap.ticker."
+}

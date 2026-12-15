@@ -1,0 +1,17 @@
+{
+  "id": "SFT-07-O1205",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Cloud Bed",
+  "brand": "Cloud Bed Form Studies",
+  "collection": "studios",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/inter"
+  ],
+  "prompt": "Build Cloud Bed for the studios collection. Configure a quilt studio edition. Change padding and palette, then inspect the saved design. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Cloud Bed takes the form of a quilt studio exhibit. Preview the chosen finish synchronously. Trigger a cancellable Web Animations API material change and leave the selected dimensions intact. Enter via translateX(45px) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.74fr 1fr columns at 1440×900."
+}

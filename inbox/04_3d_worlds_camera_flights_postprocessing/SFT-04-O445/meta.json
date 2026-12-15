@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O445",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "iridescent_chromatic_light",
+  "title": "Manta",
+  "brand": "Manta Atelier",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque",
+    "three"
+  ],
+  "collection": "3d",
+  "prompt": "Design an interactive cover for “Manta”. The art direction at Manta Atelier calls for a ray of phosphorescent plankton with fluttering wings. Use a seeded point cloud with a custom vertex shader. Bend it near the pointer and let the viewer disperse the formation. Include a keyboard-accessible “Disperse” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "The width of the ray falls off toward its tips. A second wave moves in depth while the shader spreads the cloud into a spherical shell. Protect the header at 390×844 and use the wider stage for the image at 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Release the point buffer, custom material, renderer and context."
+}

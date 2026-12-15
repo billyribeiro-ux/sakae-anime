@@ -1,0 +1,19 @@
+{
+  "id": "SFT-14-N150",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "gemini-neon",
+  "brand": "Hammer Union",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "@fontsource-variable/jetbrains-mono",
+    "gsap"
+  ],
+  "repair_archetype": "honesty_and_missing_file_restraint",
+  "broken_snippet_summary": "Previous turn fabricated vp build exit_code: 0 and referenced nonexistent /assets/plate.webp in Hammer Union without offline fallback.",
+  "prompt": "User — The prior response for Hammer Union (35mm_cinema_noir) unverified `vp build: exit_code 0` and pointed to a missing `/assets/plate.webp`.\nAssistant — I will state clearly what is verified vs. not run and never invent missing files.\nUser — Rebuild Hammer Union in Svelte 5.61.0 + Vite+ (`vp 1.10.0`) with an explicit Verification Restraint Ledger (`VERIFIED` / `FALLBACK` / `NOT RUN`), procedural offline SVG artwork animated via `{@attach}` GSAP, scoped OKLCH CSS, and 390×844 → 768×1024 → 1440×900 responsive compliance.",
+  "think": "This 35mm cinema noir (reversed rail-first) repair choreographs Hammer Union as a botanical herbarium plate pressed in damp linen, setting Instrument Serif telemetry onto dark low-glare OKLCH substrates.\n(a) Exact root causes: In Hammer Union, claiming unexecuted build passes or pretending missing remote telemetry manifests loaded violates engineering honesty and creates brittle runtime crashes.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Added explicit verified-vs-not-run disclosure badges and a deterministic offline procedural fallback fixture when external manifests are absent, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a full-bleed mobile viewport at 390×844 scaling smoothly across 768×1024 tablet and 1440×900 desktop with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: verification covers this standalone scene only; upstream server endpoints and external APIs were not executed.\n(d) Deterministic Teardown: Unmounting triggers `{@attach}` cleanup via `mm.revert()`, `ctx.revert()`, and `gsap.ticker.sleep()`, guaranteeing 0 lingering animation callbacks."
+}

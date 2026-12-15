@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N003",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "museum_warm_alabaster",
+  "teacher_model": "gemini-neon",
+  "brand": "Fondazione Pietra",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis", "tempus", "ogl"],
+  "prompt": "Build a museum sculptural limestone archive for Fondazione Pietra featuring DOM-tracked OGL liquid depth-displacement parallax plates (scroll.parallax-depth-displacement) driven by procedural heightfields, scroll velocity waves, raking spotlight normals, and pointer refraction lenses on a single shared WebGL canvas. Use Svelte 5.61.0 runes + {@attach}, single-RAF Tempus + Lenis + GSAP sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, accessible SVG fallback, and full GPU/RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Verona limestone and travertine sculpture gallery where raking oblique light and liquid mineral refraction slide across surveyed bas-relief stone plates as the visitor scrolls. (b) Kinematics & Math: One shared OGL Renderer draws scissor-clipped planes aligned to DOM [data-gl-plate] rects inside a single Tempus loop synced to Lenis; a custom GLSL fragment shader displaces UVs via a procedural heightfield texture, adds IOR RGB chromatic split and pointer ripple distortion, and computes surface normals for raking bronze specular highlights. (c) Responsive 390->768->1440 + reduced-motion: Mobile-first 1-column stack with 44px controls expands into a 100dvh 2-column gallery spread at 1200px+; prefers-reduced-motion hides the WebGL canvas and displays the crisp static SVG relief fallback plates. (d) Deterministic Teardown: {@attach} cleanup unsubscribes Tempus, removes pointer/resize/visibility listeners, deletes all WebGL textures, removes OGL programs and shared geometry, invokes WEBGL_lose_context, reverts GSAP context, kills ScrollTriggers, destroys Lenis, sleeps gsap.ticker, and pauses Tempus."
+}

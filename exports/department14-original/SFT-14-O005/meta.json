@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O005",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Silvered Editions",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "glsl_uniform_sync",
+  "broken_snippet_summary": "ERROR: 0:2: '}' : syntax error",
+  "prompt": "User — The Silvered Editions plate for “Caustic” needs a repair. Keep a liquid lens with a scalloped rim as the focal point of this optical study.\nprecision highp float; uniform vec2 size; uniform float plate;\nvoid main(){vec2 p=gl_FragCoord.xy/size; gl_FragColor=vec4(p, plate, 1.)}\nAssistant — Can you share the first diagnostic or measurement?\nUser — ERROR: 0:2: '}' : syntax error\nFix the fragment stage. Use a resolution uniform, cap DPR at two, and leave a poster if context creation fails. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The assignment needs a terminating semicolon. Compile and link before drawing, then synchronize the viewport and resolution in physical pixels.\nSilvered Editions frames a liquid lens with a scalloped rim through a phase speed of 0.75 radians per second, cosine bands and a smoothstep edge from 0.86 to 0.866. The paper and ink share a scoped OKLCH mix.\n390×844 stacks the composition, 768×1024 widens the art and 1440×900 uses wide heading over a left-hand study. Reduced motion holds the still. The reported failure only covers the supplied probe.\nCancel the pending frame, disconnect observers and remove visibility and motion listeners. Release shaders, program and context."
+}

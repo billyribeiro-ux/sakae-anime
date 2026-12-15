@@ -1,0 +1,12 @@
+{
+  "id": "SFT-06-N016",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "gemini-neon",
+  "brand": "Schallhaus",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build an architectural concrete and brushed brass acoustics showcase for Schallhaus featuring an Acoustic Shell Rib Blueprint. Use GSAP DrawSVGPlugin to reveal the longitudinal concert-hall concrete section and brass canopy ribs, MorphSVGPlugin to morph the suspended acoustic reflector shell and early-reflection ray path across Chamber Quartet, Symphony Orchestra, and Organ Recital tunings, and MotionPathPlugin to sweep a brass acoustic impulse wave from the stage podium to the upper balcony. Enforce Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, zero CLS across 390x844, 768x1024, and 1440x900, >=44px tap targets, hover-capable pointer guards, settled prefers-reduced-motion support, and deterministic RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Viennese board-formed concrete and brushed-brass philharmonic hall acoustic section blueprint illustrating variable-height suspended canopy baffles and early-reflection ray paths. (b) Kinematics & Math: GSAP DrawSVGPlugin strokes the tiered auditorium seating, structural ceiling ribs, and stage podium; selecting an acoustic preset triggers MorphSVGPlugin on the suspended brass canopy curve and sound-reflection ray path while MotionPathPlugin continuously propagates an acoustic wavefront pulse from stage to balcony. (c) Responsive 390->768->1440 + reduced-motion: Fixed 60px topbar with layout containment, responsive 1-to-2 column split at 1024px, explicit 800/460 aspect-ratio SVG stage preventing CLS, and settled static paths under prefers-reduced-motion. (d) Deterministic Teardown: {@attach} cleanup removes event listeners, kills the impulse tween, reverts gsap.context(), clears gsap.globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker immediately and via queueMicrotask."
+}

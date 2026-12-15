@@ -1,0 +1,18 @@
+{
+  "id": "SFT-09-O1341",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "title": "Mobius crest",
+  "brand": "Mobiuscrest Stone Office",
+  "collection": "atelier3d",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "organic_botanical_fluid",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces",
+    "three"
+  ],
+  "prompt": "I want a poster in motion for Mobiuscrest Stone Office. Stage a wide half-twisted band with a polished rim and name it “Mobius crest”. Add a “Change view” switch. Animate entrance and alternate-view reveals, skipping the curtain for reduced motion. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Rotate each radial cross section by half the path angle so the surface returns flipped. Stack the controls and stage within 390×844 and use a split between typography and art at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

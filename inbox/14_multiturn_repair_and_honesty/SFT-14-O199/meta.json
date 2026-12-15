@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O199",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Apogee Workshop",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "strict_types",
+  "broken_snippet_summary": "TS2322: Type '[number]' is not assignable to type '[number, number]'.",
+  "prompt": "User — I reduced the problem in “Canyon” at Apogee Workshop to this fragment.\nexport interface Cue16 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue16[] = [{id:1,label:\"Framing guide\",amount:0}];\nconst rect: [number,number] = [rows[0].amount];\nAssistant — Which error does strict type checking report first?\nUser — TS2322: Type '[number]' is not assignable to type '[number, number]'.\nDefine a strict cue contract in a companion module and key the visible list by ID. Compose a relief map carved in fine ink. Let me change the crop guide without resizing the stage. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "One value cannot fill a two-value tuple. Export Cue16 in the companion file and key the display by id.\nCanyon stages a relief map carved in fine ink against OKLCH paper. Sum angular harmonics and cap the radius of each closed contour. Follow one enlarged detail.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses a wide plate under the title. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

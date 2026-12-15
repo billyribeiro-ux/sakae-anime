@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O1301",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "title": "Steel Voice",
+  "collection": "cadence",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Steel Voice Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Choreograph moving type for Steel Voice with the refrain “metal to air”. Set the beat at 102 bpm and the type on a physical curve. Build three chapters with scroll-linked reframing and Next and Note actions. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "A curved score conducts the words, each beat taking 60/102 seconds. Pulse the counterpoint on every third beat and reverse the refrain over twenty-one. Fit the groove into a portrait 390×844 cover or wide 1440×900 insert and pause both clocks on reduced motion."
+}

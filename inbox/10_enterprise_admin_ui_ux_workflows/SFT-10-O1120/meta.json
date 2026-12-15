@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O1120",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Pocket Sky",
+  "brand": "Pocket Sky Records",
+  "collection": "workbooks",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "prompt": "Build Pocket Sky for the workbooks collection. Build a local satellite passes workbook in passes with real table semantics, illustrated selection and totals. Increment or decrement individual readings within bounds. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Pocket Sky takes the form of a satellite passes exhibit. Retain stable identifiers for all four rows, derive the active value independently from the sorted order and synchronize the illustration. Enter via scale(1.2) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1fr 1.6fr columns at 1440×900."
+}

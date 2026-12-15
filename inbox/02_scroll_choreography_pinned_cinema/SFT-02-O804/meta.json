@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O804",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T3",
+  "title": "Kepler Yard",
+  "collection": "orbits",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Kepler Yard Projections",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "prompt": "Build a scroll-controlled camera for Kepler Yard, a conceptual rocket transporter. Render a solid orthographic model with visible tops and differently lit sides. Include the views Bay, Lift and Rocket with direct navigation. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Stage a tabletop rocket transporter in an orthographic camera sweep. Compose sine and cosine projections, depth-sort the blocks and fit their projected bounds with margin. Lift the pitch on a half sine during the -2.77 radian orbit. Shift from a 390×844 stacked exhibit to a 1440×900 presentation."
+}

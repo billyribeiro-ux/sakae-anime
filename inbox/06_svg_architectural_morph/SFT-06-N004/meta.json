@@ -1,0 +1,12 @@
+{
+  "id": "SFT-06-N004",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "visual_world": "kinetic_brutalism",
+  "teacher_model": "gemini-neon",
+  "brand": "Trägerbau 09",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build a kinetic brutalist structural engineering showcase for Trägerbau 09 featuring a Structural Truss Morph diagram. Use GSAP MorphSVGPlugin to morph steel bridge and hall truss geometries across Pratt Tension, Warren Equilateral, and Bowstring Arch configurations, DrawSVGPlugin for heavy structural steel drafting reveals, and MotionPathPlugin to drive a live moving crane-load indicator along the upper chord. Enforce Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, zero CLS across 390x844, 768x1024, and 1440x900, >=44px tap targets, hover-capable pointer guards, settled prefers-reduced-motion support, and deterministic RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Ruhr-valley heavy steel fabrication dossier rendered in stark concrete ash, jet-black structural rules, and signal safety orange, where triangulated bridge trusses reconfigure under live moving loads. (b) Kinematics & Math: GSAP MorphSVGPlugin transforms the top chord, diagonal web members, and bending-moment envelope curve between Pratt, Warren, and Bowstring topologies; DrawSVGPlugin strokes the gusset framing on mount; MotionPathPlugin animates a rolling crane load carriage back and forth across the upper chord for continuous ambient motion. (c) Responsive 390->768->1440 + reduced-motion: Fixed 60px topbar with layout containment, single-column mobile layout expanding at 1024px to a 5:7 split, explicit 800/460 aspect-ratio SVG container eliminating CLS, and settled static paths under prefers-reduced-motion. (d) Deterministic Teardown: {@attach} cleanup removes visibilitychange and matchMedia listeners, reverts gsap.context(), clears gsap.globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker immediately and in a microtask."
+}

@@ -1,0 +1,121 @@
+<script lang="ts">
+  import '@fontsource-variable/bricolage-grotesque';
+ import { untrack } from 'svelte';
+ import type { Attachment } from 'svelte/attachments';
+ let focus=$state(36);
+ let draw=()=>{};
+ const print: Attachment<HTMLCanvasElement> = surface=>{
+   const gl=surface.getContext('webgl2',{alpha:false,antialias:false});
+   if(!gl)return;
+   const program=gl.createProgram()!;
+   function stage(kind:number,src:string){
+     const shader=gl!.createShader(kind)!;
+     gl!.shaderSource(shader,'#version 300 es\n'+src);
+     gl!.compileShader(shader);
+     if(!gl!.getShaderParameter(shader,gl!.COMPILE_STATUS))throw Error(gl!.getShaderInfoLog(shader)??'Shader');
+     gl!.attachShader(program,shader);
+     gl!.deleteShader(shader);
+   }
+   stage(gl.VERTEX_SHADER,'void main(){gl_Position=vec4(vec2((gl_VertexID<<1)&2,gl_VertexID&2)*2.-1.,0.,1.);}');
+   stage(gl.FRAGMENT_SHADER,`precision highp float;
+   uniform vec2 size;
+   uniform float time, aperture;
+   out vec4 pixel;
+   mat2 rot(float a){return mat2(cos(a),sin(a),-sin(a),cos(a));}
+   float rng(vec2 u){vec3 q=fract(u.xyx*.1031);q+=dot(q,q.yzx+33.33);return fract((q.x+q.y)*q.z);}
+   uniform sampler2D weather;
+   float cloud(vec2 p){
+     mat2 m=mat2(1.71,1.06,-1.06,1.71);
+     float sum=0.,weight=.52;
+     for(int i=0;i<5;i++){
+       sum+=texture(weather,p).r*weight;
+       p=m*p+vec2(.19,.47);weight*=.51;
+     }
+     return sum;
+   }
+   void main(){
+     float k=aperture, t=time*0.72+k*3.4;
+     vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);
+     p*=.81+k*.52;
+     float x=p.x,y=p.y,r=length(p),a=atan(y,x+.00001);
+     vec3 dark=vec3(0.090,0.086,0.216),low=vec3(0.271,0.200,0.486),mid=vec3(0.651,0.451,0.533),high=vec3(1.000,0.976,0.604),col=dark;
+     vec2 uv=vec2(x*.23+t*.12,.58*y);
+     float f=cloud(uv*.036);
+     float g=cloud(uv*.053+vec2(.044*f,.006*t));
+     float fog=f*.42+g*.58;
+     col=mix(low,mid,.6+.36*y);if(abs(y-.17-.23*x*cos(t))<.11*abs(x)&&x>.0)col+=high*.64;col=mix(col,high*.71,smoothstep(.28,.92,g-.27*y));if(y<-.48+.38*exp(-3.*abs(x))||abs(x)<.06&&y<.15)col=dark;
+     pixel=vec4(col+.039*(rng(gl_FragCoord.xy)-.5),1.);
+   }`);
+   gl.linkProgram(program);
+   gl.useProgram(program);
+   const loc=(key:string)=>gl.getUniformLocation(program,key);
+   const [size,clock,amount]=['size','time','aperture'].map(loc);
+   const grain=gl.createTexture(),samples=new Uint8Array(256*256);
+   let seed=18871;
+   for(let i=0;i<samples.length;i++){
+     seed=(Math.imul(seed,1664525)+1013904223)>>>0;
+     samples[i]=seed>>>24;
+   }
+   gl.bindTexture(gl.TEXTURE_2D,grain);
+   gl.texImage2D(gl.TEXTURE_2D,0,gl.R8,256,256,0,gl.RED,gl.UNSIGNED_BYTE,samples);
+   gl.texParameteri(gl.TEXTURE_2D,gl.TEXTURE_MIN_FILTER,gl.LINEAR);
+   let frame=0,elapsed=0,prev=0;
+   const reduce=matchMedia('(prefers-reduced-motion: reduce)');
+   draw=()=>{
+     gl.uniform1f(clock,elapsed);
+     gl.uniform1f(amount,untrack(()=>focus)/100);
+     gl.drawArrays(gl.TRIANGLES,0,3);
+   };
+   const loop=(ms:number)=>{
+     if(prev)elapsed+=Math.min(.07,(ms-prev)*.001);
+     prev=ms;
+     draw();
+     frame=requestAnimationFrame(loop);
+   };
+   function fit(){
+     cancelAnimationFrame(frame);
+     prev=0;
+     const s=Math.min(1.5,830/surface.clientWidth);
+     surface.width=Math.round(surface.clientWidth*s);
+     surface.height=Math.round(surface.clientHeight*s);
+     gl!.viewport(0,0,surface.width,surface.height);
+     gl!.uniform2f(size,surface.width,surface.height);
+     draw();
+     if(!reduce.matches&&!document.hidden)frame=requestAnimationFrame(loop);
+   }
+   const watch=new ResizeObserver(fit);
+   watch.observe(surface);
+   document.addEventListener('visibilitychange',fit);
+   reduce.addEventListener('change',fit);
+   fit();
+   return ()=>{
+     draw=()=>{};
+     watch.disconnect();
+     reduce.removeEventListener('change',fit);
+     document.removeEventListener('visibilitychange',fit);
+     cancelAnimationFrame(frame);
+     gl.deleteTexture(grain);
+     gl.deleteProgram(program);
+     gl.getExtension('WEBGL_lose_context')?.loseContext();
+   };
+ };
+</script>
+<main>
+ <canvas {@attach print} aria-label="An island beacon cuts through a cold front."></canvas>
+ <header><small><b></b> Atmospheric Almanac　 /　19</small><h1>Sea fog</h1></header>
+ <footer><p>An island beacon cuts through a cold front.</p><label>Drift<input type="range" value={focus} oninput={event=>{focus=+event.currentTarget.value;draw()}}/><output>{focus}</output></label></footer>
+</main>
+<style>
+ main{font:500 16px/1.4 system-ui;position:relative;isolation:isolate;overflow:clip;box-sizing:border-box;min-height:100dvh;display:grid;align-content:space-between;padding:5dvh 5vw;background:oklch(from #171637 l c h);color:#fff9ef}
+ canvas,main:after{position:absolute;inset:0;width:100%;height:100%;z-index:-2}
+ main:after{content:"";background:linear-gradient(#06060bc9,transparent 29%,transparent 64%,#07080de5);z-index:-1}
+ small{display:flex;gap:.9rem;align-items:center;text-transform:uppercase;font:12px monospace;letter-spacing:.13em}
+ b{width:1em;height:1em;background:#fff99a;clip-path:polygon(0 42%,42% 42%,42% 0,58% 0,58% 42%,100% 42%,100% 58%,58% 58%,58% 100%,42% 100%,42% 58%,0 58%)}
+ h1{font:730 clamp(1.6rem,16.285714285714285vw,11rem)/.99 'Bricolage Grotesque Variable',serif;letter-spacing:-.05em;margin:.2em 0 0}
+ footer{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1em 2em;align-items:center}
+ p{margin:0;font-size:clamp(1rem,1.36vw,1.6rem);max-width:28ch;text-wrap:balance}
+ label{display:flex;align-items:center;justify-content:space-between;gap:.75em;font:13px monospace;padding:0 1.35em;background:#091018c7;border:1px solid #fff6;border-radius:0px}
+ input{min-height:48px;accent-color:#fff99a;width:clamp(100px,21vw,285px);margin:0;cursor:pointer}output{width:3ch}
+ @media(hover: hover) and (pointer: fine){label:hover{border-color:#fff99a}}
+ @media(min-width:850px) and (orientation:landscape){h1{font-size:min(11dvh,11vw)}header{text-align:center}small,footer{justify-content:center}h1{font-size:min(8dvh,8vw)}}
+</style>

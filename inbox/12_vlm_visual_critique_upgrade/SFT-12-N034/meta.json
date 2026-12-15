@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N034",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "kinetic_brutalism",
+  "teacher_model": "gemini-neon",
+  "brand": "Turbinenbau Essen",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Generic AI SaaS slop styling: centered purple pill buttons and 24px blurred glass cards clashing with heavy hydroelectric engineering",
+    "Symmetric filler cards hiding Francis/Pelton runner megawatt ratings and net head specifications",
+    "Unaligned RPM and megawatt columns lacking tabular-nums"
+  ],
+  "prompt": "Audit the rendered screenshot of Turbinenbau Essen's hydroelectric runner foundry page. Diagnose the generic SaaS purple pills, 24px rounded blurred cards, and hidden megawatt specs. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH kinetic brutalism styling (raw concrete, pitch steel borders, high-voltage yellow), Unbounded + JetBrains Mono tabular megawatt matrix, rotating SVG turbine runner wheel, 54px touch tabs, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP rotation, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The prior turbine catalog wraps 420 MW hydroelectric steel in purple SaaS pills and blurry rounded cards, erasing industrial authority. (b) Metaphor & OKLCH/Typography Upgrade: Re-forge the page as a Ruhr heavy-engineering runner deck in concrete (oklch(0.91 0.01 94)), 2px pitch black rules, and high-voltage yellow (oklch(0.87 0.21 104)), pairing Unbounded Variable with a rotating SVG runner wheel and tabular megawatt matrix. (c) Responsive & Reduced-Motion Architecture: Mobile-first 54px runner tabs and 3-column megawatt strip hold 0px overflow at 390x844 and split 2-column at 1200px+; prefers-reduced-motion halts wheel rotation. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O913",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Tea Trail",
+  "brand": "Tea Trail Pavilion",
+  "collection": "tickets",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Build Tea Trail for the Midnight Fair. Prepare a three-slot itinerary for tea tastings. Two shows share each of the first two times. Replace conflicts, clear individual choices and lock the final card. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Tea Trail takes the form of a tea tastings exhibit. Index the performances by start time and swap a selection in place to avoid conflicting tickets. Enter via translateX(45px) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.6fr 1fr columns at 1440×900."
+}

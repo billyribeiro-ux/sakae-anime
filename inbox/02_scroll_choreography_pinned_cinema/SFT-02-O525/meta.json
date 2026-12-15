@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O525",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T3",
+  "title": "Laser Loom",
+  "collection": "journeys",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "brand": "Laser Loom Observatory",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Direct an interactive depth journey called Laser Loom. Project a glowing warp of crossed filaments into receding planes. Travel from Light source through Diffraction to Projection as the visitor scrolls. Include an alternate way to advance. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Treat a glowing warp of crossed filaments as scenery photographed through a moving lens. Depth increases by 0.142 per plane. Reciprocal depth controls projection with a near clip and opacity ramp. The 390×844 stacked stage shifts to an offset wide composition at 1440×900. Pause the idle dolly when motion is reduced."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O080",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "brand": "Violet Office",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque",
+    "@sveltejs/kit"
+  ],
+  "repair_archetype": "kit_3_imports",
+  "broken_snippet_summary": "TS2307: Cannot find module '$lib/candidate/angleSpec80.ts' or its corresponding type declarations.",
+  "prompt": "User — “Mesh” broke in our optical alignment at Violet Office. Here is the isolated case.\nimport { angleSpec } from \"$lib/candidate/angleSpec80.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(angleSpec.printKey)\nAssistant — What does TypeScript say about that import?\nUser — TS2307: Cannot find module '$lib/candidate/angleSpec80.ts' or its corresponding type declarations.\nExport angleSpec from the companion file, use the current Kit imports and let ?angle=mono make the print monochrome. Compose a wave of rotating tiles. Let me fine-tune the viewing angle in five-degree increments. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The old alias cannot resolve the local angle specification. Use #lib/candidate and read the URL reactively through $app/state.\nMesh stages a wave of rotating tiles against OKLCH paper. Project rotating rectangular tiles according to their distance from a moving center. Follow one enlarged detail.\n390×844 overlays the caption, 768×1024 opens the margins and 1440×900 uses a lower right title. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

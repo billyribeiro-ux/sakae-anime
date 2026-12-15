@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N016",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "gemini-neon",
+  "brand": "Tonmeister OS",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build an acoustic mastering studio patchbay and Dante/MADI routing console for Tonmeister OS in an architectural concrete and brass visual world. Use poured acoustic concrete darks, milled brass fader-cap gold accents, studio cream typography in Bricolage Grotesque + JetBrains Mono, a sticky 60px topbar with Cmd+K palette, a live d3-shape LUFS loudness trace with GSAP-animated stereo VU/PPM meter bars and clock-sync sweep, filterable signal buses with guarded View Transitions, and an @starting-style channel-strip routing drawer. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Berlin acoustic mastering room built from architectural concrete baffles and milled brass hardware patchbays governing 192 kHz Dante and analog insert routing. (b) Kinematics & Math: d3-scale and d3-shape trace integrated LUFS loudness headroom while a scoped GSAP context drives lively stereo VU/PPM meter bars, a word-clock playhead cursor, and the 96 kHz sync indicator. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the signal patchbay and VU telemetry with 44px controls; desktop reveals a two-column mastering console; prefers-reduced-motion halts meter oscillation. (d) Deterministic Teardown: {@attach} cleanup removes keydown listeners, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

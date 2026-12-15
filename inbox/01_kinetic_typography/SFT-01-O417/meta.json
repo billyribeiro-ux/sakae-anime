@@ -1,0 +1,18 @@
+{
+  "id": "SFT-01-O417",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Mizu",
+  "collection": "type",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "brand": "Mizu Press",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/cormorant-garamond",
+    "gsap"
+  ],
+  "prompt": "Create a kinetic specimen for Mizu Press with “Mizu” as the hero and “After the rain” as its caption. The printing cylinder turns three lines of movable type in alternating directions. Roll the two outlined lines vertically beside a vermilion sun. Give it a replay action and retain readable copy when motion is reduced. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "The printing cylinder turns three lines of movable type in alternating directions. Translate the rails in opposite directions by 18% and ease the title out of perspective. Scale the word to the narrower limit of width and height from 390×844 to 1440×900. Keep a static composition for reduced motion and revert the scoped context on replay and removal."
+}

@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N015",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "gemini-neon",
+  "brand": "OptiBench Pro",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build a photonics femtosecond laser calibration console for OptiBench Pro in a liquid chrome optics visual world. Use optical-table obsidian, brushed chrome glass panels, coherent laser teal-mint highlights, Syne + Space Grotesk + JetBrains Mono typography, a sticky 60px topbar with Cmd+K palette, a live d3-shape Gaussian spectral-linewidth curve with GSAP-animated cavity lock meters and spectrometer scanline, filterable beamlines with guarded View Transitions, and an @starting-style shutter-interlock calibration drawer. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: An optical-table photonics calibration bench clad in brushed liquid chrome and obsidian glass where femtosecond Ti:Sapphire cavities hold coherent phase lock. (b) Kinematics & Math: d3-scale and d3-shape plot the 800nm Gaussian spectral linewidth while a scoped GSAP context sweeps a spectrometer cursor, modulates piezo-mirror lock bars, and pulses the coherent-lock diode. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks beamline channels and spectral telemetry with 44px controls; desktop reveals a two-column optical bench console; prefers-reduced-motion freezes ambient loops. (d) Deterministic Teardown: {@attach} cleanup unregisters keydown listeners, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

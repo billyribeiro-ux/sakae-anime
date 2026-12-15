@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O404",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "aerospace_telemetry_hud",
+  "title": "Transit",
+  "brand": "Transit Atelier",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono",
+    "three"
+  ],
+  "collection": "3d",
+  "prompt": "For the Transit Atelier series “Low orbit”, compose a constellation of enamel satellites tracing intersecting ellipses. Set the title “Transit” as real type. Batch repeated solids with Three.js instancing and shade them with directional light. Include a keyboard-accessible “Close view” toggle. Use Svelte 5.61.0 on SvelteKit 3.5.2, vp and pnpm only, scoped vanilla OKLCH CSS and a static graphic fallback. Build mobile-first from 390×844 to 768×1024 to 1440×900. Use 100dvh framing, clamp() typography, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, prefers-reduced-motion: reduce, CLS ≤ 0.05 and 0px horizontal overflow.",
+  "think": "Each pair shares one orientation. Move the sphere in local polar coordinates, then apply the same Euler rotation as its matching ring. Protect the header at 390×844 and use the wider stage for the image at 1440×900. Ease the control by 1 − exp(−6Δt), hold a still frame for reduced motion and retain a gradient poster without WebGL. Cancel the frame and disconnect listeners and observers on removal. Dispose the instance buffers, geometry, shared material, renderer and context."
+}

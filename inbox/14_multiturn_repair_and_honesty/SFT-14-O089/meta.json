@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O089",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Apogee Project",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk",
+    "@sveltejs/kit"
+  ],
+  "repair_archetype": "kit_3_imports",
+  "broken_snippet_summary": "TS2307: Cannot find module '$lib/candidate/savedSpec89.ts' or its corresponding type declarations.",
+  "prompt": "User — Repair the Apogee Project viewing room. The piece is called “Steps”.\nimport { savedSpec } from \"$lib/candidate/savedSpec89.ts\";\nimport { page } from \"$app/stores\";\n// Legacy access: $page.url.searchParams.get(savedSpec.printKey)\nAssistant — What does TypeScript say about that import?\nUser — TS2307: Cannot find module '$lib/candidate/savedSpec89.ts' or its corresponding type declarations.\nExport savedSpec from the companion file, use the current Kit imports and let ?saved=mono make the print monochrome. Compose a spiral staircase viewed from above. Let me save this work locally for the current visit and support undo. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The old alias cannot resolve the local saved specification. Use #lib/candidate and read the URL reactively through $app/state.\nSteps stages a spiral staircase viewed from above against OKLCH paper. Join adjacent polar samples to form tapered steps. Place two staggered impressions on a diagonal.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a tipped print on the right. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-09-O1202",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "title": "Mercurial",
+  "brand": "Mercurial Atlas Series",
+  "collection": "dataart",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans",
+    "d3-shape"
+  ],
+  "prompt": "Build Mercurial for the dataart collection. Convert synthetic reflected light readings to a layered print. Isolate groups, adjust the mapping and resample. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Mercurial takes the form of a reflected light exhibit. Build 16 paths with D3 curveCardinalClosed from 38 phase-shifted samples. Sweep the selected traces into view. Enter via translateY(-55px) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into minmax(307px,1fr) 1.55fr columns at 1440×900."
+}

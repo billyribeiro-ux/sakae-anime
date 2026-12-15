@@ -1,0 +1,17 @@
+{
+  "id": "SFT-09-O616",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "title": "Copper Span",
+  "collection": "trailheads",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "Copper Span Ramblers",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Invent a walking atlas menu for Copper Span. Travel 815 m from Pillars past Cable loft to Riverbed. Compose a graphic trail, an active pin and a reachable control for each stop. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "The line is a walking tempo. Move a dash by two periods each second and give the marker a slight cubic overshoot. The selected caption sits next to the map at 1440×900 and takes its own row at 390×844. Keep trail buttons available when movement is suppressed."
+}

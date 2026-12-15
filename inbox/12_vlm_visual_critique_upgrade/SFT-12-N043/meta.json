@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N043",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "museum_warm_alabaster",
+  "teacher_model": "gemini-neon",
+  "brand": "Collezione Marmo",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Dead static hero fold leaving 45% empty beige void on 1440x900 desktop",
+    "Static un-choreographed marble quarry list lacking grazing light study above the fold",
+    "Unaligned block tonnage and crystal grain measurements missing tabular-nums"
+  ],
+  "prompt": "Audit the rendered screenshot of Collezione Marmo's Carrara quarry provenance catalog. Diagnose the 45% empty beige void above the fold, static un-choreographed block list, and unaligned tonnage specs. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH warm alabaster styling, Cormorant Garamond + JetBrains Mono tabular quarry metrics, backlit marble slab plate with grazing light sweep, 58px block tabs, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP light motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: Nearly half of the 1440x900 desktop fold is dead beige void, and quarry records appear as flat unaligned rows. (b) Metaphor & OKLCH/Typography Upgrade: Pair the Carrara monograph directly with a luminous veined marble slab on warm alabaster (oklch(0.955 0.012 82)) with sienna accents, Cormorant Garamond titles, and tabular tonnage/grain metrics. (c) Responsive & Reduced-Motion Architecture: Mobile-first 58px block tabs and slab study hold 0px overflow at 390x844 and split 2-column at 1200px+; prefers-reduced-motion hides the grazing light sweep. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

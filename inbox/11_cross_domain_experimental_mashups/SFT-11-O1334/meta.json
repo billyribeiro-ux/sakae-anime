@@ -1,0 +1,18 @@
+{
+  "id": "SFT-11-O1334",
+  "department": "11_cross_domain_experimental_mashups",
+  "title": "Cairn chime",
+  "brand": "Cairnchime Kiln Studio",
+  "collection": "moulds",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "iridescent_chromatic_light",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/unbounded",
+    "three"
+  ],
+  "prompt": "Imagine a row of resonating ceramic bells sounding in sequence for the moulds collection. Title it “Cairn chime” and caption it “Percussive vessel”. Add a “Turn” switch. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Tilt each suspended vessel after a delayed beat and swing the internal clapper behind it. Stack the controls and stage within 390×844 and use a wide central frame at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O296",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "brand": "Column Architecture",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans"
+  ],
+  "repair_archetype": "strict_types",
+  "prompt": "User — My Column Architecture study “Concourse” needs its optical bench restored.\nexport interface Cue3 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue3[] = [{id:1,label:\"Optical bench\",amount:0}];\nconst turns: string = rows[0].id;\nAssistant — Which error does strict type checking report first?\nUser — TS2322: Type 'number' is not assignable to type 'string'.\nDefine a strict cue contract in a companion module and key the visible list by ID. Compose a receding line of cast concrete portals. Let me rotate the print in quarter turns and reset to upright. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "TS2322: Type 'number' is not assignable to type 'string'.",
+  "think": "The ID is numeric. Export Cue3 in the companion file and key the display by id.\nConcourse pairs a receding line of cast concrete portals with scoped OKLCH colors. Shrink the aperture exponentially around a moving vanishing point.\n390×844 overlays the caption, 768×1024 opens the margins and 1440×900 uses a lower right title. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

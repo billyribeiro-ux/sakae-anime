@@ -1,0 +1,17 @@
+{
+  "id": "SFT-11-O537",
+  "department": "11_cross_domain_experimental_mashups",
+  "collection": "parade",
+  "title": "Rita",
+  "brand": "Rita Woodcut",
+  "tier": "T2",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Create “Rita” in Svelte 5.61.0. Animate a cut paper portrait of a dancing flamingo with a reversible nocturnal palette. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Pivot the silhouette of a dancing flamingo like a toy balanced on a peg. Alternate a 8 degree rock against a quicker 22px bob. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

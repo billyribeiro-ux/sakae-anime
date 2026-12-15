@@ -1,0 +1,12 @@
+{
+  "id": "SFT-09-N009",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "visual_world": "aerospace_telemetry_hud",
+  "teacher_model": "gemini-neon",
+  "brand": "Aeronautik Nord",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build an avionics preflight telemetry showcase for Aeronautik Nord featuring a staged hardware boot preloader (preloader.telemetry-boot) paired with an @starting-style slide-in bus directory drawer. Use Svelte 5.61.0 runes + {@attach}, GSAP boot progress timeline, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: A Bremen flight-computer preflight bench sweeping from 0% to 100% across four deterministic avionics checks with a slide-in subsystem bus drawer. (b) Kinematics & Math: GSAP tweens a reactive boot proxy from 0 to 100 while threshold checks unlock each hardware card sequentially; the drawer enters via CSS @starting-style transform and opacity transitions. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the header and diagnostic console with 44px controls; tablet reveals a 2x2 subsystem matrix; desktop frames a 100dvh 2-column command deck; prefers-reduced-motion settles immediately at 100%. (d) Deterministic Teardown: {@attach} cleanup reverts GSAP context, clears globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker."
+}

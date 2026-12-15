@@ -1,0 +1,19 @@
+{
+  "id": "SFT-01-O1215",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Final Reel",
+  "collection": "posters",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Final Reel Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "gsap",
+    "gsap/SplitText"
+  ],
+  "prompt": "Make a two-sided animated poster for Final Reel, after hours at Cinema 9. Choreograph the lettering with GSAP SplitText. Offer a second colourway. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Stagger individual letters of the masthead using scaleY:1.25,rotationZ:6. Recompose the paper grid from 390×844 to 1440×900, layering hand-cut graphics beside the type. Gate animation by motion preference, release SplitText and let an unused GSAP ticker sleep."
+}

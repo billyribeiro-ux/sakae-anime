@@ -1,0 +1,18 @@
+{
+  "id": "SFT-10-O1347",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Tea set",
+  "brand": "Teaset Kiln Studio",
+  "collection": "moulds",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "museum_warm_alabaster",
+  "libraries": [
+    "svelte",
+    "@fontsource/cormorant-garamond",
+    "three"
+  ],
+  "prompt": "Imagine a squat teapot with a tall bamboo handle and tapered nozzle for the moulds collection. Title it “Tea set” and caption it “Pouring model”. Include three inspection presets, an angle slider and a reversible local approval decision. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Set a round lid into a low shoulder and sweep an open ear from rim to rim. Bake ceramic slip and granular variation into a repeatable glaze map. Stack the controls and stage within 390×844 and use an edge-to-edge stage at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

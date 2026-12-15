@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O101",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Nightjar Foundry",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "repair_archetype": "svelte_5_migration",
+  "broken_snippet_summary": "legacy_export_invalid — Cannot use `export let` in runes mode — use `$props()` instead",
+  "prompt": "User — My Nightjar Foundry study “River” needs its lens selector restored.\n<script>export let heading = \"River\"; let lens = $state(0);</script><slot/><button on:click={() => lens += 1}>Lens selector</button>\nAssistant — What does the Svelte compiler report?\nUser — legacy_export_invalid — Cannot use `export let` in runes mode — use `$props()` instead\nComplete the migration. Accept a heading and optional byline snippet with a fallback. Compose an estuary seen through fog. Let me compare three focal lengths with a native radio group. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "A legacy exported heading conflicts with runes mode. Read heading and optional byline from typed props.\nRiver stages an estuary seen through fog against OKLCH paper. Drift overlapping ridgelines at distinct rates to suggest parallax. Place two staggered impressions on a diagonal.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a tipped print on the right. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

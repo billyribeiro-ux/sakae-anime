@@ -1,0 +1,18 @@
+{
+  "id": "SFT-07-O1320",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "On Parade",
+  "brand": "On Parade Material Lab",
+  "collection": "labs",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/inter",
+    "matter-js"
+  ],
+  "prompt": "Build On Parade for the labs collection. Play a signal flags Matter.js simulation, tap to scatter locally and step while paused. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "On Parade takes the form of a signal flags exhibit. Model a compliant hanging chain with constrained rigid bodies. Scatter along the pointer normal and advance in 60 Hz increments. Enter via scaleY(.57) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.67fr minmax(318px,1fr) columns at 1440×900."
+}

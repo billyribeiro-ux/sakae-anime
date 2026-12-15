@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O181",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Nightjar Studies",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "repair_archetype": "accessible_widget",
+  "broken_snippet_summary": "Chromium keyboard probe: BUTTON tabIndex=-1, absent from sequential focus",
+  "prompt": "User — Repair Nightjar Studies’s Flare instrument. A halftone print of a crossing wave should respond to amplitude changes. Start at 60 %, adjust by 4, and provide a reset that disables at the initial value.\nAssistant — Can you isolate the fault from the drawing code?\nUser — This is the smallest case I have.\n<button tabindex=\"-1\">Change card</button>\nChromium keyboard probe: BUTTON tabIndex=-1, absent from sequential focus\nRequire confirmation before flipping. Support Tab, Enter, Escape and polite change announcements. Apply commits the change and Cancel keeps the previous side. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "Negative tab order removes the action from keyboard traversal. A native action opens a modal with explicit cancel and apply. A polite status reports the committed choice.\nA Gaussian falloff around a sine curve determines dot radius. Amplitude starts at 60 % and drives a halftone print of a crossing wave. A 3.0s cubic-bezier(.4,0,.6,1) cycle eases at each end.\nA flexible plot separates controls at 390×844. Align the title and view actions at 768×1024 and cap the plot width at 1440×900. Reduced motion holds the signal still. The diagnostic concerns the fragment only.\nUnmount removes the CSS animation and native listeners with their elements."
+}

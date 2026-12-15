@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O388",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Seedling Herbarium",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "repair_archetype": "accessible_widget",
+  "prompt": "User — I reduced the problem in “Lotus” at Seedling Herbarium to this fragment.\n<div onclick=\"void 0\">Safe areas</div>\nAssistant — Where does Tab land in the broken fragment?\nUser — guide tab target=BODY, aria-hidden=null, visible label=\"Safe areas\"\nRestore keyboard operation, visible focus and meaningful state announcements. Compose overlapping translucent petals opening from a central bud. Let me show thirds, center marks or an unmarked image. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "guide tab target=BODY, aria-hidden=null, visible label=\"Safe areas\"",
+  "think": "A clickable div has no default keyboard behavior. Use labeled native controls with a visible focus ring and expose changes to assistive technology.\nLotus pairs overlapping translucent petals opening from a central bud with scoped OKLCH colors. Extend each petal on a radial hinge with an offset spring pulse.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a tilted print. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-11-O1026",
+  "department": "11_cross_domain_experimental_mashups",
+  "collection": "audio",
+  "title": "Silk Observatory",
+  "brand": "Silk Observatory Studio",
+  "tier": "T2",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Create “Silk Observatory” in Svelte 5.61.0. Design an audio-reactive canvas. Harmonic threads bow around a moving center. Include tempo, Listen and Stop controls and wait for activation before making sound. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Treat the music as a kinetic score of 260 marks. Sample FFT bins to displace the drawing. Space eighth notes at 30000 divided by BPM milliseconds with an exponential falloff and a sinusoidal stereo pan. Cancel scheduled work and close the audio graph. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

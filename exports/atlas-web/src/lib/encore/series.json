@@ -1,0 +1,1873 @@
+[
+  {
+    "group": "pulse",
+    "label": "Pulse",
+    "direction": "Live drums",
+    "intro": "Bass notes shake a little dust from the ceiling.",
+    "words": [
+      "Afterglow",
+      "Lowcut",
+      "Parade",
+      "Static",
+      "Fuse",
+      "Underpass",
+      "Impact",
+      "Runout",
+      "Flare",
+      "Voltage"
+    ],
+    "alts": [
+      "pair of brown wooden drumsticks on top of white and gray musical drum",
+      "A metallic drum cymbal reflecting warm light in a dark music studio",
+      "Drum kit with cymbals and amplifier in a studio",
+      "selective focus photography of red drum set",
+      "gray drum set",
+      "A drum kit with white heads and black shells in a dimly lit room",
+      "Drum set and acoustic guitar on stage",
+      "brown and white drum set",
+      "brown and silver drum set",
+      "a black and white photo of a drum set"
+    ]
+  },
+  {
+    "group": "brush",
+    "label": "Brush",
+    "direction": "Jazz drums",
+    "intro": "A wire brush traces a slow circle around the snare.",
+    "words": [
+      "Velvet",
+      "Drift",
+      "Linen",
+      "Slate",
+      "Quiet",
+      "Smoke",
+      "Paper",
+      "Steam",
+      "Silver",
+      "Indigo"
+    ],
+    "alts": [
+      "A close-up of a dark blue snare drum with chrome hardware and lugs",
+      "black and brown snare drum",
+      "brown and white drum set",
+      "a close up of a drum with two sticks sticking out of it",
+      "Drumsticks rest on a snare drum with lights",
+      "A close up of a drum on a black background",
+      "black and white drum set",
+      "a close up of a drum on a white background",
+      "Close-up of a drum set with dramatic lighting",
+      "brown wooden round table with chairs"
+    ]
+  },
+  {
+    "group": "break",
+    "label": "Break",
+    "direction": "Studio drums",
+    "intro": "The tape runs out halfway through a bar.",
+    "words": [
+      "Modem",
+      "Loop",
+      "Airgap",
+      "Switch",
+      "Memory",
+      "Arcade",
+      "Reset",
+      "Tape",
+      "Return",
+      "Buffer"
+    ],
+    "alts": [
+      "A music recording studio with guitars on the wall and a large mixing console",
+      "A professional recording studio with soundproofing and equipment",
+      "grayscale photo of condenser microphone beside pop filter",
+      "A recording studio with instruments and equipment",
+      "A computer monitor and laptop displaying music production software in a dark workspace",
+      "macro photography of silver and black studio microphone condenser",
+      "Warm light spills through a doorway into a dark room",
+      "black and gray audio mixer",
+      "Retro stereo system and houseplant bathed in warm sunlight",
+      "black and green audio mixer"
+    ]
+  },
+  {
+    "group": "thunder",
+    "label": "Thunder",
+    "direction": "Touring drums",
+    "intro": "A floodlight catches the cymbal at the top of its swing.",
+    "words": [
+      "Burst",
+      "Torch",
+      "Strike",
+      "Stage",
+      "Beam",
+      "Strobe",
+      "Flash",
+      "Signal",
+      "Ember",
+      "Storm"
+    ],
+    "alts": [
+      "empty stage with lights",
+      "A single spotlight shines through smoke in a dark room",
+      "red theater curtain",
+      "Stage lights shining through smoke on a dark background",
+      "photography of spot light turned on",
+      "a very long line of yellow lines on a black background",
+      "Blue light beam illuminates dark background",
+      "grayscale photography of stage with lights",
+      "Blurred lights on a dark background",
+      "Musical instruments and microphones on a stage with blue spotlights and thick haze"
+    ]
+  },
+  {
+    "group": "clave",
+    "label": "Clave",
+    "direction": "Hand drums",
+    "intro": "Five interlocking parts settle into one pulse.",
+    "words": ["Cedar", "Reed", "Palm", "Shell", "Rattle", "Mesa", "Sway", "Echo", "Heat", "Terra"],
+    "alts": [
+      "Paint-splattered drums and percussion instruments on a stage with warm lighting",
+      "A black snare drum and a wooden conga drum in a dimly lit art studio",
+      "A drum kit with congas and a bass drum on a stage with art easels",
+      "A drum kit set up in an art studio with a painting on an easel",
+      "black and white drum near white wall",
+      "a drum is being sprinkled with water",
+      "a drum with a string around it on a black background",
+      "selective focus photography of brown djembe instrument",
+      "a small wooden drum with a string wrapped around it",
+      "a colorful drum and a small decorative object"
+    ]
+  },
+  {
+    "group": "keys",
+    "label": "Ivory",
+    "direction": "Piano rooms",
+    "intro": "Follow a single note from the weight of the key to the last vibration of the string.",
+    "words": [
+      "Felt",
+      "Pedal",
+      "Minor",
+      "Nocturne",
+      "Dawn",
+      "Resonant",
+      "Soft",
+      "Hush",
+      "Still",
+      "Hammer"
+    ],
+    "alts": [
+      "Close-up of a black yamaha grand piano keys",
+      "white and black piano keyboard",
+      "Close-up of a dark wood piano keyboard",
+      "grayscale photography of piano",
+      "a close up of a piano keyboard on a table",
+      "Close-up of a piano keyboard with black and white keys",
+      "piano keys",
+      "A miniature grand piano with a bench",
+      "black and white piano in close-up photography",
+      "Close-up of a black and white piano keyboard"
+    ]
+  },
+  {
+    "group": "strings",
+    "label": "Cedar",
+    "direction": "Acoustic instruments",
+    "intro": "The soundboard remembers the grain of the tree.",
+    "words": [
+      "Spruce",
+      "Trail",
+      "Vale",
+      "Inlay",
+      "Hollow",
+      "Birch",
+      "Maple",
+      "Warm",
+      "Timber",
+      "Neck"
+    ],
+    "alts": [
+      "Acoustic guitar on a stand against a white background",
+      "yellow acoustic guitar leaning on wall",
+      "Two gibson guitar picks on an acoustic guitar",
+      "brown guitar",
+      "photo of brown gutiar fret",
+      "A classical acoustic guitar with a wooden body on a plain grey background",
+      "Close up of an acoustic guitar with warm lighting",
+      "Close-up of steel strings crossing the dark sound hole of an acoustic guitar",
+      "brown acoustic guitar on green grass field during daytime",
+      "grayscale photo of acoustic guitar"
+    ]
+  },
+  {
+    "group": "tape",
+    "label": "Ferric",
+    "direction": "Tape culture",
+    "intro": "A pencil through the spool winds the last few seconds back into place.",
+    "words": [
+      "Loop",
+      "Signal",
+      "Chrome",
+      "Dust",
+      "Relay",
+      "Flipside",
+      "Reel",
+      "Dub",
+      "Slow",
+      "Blank"
+    ],
+    "alts": [
+      "A black TDK audio cassette tape on a plain white background",
+      "X-ray of a vintage cassette tape on black background",
+      "white cassette tape",
+      "Wall covered with many vintage cassette tapes",
+      "photo of black and brown cassette tape",
+      "white cassette tape close-up photography",
+      "A black audio cassette tape on a dark wooden background",
+      "black and white cassette tape",
+      "Five wavy lines on a dark background",
+      "a close up of an audio tape recorder"
+    ]
+  },
+  {
+    "group": "brass",
+    "label": "Alloy",
+    "direction": "Brass sessions",
+    "intro": "A breath gathers in a coil of brass and spills into the street.",
+    "words": [
+      "Horn",
+      "Bell",
+      "Shine",
+      "Avenue",
+      "Sunset",
+      "Blue",
+      "March",
+      "Corner",
+      "Bright",
+      "Brass"
+    ],
+    "alts": [
+      "A vintage saxophone on a black background",
+      "a close-up of a guitar",
+      "A golden alto saxophone rests on a marble surface",
+      "brass saxophone in black background",
+      "A black and white close-up of a saxophone and clock",
+      "brass saxophone on blue plastic container",
+      "brass-colored trumpet",
+      "brass-colored trumpet",
+      "A brass trumpet rests on a plain background",
+      "A shiny brass cornet rests on a gray surface"
+    ]
+  },
+  {
+    "group": "wax",
+    "label": "Runout",
+    "direction": "Record shops",
+    "intro": "The needle keeps circling after the last song ends.",
+    "words": [
+      "Label",
+      "Spin",
+      "Sleeve",
+      "White",
+      "Crate",
+      "Deep",
+      "Midnight",
+      "Rare",
+      "Groove",
+      "Press"
+    ],
+    "alts": [
+      "A black vinyl record with a red and orange EMI label",
+      "A vinyl record spinning on a turntable in low light",
+      "A translucent amber vinyl record spinning on a turntable with a black tonearm",
+      "A white vinyl record spinning on a turntable",
+      "A black vinyl record with a central label on a white surface",
+      "black vinyl record on orange surface",
+      "black and white vinyl record",
+      "A colorful spinning vinyl record on a turntable",
+      "A black vinyl record spinning on a turntable with a silver tonearm",
+      "vinyl record on white table"
+    ]
+  },
+  {
+    "group": "cable",
+    "label": "Overdrive",
+    "direction": "Amplifiers",
+    "intro": "At the edge of feedback a held chord starts to sing on its own.",
+    "words": ["Drive", "Stack", "Fuzz", "Heat", "Lead", "Jack", "Wire", "Gain", "Night", "Valve"],
+    "alts": [
+      "teal and brown electric guitar",
+      "A black and white electric guitar with dramatic lighting",
+      "white electric guitar",
+      "Electric guitar and amplifier on a stage",
+      "black whiskered single-cutaway electric guitar",
+      "brown and black stratocaster electric guitar",
+      "Electric guitar headstock shadow on yellow wall",
+      "several guitars beside of side table",
+      "A black electric guitar with colorful psychedelic designs",
+      "shallow focus photo of black and brown electric guitar"
+    ]
+  },
+  {
+    "group": "hall",
+    "label": "Interval",
+    "direction": "Concert halls",
+    "intro": "From the upper balcony a pause can last a whole second longer.",
+    "words": [
+      "Upper",
+      "Row",
+      "Velvet",
+      "Stage",
+      "Stalls",
+      "Grand",
+      "Choir",
+      "Empty",
+      "Light",
+      "Vault"
+    ],
+    "alts": [
+      "Many violins hanging in a row",
+      "Choir performs on stage for an audience in a theater",
+      "a large concert hall with a pipe organ and stained glass windows",
+      "a large auditorium filled with lots of seats",
+      "Orchestra stage with spotlights and smoke",
+      "empty arranged theater",
+      "Empty theater with screen, stage, and red seats",
+      "Empty theater with rows of seats and stage",
+      "red and brown stage with lights",
+      "empty theater seats"
+    ]
+  },
+  {
+    "group": "modular",
+    "label": "Voltage",
+    "direction": "Synth labs",
+    "intro": "Move one patch cable and the steady pulse becomes an uneven tide.",
+    "words": ["Patch", "Bus", "Gate", "Flux", "Wave", "Slow", "Rack", "Tone", "Circuit", "Rise"],
+    "alts": [
+      "black and white audio mixer",
+      "Modular synthesizer rack with many knobs and tangled patch cables",
+      "black and gray audio mixer",
+      "Complex modular synthesizer with many knobs and buttons",
+      "black and gray audio mixer",
+      "Close-up of a purple illuminated synthesizer keyboard",
+      "A close up of a piano keyboard with many knobs",
+      "Close-up of a complex electronic music synthesizer panel",
+      "a close up of a keyboard with many keys",
+      "Rows of vintage audio equipment knobs and switches"
+    ]
+  },
+  {
+    "group": "bow",
+    "label": "Rosin",
+    "direction": "String quartets",
+    "intro": "The first grain of sound appears where the bow meets the string.",
+    "words": [
+      "Arc",
+      "Silk",
+      "Bridge",
+      "Horsehair",
+      "Amber",
+      "Scroll",
+      "Curve",
+      "Chamber",
+      "Pine",
+      "Bow"
+    ],
+    "alts": [
+      "A brown wooden violin with black fittings on a light wood surface",
+      "A wooden violin with a dark fingerboard and four strings on a light background",
+      "brown violin on white paper",
+      "A polished cello stands on a dark background",
+      "brown violin",
+      "A violin, bow, sheet music, and horseshoe hanging on a rustic wooden door",
+      "A violin and bow rest on a wooden surface",
+      "brown and black violin",
+      "A brown wooden cello with a black tailpiece against a plain grey background",
+      "brown violin with black background"
+    ]
+  },
+  {
+    "group": "grid",
+    "label": "Sector",
+    "direction": "Circuit racing",
+    "intro": "On the approach to the bend the painted kerb disappears under the bonnet.",
+    "words": ["Apex", "Lap", "Shift", "Draft", "Grid", "Chicane", "Pace", "Split", "Pit", "Exit"],
+    "alts": [
+      "Sunset over a race track with cars and spectators",
+      "Race track grandstand illuminated at night with light trails",
+      "A grey sports car with red racing stripes on a dirt lot at golden hour",
+      "race track with cars",
+      "Empty asphalt race track curving through green grass",
+      "A racetrack curve and grandstands are shown",
+      "A race car speeds around a track with spectators watching",
+      "red and white race way near concrete building",
+      "Curving asphalt race track with trees and clouds",
+      "blue and white striped textile"
+    ]
+  },
+  {
+    "group": "tyre",
+    "label": "Lean",
+    "direction": "Motorcycling",
+    "intro": "A rider tips into the turn and the horizon climbs the inside of the visor.",
+    "words": [
+      "Visor",
+      "Torque",
+      "Knee",
+      "Burn",
+      "Line",
+      "Black",
+      "Sprint",
+      "Tarmac",
+      "Rally",
+      "Crest"
+    ],
+    "alts": [
+      "motorcycle racer on track",
+      "Motorcycles racing on a track with red and white borders",
+      "Motorcycles racing on a track with red and white borders",
+      "A motorcycle racer speeds down a track",
+      "black and orange helmet on black motorcycle",
+      "Motorcycles racing on a track with blurred motion",
+      "Three motorcycles race on a track",
+      "orange and black sports bike parked on gray concrete pavement during daytime",
+      "A black sport motorcycle with red accents",
+      "white and orange KTM sports bike selective focus photography"
+    ]
+  },
+  {
+    "group": "velodrome",
+    "label": "Cadence",
+    "direction": "Road cycling",
+    "intro": "On the long climb every change of gradient has its own sound.",
+    "words": ["Chain", "Hill", "Coast", "Aero", "Dawn", "Spoke", "Wind", "Team", "Road", "Wheel"],
+    "alts": [
+      "Cyclist rides on a road with blurred background",
+      "A cyclist riding a road bike on a winding asphalt road through a forest",
+      "Cyclist riding on a winding road through hills",
+      "A cyclist riding on a winding road beneath a steep green cliff",
+      "Cyclists race on a road with motion blur",
+      "group of cyclist on asphalt road",
+      "Cyclists on a road with fields and distant city skyline",
+      "Cyclist riding up a steep, rocky road",
+      "gray fixie bike leaning on black wall",
+      "Cyclist blurred by motion at night with light streaks"
+    ]
+  },
+  {
+    "group": "court",
+    "label": "Baseline",
+    "direction": "Tennis clubs",
+    "intro": "Watch the shadow of the ball cross the line an instant before it lands.",
+    "words": ["Deuce", "Clay", "Match", "Set", "Lawn", "Serve", "Net", "Rally", "Bounce", "Point"],
+    "alts": [
+      "Blue tennis court with white lines",
+      "Many tennis balls scattered on a court near net",
+      "An aerial view of a clay tennis court with white lines and tree shadows",
+      "aerial photo of tennis court surrounded with trees",
+      "tennis racket and ball on field",
+      "Close-up of a clay tennis court with white lines",
+      "white and blue tennis racket",
+      "Shadows of leaves fall on a tennis court",
+      "a tennis racket and four tennis balls on a court",
+      "yellow tennis ball on court"
+    ]
+  },
+  {
+    "group": "pitch",
+    "label": "Terrace",
+    "direction": "Football grounds",
+    "intro": "The last patch of sunlight travels from the pitch into the upper stands.",
+    "words": ["North", "Stand", "Home", "Corner", "Grass", "Night", "End", "Line", "Flags", "Gate"],
+    "alts": [
+      "soccer field",
+      "Soccer match in a packed stadium at night",
+      "white and blue soccer ball on green grass field",
+      "A crowded football stadium at night under bright lights",
+      "blue and grey soccer ball on green field under white and blue sky during daytime",
+      "high angel photography of football stadium",
+      "Sprinklers water a stadium field filled with cheering spectators",
+      "green sports court illustration",
+      "Sprinklers watering a stadium pitch filled with many spectators",
+      "Empty soccer stadium with red seats and green field"
+    ]
+  },
+  {
+    "group": "deck",
+    "label": "Trucks",
+    "direction": "Skate parks",
+    "intro": "Each run leaves a little more silver on the concrete edge.",
+    "words": ["Drop", "Curb", "Grind", "Roll", "Bowl", "Ledge", "Street", "Plaza", "Ramp", "Rail"],
+    "alts": [
+      "Skateboarder airborne at night with lights above",
+      "Orange skateboard with green wheels on stairs",
+      "photo of blue multicolored skateboard",
+      "A skateboarder performs an aerial trick in an outdoor park",
+      "Skateboarders riding bowls at venice beach skatepark",
+      "brown wooden skateboard",
+      "A skate park with ramps and rails",
+      "Empty skate park with ramps and rails",
+      "silhouette photography of skateboard ramps",
+      "Skateboarder riding a ramp in an indoor skatepark"
+    ]
+  },
+  {
+    "group": "spray",
+    "label": "Tack",
+    "direction": "Sailing",
+    "intro": "The cloth goes slack for a second as the bow comes through the wind.",
+    "words": ["Wind", "Jib", "Wake", "Salt", "Swell", "Port", "Boom", "Reef", "Keel", "Blue"],
+    "alts": [
+      "Sailboat sailing on the ocean at sunset",
+      "white sail boat on body of wate",
+      "A sailboat floats on a calm, foggy ocean",
+      "white and black sailboat during sunset",
+      "boat on ocean",
+      "Four sailboats and a speedboat on the water",
+      "white sailboat at middle of sea",
+      "A sailboat on the blue sea near a rocky coastline under a clear sky",
+      "A tall ship sails on the ocean at sunset",
+      "a small sailboat floating on a large body of water"
+    ]
+  },
+  {
+    "group": "carve",
+    "label": "Edge",
+    "direction": "Snow sports",
+    "intro": "A pencil line in fresh snow widens into a cloud of fine ice.",
+    "words": [
+      "Powder",
+      "Drift",
+      "Chair",
+      "Lift",
+      "Dawn",
+      "Ridge",
+      "Peak",
+      "Trail",
+      "Slope",
+      "Pine"
+    ],
+    "alts": [
+      "skier jumping over snowy slope",
+      "A snowboarder in winter gear on a snowy slope",
+      "Snowboarder flips in mid-air against clear blue sky",
+      "Snowboarder walking uphill on a snowy mountain",
+      "Two snowboards stand in the snow",
+      "red and yellow snowboard on snow covered ground",
+      "A skier with a bag on a snowy slope",
+      "Two hikers stand on a geothermal mountain ridge",
+      "Snowboarder on a snowy mountain with trees",
+      "Skiers on a snowy mountain slope with trees and sky"
+    ]
+  },
+  {
+    "group": "cross",
+    "label": "Glass",
+    "direction": "Basketball",
+    "intro": "One bounce can tell you whether the court is empty.",
+    "words": ["Arc", "Hoop", "Key", "Net", "Paint", "Court", "Rim", "Park", "Bench", "Block"],
+    "alts": [
+      "ball under basketball ring",
+      "Empty indoor basketball court with wooden floor",
+      "A basketball rests on a blue court",
+      "white and red basketball hoop",
+      "An aerial view of a green basketball court with white lines on red ground",
+      "Basketball game in a crowded arena at night stadium",
+      "brown Spalding basketball lot",
+      "An empty basketball court with a hoop",
+      "brown basketball on gray concrete floor",
+      "White court markings on a dark surface with long shadows"
+    ]
+  },
+  {
+    "group": "crux",
+    "label": "Chalk",
+    "direction": "Climbing",
+    "intro": "A pale thumbprint on the wall marks the start of a difficult move.",
+    "words": ["Grip", "Hold", "Wall", "Crux", "Pitch", "Rope", "Reach", "Stone", "Route", "Peak"],
+    "alts": [
+      "Two mountaineers climbing a rocky ridge on a snow-covered mountain peak in clouds",
+      "a climbing wall with colorful climbing gear",
+      "a rock climbing wall with a yellow climbing device",
+      "wall climbing indoor wall",
+      "Hiker on mountain peak at sunrise with sun rays",
+      "2 men hiking on mountain during daytime",
+      "four brown wooden wall decors",
+      "a rock mounted to a wall with a hole in it",
+      "a white wall with some black rocks on it",
+      "A yellow rope tied through a carabiner"
+    ]
+  },
+  {
+    "group": "glaze",
+    "label": "Kiln",
+    "direction": "Ceramic ateliers",
+    "intro": "A thumb leaves a narrow ridge that survives two firings.",
+    "words": ["Slip", "Clay", "Wheel", "Glaze", "Firing", "Bowl", "Oxide", "Ash", "Earth", "Hand"],
+    "alts": [
+      "3 brown clay vases on white concrete table",
+      "Hands shaping clay on a pottery wheel",
+      "Hands covered in clay shaping a pottery piece",
+      "brown ceramic cup on white ceramic saucer",
+      "A collection of various ceramic vases in neutral tones on a wooden surface",
+      "Bowls of colorful glazes and pigments on a table",
+      "white ceramic mug on white table",
+      "Hands shaping clay on a pottery wheel",
+      "a small metal container",
+      "Assortment of colorful decorative ceramic plates displayed together"
+    ]
+  },
+  {
+    "group": "cast",
+    "label": "Temper",
+    "direction": "Metal finishes",
+    "intro": "A shallow scratch splits the light into two different shades.",
+    "words": [
+      "Satin",
+      "Mill",
+      "Steel",
+      "Sheet",
+      "Foil",
+      "Brass",
+      "Grain",
+      "Plate",
+      "Burnish",
+      "Edge"
+    ],
+    "alts": [
+      "A textured gray background with soft light",
+      "A textured grey metallic surface",
+      "gold metallic foil texture background",
+      "A textured light gray background with subtle lines",
+      "dark textured plaster wall",
+      "A bright ring of light on a textured background",
+      "abstract black and white metal texture",
+      "A textured grey background with subtle gradient",
+      "gray concrete floor",
+      "A fine-grained silver metallic texture with a subtle shimmering surface"
+    ]
+  },
+  {
+    "group": "fold",
+    "label": "Folio",
+    "direction": "Paper mills",
+    "intro": "Light from one side turns a crease into a small mountain range.",
+    "words": [
+      "Deckle",
+      "Grain",
+      "Pulp",
+      "Cotton",
+      "Leaf",
+      "Rag",
+      "Sheet",
+      "Press",
+      "Fold",
+      "White"
+    ],
+    "alts": [
+      "white wall paint with black shadow",
+      "Crumpled, lined beige paper texture with visible wrinkles",
+      "white textile on brown wooden table",
+      "Crumpled white paper with a grid pattern",
+      "crumpled beige parchment paper texture",
+      "folded beige paper texture with creases",
+      "A wrinkled light brown paper texture",
+      "white and black line illustration",
+      "A white crumpled paper background with visible texture",
+      "folded crumpled beige paper texture"
+    ]
+  },
+  {
+    "group": "weave",
+    "label": "Loom",
+    "direction": "Textiles",
+    "intro": "The pattern shifts each time the shuttle returns.",
+    "words": [
+      "Satin",
+      "Dye",
+      "Knot",
+      "Canvas",
+      "Thread",
+      "Warp",
+      "Cotton",
+      "Wool",
+      "Linen",
+      "Twill"
+    ],
+    "alts": [
+      "a black and white photo of a concrete wall",
+      "A textured beige fabric background",
+      "plain white textured plaster surface",
+      "A textured light peach fabric background",
+      "plain white woven textile texture",
+      "A textured light green fabric background",
+      "a black and white photo of a blackboard",
+      "A light blue textured fabric background",
+      "a close up of a red book cover",
+      "A textured beige fabric background"
+    ]
+  },
+  {
+    "group": "prism",
+    "label": "Chroma",
+    "direction": "Art glass",
+    "intro": "Coloured panes lay a second window across the floor.",
+    "words": ["Rose", "Tint", "Blue", "Cut", "Lead", "Bloom", "Ruby", "Clear", "Amber", "Mosaic"],
+    "alts": [
+      "a large stained glass window in a church",
+      "Colorful stained glass window casting shadows on wall",
+      "yellow green and brown abstract painting",
+      "Green and white hexagonal mosaic pattern with light reflections",
+      "photo of blue and red religious stain glass decor",
+      "multicolored floral stained glass decor",
+      "Close-up of a colorful stained glass window pattern",
+      "photo of multicolored glass mosaic windowpane",
+      "Stained glass window with a world map and compass",
+      "brown wooden spiral staircase with black metal railings"
+    ]
+  },
+  {
+    "group": "quarry",
+    "label": "Strata",
+    "direction": "Stone workshops",
+    "intro": "A vein that crossed the rock in one piece now joins two polished slabs.",
+    "words": ["Onyx", "Vein", "Pearl", "Slab", "Grey", "White", "Cut", "Flint", "Stone", "Seam"],
+    "alts": [
+      "A light grey concrete wall with a subtle textured surface",
+      "frosted textured glass with colorful light refraction",
+      "A dark black marble surface with intricate white veining patterns",
+      "a black and white photo of a marble surface",
+      "a close up of a white marble surface",
+      "Abstract grayscale marble texture with swirling patterns",
+      "gray concrete surface",
+      "Cracked dark ice surface with white lines",
+      "pink and beige textured stone surface",
+      "Soft leaf shadows cast on a smooth beige plaster wall"
+    ]
+  },
+  {
+    "group": "bent",
+    "label": "Ply",
+    "direction": "Woodworking",
+    "intro": "A long curl of wood falls from the blade in one continuous ribbon.",
+    "words": ["Oak", "Elm", "Ash", "Cedar", "Knot", "Burl", "Saw", "Plane", "Grain", "Join"],
+    "alts": [
+      "light oak wood plank texture background",
+      "A light brown surface with a fine vertical ribbed texture",
+      "a stack of wooden boards stacked on top of each other",
+      "Light brown wood grain texture background",
+      "brown wooden frame on green grass",
+      "black metal stand on brown wooden floor",
+      "Close-up of a particle board texture",
+      "brown soil",
+      "Close-up of a light brown wooden surface with grain",
+      "brown wooden slab"
+    ]
+  },
+  {
+    "group": "tidepool",
+    "label": "Nacre",
+    "direction": "Shell studies",
+    "intro": "A growth line curves around the shell and ends at its lip.",
+    "words": ["Pearl", "Tide", "Sand", "Reef", "Fan", "Spiral", "Ridge", "Cove", "Bank", "Beach"],
+    "alts": [
+      "a sea shell is seen from above on a beige background",
+      "Assortment of seashells arranged on sandy beach",
+      "a close up of a shell with a white background",
+      "Seashells cover a sandy beach with ocean in background",
+      "brown and white conch on seashore",
+      "white seashell on black textile",
+      "A pile of small, white seashells on the ground",
+      "white and brown seashells on brown wooden surface",
+      "A collection of various brown and white seashells scattered on wet sand",
+      "three seashells on a white surface with a shadow of a palm tree"
+    ]
+  },
+  {
+    "group": "grain",
+    "label": "Dune",
+    "direction": "Sand patterns",
+    "intro": "The wind redraws the same ridge several times before morning.",
+    "words": [
+      "Crest",
+      "Wind",
+      "Ripple",
+      "Salt",
+      "Wave",
+      "Pale",
+      "Slope",
+      "Trail",
+      "Dust",
+      "Bronze"
+    ],
+    "alts": [
+      "close up of gray sand texture",
+      "Close-up of sand dunes with wavy patterns",
+      "focus photo of brown sand",
+      "Sand dunes with smooth and rippled textures",
+      "brown sands",
+      "Fine beige sand with gentle windblown ripples across the surface",
+      "A heart drawn in the sand with gentle waves approaching",
+      "light reflected on water at daytime",
+      "Sunlight reflecting on the rippling surface of shallow sandy water",
+      "Clear ocean water washing over light beige sand on a beach"
+    ]
+  },
+  {
+    "group": "kiln",
+    "label": "Bond",
+    "direction": "Masonry",
+    "intro": "The distance between two joints decides how the whole wall reads.",
+    "words": ["Red", "Course", "Clay", "Mortar", "Stack", "Wall", "Fired", "Block", "Row", "Yard"],
+    "alts": [
+      "brown and black brick wall",
+      "Textured background of an old red brick wall",
+      "brown brick wall",
+      "White brick wall with colorful horizontal stripes",
+      "red bricks wall",
+      "brown concrete brick",
+      "An old red brick wall with white mortar lines",
+      "black and white brick wall",
+      "A weathered brick wall with graffiti",
+      "white brick wall"
+    ]
+  },
+  {
+    "group": "delta",
+    "label": "Tributary",
+    "direction": "River surveys",
+    "intro": "Seen from above the main channel divides into a thousand fine threads.",
+    "words": ["Delta", "Cut", "Bank", "Bend", "Fork", "Silt", "Marsh", "Eddy", "Clay", "Flow"],
+    "alts": [
+      "aerial photography of road",
+      "Aerial view of a winding river through lush green forest",
+      "green trees on mountain during daytime",
+      "Vast mountain valley with a winding river and green fields",
+      "aerial photography of winding river",
+      "Aerial photography of river",
+      "A winding river flows through a vast, dark landscape",
+      "mountain surrounded with body of water",
+      "Aerial view of a winding river through dry brush",
+      "a river running through a lush green countryside"
+    ]
+  },
+  {
+    "group": "lava",
+    "label": "Basalt",
+    "direction": "Volcanic terrain",
+    "intro": "The surface cools into a black crust while the centre still glows.",
+    "words": ["Crater", "Fire", "Flow", "Ash", "Ridge", "Lava", "Rock", "Vent", "Cone", "Ember"],
+    "alts": [
+      "Molten lava flowing from the Fagradalsfjall volcano across a dark rocky landscape in Iceland",
+      "Volcano erupting with glowing lava and smoke",
+      "A volcanic eruption with glowing lava flowing down a dark mountain at night",
+      "Volcano erupting with glowing lava at night",
+      "Aerial view of a volcanic eruption with glowing lava flowing down a dark slope",
+      "a volcano erupting at night",
+      "Volcano erupting with glowing lava and smoke",
+      "brown mountain near body of water during daytime",
+      "Volcano erupting at night with city lights below",
+      "silhouette of mountain under cloudy sky during daytime"
+    ]
+  },
+  {
+    "group": "pool",
+    "label": "Spring",
+    "direction": "Thermal pools",
+    "intro": "A curtain of steam lifts for a second and the colour beneath it changes.",
+    "words": ["Steam", "Pool", "Mineral", "Stone", "Heat", "Blue", "Bath", "Mist", "Pale", "Basin"],
+    "alts": [
+      "body of water on near rocks",
+      "Serene geothermal hot spring next to a wide river",
+      "brown and black house on rock formation near body of water",
+      "Turquoise hot spring with steam rising around it",
+      "Steaming blue thermal springs with a building in background",
+      "Vibrant hot spring with colorful mineral deposits and steam",
+      "a scenic view of a city surrounded by trees",
+      "A turquoise hot spring surrounded by white salt flats",
+      "birds flying over the mountain",
+      "Outdoor hot spring pool with rocky waterfall and pavilion"
+    ]
+  },
+  {
+    "group": "hollow",
+    "label": "Under",
+    "direction": "Cave systems",
+    "intro": "At the mouth of the cave the last daylight runs along the floor.",
+    "words": ["Deep", "Echo", "Mouth", "Shaft", "Rock", "Hollow", "Arch", "Gate", "Vault", "Glow"],
+    "alts": [
+      "cave during daytime",
+      "A dark road curves through a rocky cave tunnel",
+      "Bright light shines from a cave opening",
+      "sun rays inside cave",
+      "Dark cave opening with sunlight reflecting on water",
+      "brown rock formation during daytime",
+      "A dimly lit cave tunnel with rough textured walls",
+      "photo of light towards inside of cave",
+      "Sea cave entrance framing distant cliffs and a natural arch",
+      "brown rock inside cave"
+    ]
+  },
+  {
+    "group": "mist",
+    "label": "Veil",
+    "direction": "Fog studies",
+    "intro": "The nearest tree stays sharp as the rest of the hillside disappears.",
+    "words": ["Haze", "Grey", "Edge", "Dawn", "Still", "Pine", "Ridge", "Ghost", "Mist", "White"],
+    "alts": [
+      "Misty evergreen forest with tall trees shrouded in fog",
+      "green leafed pine trees",
+      "Misty jungle valley with dense green foliage",
+      "aerial shot of forest",
+      "A dark, misty forest path leading into fog",
+      "gray forest with fog",
+      "A dirt path winding through a dense forest of tall trees in thick fog",
+      "aerial view of pine trees in mist",
+      "Misty forest path with tall evergreen trees",
+      "A foggy forest filled with lots of trees"
+    ]
+  },
+  {
+    "group": "lake",
+    "label": "Inlet",
+    "direction": "Lake journals",
+    "intro": "A small wake crosses the lake and breaks the mountain in two.",
+    "words": ["Lake", "Row", "Cove", "Glass", "Reed", "Bank", "Dawn", "Jetty", "Shore", "Dusk"],
+    "alts": [
+      "river near mountains",
+      "A crystal clear lake reflects a forest and mountains",
+      "scenery of mountain",
+      "Snow-capped mountain reflected in a calm lake",
+      "A turquoise lake reflecting snow-capped mountains and pine forests under a cloudy sky",
+      "lake in the middle of green mountains",
+      "A serene mountain lake reflecting majestic peaks and green forests",
+      "body of water near mountain during daytime",
+      "Mountain lake reflecting rugged peaks and pine trees",
+      "green trees beside lake during daytime"
+    ]
+  },
+  {
+    "group": "fjord",
+    "label": "Sound",
+    "direction": "Fjord voyages",
+    "intro": "The far shore gets steeper with every turn of the boat.",
+    "words": ["North", "Cliff", "Wake", "Deep", "Snow", "Cold", "Port", "Bay", "Passage", "Rock"],
+    "alts": [
+      "a river running through a valley between mountains",
+      "Coastal village nestled among dramatic mountains and blue water",
+      "a boat in a body of water surrounded by mountains",
+      "peak of mountain covered with clouds near body of water",
+      "body of water surrounded mountain peak",
+      "An aerial view of the fishing village Henningsvær on islands in Norway",
+      "red and white wooden house in front of body of water",
+      "Winding river through a green valley with mountains",
+      "a large body of water surrounded by mountains",
+      "Scenic village among majestic mountains with calm water"
+    ]
+  },
+  {
+    "group": "cascade",
+    "label": "Plunge",
+    "direction": "Waterfalls",
+    "intro": "A thread of water touches the ledge and comes apart in the air.",
+    "words": ["Drop", "Stone", "Rain", "Spray", "Step", "Rush", "Fall", "Stream", "Foam", "Mist"],
+    "alts": [
+      "gray concrete bridge and waterfalls during daytime",
+      "Waterfall cascading down a steep, green mountain into the ocean",
+      "long-exposure photo of lake with waterfall at daytime",
+      "Tall waterfall cascades down a lush, misty green mountainside",
+      "Abiqua Falls cascading over a basalt cliff into a pool in Oregon",
+      "waterfall at daytime",
+      "waterfalls between forest",
+      "Tall waterfall cascading down a rocky mountainside through trees",
+      "waterfalls at daytime",
+      "Cascading waterfalls flow through lush green forest"
+    ]
+  },
+  {
+    "group": "reef",
+    "label": "Atoll",
+    "direction": "Reef surveys",
+    "intro": "Sunlight travels over the reef in a close web of moving lines.",
+    "words": ["Coral", "Tide", "Blue", "Fan", "Deep", "Shoal", "Sand", "Shelf", "Pool", "Current"],
+    "alts": [
+      "live corals",
+      "Sea turtle rests on sandy ocean floor near coral",
+      "an underwater view of a colorful coral reef",
+      "Coral reef teeming with small orange fish underwater",
+      "school of fish in body of water",
+      "blue and gray fish near corrals",
+      "Vibrant coral reef teeming with small orange fish",
+      "brown fish beside coral under body of water",
+      "Colorful tropical fish swim among coral reefs",
+      "A school of tropical fish swimming among colorful coral reefs in deep blue water"
+    ]
+  },
+  {
+    "group": "salt",
+    "label": "Salina",
+    "direction": "Salt plains",
+    "intro": "A film of water removes the line between ground and sky.",
+    "words": [
+      "Mirror",
+      "Pan",
+      "Pink",
+      "Flat",
+      "Cloud",
+      "Mineral",
+      "Pale",
+      "Edge",
+      "Sun",
+      "Horizon"
+    ],
+    "alts": [
+      "white sand on beach during daytime",
+      "Vast salt flat reflecting the blue sky and clouds",
+      "gray sand surface",
+      "Mountains reflected in a calm, shallow body of water",
+      "mountain covered by snow",
+      "a body of water with mountains in the background",
+      "Flamingo in a calm blue lake with distant mountains",
+      "white clouds under blue sky",
+      "body of water under cloudy sky during daytime",
+      "clouds in the sky"
+    ]
+  },
+  {
+    "group": "lamp",
+    "label": "Shade",
+    "direction": "Lighting design",
+    "intro": "A small turn of the shade moves a pool of light across the wall.",
+    "words": ["Glow", "Cone", "Shade", "Cord", "Warm", "Arc", "Stem", "Room", "Bulb", "Halo"],
+    "alts": [
+      "turned on pendant lamps",
+      "Modern living room with fireplace and pendant light",
+      "white pendant lamp",
+      "Three pendant lights hanging in darkness",
+      "a kitchen with a table and chairs",
+      "a room with a table chairs and a plant with lights",
+      "Modern bathroom vanity with arched mirror and pendant light",
+      "white pendant lamp",
+      "Dining table with chairs and floral centerpiece",
+      "clear glass ball with black and white stick inside"
+    ]
+  },
+  {
+    "group": "seat",
+    "label": "Form",
+    "direction": "Seating",
+    "intro": "The angle of a backrest changes the way the whole room is used.",
+    "words": ["Seat", "Tilt", "Wood", "Curve", "Bench", "Rest", "Object", "Arm", "Frame", "Soft"],
+    "alts": [
+      "A black molded chair with wooden legs against a solid teal background",
+      "black chair on white snow",
+      "a wooden chair on a yellow background",
+      "a wooden chair on a white background",
+      "white and brown floral armchair",
+      "white wooden armchair",
+      "white chair with brown wooden frame",
+      "orange and black chair on brown wooden floor",
+      "brown wooden chair",
+      "orange plastic armchair"
+    ]
+  },
+  {
+    "group": "folio",
+    "label": "Spine",
+    "direction": "Independent books",
+    "intro": "A page falls open where a reader once pressed the binding flat.",
+    "words": ["Leaf", "Text", "Ink", "Page", "Index", "Title", "Shelf", "Cloth", "Note", "Margin"],
+    "alts": [
+      "open notebook page",
+      "black and white book page",
+      "brown hardbound book on brown wooden table",
+      "stack of books on brown wooden shelf",
+      "black red and white striped textile",
+      "An open book with blank pages is visible",
+      "a close up of a book on a table",
+      "piled books on brown wooden shelf",
+      "closeup photo of book pages",
+      "A close up of a piece of cloth on a table"
+    ]
+  },
+  {
+    "group": "press",
+    "label": "Offset",
+    "direction": "Print studios",
+    "intro": "A second pass through the press brings two fields of colour into register.",
+    "words": [
+      "Proof",
+      "Black",
+      "Press",
+      "Plate",
+      "Ink",
+      "Dot",
+      "Sheet",
+      "Block",
+      "Roller",
+      "Paper"
+    ],
+    "alts": [
+      "printing machine",
+      "Antique linotype printing machine on a white background",
+      "A large industrial printer feeding a long pink banner with printed text",
+      "Industrial looms with large spool of white thread",
+      "A fan deck of colorful paper swatches arranged in a spectrum on a surface",
+      "close-up photo of black camera lens",
+      "Illustrated prints in a printing workshop",
+      "a machine that is cutting a sheet of paper",
+      "Industrial weaving loom with fabric on a roll",
+      "black and brown industrial machine"
+    ]
+  },
+  {
+    "group": "scent",
+    "label": "Essence",
+    "direction": "Perfumery",
+    "intro": "The first note leaves the room before the glass has warmed in your hand.",
+    "words": [
+      "Citrus",
+      "Amber",
+      "Wood",
+      "Musk",
+      "Peel",
+      "Cedar",
+      "Orris",
+      "Rose",
+      "Vetiver",
+      "Tea"
+    ],
+    "alts": [
+      "Bleu De Chanel perfume bottle",
+      "A bottle of daisy perfume with floral accents",
+      "N5 Chanel eau de parfum spray bottle",
+      "Hands spraying perfume from a bottle",
+      "black and gold perfume bottle",
+      "A square teal glass cologne bottle with a Medusa head emblem on a surface",
+      "A clear glass perfume bottle with a silver cap",
+      "clear perfume bottle",
+      "A bottle of valentino cologne with dramatic lighting",
+      "A glass perfume bottle and two small cosmetic jars on a yellow surface"
+    ]
+  },
+  {
+    "group": "shoe",
+    "label": "Stride",
+    "direction": "Footwear",
+    "intro": "The bend at the toe keeps a record of the miles already covered.",
+    "words": ["Step", "Lace", "Sole", "Air", "Track", "Sprint", "Road", "Form", "Pace", "Heel"],
+    "alts": [
+      "unpaired red Nike sneaker",
+      "green and black nike athletic shoe",
+      "Pastel colored sneakers with white laces on a blue and pink geometric surface",
+      "unpaired maroon plimsoll on top of yellow textile",
+      "A white sneaker resting on black and white athletic clothing",
+      "A gucci sneaker with a patterned background",
+      "pair of white-and-orange athletic shoes on white box",
+      "Many feet in different shoes gathered on dark pavement",
+      "A white sneaker with perforated side panels against a dark background",
+      "white and red nike athletic shoe"
+    ]
+  },
+  {
+    "group": "frame",
+    "label": "Temple",
+    "direction": "Eyewear",
+    "intro": "A sliver of polished metal holds the curve of the frame together.",
+    "words": ["Lens", "Round", "Wire", "Shade", "Glass", "Clear", "Tint", "Curve", "Hinge", "Sun"],
+    "alts": [
+      "gold-colored framed hippie sunglasses on white surface",
+      "Brown sunglasses casting a shadow on a vibrant orange background",
+      "shallow focus photo of black Ray-Ban wayfarer sunglasses",
+      "Close-up of orange-tinted sunglasses with reflection",
+      "white framed brown lens sunglasses",
+      "black framed sunglasses on white surface",
+      "Three pairs of modern eyeglasses on a dark background",
+      "black framed sunglasses on white table",
+      "Three stylish glasses frames on concrete shapes",
+      "black Ray-Ban Wayfarer sunglasses on beach sand"
+    ]
+  },
+  {
+    "group": "dial",
+    "label": "Relay",
+    "direction": "Telephones",
+    "intro": "The dial takes a different amount of time to return from each number.",
+    "words": ["Tone", "Ring", "Line", "Call", "Dial", "Switch", "Wire", "Booth", "Pulse", "Cord"],
+    "alts": [
+      "black corded telephone",
+      "A pink vintage payphone mounted on a teal wall",
+      "yellow rotary telephone",
+      "Retro yellow desk phone with keypad and buttons",
+      "black rotary dial phone on white surface",
+      "black corded telephone",
+      "A red telephone booth stands by a waterfront",
+      "black ip desk phone on black wooden table",
+      "Red telephone booth on a city street corner",
+      "brown rotary dial telephone in gray painted room"
+    ]
+  },
+  {
+    "group": "case",
+    "label": "Transit",
+    "direction": "Luggage",
+    "intro": "A worn corner tells a better travel story than a pristine label.",
+    "words": ["Bag", "Gate", "Cabin", "Rail", "Case", "Pack", "Away", "Tag", "Hold", "Lock"],
+    "alts": [
+      "Green suitcase with travel stickers in airport terminal",
+      "open suitcase with travel essentials and hat",
+      "Yellow vintage car with luggage on the trunk",
+      "black DSLR camera near sunglasses and bag",
+      "An open black suitcase packed with clothes and travel essentials",
+      "Collection of travel gear and clothing items on-the-go essentials",
+      "a hand is reaching for a piece of luggage",
+      "red leather backpack on white wall",
+      "An open suitcase overflowing with various clothes",
+      "Stack of vintage suitcases in various colors"
+    ]
+  },
+  {
+    "group": "ceremony",
+    "label": "Steep",
+    "direction": "Tea houses",
+    "intro": "Steam carries the first impression of the brew across the table.",
+    "words": ["Leaf", "Cup", "Clay", "Pour", "Tea", "Pot", "Steam", "Bowl", "Green", "Tray"],
+    "alts": [
+      "pile of ceramic cups",
+      "Tea is poured from a floral teapot into a cup",
+      "Two decorative teapots on a shelf",
+      "clear glass pitcher with brown liquid inside",
+      "A collection of antique teacups and saucers on a shelf",
+      "brown ceramic teapot on brown wooden table",
+      "A white porcelain teapot decorated with painted floral patterns on a plain background",
+      "stainless steel kettle on brown wooden table",
+      "A floral teapot and stacked teacups on a shelf in black and white",
+      "Various teas in glass pots and cups"
+    ]
+  },
+  {
+    "group": "storm",
+    "label": "Front",
+    "direction": "Weather stations",
+    "intro": "Thunder arrives just as the leading edge of the cloud passes overhead.",
+    "words": ["Flash", "Storm", "Air", "Current", "Drift", "Rain", "West", "Charge", "Wind", "Sky"],
+    "alts": [
+      "cumulus clouds",
+      "Dark storm clouds gathering in the sky",
+      "lightning strike at night",
+      "Golden light illuminates dark, dramatic storm clouds",
+      "clouds during golden hour",
+      "cloudy sky",
+      "A dramatic lightning strike illuminates stormy clouds",
+      "A paved road stretching toward the horizon under a heavy, dark storm sky",
+      "Dilapidated schoolhouse under dark, ominous storm clouds in a field",
+      "Dense dark storm clouds filling the sky with bright light on the edges"
+    ]
+  },
+  {
+    "group": "lunar",
+    "label": "Mare",
+    "direction": "Lunar studies",
+    "intro": "A thin strip of shadow gives the crater rim its height.",
+    "words": ["Moon", "Orbit", "Phase", "Grey", "Night", "Rise", "Dust", "Sea", "Stone", "Half"],
+    "alts": [
+      "photo of moon",
+      "Close-up view of the moon's surface with craters",
+      "photo of moon surface",
+      "Crescent moon with visible craters against black background",
+      "Half-lit moon against a dark sky",
+      "a view of the surface of the moon from space",
+      "Surface of the moon with many craters",
+      "grayscale photo of full moon",
+      "The surface of the moon with craters",
+      "Full moon seen against the night sky"
+    ]
+  },
+  {
+    "group": "halo",
+    "label": "Curtain",
+    "direction": "Aurora watches",
+    "intro": "A pale band above the trees folds into a ribbon of green.",
+    "words": [
+      "Polar",
+      "Arc",
+      "Night",
+      "Light",
+      "Vale",
+      "Glass",
+      "Field",
+      "Green",
+      "North",
+      "Frost"
+    ],
+    "alts": [
+      "silhouette of trees near Aurora Borealis at night",
+      "Aurora borealis over a snowy forest road",
+      "northern lights over snow-capped mountian",
+      "Green aurora borealis dances across a starry night sky",
+      "Green aurora borealis above the snowy mountains and coastal village of Reine, Lofoten",
+      "snow mountain with Aurora borealis",
+      "Green northern lights illuminate a snowy forest at night",
+      "Silhouette trees against a colorful night sky",
+      "landscape photo of Aurora lights",
+      "Green aurora borealis over a calm lake at night"
+    ]
+  },
+  {
+    "group": "orbit",
+    "label": "Zenith",
+    "direction": "Dark skies",
+    "intro": "Give your eyes a minute and a second layer of stars appears.",
+    "words": ["Star", "Sky", "Blue", "Dusk", "Cloud", "Far", "Dark", "Dust", "Night", "Drift"],
+    "alts": [
+      "The Milky Way galaxy above dark mountain silhouettes and a layer of low clouds",
+      "Starry night sky reflected in a calm lake",
+      "cluster of stars in the sky",
+      "Snowy mountains under a starry night sky",
+      "worm's eye view of trees during night time",
+      "silhouette of trees near body of water under sky with stars",
+      "Starry night sky over a dark ocean horizon",
+      "silhouette of trees under blue sky",
+      "Starry night sky over a serene lake with mountain reflections",
+      "starry night wallpaper"
+    ]
+  },
+  {
+    "group": "dawn",
+    "label": "East",
+    "direction": "Sunrise studies",
+    "intro": "The first warm colour lands on the tallest surface in view.",
+    "words": ["Dawn", "Gold", "Hour", "Wake", "Rose", "Glow", "Day", "Bloom", "Rise", "Red"],
+    "alts": [
+      "Barn silhouetted against a sunrise sky",
+      "Sun rays pierce through misty trees and a building silhouette",
+      "sea under white clouds at golden hour",
+      "Golden sun above dense clouds covering a landscape",
+      "trees under cloudy sky during sunset",
+      "Dairy farm and fields at sunset",
+      "Low sun over a sandy beach and calm water with orange light",
+      "Low sun over layered mountain ridges above a valley filled with thick fog",
+      "Bright sun rays radiating through clouds in a warm golden sky",
+      "waves of body of water splashing on sand"
+    ]
+  },
+  {
+    "group": "cloud",
+    "label": "Vapour",
+    "direction": "Cloud atlases",
+    "intro": "A bright edge grows along the top of the cloud as the base turns grey.",
+    "words": ["Cloud", "Soft", "Drift", "Layer", "Blue", "Bank", "Light", "Air", "High", "Wind"],
+    "alts": [
+      "white clouds under blue sky during daytime",
+      "Fluffy white clouds seen from above on a clear day",
+      "white clouds and blue sky during daytime",
+      "Vast blue sky with fluffy and wispy white clouds",
+      "above-cloud photo of blue skies",
+      "cloudy sky at daytime",
+      "A single white cloud floats in a clear blue sky",
+      "blue sky and white clouds",
+      "Fluffy white clouds against a vibrant blue sky",
+      "white and gray clouds"
+    ]
+  },
+  {
+    "group": "haze",
+    "label": "Plume",
+    "direction": "Smoke portraits",
+    "intro": "A clean column of smoke bends and breaks into smaller curls.",
+    "words": ["Smoke", "Ink", "Curl", "Air", "Flow", "Loop", "Line", "Ghost", "Haze", "Silk"],
+    "alts": [
+      "white smoke",
+      "Dense white smoke swirling against a dark background",
+      "Dense white smoke swirling against a dark background with bright blue light",
+      "white smoke inside the dark room",
+      "blue smoke clip art",
+      "white smoke in black background",
+      "black and gray abstract art",
+      "smoke on a black background",
+      "white smoke in black background",
+      "a black and white photo of smoke"
+    ]
+  },
+  {
+    "group": "rain",
+    "label": "Pane",
+    "direction": "Rain studies",
+    "intro": "Two drops join and cut a clear track down the glass.",
+    "words": ["Drop", "Rain", "Wet", "Glass", "Pool", "Mist", "Bead", "City", "Trace", "Run"],
+    "alts": [
+      "Raindrops splashing on a dark wet concrete surface with scattered green leaves",
+      "Raindrops creating ripples on a dark, reflective surface",
+      "water dew on window",
+      "Raindrops on a window overlooking the ocean",
+      "photo of body of water and droplets",
+      "grayscale photography of raindrops",
+      "Raindrops creating ripples on a calm water surface",
+      "rain drops on window glass",
+      "Raindrops creating ripples on dark water surface",
+      "water droplets on clear glass"
+    ]
+  },
+  {
+    "group": "crystal",
+    "label": "Rime",
+    "direction": "Ice crystals",
+    "intro": "A thin seam of frost spreads out along the coldest edge.",
+    "words": ["Ice", "Lace", "Frost", "Snow", "Clear", "Blue", "Cold", "Fine", "Thin", "Star"],
+    "alts": [
+      "focused photo of a snow flake",
+      "Glowing snowflake decorations with colorful lights",
+      "silver and diamond studded cross pendant",
+      "Close-up of a snowflake carved into ice",
+      "snow flak illustration",
+      "Snow falling against a clear blue sky over ice-covered tree branches",
+      "Close-up of delicate ice crystals and snowflakes",
+      "mountains covered with snow",
+      "Delicate ice crystals forming on a window pane",
+      "Intricate frost patterns on a window pane with soft light in the background"
+    ]
+  },
+  {
+    "group": "reflex",
+    "label": "Glint",
+    "direction": "Reflected light",
+    "intro": "Every ripple carries its own short piece of the horizon.",
+    "words": ["Wave", "Glass", "Spark", "Sun", "Pool", "Light", "Tilt", "Shimmer", "Water", "Bend"],
+    "alts": [
+      "Clear water with ripples and bright light reflections on a sandy bottom",
+      "clear body of watter",
+      "rippling crystal blue water",
+      "Sunlight reflecting on the surface of clear blue swimming pool water",
+      "Sunlight reflecting as bright star-shaped glints on dark rippling water",
+      "Sunlight sparkles on dark, rippling water",
+      "water ripple digital wallpaper",
+      "Clear blue water surface with sunlight reflections and ripples",
+      "body of water during daytime",
+      "Sunlight reflects on the rippling water surface"
+    ]
+  },
+  {
+    "group": "moss",
+    "label": "Carpet",
+    "direction": "Moss gardens",
+    "intro": "A little water lifts the tips of the moss into the light.",
+    "words": ["Green", "Stone", "Soft", "Rain", "Bark", "Bed", "Wood", "Low", "Shade", "Hill"],
+    "alts": [
+      "Vibrant green moss growing in thick textured clumps on a dark surface",
+      "Moss-covered tree trunks in a dark forest",
+      "green moss on gray rock",
+      "Mossy rocks in a forest stream with tall trees",
+      "green moss on gray rock",
+      "green moss on tree trunk",
+      "A brown mushroom growing from a patch of green moss on the forest floor",
+      "aerial photography of forest trees",
+      "Lichen and moss grow on a textured tree trunk",
+      "green and white abstract painting"
+    ]
+  },
+  {
+    "group": "palm",
+    "label": "Frond",
+    "direction": "Palm houses",
+    "intro": "The long leaves break the afternoon sun into even stripes.",
+    "words": ["Palm", "Fan", "Sun", "Leaf", "Coast", "Blade", "Shade", "Warm", "Island", "Line"],
+    "alts": [
+      "green leaf plant in white background",
+      "Shadows of palm leaves on a textured wall",
+      "green linear leafed plant",
+      "Close-up of a dark green palm leaf with sunlight",
+      "shadow of palm fronds cast on light wall",
+      "a close up of a palm tree with a white sky in the background",
+      "Sunlight bursts through green palm fronds on a bright day",
+      "green monstera leaves on white",
+      "Green leaf with sunlight and shadow patterns",
+      "closeup photography of green palm leaves"
+    ]
+  },
+  {
+    "group": "fern",
+    "label": "Crozier",
+    "direction": "Fern collections",
+    "intro": "A tight curl loosens into a row of smaller leaves.",
+    "words": ["Fern", "Stem", "Curl", "Fold", "Leaf", "Green", "Canopy", "Wood", "Moss", "Dawn"],
+    "alts": [
+      "green ferns plant",
+      "Close-up of green fern leaves with blurred background",
+      "green fern plant in close up photography",
+      "Lush green ferns fill the dark forest floor",
+      "green ferns",
+      "green leaf plant in close up photography",
+      "A bright green fern frond against a white background",
+      "green fern plant in close up photography",
+      "A small green plant growing from the soil",
+      "green leaf on white background"
+    ]
+  },
+  {
+    "group": "cactus",
+    "label": "Spinefield",
+    "direction": "Desert gardens",
+    "intro": "A fine edge of spines catches the light before the rest of the plant.",
+    "words": ["Cactus", "Sand", "Dry", "Green", "Bloom", "Thorn", "Rib", "Dusk", "Stone", "Sun"],
+    "alts": [
+      "cactus plant",
+      "Two saguaro cacti in a desert landscape at sunset",
+      "cactus plant closeup photography",
+      "Green prickly pear cactus against a bright blue sky",
+      "cactus plant beside orange leafed plant",
+      "green cactus by rocky mountain during daytime",
+      "Saguaro cacti in a desert landscape at sunset",
+      "green cactus",
+      "Cacti growing beside a desert fence",
+      "green plants on brown field near brown mountains under blue sky during daytime"
+    ]
+  },
+  {
+    "group": "bloom",
+    "label": "Orchard",
+    "direction": "Spring blossom",
+    "intro": "The first breeze of the morning leaves petals on the path.",
+    "words": ["Pink", "Branch", "Spring", "Petal", "Bud", "Sky", "Blossom", "Rose", "Tree", "Snow"],
+    "alts": [
+      "white petaled flower",
+      "Delicate pink cherry blossoms bloom in soft light",
+      "pink flowers",
+      "Soft pink cherry blossoms fill the frame",
+      "body of water beside cherry blossom trees",
+      "cherry blossom trees near river",
+      "Delicate cherry blossoms bloom against a clear blue sky",
+      "pink flowers at bloom",
+      "Pink cherry blossoms on a tree branch",
+      "low angle photo of cherry blossoms tree"
+    ]
+  },
+  {
+    "group": "cedar",
+    "label": "Timber",
+    "direction": "Evergreen forests",
+    "intro": "A gap between two trunks opens a narrow view up the hillside.",
+    "words": [
+      "Pine",
+      "Wood",
+      "Ridge",
+      "Trail",
+      "Needle",
+      "Rain",
+      "Forest",
+      "Mist",
+      "Green",
+      "Peak"
+    ],
+    "alts": [
+      "pine trees",
+      "A tall pine tree stands against a hazy mountain backdrop",
+      "aerial photography of forest",
+      "A single green pine tree stands out against dark forest",
+      "close up photo of green Christmas tree",
+      "green pine trees",
+      "A lone pine tree leaning over a rocky cliff above calm water",
+      "a lone pine tree in a snowy field",
+      "A solitary snow-covered pine tree in a vast white field",
+      "Tall pine tree dominates a sunny park landscape"
+    ]
+  },
+  {
+    "group": "lily",
+    "label": "Lotus",
+    "direction": "Water gardens",
+    "intro": "A leaf holds a bead of water just above the surface of the pond.",
+    "words": ["Lily", "Pool", "Pond", "Bloom", "Quiet", "Tea", "Lotus", "Float", "Pad", "Reed"],
+    "alts": [
+      "rule of thirds photography of pink and white lotus flower floating on body of water",
+      "Beautiful pink water lilies floating on a pond",
+      "waterlilies during daytime",
+      "Water lilies on a garden pond",
+      "pink lotus flower on body of water",
+      "green lily pads on water",
+      "A single white water lily blooms in dark water",
+      "white-petaled flower",
+      "A single pink water lily blooms among wet green leaves",
+      "pink lotus flower in close-up photography"
+    ]
+  },
+  {
+    "group": "iris",
+    "label": "Stem",
+    "direction": "Tulip fields",
+    "intro": "The outer petals turn translucent when the sun drops behind the rows.",
+    "words": ["Red", "Bulb", "Spring", "Dawn", "Field", "Flower", "Pink", "Cup", "Light", "Row"],
+    "alts": [
+      "red tulip flowers under calm blue sky",
+      "Five pink tulips stand against a pale blue background",
+      "pink tulips on gray wooden surface",
+      "Bags of colorful tulips displayed at a market",
+      "yellow and red tulip in bloom close up photo",
+      "pink flowers in vase",
+      "Vast field of red tulips under a cloudy sky",
+      "pink tulip in bloom close up photo",
+      "Close up of pink tulips in a garden",
+      "assorted flowers"
+    ]
+  },
+  {
+    "group": "spore",
+    "label": "Mycelia",
+    "direction": "Fungi studies",
+    "intro": "Turn a cap towards the light and the gills draw a fine radial pattern.",
+    "words": ["Cap", "Ring", "Forest", "Spore", "Rain", "Wood", "Red", "Soil", "Gill", "Thread"],
+    "alts": [
+      "red mushrooms",
+      "A single red and white mushroom in autumn forest",
+      "red and white mushroom in green grass",
+      "Cluster of brown mushrooms growing on a tree trunk",
+      "selective focus photo of mushroom",
+      "three mushrooms",
+      "A single mushroom with white spots on its cap",
+      "Clusters of wood ear fungi on a tree",
+      "A red mushroom with white spots in a forest",
+      "brown mushrooms on green grass during daytime"
+    ]
+  },
+  {
+    "group": "gold",
+    "label": "Harvest",
+    "direction": "Grain fields",
+    "intro": "A gust crosses the field faster than the eye can follow a single stalk.",
+    "words": ["Wheat", "Amber", "Field", "Seed", "Wind", "Sun", "Grass", "Stem", "Gold", "Grain"],
+    "alts": [
+      "wheat field",
+      "Golden wheat stalks swaying in a field under a cloudy blue sky",
+      "wheat field",
+      "A wheat field under a warm orange sky with low sun and clouds",
+      "brown grass field under blue sky and white clouds during daytime",
+      "brown grasses",
+      "Sunlight illuminating a field of dry grass with distant mountains",
+      "brown wheat field during daytime",
+      "A field of golden wheat under a bright blue sky with white clouds",
+      "brown wheat in close up photography during sunset"
+    ]
+  },
+  {
+    "group": "step",
+    "label": "Landing",
+    "direction": "Stair studies",
+    "intro": "A single step repeats until the flight turns away from the light.",
+    "words": [
+      "Step",
+      "Rise",
+      "Turn",
+      "Spiral",
+      "Rail",
+      "Line",
+      "Curve",
+      "Stone",
+      "Flight",
+      "Level"
+    ],
+    "alts": [
+      "Modern staircase with glass railing and marble wall",
+      "gray concrete stair with gray steel handle",
+      "Modern spiral staircase with wooden accents and lighting",
+      "white spiral stairs with white background",
+      "Modern spiral staircase with warm wood accents",
+      "white concrete staircase with black metal railings",
+      "Modern curved staircase with warm ambient lighting",
+      "white steps rising on orange wall",
+      "Modern wooden spiral staircase with concrete steps",
+      "brown wooden stairs in forest during daytime"
+    ]
+  },
+  {
+    "group": "port",
+    "label": "Freight",
+    "direction": "Working ports",
+    "intro": "From the crane the container stacks look like a shifting grid of colour.",
+    "words": ["Port", "Lift", "Bay", "Ship", "Stack", "Dock", "Steel", "Crane", "Box", "Yard"],
+    "alts": [
+      "aerial view of boat on water",
+      "A wall of stacked colorful shipping containers",
+      "blue and red cargo ship on sea during daytime",
+      "Numerous colorful shipping containers stacked high for global transport",
+      "Stacked orange shipping containers against a deep blue sky",
+      "a large cargo ship at a dock",
+      "Many colorful shipping containers stacked high at a port",
+      "a large amount of containers are stacked on top of each other",
+      "Aerial view of colorful shipping containers stacked in rows",
+      "Two bright orange shipping containers angled against a dark blue sky"
+    ]
+  },
+  {
+    "group": "rail",
+    "label": "Platform",
+    "direction": "Rail journeys",
+    "intro": "The rails catch the sky for a moment before the train arrives.",
+    "words": [
+      "Train",
+      "Line",
+      "Night",
+      "Rail",
+      "Track",
+      "Home",
+      "Express",
+      "Gate",
+      "Local",
+      "North"
+    ],
+    "alts": [
+      "yellow and black train on rail tracks during daytime",
+      "Train at a station with glass roof and platform",
+      "a train on a steel track",
+      "opened-door train",
+      "An orange and grey train speeds down the tracks",
+      "A yellow train at a station platform",
+      "train station",
+      "A train at a station platform with yellow markings",
+      "red train on a station platform",
+      "a train traveling through a lush green countryside"
+    ]
+  },
+  {
+    "group": "roof",
+    "label": "Canopy",
+    "direction": "Roofscapes",
+    "intro": "From the upper storey the skyline becomes a sequence of ridges and gaps.",
+    "words": ["Tile", "Ridge", "Red", "Roof", "Slate", "Peak", "City", "Warm", "Rain", "House"],
+    "alts": [
+      "Aerial view of a circular housing development with canals",
+      "Colorful houses clustered on a hillside",
+      "red and black building under blue sky",
+      "a close up of a roof with a black shinnel",
+      "Misty morning over a european town with terracotta roofs",
+      "white concrete building during daytime",
+      "Old stone buildings illuminated at dusk",
+      "green wooden house roof",
+      "Aerial view of a suburban neighborhood with houses and streets",
+      "brown roof tiles in close up photography"
+    ]
+  },
+  {
+    "group": "beam",
+    "label": "Span",
+    "direction": "Bridge surveys",
+    "intro": "Two banks move slowly together as you approach the centre of the span.",
+    "words": ["Bridge", "Cable", "Deck", "Bay", "Cross", "River", "Arch", "Steel", "Long", "Line"],
+    "alts": [
+      "A hiker crosses a suspension bridge over a mountain valley",
+      "empty hanging footbridge through forest",
+      "Golden Gate Bridge, San Francisco California",
+      "Modern curved bridge over dark water under clear sky",
+      "white suspension bridge on water",
+      "gray concrete road bridge near hill and ocean under white and blue sky",
+      "Bixby creek bridge on a foggy day",
+      "landscape photography of gray concrete bridge",
+      "A white cable-stayed bridge with circular pylon bases over a river at golden hour",
+      "close-up photography of railings"
+    ]
+  },
+  {
+    "group": "isle",
+    "label": "Beacon",
+    "direction": "Lighthouses",
+    "intro": "A white tower comes into view above the spray at the end of the headland.",
+    "words": ["Lamp", "Rock", "Cliff", "Point", "Light", "Wave", "Sea", "Shore", "Watch", "West"],
+    "alts": [
+      "The Walton Lighthouse on a rocky breakwater during the golden hour",
+      "A tall lighthouse rising above grassy sand dunes under a cloudy blue sky",
+      "white concrete lighthouse",
+      "Tall lighthouse on sandy dunes with dry grass",
+      "lighthouse in mountain next to ocean",
+      "lighted brown lighthouse beside body of water",
+      "Lighthouse on a cliff overlooking the ocean at sunset",
+      "a lighthouse under a night sky filled with stars",
+      "An aerial view of a lighthouse on a stone breakwater surrounded by dark water",
+      "white lighthouse beside shore"
+    ]
+  },
+  {
+    "group": "crossing",
+    "label": "Stripe",
+    "direction": "Street crossings",
+    "intro": "At the change of the light the empty stripes fill with footsteps.",
+    "words": ["Walk", "Road", "Line", "Night", "Street", "Grid", "White", "City", "Foot", "Lane"],
+    "alts": [
+      "A crosswalk with yellow double lines on asphalt",
+      "Runner crosses street with pedestrian in background",
+      "cars parked near road",
+      "peoples walking on pedestrian lane",
+      "close-up photo of pedestrian lane",
+      "Black and white zebra crossing on asphalt road",
+      "Yellow and white stripes of a crosswalk on asphalt",
+      "a city street with a yellow traffic light",
+      "black and white striped textile",
+      "gray asphalt road between brown concrete buildings during daytime"
+    ]
+  },
+  {
+    "group": "vault",
+    "label": "Nave",
+    "direction": "Cathedral light",
+    "intro": "A patch of colour climbs the stone as the afternoon passes.",
+    "words": [
+      "Arch",
+      "Glass",
+      "Stone",
+      "High",
+      "Bell",
+      "Vault",
+      "Hall",
+      "Window",
+      "Light",
+      "Pillar"
+    ],
+    "alts": [
+      "sunlight beams inside ornate cathedral",
+      "Ornamental ceiling of a church",
+      "empty cathedral interior",
+      "The ornate altar of Notre-Dame Basilica in Montreal, illuminated by blue and gold light",
+      "The interior of the Church of St. Ignatius of Loyola with ornate frescoes and pews",
+      "brown cathedral during daytime",
+      "Rows of wooden pews facing a stained glass window and altar in a church",
+      "blue and gold cathedral with glass windows",
+      "Tall arched windows with geometric patterns in a church",
+      "Interior of a grand cathedral with stained glass windows"
+    ]
+  },
+  {
+    "group": "market",
+    "label": "Stall",
+    "direction": "Fresh markets",
+    "intro": "By the end of the morning the neat rows have broken into islands of colour.",
+    "words": ["Fruit", "Green", "Lane", "Basket", "Day", "Fresh", "Square", "Sun", "Herb", "Row"],
+    "alts": [
+      "vegetable stand photo",
+      "Fresh fruit and berries displayed at a market stall",
+      "assorted fruits at the market",
+      "A vibrant market stall overflowing with fresh fruits",
+      "A vibrant market stall displaying piles of fresh tropical fruits and berries",
+      "bunch of vegetables",
+      "Vibrant market stall displaying fresh fruits, nuts, and dried goods",
+      "Variety of colorful exotic fruits at a market stall",
+      "a yellow and white umbrella and some crates of fruit",
+      "A vibrant display of fresh fruits at a market stall"
+    ]
+  },
+  {
+    "group": "route",
+    "label": "Distance",
+    "direction": "Open roads",
+    "intro": "At the top of the rise a second road appears on the horizon.",
+    "words": ["Road", "Bend", "West", "Mile", "Route", "Trail", "Lane", "Curve", "Open", "Drive"],
+    "alts": [
+      "empty curved road",
+      "Light trails on a highway at night in a city",
+      "lone road going to mountains",
+      "Cars drive on a highway next to a river",
+      "long straight road with trees on the side",
+      "high-angle photo of road with vehicles",
+      "Busy city highways with heavy traffic at dusk",
+      "empty concrete road covered surrounded by tall tress with sun rays",
+      "A long, empty desert road stretches towards hazy mountains",
+      "asphalt road between trees"
+    ]
+  }
+]

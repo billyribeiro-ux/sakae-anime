@@ -1,0 +1,17 @@
+{
+  "id": "SFT-09-O405",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "title": "Quicksilver",
+  "collection": "native",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Quicksilver Bureau",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Build a single-screen opening for Quicksilver Bureau. An optical liquid surface pulled by a shifting gloss. Register a typed angle property and animate the conic gradient around the aperture. A native popover should show the material sample and close via button or Escape. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "An optical liquid surface pulled by a shifting gloss. Register a typed angle property and animate the conic gradient around the aperture. A square stage sits between title and action on 390×844 and expands within the 1440×900 grid. Stop motion on request. The CSS animation follows the motion query and ends when the element is removed."
+}

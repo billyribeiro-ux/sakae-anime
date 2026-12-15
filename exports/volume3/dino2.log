@@ -1,0 +1,3 @@
+2026-12-14 16:24:05.208 python3[52916:27996968] 2026-12-14 16:24:05.208316 [W:onnxruntime:Default, telemetry_1ds.cc:613 operator()] Failed to persist telemetry device ID; using an in-memory identifier
+9085 42.256929874420166
+N, p50/90/max, over 0.85 9012 [0.931777   0.96379871 0.99298048] 8532

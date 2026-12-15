@@ -1,0 +1,18 @@
+{
+  "id": "SFT-02-O1314",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "title": "Open Road",
+  "collection": "expanse",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "brand": "Open Road Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo",
+    "lenis"
+  ],
+  "prompt": "Direct a three-depth landscape journey called Open Road. Let Lenis drive the scroll and use native timelines to move through the scenery. The road ends just before the beach. Include a short reading note and a way to advance without scrolling. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Layer the horizon behind a drifting subject and foreground silhouette. A .135 wheel lerp smooths input, foreground zoom outpaces the sky and the portrait cut at 390×844 widens at 1440×900. Destroy the Lenis instance with its host."
+}

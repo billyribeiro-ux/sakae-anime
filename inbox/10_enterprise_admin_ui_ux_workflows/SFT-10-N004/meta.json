@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N004",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "kinetic_brutalism",
+  "teacher_model": "gemini-neon",
+  "brand": "DruckOps 84",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build an industrial offset press and print queue console for DruckOps 84 in a kinetic brutalism visual world. Use raw concrete bone surfaces, heavy 2px black structural borders, industrial safety signal orange accents, Unbounded + Space Grotesk + JetBrains Mono typography, a sticky 60px topbar with Cmd+K palette, a live d3-shape press-impressions telemetry chart with GSAP-animated cylinder pressure bars and feed-rate scanline, filterable press jobs with guarded View Transitions, and an @starting-style press-plate inspector drawer. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Leipzig industrial offset pressroom console stamped with 2px black structural borders and safety-orange cylinder pressure indicators. (b) Kinematics & Math: d3-scale and d3-shape render the sheet-per-hour step curve while a scoped GSAP context drives rhythmic impression-cylinder pressure bars, a live strobe beacon, and a feed-rate scan cursor. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks brutalist queue blocks with 44px controls; desktop splits into a heavy 2-column pressroom command wall; prefers-reduced-motion halts all repeating motion. (d) Deterministic Teardown: {@attach} cleanup removes keydown listeners, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

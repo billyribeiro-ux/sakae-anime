@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O408",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Kiln load",
+  "brand": "Nami Studio",
+  "collection": "enterprise",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Design “Kiln load” for Nami Studio. Build a shared 160 kg capacity planner. Give Carafe, Saucer, Beaker, Nesting bowl, Vase independent sliders, keep each under 50 and prevent oversubscription. Include in-memory save and revert. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Treat Weight as a finite physical material shared by five tracks. Clamp each value to its own allocation plus unassigned capacity. Reveal the tracks with deceleration. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave transitions and animation lifetimes to the owning DOM elements."
+}

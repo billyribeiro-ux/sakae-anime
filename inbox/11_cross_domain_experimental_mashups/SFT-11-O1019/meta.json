@@ -1,0 +1,17 @@
+{
+  "id": "SFT-11-O1019",
+  "department": "11_cross_domain_experimental_mashups",
+  "title": "Voxel Reef",
+  "brand": "Voxel Reef Imaginary Works",
+  "collection": "impossible",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "prompt": "Build Voxel Reef for Beyond Reality. Design a signal aquaculture synthesizer with controls for range and decay. Morph the form and reset the study. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Voxel Reef takes the form of a signal aquaculture exhibit. Elevate sensor heads by sampled sine amplitude. Use two independent normalized channels to modify its geometry. Enter via rotateX(45deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.6fr 1fr columns at 1440×900."
+}

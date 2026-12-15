@@ -1,0 +1,17 @@
+{
+ "src/routes/+page.svelte": {
+  "sig": "a4de04ecbda51617cd577e9900717204cee9ca4275a7ee2a4592757f55666717",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"current\" on the `button` element, e.g. `class={{ current: shelf }}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"active\" on the `button` element, e.g. `class={{ active: t===tab }}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"lanes\" on the `section` element, e.g. `class={['grid', { lanes }]}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"hot\" on the `i` element, e.g. `class={{ hot: spot===n }}`.",
+    "The usage of `bind:this` can often be replaced with an easier to read `action` or even better an `attachment`. Consider using the latter if possible.",
+    "The usage of `bind:this` can often be replaced with an easier to read `action` or even better an `attachment`. Consider using the latter if possible."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ }
+}

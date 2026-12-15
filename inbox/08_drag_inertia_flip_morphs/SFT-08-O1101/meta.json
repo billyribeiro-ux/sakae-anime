@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O1101",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Midnight Keys",
+  "brand": "Midnight Keys Shuffle Works",
+  "collection": "sorting",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Build Midnight Keys for the sorting collection. Order the grand piano from low to high. Swap two keys and count exchanges. Allow replay. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Midnight Keys takes the form of a grand piano exhibit. Stable keyed buttons keep object identity. FLIP measures first and last positions then eases the displacement with quintic decay. Enter via translateY(50px) rotate(7deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into minmax(345px,1fr) 1.6fr columns at 1440×900."
+}

@@ -1,0 +1,25 @@
+note: You are running `vp test` as a Vite+ built-in command. If you meant to run the test npm script, use `vpr test` instead.
+5:26:57 PM [vite-plugin-svelte:inspector] The `inspector` option is deprecated and will be removed in the next major version. The inspector now lives in `@sveltejs/vite-devtools-svelte`. See https://www.npmjs.com/package/@sveltejs/vite-devtools-svelte
+
+ RUN  v5.1.2 /Users/billyribeiro/sakae-anime/exports/volume3
+
+stdout | src/orrery.test.ts > Rigid links, positive clearances and periodic pose across time and scroll
+{
+  samples: 29040,
+  elbowGap: 2.9773820142965493,
+  wristGap: 0.25200000659008753,
+  low: 0.6427110045690287,
+  step: 0.00874200114017312,
+  worst: 6.661338147750939e-16,
+  cupGap: 0.07800000000000001
+}
+
+ ✓ src/orrery.test.ts > Umber Conductor uses the machined linkage 1ms
+ ✓ src/orrery.test.ts > Rigid links, positive clearances and periodic pose across time and scroll 22ms
+ ✓ src/edition.test.ts > all titles and all configurations remain distinct apart from labels and the random seed 3014ms
+
+ Test Files  2 passed (2)
+      Tests  3 passed (3)
+   Start at  17:26:57
+   Duration  3.12s (tests 98%, import 1%)
+

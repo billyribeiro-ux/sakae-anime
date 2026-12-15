@@ -1,0 +1,17 @@
+{
+  "id": "SFT-09-O411",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "title": "Dust",
+  "collection": "native",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Dust Bureau",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Build a single-screen opening for Dust Bureau. A slow paper fan catching the last auditorium light. Use independent transforms with a travelling phase delay. A native popover should show the film notes and close via button or Escape. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "A slow paper fan catching the last auditorium light. Use independent transforms with a travelling phase delay. A square stage sits between title and action on 390×844 and expands within the 1440×900 grid. Stop motion on request. Cancel every browser animation and remove visibility and media-query listeners."
+}

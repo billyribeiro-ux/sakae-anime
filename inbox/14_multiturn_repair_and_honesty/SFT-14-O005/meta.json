@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O005",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Silvered Editions",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "glsl_uniform_sync",
+  "broken_snippet_summary": "ERROR: 0:8: 'control' : undeclared identifier",
+  "prompt": "User — Repair the Silvered Editions process notes. The piece is called “Caustic”.\n#version 300 es\n      precision highp float;\n      uniform vec2 size;\n      uniform float t, offset;\n      out vec4 color;\n      void main(){\n        vec2 p=(2.*gl_FragCoord.xy-size)/min(size.x,size.y);\n        p*=1.-.19*control;\n        float a=atan(p.y,p.x+.00001),r=length(p),k=5.;\n        float d=r + .09*sin(k*a+t+6.*r);\n        float u=.5+.5*cos(17.*d-t);\n        vec3 dye=mix(vec3(0.082,0.349,0.404),vec3(0.282,0.859,0.937),u);\n        vec3 foil=mix(dye,vec3(1.000,0.635,0.506),pow(u,6.));\n        foil+=.32*pow(u,28.);\n        float mask=1.-smoothstep(.81,.827,r);\n        color=vec4(foil*max(.35,1.-.43*r)*mask,mask);\n      }\nAssistant — What does the fragment compiler log?\nUser — ERROR: 0:8: 'control' : undeclared identifier\nFix the shader and sync uniforms to the backing size on resize. Cap DPR at 2 and provide a fallback if WebGL2 is unavailable. Compose a liquid lens with a scalloped rim. Let me open an inline technical note and collapse it without losing focus. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The control uniform name disagrees with its use. Use matching host uniforms and draw the first frame immediately after sizing.\nCaustic stages a liquid lens with a scalloped rim against OKLCH paper. The shader maps physical pixels into a centered field, then bands the distance with cosine and premultiplies the feathered edge.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a wide oval below the controls. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners. Delete shader handles and the program, then release the WebGL context."
+}

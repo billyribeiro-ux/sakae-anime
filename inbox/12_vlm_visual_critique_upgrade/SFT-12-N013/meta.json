@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N013",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "museum_warm_alabaster",
+  "teacher_model": "gemini-neon",
+  "brand": "Archivio Palladio",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Generic AI SaaS slop styling: neon gradient hero pill CTAs and bloated 20px blurred glass cards clashing with classical architectural drawings",
+    "Centered symmetric filler cards obscuring harmonic elevation drawings and proportion ratios",
+    "Unaligned Roman numeral plate indices and missing keyboard focus outlines"
+  ],
+  "prompt": "Audit the rendered screenshot of Archivio Palladio's Vicenza drawing archive. Diagnose the generic AI SaaS slop (neon gradient pills, 20px rounded blurred glass cards, symmetric filler layout) and missing focus rings. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH warm alabaster folio styling, Cormorant Garamond + JetBrains Mono typography, animated SVG compass elevation study, sharp 0px hairline borders, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44x44px tap targets, GSAP entrance motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The prior page wraps Renaissance architectural drawings in neon pill buttons and 20px frosted glass SaaS cards, destroying archival authority. (b) Metaphor & OKLCH/Typography Upgrade: Reframe the archive as a Venetian laid-rag architectural folio on warm alabaster (oklch(0.955 0.013 84)), iron-gall ink (oklch(0.2 0.014 60)), and burnt sienna compass lines (oklch(0.5 0.12 42)), pairing Cormorant Garamond with an animated SVG harmonic elevation. (c) Responsive & Reduced-Motion Architecture: Mobile-first 58px plate tabs and vellum study frame stack cleanly at 390x844 and split 2-column at 1200px+ with 0px overflow; prefers-reduced-motion halts the compass stroke draw. (d) Deterministic Teardown: Attachment cleanup reverts the GSAP context with zero leaked RAFs."
+}

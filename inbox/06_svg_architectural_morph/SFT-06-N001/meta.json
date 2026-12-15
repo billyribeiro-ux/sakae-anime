@@ -1,0 +1,12 @@
+{
+  "id": "SFT-06-N001",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "gemini-neon",
+  "brand": "Kamera Werft",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build a 35mm cinema noir optical engineering showcase for Kamera Werft featuring an interactive Anamorphic Lens Blueprint SVG Draw. Use GSAP DrawSVGPlugin for architectural cutaway blueprint stroke reveals, MorphSVGPlugin to morph the front cylindrical glass element and internal focusing groups across 40mm 2x, 75mm 2x, and 100mm Macro presets, and MotionPathPlugin to trace continuous light rays from the front doublet to the 35mm film gate. Enforce Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, zero CLS across 390x844, 768x1024, and 1440x900, >=44px tap targets, hover-capable pointer guards, settled prefers-reduced-motion support, and deterministic RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Munich optical workshop darkroom bench displaying an illuminated technical cross-section of a 2x anamorphic cinema prime lens, where tungsten ray paths refract through cylindrical front glass and spherical relay doublets onto a 35mm celluloid aperture gate. (b) Kinematics & Math: GSAP DrawSVGPlugin strokes the housing barrel, knurled focus rings, and optical axis hairlines from 0% to 100%; selecting a focal preset triggers MorphSVGPlugin on the meniscus, cylindrical doublet, and iris blades with power3.inOut easing while MotionPathPlugin continuously sweeps amber photon packets along upper and lower marginal ray paths for live ambient delta. (c) Responsive 390->768->1440 + reduced-motion: Fixed 60px topbar with layout containment, mobile-first single column expanding to a 12-column editorial-plus-blueprint split at 1024px, explicit 16:10 aspect-ratio SVG stage preventing CLS, and settled reduced-motion state that renders full strokes without continuous motion. (d) Deterministic Teardown: {@attach} cleanup removes visibilitychange and matchMedia listeners, reverts gsap.context(), clears gsap.globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker immediately and in a microtask."
+}

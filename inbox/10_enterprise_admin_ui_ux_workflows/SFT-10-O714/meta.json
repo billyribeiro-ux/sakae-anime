@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O714",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Sun dial",
+  "brand": "Sun dial Maison",
+  "collection": "atelier",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans"
+  ],
+  "prompt": "Design “Sun dial” for Sun dial Maison. Typeset an editable circular broadside. Change the word, adjust tracking, switch surface colors and compare an italic face. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Sun dial treats circular broadside as a stage for direct manipulation. Turn six short legends around a central dot. Use textLength to fit the available measure. Use a cubic lift for the initial reveal. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave transitions and animation lifetimes to the owning DOM elements."
+}

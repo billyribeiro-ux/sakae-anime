@@ -1,0 +1,19 @@
+{
+  "id": "SFT-14-N151",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T1",
+  "visual_world": "museum_warm_alabaster",
+  "teacher_model": "gemini-neon",
+  "brand": "Beryll Licht",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/cormorant-garamond",
+    "@fontsource-variable/jetbrains-mono",
+    "gsap"
+  ],
+  "repair_archetype": "svelte_4_to_5_migration",
+  "broken_snippet_summary": "Mixed Svelte 4 export let, $:, on:click, and <slot> inside Beryll Licht triggered legacy_export_invalid and event_directive_deprecated.",
+  "prompt": "User — Beryll Licht (museum_warm_alabaster) broke mid-migration to Svelte 5.61.0:\n```svelte\n<script>\n  export let brandTitle = 'Beryll Licht';\n  let activeIdx = $state(0);\n  $: label = activeIdx + 1;\n</script>\n<slot />\n<button on:click={() => activeIdx = (activeIdx + 1) % 3}>{label}</button>\n```\nAssistant — Share the compiler errors and responsive constraints.\nUser — `legacy_export_invalid`, `legacy_reactive_statement_invalid`, and `event_directive_deprecated`. Complete the Svelte 5.61.0 migration using `$props()`, `$state()`, `$derived()`, `{#snippet}`/`{@render}`, `{@attach}` GSAP motion, native `onclick`, scoped OKLCH CSS for Vite+ (`vp 1.10.0`) + `pnpm`, and 390×844 → 768×1024 → 1440×900 zero-overflow layout.",
+  "think": "This museum warm alabaster (stage-leading) repair choreographs Beryll Licht as a cartographic hypsometric tint etched on vellum, setting Cormorant Garamond telemetry onto luminous paper-toned OKLCH substrates.\n(a) Exact root causes: In Beryll Licht, mixing runes with legacy Svelte 4 prop exports, reactive dollar-colon labels, colon event directives, slot elements, and legacy template constants triggers strict Svelte 5.61.0 compiler diagnostics.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Migrated to typed `$props()` with an optional `snippet` fallback rendered through `{@render}`, `$derived()` computed state, native `onclick` handlers, and `{@attach}` gsap motion, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a vertical editorial flow at 390×844 transitioning to an asymmetric dual-pane grid at 768×1024 and 1440×900 with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: verification covers this standalone scene only; upstream server endpoints and external APIs were not executed.\n(d) Deterministic Teardown: The `{@attach}` teardown calls `mm.revert()` to invoke `ctx.revert()` and pauses `gsap.ticker.sleep()`, leaving 0 leaked rafs after unmount."
+}

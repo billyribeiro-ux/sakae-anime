@@ -1,0 +1,18 @@
+{
+  "id": "SFT-09-O1207",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "title": "Spar Grid",
+  "brand": "Spar Grid Atlas Series",
+  "collection": "dataart",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans",
+    "d3-shape"
+  ],
+  "prompt": "Build Spar Grid for the dataart collection. Convert synthetic roof loads readings to a layered print. Isolate groups, adjust the mapping and resample. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Spar Grid takes the form of a roof loads exhibit. Build 10 paths with D3 curveStep from 12 phase-shifted samples. Sweep the selected traces into view. Enter via translateX(-32px) scale(.85) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.9fr 1fr columns at 1440×900."
+}

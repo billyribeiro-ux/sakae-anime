@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O004",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "kinetic_brutalism",
+  "brand": "Knuckle Editions",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo"
+  ],
+  "repair_archetype": "responsive_overflow",
+  "broken_snippet_summary": "Chromium 390×844: scrollWidth=570, button height=23px",
+  "prompt": "User — The Knuckle Editions plate for “Impact” needs a repair. Keep a folded accordion of scored sheets as the focal point of this sound poster.\n<section style=\"width:570px\"><button style=\"height:23px\">Switch plate</button></section>\nAssistant — Can you share the first diagnostic or measurement?\nUser — Chromium 390×844: scrollWidth=570, button height=23px\nRestore a stable phone composition and a touch-safe switch. No scroll masking. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "An absolute section width exceeds the phone. The fixed button height also fails the 44px minimum. Use flexible tracks and intrinsic padding.\nKnuckle Editions frames a folded accordion of scored sheets through successive shears around a common axis, with a 3s cubic-bezier(.7,0,.3,1) movement toward rotate(14deg). The paper and ink share a scoped OKLCH mix.\n390×844 stacks the composition, 768×1024 widens the art and 1440×900 uses left artwork and right legend. Reduced motion holds the still. The reported failure only covers the supplied probe.\nUnmount removes the CSS animation and native listeners with their elements."
+}

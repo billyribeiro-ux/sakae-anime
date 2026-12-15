@@ -1,0 +1,17 @@
+{
+  "id": "SFT-06-O1012",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "title": "River Script",
+  "collection": "ecosystems",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "brand": "River Script Novalith",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/cormorant-garamond"
+  ],
+  "prompt": "Illustrate a responsive living system called River Script. Silver fry dart through rows of river grass. Animate the individual units of a procedural SVG and add a ebb control. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Treat the specimen as repeated living units. Phase their movement toward rotate(-47deg) translateX(-76px) over 2.75s and bring the structure into skewY(27deg) translateX(66px) when activated. Scale a central study at 390×844 and open the frame across 1440×900. No timers, CSS media gating for reduced motion."
+}

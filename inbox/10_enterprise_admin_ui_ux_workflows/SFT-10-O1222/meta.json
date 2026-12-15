@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O1222",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Hall Guide",
+  "brand": "Hall Guide Transit Co",
+  "collection": "dispatchui",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader"
+  ],
+  "prompt": "Build Hall Guide for the dispatchui collection. Delay by five-minute increments in gallery handover. Select a local job and reset. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Hall Guide takes the form of a gallery handover exhibit. Keep four indexed records reactive and change only the selected entries. Preserve the initial array for full rollback. Enter via rotate(-18deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1fr 1.38fr columns at 1440×900."
+}

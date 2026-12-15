@@ -1,0 +1,18 @@
+{
+  "id": "SFT-10-O1324",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Elm Lane",
+  "brand": "Elm Lane Insights",
+  "collection": "analysts",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces",
+    "d3-scale"
+  ],
+  "prompt": "Build Elm Lane for the analysts collection. Assign a limited buffer of units for a street planting workbook, then restore the original data. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Elm Lane takes the form of a street planting exhibit. Map each measurement into a clamped D3 unit interval. Highlight the selected series and preserve a read-only baseline. Enter via rotate(-18deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1fr 1.38fr columns at 1440×900."
+}

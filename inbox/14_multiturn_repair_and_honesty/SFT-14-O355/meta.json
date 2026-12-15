@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O355",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Argent Optics",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk",
+    "gsap"
+  ],
+  "repair_archetype": "lifecycle_teardown",
+  "prompt": "User — My Argent Optics study “Melt” needs its rehearsal restored.\nconst mark = document.querySelector(\"canvas\");\ngsap.to(mark,{rotation:90,duration:3,repeat:-1});\nfunction dispose(){ mark.remove() }\nAssistant — What survives removal in your test?\nUser — mark tweens retained after removal=1\nOwn the drawing clock, stop it offscreen and when hidden, and clean up on removal. Keep the entrance in a reversible GSAP context. Compose pools of merging reflective droplets. Let me choose a starting mark and jump to it or reset. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "mark tweens retained after removal=1",
+  "think": "The global timeline still holds a tween on a detached canvas. Scope the entrance to a GSAP context and revert it during teardown.\nMelt pairs pools of merging reflective droplets with scoped OKLCH colors. Use a distance field of overlapping circles and let radial highlights follow the centers.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a tilted print. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners. Revert the scoped tween."
+}

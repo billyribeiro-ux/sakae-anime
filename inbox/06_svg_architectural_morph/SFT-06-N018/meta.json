@@ -1,0 +1,12 @@
+{
+  "id": "SFT-06-N018",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "gemini-neon",
+  "brand": "Pollen Atlas",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build an organic botanical fluid data visualization showcase for Pollen Atlas featuring a D3-Shape Botanical Streamgraph Morph. Use d3-shape stack, stackOffsetWiggle, area, and curveBasis with d3-scale to generate layered seasonal pollen dispersion strata across Coastal Meadow, Alpine Timberline, and Boreal Marsh biomes, morph the four organic ribbons via GSAP MorphSVGPlugin, and sweep a live phenology calendar cursor across the 12-month axis. Enforce Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, zero CLS across 390x844, 768x1024, and 1440x900, >=44px tap targets, hover-capable pointer guards, settled prefers-reduced-motion support, and deterministic RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Scandinavian palynology field atlas printed on warm herbarium linen with chlorophyll sage, birch ochre, heather plum, and moss ribbons visualizing atmospheric pollen density across the solar year. (b) Kinematics & Math: d3-shape stack().offset(stackOffsetWiggle) and area().curve(curveBasis) compute smooth symmetrical ribbon polygons mapped by d3-scale; switching biomes invokes GSAP MorphSVGPlugin on all four area strata simultaneously while a live vertical phenology cursor sweeps gently across the 12-month axis for continuous ambient motion. (c) Responsive 390->768->1440 + reduced-motion: Fixed 60px topbar with layout containment, responsive 1-to-2 column split at 1024px, fixed 780/460 aspect-ratio SVG stage preventing CLS, and instant settled ribbon attributes under prefers-reduced-motion. (d) Deterministic Teardown: {@attach} cleanup removes event listeners, reverts gsap.context(), clears gsap.globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker immediately and via queueMicrotask."
+}

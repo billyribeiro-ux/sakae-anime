@@ -1,0 +1,18 @@
+{
+  "id": "SFT-10-O1321",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Crowd",
+  "brand": "Crowd Insights",
+  "collection": "analysts",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk",
+    "d3-scale"
+  ],
+  "prompt": "Build Crowd for the analysts collection. Assign a limited buffer of units for a auditorium seats workbook, then restore the original data. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Crowd takes the form of a auditorium seats exhibit. Map each measurement into a clamped D3 unit interval. Highlight the selected series and preserve a read-only baseline. Enter via translateY(-55px) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into minmax(307px,1fr) 1.55fr columns at 1440×900."
+}

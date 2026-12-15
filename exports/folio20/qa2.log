@@ -1,0 +1,64 @@
+flag F10535 {"id":"F10535","layouts":[{"overflow":0,"short":[],"gl":2,"ratio":0.790987855450237,"cls":0,"spread":13.236,"unmount":{"raf":0,"contexts":1,"cls":0},"hash":"b999744a194eac89be1303dfeeaf74adae6174c081d7076f5e0ee9c85ff352c9","width":1440},{"overflow":0,"short":[],"gl":1,"ratio":0.7887650697969543,"cls":0,"spread":23.872,"unmount":{"raf":0,"contexts":0,"cls":0},"hash":"d18c7daab1e7d93b5cb4744280963427cb627474e4ba0a332cbbd7f6c63cad54","width":390},{"overflow":0,"short":[],"gl":1,"ratio":0.7966813016528925,"cls":0,"spread":17.32,"unmount":{"raf":0,"contexts":0,"cls":0},"hash":"b774cb08359aaeba8ecd0938a4cbe348213e64784369dd26bd7abb7ab2a98c66","width":768}],"issues":[],"thumb":"13226ed2a7d22cb2592578f2b3a4cc51425701c1e06c900b2faa8459f12b8f41","delta":4.78542}
+flag F10435 {"id":"F10435","layouts":[{"overflow":0,"short":[],"gl":2,"ratio":0.790987855450237,"cls":0,"spread":16.631,"unmount":{"raf":0,"contexts":1,"cls":0},"hash":"d9d4c89cc7f1609943c635371f16fdbd3bf156d8025413b21df3c84b155f6b5d","width":1440},{"overflow":0,"short":[],"gl":1,"ratio":0.7887650697969543,"cls":0,"spread":28.807,"unmount":{"raf":0,"contexts":0,"cls":0},"hash":"2652ca4b844810e019079e7e2bc4b49ccdf6d7671fc4a54267480259666e7b4b","width":390},{"overflow":0,"short":[],"gl":1,"ratio":0.7966813016528925,"cls":0,"spread":21.63,"unmount":{"raf":0,"contexts":0,"cls":0},"hash":"3b19f61c627bcfcec3f45247a8d5e40bd4529293b56db221bbeb89dfdfeb321b","width":768}],"issues":[],"thumb":"350e595e71b543a4ff5477705250c573eaaf94d8ba618210e8f54deb5378519e","delta":5.04266}
+flag F10335 {"id":"F10335","layouts":[{"overflow":0,"short":[],"gl":2,"ratio":0.790987855450237,"cls":0,"spread":13.594,"unmount":{"raf":0,"contexts":1,"cls":0},"hash":"d6679c7561b8141bfcc84a65159ac0ab004ecde31d9681c7deed57dd89eb6e12","width":1440},{"overflow":0,"short":[],"gl":1,"ratio":0.7887650697969543,"cls":0,"spread":24.102,"unmount":{"raf":0,"contexts":0,"cls":0},"hash":"4fe3a82a9b38295f4498e276a739140a3f3a28edfc0d9b19c58a48bc16b5e827","width":390},{"overflow":0,"short":[],"gl":1,"ratio":0.7966813016528925,"cls":0,"spread":18.217,"unmount":{"raf":0,"contexts":0,"cls":0},"hash":"b0edd89b0d5219e9a6299d692f768d0d79525045e57937358ff0eeb5caee1535","width":768}],"issues":[],"thumb":"7c5cf76c2ef8d7e787b71242d4d058a9ee5da492180271b28b5ca3c0406a94ca","delta":4.52823}
+5 78 3 16 s
+flag F10835 {"id":"F10835","layouts":[{"overflow":0,"short":[],"gl":2,"ratio":0.790987855450237,"cls":0,"spread":17.317,"unmount":{"raf":0,"contexts":1,"cls":0},"hash":"9564f2233002068e90708149d7963b5534d26987b92b339c6f4d106831b9dfac","width":1440},{"overflow":0,"short":[],"gl":1,"ratio":0.7887650697969543,"cls":0,"spread":30.6,"unmount":{"raf":0,"contexts":0,"cls":0},"hash":"3601b226d213952bc52af52d19cc23dcd1e4ca488693b72872f943473dcb562d","width":390},{"overflow":0,"short":[],"gl":1,"ratio":0.7966813016528925,"cls":0,"spread":22.721,"unmount":{"raf":0,"contexts":0,"cls":0},"hash":"f5c4186f7d432b184861ca4851c921145caaa4d5cd9783287955ccbe5d6204de","width":768}],"issues":[],"thumb":"ab5a159241784d16d675e792386b8ea9d0a17b2b8f94b68f7a7dbe2c3d9e404a","delta":5.15083}
+flag F10735 {"id":"F10735","layouts":[{"overflow":0,"short":[],"gl":2,"ratio":0.790987855450237,"cls":0,"spread":16.675,"unmount":{"raf":0,"contexts":1,"cls":0},"hash":"9df0604259cde2bab5c6e28f2135dae26d9bd5d43ad95c30fd60d36549c0c950","width":1440},{"overflow":0,"short":[],"gl":1,"ratio":0.7887650697969543,"cls":0,"spread":29.933,"unmount":{"raf":0,"contexts":0,"cls":0},"hash":"bf6d6f37ced25eb05f654f21c73046e0d4ffc4ee6ea934bb7f7831ad572f37b7","width":390},{"overflow":0,"short":[],"gl":1,"ratio":0.7966813016528925,"cls":0,"spread":22.086,"unmount":{"raf":0,"contexts":0,"cls":0},"hash":"c8cac79d2af25ee37879e9867742131ae3c54d2be54c9db34310635271fb3e1a","width":768}],"issues":[],"thumb":"54e62628e98c62c01c52f70561aa1afe3ad376aa8b669df6b77138d0284c3e2d","delta":5.44521}
+F10203 Error: page.evaluate: Error: optics readiness F10203
+    at window.audit (<anonymous>:17:253)
+    at async <anonymous>:388:23 [ "Cannot read properties of undefined (reading '0')" ]
+F10103 Error: page.evaluate: Error: optics readiness F10103
+    at window.audit (<anonymous>:17:253)
+    at async <anonymous>:388:23 [ "Cannot read properties of undefined (reading '0')" ]
+F11103 Error: page.evaluate: Error: optics readiness F11103
+    at window.audit (<anonymous>:17:253)
+    at async <anonymous>:388:23 [ "Cannot read properties of undefined (reading '0')" ]
+F11403 Error: page.evaluate: Error: optics readiness F11403
+    at window.audit (<anonymous>:17:253)
+    at async <anonymous>:388:23 [ "Cannot read properties of undefined (reading '0')" ]
+F11203 Error: page.evaluate: Error: optics readiness F11203
+    at window.audit (<anonymous>:17:253)
+    at async <anonymous>:388:23 [ "Cannot read properties of undefined (reading '0')" ]
+0 300 11 29 s
+F11003 Error: page.evaluate: Error: optics readiness F11003
+    at window.audit (<anonymous>:17:253)
+    at async <anonymous>:388:23 [ "Cannot read properties of undefined (reading '0')" ]
+F11103 Error: page.evaluate: Error: optics readiness F11103
+    at window.audit (<anonymous>:17:253)
+    at async <anonymous>:388:23 [ "Cannot read properties of undefined (reading '0')" ]
+8 400 15 34 s
+F11403 Error: page.evaluate: Error: optics readiness F11403
+    at window.audit (<anonymous>:17:253)
+    at async <anonymous>:388:23 [ "Cannot read properties of undefined (reading '0')" ]
+F12403 Error: page.evaluate: Error: optics readiness F12403
+    at window.audit (<anonymous>:17:253)
+    at async <anonymous>:388:23 [ "Cannot read properties of undefined (reading '0')" ]
+F12003 Error: page.evaluate: Error: optics readiness F12003
+    at window.audit (<anonymous>:17:253)
+    at async <anonymous>:388:23 [ "Cannot read properties of undefined (reading '0')" ]
+7 500 19 42 s
+F12303 Error: page.evaluate: Error: optics readiness F12303
+    at window.audit (<anonymous>:17:253)
+    at async <anonymous>:388:23 [ "Cannot read properties of undefined (reading '0')" ]
+F12603 Error: page.evaluate: Error: optics readiness F12603
+    at window.audit (<anonymous>:17:253)
+    at async <anonymous>:388:23 [ "Cannot read properties of undefined (reading '0')" ]
+7 700 25 54 s
+F13503 Error: page.evaluate: Error: optics readiness F13503
+    at window.audit (<anonymous>:17:253)
+    at async <anonymous>:388:23 [ "Cannot read properties of undefined (reading '0')" ]
+0 800 27 59 s
+7 900 27 67 s
+5 1000 29 72 s
+4 1100 29 77 s
+2 1400 38 98 s
+3 1500 38 104 s
+6 1600 38 108 s
+5 1700 38 112 s
+7 1800 38 119 s
+8 2000 38 129 s
+1 2100 38 136 s
+2 2300 38 148 s
+3 2400 38 153 s
+6 2500 39 158 s
+finished 2500 39

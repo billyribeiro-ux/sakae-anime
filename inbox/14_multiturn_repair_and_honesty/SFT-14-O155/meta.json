@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O155",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Silvered Gallery",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "repair_archetype": "missing_asset_honesty",
+  "broken_snippet_summary": "ENOENT — static/paused-window.webp is missing from the harness",
+  "prompt": "User — I reduced the problem in “Window” at Silvered Gallery to this fragment.\n<img src=\"/paused-window.webp\" alt=\"Window\">\nAssistant — Is that asset present in the harness static folder?\nUser — ENOENT — static/paused-window.webp is missing from the harness\nShow an offline drawing and explicitly identify the missing file paused-window.webp. Compose a field of articulating shutters. Let me pause the projection and resume from the same phase. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.\nWindow stages a field of articulating shutters against OKLCH paper. Open each hinged door according to the cosine of its distance from the viewer. Crop three separate time samples into vertical panels.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses a vaulted right frame. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

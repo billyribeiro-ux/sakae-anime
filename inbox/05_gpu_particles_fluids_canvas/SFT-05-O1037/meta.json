@@ -1,0 +1,17 @@
+{
+  "id": "SFT-05-O1037",
+  "department": "05_gpu_particles_fluids_canvas",
+  "title": "Tartan",
+  "brand": "Tartan Loom House",
+  "collection": "fashion",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "japanese_wabi_sabi",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader"
+  ],
+  "prompt": "Compose “Tartan” for Tartan Loom House in Beyond Reality. Show a woven red plaid with a diagonal ivory overcheck. Let visitors adjust “Pleating” with a slider and see the result as a percentage. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Bend the warp and weft over a shallow traveling wave. Alternate thread direction where the narrow navy bands cross. Stack the controls and stage within 390×844 and use a split between typography and art at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

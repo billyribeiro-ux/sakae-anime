@@ -1,0 +1,18 @@
+{
+  "id": "SFT-11-O747",
+  "department": "11_cross_domain_experimental_mashups",
+  "collection": "voices",
+  "title": "Sonata",
+  "brand": "Sonata Woodcut",
+  "tier": "T2",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces",
+    "Web Audio"
+  ],
+  "prompt": "Create “Sonata” in Svelte 5.61.0. Build an interactive miniature score. A turn around a scale. Play any of six notes or let a twelve-note ostinato run. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Like a conductor moving cut-paper signs, highlight only matching pitches. Add the 2 partial, an exponential envelope and a 256-sample analyser to color the live response. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

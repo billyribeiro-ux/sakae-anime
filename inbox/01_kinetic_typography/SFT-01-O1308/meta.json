@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O1308",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Pearl Jam",
+  "collection": "imprints",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "brand": "Pearl Jam Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Turn “POP” into an experimental two-plate type print. Interference turns into bubbles. Use an actual SVG text mask, animate a registered CSS property, and expose an alignment control. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Each heavy word cuts a clear stencil for moving ink. Keep the registration line and translateX(48px) motion independent. Fit the pattern as an illustration from 390×844 to 1440×900 and let reduced motion keep manual alignment."
+}

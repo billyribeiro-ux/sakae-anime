@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O003",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "brand": "Palladio Editions",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "repair_archetype": "lifecycle_teardown",
+  "broken_snippet_summary": "RAF queue probe after dispose, one frame: 1 callbacks ran, 1 pending",
+  "prompt": "User — The Palladio Editions plate for “Vessel” needs a repair. Keep a wheel-thrown ceramic urn as the focal point of this object study.\nlet ticks = 0; function plate(){ticks++; requestAnimationFrame(plate)}\nplate(); \nfunction dispose(){}\nAssistant — Can you share the first diagnostic or measurement?\nUser — RAF queue probe after dispose, one frame: 1 callbacks ran, 1 pending\nKeep one motion clock. Pause offscreen, when hidden and on reduced motion. Release all callbacks on disposal. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "Each callback queues its own successor. A no-op disposer leaves the queue alive. One attachment owns the frame handle and pauses on visibility or motion changes.\nPalladio Editions frames a wheel-thrown ceramic urn through cosine-modulated cross sections and a 7° sine sweep. The paper and ink share a scoped OKLCH mix.\n390×844 stacks the composition, 768×1024 widens the art and 1440×900 uses a right-hand object and a low caption. Reduced motion holds the still. The reported failure only covers the supplied probe.\nCancel the pending frame, disconnect observers and remove visibility and motion listeners."
+}

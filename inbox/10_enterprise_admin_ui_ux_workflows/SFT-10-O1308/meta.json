@@ -1,0 +1,18 @@
+{
+  "id": "SFT-10-O1308",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Type Cases",
+  "brand": "Type Cases Insights",
+  "collection": "analysts",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/inter",
+    "d3-scale"
+  ],
+  "prompt": "Build Type Cases for the analysts collection. Make local adjustments to one quantity at a time for a font licenses workbook, then restore the original data. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Type Cases takes the form of a font licenses exhibit. Map each measurement into a clamped D3 unit interval. Highlight the selected series and preserve a read-only baseline. Enter via translateX(-32px) scale(.85) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.9fr 1fr columns at 1440×900."
+}

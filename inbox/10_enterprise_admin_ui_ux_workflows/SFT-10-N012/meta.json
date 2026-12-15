@@ -1,0 +1,12 @@
+{
+  "id": "SFT-10-N012",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "tier": "T2",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "gemini-neon",
+  "brand": "Spedition ZRH",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "d3-shape", "d3-scale"],
+  "prompt": "Build a global intermodal freight and customs dispatch console for Spedition ZRH in a Swiss editorial print visual world. Use stark Swiss paper white, crisp 1px black structural grid rules, international cobalt-blue accents, Archivo + JetBrains Mono typography, a sticky 60px topbar with Cmd+K palette, a live d3-shape corridor transit-variance step chart with GSAP-animated customs queue meters and dispatch sweep, filterable waybills with guarded View Transitions, and an @starting-style bonded-release inspector drawer. Enforce Svelte 5.61.0 runes + {@attach}, OKLCH tokens, 0px overflow across 390->768->1440, >=44px tap targets, reduced-motion support, and deterministic GSAP RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Zurich intermodal freight manifest printed with Swiss typographic discipline, 1px hairline rules, and international cobalt-blue customs stamps. (b) Kinematics & Math: d3-scale and d3-shape plot corridor transit-variance steps while a scoped GSAP context drives ambient port-clearance load bars, a sweeping dispatch timeline cursor, and a live EDI heartbeat. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks waybills and corridor telemetry with 44px controls; desktop reveals a structured two-column dispatch board; prefers-reduced-motion halts repeating animations. (d) Deterministic Teardown: {@attach} cleanup unregisters keydown listeners, reverts the GSAP context, clears globalTimeline, removes updateRoot, and sleeps gsap.ticker."
+}

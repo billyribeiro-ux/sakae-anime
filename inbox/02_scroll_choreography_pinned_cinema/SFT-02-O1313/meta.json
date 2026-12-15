@@ -1,0 +1,18 @@
+{
+  "id": "SFT-02-O1313",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "title": "Lost Cloister",
+  "collection": "expanse",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "brand": "Lost Cloister Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader",
+    "lenis"
+  ],
+  "prompt": "Direct a three-depth landscape journey called Lost Cloister. Let Lenis drive the scroll and use native timelines to move through the scenery. The court was built around the spring. Include a short reading note and a way to advance without scrolling. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Layer the horizon behind a drifting subject and foreground silhouette. A .135 wheel lerp smooths input, foreground zoom outpaces the sky and the portrait cut at 390×844 widens at 1440×900. Destroy the Lenis instance with its host."
+}

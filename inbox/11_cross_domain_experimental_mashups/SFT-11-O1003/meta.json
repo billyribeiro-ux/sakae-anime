@@ -1,0 +1,17 @@
+{
+  "id": "SFT-11-O1003",
+  "department": "11_cross_domain_experimental_mashups",
+  "title": "Atlas Noon",
+  "brand": "Atlas Noon Imaginary Works",
+  "collection": "impossible",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "prompt": "Build Atlas Noon for Beyond Reality. Bring a orbital chronograph to life. Allow reversal, speed adjustment and manual stepping in reduced motion. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Atlas Noon takes the form of a orbital chronograph exhibit. Use a bounded animation clock to integrate signed phase and project it into the moving parts. Cancel the pending frame on unmount. Enter via rotateY(50deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.5fr 1fr columns at 1440×900."
+}

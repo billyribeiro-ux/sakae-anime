@@ -1,0 +1,18 @@
+{
+  "id": "SFT-10-O1244",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Cinder scarf",
+  "brand": "Cinderscarf Cloth Archive",
+  "collection": "textiles",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "aerospace_telemetry_hud",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk",
+    "three"
+  ],
+  "prompt": "I want a poster in motion for Cinderscarf Cloth Archive. Stage a curving scarf with fine stitched crosses and a shaded outer seam and name it “Cinder scarf”. Include three inspection presets, an angle slider and a reversible local approval decision. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Rotate a long stripe field around its horizontal axis, easing the ends downward. Weave a repeat into a typed color buffer and recompute cloth normals after deforming each row. Stack the controls and stage within 390×844 and use a split between typography and art at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

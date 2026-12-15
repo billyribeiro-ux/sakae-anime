@@ -1,0 +1,17 @@
+{
+  "id": "SFT-07-O1007",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Koma",
+  "brand": "Koma Private Editions",
+  "collection": "commerce",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Build Koma for Beyond Reality. Show studio headphones in a kinetic product view. Rotate, compare ear cups finishes with surcharges, lock or revise the configuration. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Koma takes the form of a studio headphones exhibit. Simulate a turntable with cosine foreshortening and sine shear around a centered axis. Keep the grounding shadow fixed. Enter via translateY(-55px) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.6fr 1fr columns at 1440×900."
+}

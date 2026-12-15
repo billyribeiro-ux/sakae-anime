@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O108",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Fernwood Foundry",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "repair_archetype": "strict_types",
+  "broken_snippet_summary": "TS2339: Property 'selected' does not exist on type 'Cue5'.",
+  "prompt": "User — Repair the Fernwood Foundry viewing room. The piece is called “Basalt”.\nexport interface Cue5 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue5[] = [{id:1,label:\"Viewing room\",amount:0}];\nrows[0].selected = true;\nAssistant — Which error does strict type checking report first?\nUser — TS2339: Property 'selected' does not exist on type 'Cue5'.\nDefine a strict cue contract in a companion module and key the visible list by ID. Compose an engraved lunar terrain. Let me save this work locally for the current visit and support undo. Separate observed results from unrun checks. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "Selection is UI state outside the record. Export Cue5 in the companion file and key the display by id.\nBasalt stages an engraved lunar terrain against OKLCH paper. Wrap small offset rings around deterministic impact sites. Crop three separate time samples into vertical panels.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses a vaulted right frame. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

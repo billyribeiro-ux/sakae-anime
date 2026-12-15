@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O949",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Tensor",
+  "collection": "printshop",
+  "teacher_model": "openai",
+  "visual_world": "aerospace_telemetry_hud",
+  "brand": "Tensor at Nightfall",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/jetbrains-mono"
+  ],
+  "prompt": "Design a motion print for Tensor on Polyester. Build tight SVG type, jade and mint layers and an accessible button for the print notes. Instrument traces bend around a dark signal. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Simulate fresh ink with moving separations. Move display lettering by translateX(49px) and pivot a plate using rotate(89deg). Stack a slim masthead above the 390×844 sheet and reset the imposition at 1440×900. CSS-only loops release on removal and stop for reduced motion."
+}

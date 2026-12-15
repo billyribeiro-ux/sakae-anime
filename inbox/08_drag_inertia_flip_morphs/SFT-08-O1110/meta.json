@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O1110",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Melt",
+  "brand": "Melt Shuffle Works",
+  "collection": "sorting",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Build Melt for the sorting collection. Order the neon candles from low to high. Move individual entries left or right and undo changes. Allow replay. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Melt takes the form of a neon candles exhibit. Stable keyed buttons keep object identity. FLIP measures first and last positions then eases the displacement with quintic decay. Enter via scaleY(.57) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.67fr minmax(318px,1fr) columns at 1440×900."
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-01-O423",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Venus",
+  "collection": "type",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "brand": "Venus Edition",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader",
+    "gsap"
+  ],
+  "prompt": "Create a kinetic specimen for Venus Edition with “Venus” as the hero and “The cast collection” as its caption. Individual sorts fall into the type bed, overshoot the baseline, then fan outward. Set the letter strokes over an inclined terracotta line. The oval cast behind it should catch a soft highlight. Give it a replay action and retain readable copy when motion is reduced. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Individual sorts fall into the type bed, overshoot the baseline, then fan outward. Split the type into characters, offset starts by 50 ms and settle each sort with a back ease. Scale the word to the narrower limit of width and height from 390×844 to 1440×900. Keep a static composition for reduced motion and revert the scoped context on replay and removal."
+}

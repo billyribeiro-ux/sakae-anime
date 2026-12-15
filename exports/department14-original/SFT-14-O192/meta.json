@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O192",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "brand": "Raster Workshop",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo"
+  ],
+  "repair_archetype": "svelte_5_migration",
+  "broken_snippet_summary": "legacy_reactive_statement_invalid — `$:` is not allowed in runes mode, use `$derived` or `$effect` instead",
+  "prompt": "User — Repair Raster Workshop’s Loop instrument. A continuous woven light trail should respond to frequency changes. Start at 5 Hz, adjust by 1, and provide a reset that disables at the initial value.\nAssistant — Can you isolate the fault from the drawing code?\nUser — This is the smallest case I have.\n<script>import { writable } from \"svelte/store\"; const sample = writable(0); let title = $state(\"Study\"); $: number = $sample + 1;</script><slot/><button on:click={() => sample.update(x => 1-x)}>{number}</button>\nlegacy_reactive_statement_invalid — `$:` is not allowed in runes mode, use `$derived` or `$effect` instead\nRetain an optional title and caption, finishing the event and slot migration. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The store label uses a legacy reactive statement. Local state plus a derived value is sufficient.\nThe frequency changes the radial sine term of a closed polyline. Frequency starts at 5 Hz and drives a continuous woven light trail. A 3.5s cubic-bezier(.4,0,.6,1) cycle eases at each end.\nA flexible plot separates controls at 390×844. Align the title and view actions at 768×1024 and cap the plot width at 1440×900. Reduced motion holds the signal still. The diagnostic concerns the fragment only.\nUnmount removes the CSS animation and native listeners with their elements."
+}

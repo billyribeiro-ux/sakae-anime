@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N012",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "gemini-neon",
+  "brand": "FoleyVault Paris",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Fixed-width 560px analog VU meter strip causing 170px horizontal bleed on 390x844 mobile viewports",
+    "Undersized 30px foley category tag buttons failing 44x44px touch ergonomics",
+    "Overlapping sticky tape-deck header obscuring the hero headline on narrow screens"
+  ],
+  "prompt": "Inspect the rendered mobile and desktop screenshots of FoleyVault Paris's analog foley tape library. Diagnose the 170px horizontal overflow from a rigid VU meter strip on 390x844 mobile, 30px category tags violating 44x44px tap targets, and the sticky deck bar blocking the title. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH 35mm noir darkroom styling, Fraunces + JetBrains Mono typography, responsive 10-bar fluid VU meter, 48px touch filters, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP meter choreography, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: On 390x844 mobile, a hardcoded 560px VU meter overflows by 170px, a sticky tape header overlaps the H1, and 30px category buttons are too small for touch. (b) Metaphor & OKLCH/Typography Upgrade: Rebuild the room as a Parisian optical soundstage in deep graphite (oklch(0.11 0.008 260)), nitrate cream ink (oklch(0.95 0.01 82)), safelight amber (oklch(0.78 0.15 72)), and record-lamp crimson (oklch(0.68 0.21 26)), using a fluid CSS-grid VU meter and Fraunces display titling. (c) Responsive & Reduced-Motion Architecture: Flow-based header and 48px touch filters keep 0px overflow on 390x844, expanding to a 3-column reel index at 768px and 2-column soundstage at 1200px+; prefers-reduced-motion locks VU bars statically. (d) Deterministic Teardown: Attachment cleanup reverts the GSAP context with zero leaked RAFs."
+}

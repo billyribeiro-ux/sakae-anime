@@ -1,0 +1,12 @@
+{
+  "id": "SFT-06-N014",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "visual_world": "kinetic_brutalism",
+  "teacher_model": "gemini-neon",
+  "brand": "Zahnrad Press",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build a kinetic brutalist mechanical engineering showcase for Zahnrad Press featuring an Industrial Gear Train MotionPath diagram. Use GSAP DrawSVGPlugin for pitch-circle schematic draws, synchronized counter-rotating primary and idler gear wheels, MorphSVGPlugin to morph the drive-belt routing across Direct Drive, Reduction Belt, and Compound Tensioner configurations, and MotionPathPlugin to circulate chain-link markers continuously along the belt loop. Enforce Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, zero CLS across 390x844, 768x1024, and 1440x900, >=44px tap targets, hover-capable pointer guards, settled prefers-reduced-motion support, and deterministic RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Leipzig industrial offset pressroom technical manual in pitch charcoal, raw concrete ash, and high-visibility signal yellow, illustrating a synchronized involute gear train and timing-belt loop. (b) Kinematics & Math: GSAP rotates the primary drive pinion clockwise and the larger driven bull-gear counter-clockwise at exact inverse angular velocity (2:1 tooth ratio); switching gear-train modes runs MorphSVGPlugin on the outer timing-belt path while MotionPathPlugin continuously drives belt-link markers around the loop. (c) Responsive 390->768->1440 + reduced-motion: Fixed 60px topbar with layout containment, responsive 1-to-2 column split at 1024px, fixed 780/460 aspect-ratio SVG stage preventing CLS, and settled static paths under prefers-reduced-motion. (d) Deterministic Teardown: {@attach} cleanup removes event listeners, kills the belt marker tween, reverts gsap.context(), clears gsap.globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker immediately and via queueMicrotask."
+}

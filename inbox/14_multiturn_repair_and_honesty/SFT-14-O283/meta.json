@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O283",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "brand": "Sepia Museum",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader"
+  ],
+  "repair_archetype": "responsive_overflow",
+  "prompt": "User — I reduced the problem in “Figure” at Sepia Museum to this fragment.\n<section style=\"width:100vw;transform:translateX(27px)\"><button style=\"min-width:36px;height:35px\">Safe areas</button></section>\nAssistant — What did Chromium measure at 390px?\nUser — guide width=80.484375px, height=35px, overflow=27px\nKeep every action reachable on a phone. Prevent overflow at the source. Compose a set of stone reliefs on a low plinth. Let me show thirds, center marks or an unmarked image. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "guide width=80.484375px, height=35px, overflow=27px",
+  "think": "The section uses width:100vw;transform:translateX(27px) against a 390px viewport. Its control is only 35px tall. Use flexible tracks and reserve at least 44px for each target.\nFigure pairs a set of stone reliefs on a low plinth with scoped OKLCH colors. Reveal a raised edge with a translated silhouette under a grazing key light.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses an arched right edge. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

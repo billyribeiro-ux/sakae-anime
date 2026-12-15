@@ -1,0 +1,68 @@
+note: You are running `vp build` as a Vite+ built-in command. If you meant to run the build npm script, use `vpr build` instead.
+transforming...
+✓ 870 modules transformed.
+rendering chunks...
+computing gzip size...
+.svelte-kit/output/server/.vite/manifest.json                           5.55 kB │ gzip:  0.81 kB
+.svelte-kit/output/server/_app/immutable/assets/_layout.BDhHXHsH.css    0.53 kB │ gzip:  0.31 kB
+.svelte-kit/output/server/_app/immutable/assets/Scene.DJW7AG-J.css      3.17 kB │ gzip:  1.10 kB
+.svelte-kit/output/server/_app/immutable/assets/Scene.BxpueD75.css      4.24 kB │ gzip:  1.32 kB
+.svelte-kit/output/server/_app/immutable/assets/_page.rY3BFdD2.css      4.64 kB │ gzip:  1.48 kB
+.svelte-kit/output/server/_app/immutable/assets/Scene.2Rt9kIQ3.css      8.64 kB │ gzip:  2.48 kB
+.svelte-kit/output/server/entries/pages/_layout.ts.js                   0.13 kB │ gzip:  0.12 kB │ map:   0.22 kB
+.svelte-kit/output/server/env.js                                        0.29 kB │ gzip:  0.18 kB │ map:   0.57 kB
+.svelte-kit/output/server/entries/fallbacks/error.svelte.js             0.59 kB │ gzip:  0.38 kB │ map:   0.62 kB
+.svelte-kit/output/server/entries/pages/_layout.svelte.js               0.65 kB │ gzip:  0.38 kB │ map:   1.38 kB
+.svelte-kit/output/server/chunks/navigation.js                          0.77 kB │ gzip:  0.38 kB │ map:   1.36 kB
+.svelte-kit/output/server/chunks/state.js                               1.20 kB │ gzip:  0.52 kB │ map:   3.94 kB
+.svelte-kit/output/server/chunks/Scene.js                               2.11 kB │ gzip:  1.00 kB │ map:  26.15 kB
+.svelte-kit/output/server/index.js                                      2.41 kB │ gzip:  1.00 kB │ map:   3.49 kB
+.svelte-kit/output/server/chunks/Scene2.js                              3.66 kB │ gzip:  1.46 kB │ map:   8.97 kB
+.svelte-kit/output/server/entries/pages/_page.svelte.js                 7.17 kB │ gzip:  2.30 kB │ map:  14.92 kB
+.svelte-kit/output/server/chunks/functions.js                          21.36 kB │ gzip:  4.17 kB │ map:  35.50 kB
+.svelte-kit/output/server/chunks/uneval.js                             22.43 kB │ gzip:  6.68 kB │ map:  45.42 kB
+.svelte-kit/output/server/remote-entry.js                              55.97 kB │ gzip: 12.12 kB │ map:  92.66 kB
+.svelte-kit/output/server/chunks/internal.js                          113.05 kB │ gzip: 29.86 kB │ map: 251.22 kB
+.svelte-kit/output/server/chunks/instance.js                          133.17 kB │ gzip: 35.57 kB │ map: 263.53 kB
+.svelte-kit/output/server/chunks/Scene3.js                            139.24 kB │ gzip: 35.18 kB │ map: 346.67 kB
+.svelte-kit/output/server/chunks/server.js                            168.92 kB │ gzip: 45.64 kB │ map: 491.04 kB
+
+✓ built in 882ms
+Analysing routes
+Building app
+transforming...
+✓ 1055 modules transformed.
+rendering chunks...
+computing gzip size...
+.svelte-kit/output/client/_app/version.json                             0.02 kB │ gzip:   0.04 kB
+.svelte-kit/output/client/.vite/manifest.json                           6.31 kB │ gzip:   0.91 kB
+.svelte-kit/output/client/_app/immutable/assets/0.BDhHXHsH.css          0.53 kB │ gzip:   0.31 kB
+.svelte-kit/output/client/_app/immutable/assets/Scene.DJW7AG-J.css      3.17 kB │ gzip:   1.10 kB
+.svelte-kit/output/client/_app/immutable/assets/Scene.BxpueD75.css      4.24 kB │ gzip:   1.32 kB
+.svelte-kit/output/client/_app/immutable/assets/2.rY3BFdD2.css          4.64 kB │ gzip:   1.48 kB
+.svelte-kit/output/client/_app/immutable/assets/Scene.BVQBBsIE.css      8.81 kB │ gzip:   2.50 kB
+.svelte-kit/output/client/_app/immutable/chunks/CA_iLa8q.js             0.02 kB │ gzip:   0.04 kB
+.svelte-kit/output/client/_app/immutable/chunks/DoRK4ppW.js             0.05 kB │ gzip:   0.06 kB
+.svelte-kit/output/client/_app/immutable/entry/payload.DSmR2FwN.js      0.06 kB │ gzip:   0.07 kB
+.svelte-kit/output/client/_app/immutable/nodes/1.Bhi-T8a5.js            0.32 kB │ gzip:   0.24 kB
+.svelte-kit/output/client/_app/immutable/nodes/0.BtY8vOQl.js            0.51 kB │ gzip:   0.34 kB
+.svelte-kit/output/client/_app/immutable/entry/start.DTj7pwuQ.js        0.52 kB │ gzip:   0.31 kB
+.svelte-kit/output/client/_app/immutable/chunks/BLXQ4ufn.js             0.77 kB │ gzip:   0.44 kB
+.svelte-kit/output/client/_app/immutable/entry/app.DWuFy8h2.js          1.20 kB │ gzip:   0.59 kB
+.svelte-kit/output/client/_app/immutable/chunks/Beqi9dRN.js             1.32 kB │ gzip:   0.65 kB
+.svelte-kit/output/client/_app/immutable/chunks/DUTjbZNf.js             1.73 kB │ gzip:   0.88 kB
+.svelte-kit/output/client/_app/immutable/nodes/2.CSSEvciv.js           11.09 kB │ gzip:   4.55 kB
+.svelte-kit/output/client/_app/immutable/chunks/B7ybx-5S.js            38.76 kB │ gzip:  14.39 kB
+.svelte-kit/output/client/_app/immutable/chunks/DiwwPITw.js            63.59 kB │ gzip:  24.57 kB
+.svelte-kit/output/client/_app/immutable/chunks/B9QZmx7t.js           149.13 kB │ gzip:  58.66 kB
+.svelte-kit/output/client/_app/immutable/chunks/B4gtzjqG.js           480.45 kB │ gzip: 150.95 kB
+.svelte-kit/output/client/_app/immutable/chunks/DY0wazzw.js         1,008.75 kB │ gzip: 275.08 kB
+
+✓ built in 2.36s
+Prerendering
+
+Run npm run preview to preview your production build locally.
+
+> Using @sveltejs/adapter-static
+Wrote site to "build"
+✔ done

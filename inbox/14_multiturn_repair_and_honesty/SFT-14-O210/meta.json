@@ -1,0 +1,18 @@
+{
+  "id": "SFT-14-O210",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "brand": "Prismatic Lab",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque",
+    "gsap"
+  ],
+  "repair_archetype": "lifecycle_teardown",
+  "prompt": "User — “Spectre” broke in our time base at Prismatic Lab. Here is the isolated case.\nconst beat = document.querySelector(\"canvas\");\ngsap.to(beat,{opacity:0,duration:3,repeat:-1});\nfunction dispose(){ beat.remove() }\nAssistant — What survives removal in your test?\nUser — beat tweens retained after removal=1\nOwn the drawing clock, stop it offscreen and when hidden, and clean up on removal. Keep the entrance in a reversible GSAP context. Compose an array of diffracted light sheets. Let me jog phase forward or backward one eighth of a cycle with wraparound. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "beat tweens retained after removal=1",
+  "think": "The global timeline still holds a tween on a detached canvas. Scope the entrance to a GSAP context and revert it during teardown.\nSpectre pairs an array of diffracted light sheets with scoped OKLCH colors. Fan translucent gradients across a moving optical axis using screen blending.\n390×844 leads with the title, 768×1024 opens the margins and 1440×900 uses a wide print beneath the heading. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners. Revert the scoped tween."
+}

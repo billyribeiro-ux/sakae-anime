@@ -1,0 +1,18 @@
+{
+  "id": "SFT-10-O1413",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Kiosk 51",
+  "brand": "Kiosk 51 Supply",
+  "collection": "markets",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/inter",
+    "animejs"
+  ],
+  "prompt": "Build Kiosk 51 for the markets collection. Calculate tiered quotes, with 20% off six or more. Preview three colors and clear any option. Use local state only. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Kiosk 51 takes the form of a poster series exhibit. Use the Anime.js outBack easing to settle the new choice. Roll up quantities by variant and preserve all other edits. Enter via rotateX(45deg) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.4fr 1fr columns at 1440×900."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N027",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "japanese_wabi_sabi",
+  "teacher_model": "gemini-neon",
+  "brand": "Tamba Tea House",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Cluttered multi-column steeping parameter table overflowing 390x844 mobile and obscuring water temperature",
+    "Buried kettle temperature readiness toggle lacking 48px touch ergonomics and keyboard focus rings",
+    "Weak visual distinction between selected cultivar lot and inactive rows"
+  ],
+  "prompt": "Audit the rendered screenshot of Tamba Tea House's Hyogo single-cultivar tasting console. Diagnose the cluttered overflowing steeping table, buried kettle readiness actions, and missing keyboard focus rings. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH wabi-sabi washi and sencha-green styling, Newsreader + JetBrains Mono tabular steep parameters, top-level 48px kettle controls, animated steam SVG teacup study, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The prior tea-service admin screen crams steep parameters into an overflowing table, hides kettle status controls, and omits focus rings. (b) Metaphor & OKLCH/Typography Upgrade: Reframe the console as a calm Hyogo tea house service ledger on warm washi (oklch(0.948 0.014 88)) with sencha green accents (oklch(0.42 0.085 144)), Newsreader serif headings, and tabular steep specs alongside a quiet animated teacup SVG. (c) Responsive & Reduced-Motion Architecture: Top-level 48px kettle toggles and 4-field stacked cultivar rows hold 0px overflow on 390x844 and expand to a split ledger/inspector at 1200px+; prefers-reduced-motion halts the steam rise. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

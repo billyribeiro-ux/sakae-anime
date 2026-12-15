@@ -1,0 +1,17 @@
+{
+  "id": "SFT-08-O1202",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Left Rail",
+  "brand": "Left Rail Arena",
+  "collection": "sports",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "prompt": "Build Left Rail for the sports collection. Flick a draggable ball towards a marker. Support keyboard shots and reset. Report bank shots. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Left Rail takes the form of a pool exhibit. Integrate velocity in fixed 60 Hz units with restitution and exponential rolling losses. Resolve bounded collisions and settle synchronously on reduced motion. Enter via scaleY(.57) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.67fr minmax(318px,1fr) columns at 1440×900."
+}

@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O070",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "brand": "Violet Room",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque"
+  ],
+  "repair_archetype": "native_oklch",
+  "broken_snippet_summary": "Node package resolution in harness: MODULE_NOT_FOUND — Cannot find module '@lucide/svelte'",
+  "prompt": "User — The Violet Room phase for “Frond” needs a repair. Keep a fern unfurling along its spine as the focal point of this light sculpture.\nimport { ArrowRight } from \"@lucide/svelte\";\n<button class=\"text-xs px-2 h-8\">Next phase</button>\nAssistant — Can you share the first diagnostic or measurement?\nUser — Node package resolution in harness: MODULE_NOT_FOUND — Cannot find module '@lucide/svelte'\nRemove the utility and icon dependencies. Use a local cascade layer and a high-contrast button. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "The imported glyph is unavailable. Use a local mark and a readable action label.\nViolet Room frames a fern unfurling along its spine through alternating lanceolate leaves, with a 3s cubic-bezier(.45,0,.25,1) movement toward translateY(17px). The paper and ink share a scoped OKLCH mix.\n390×844 stacks the composition, 768×1024 widens the art and 1440×900 uses a right-hand object and a low caption. Reduced motion holds the still. The reported failure only covers the supplied probe.\nUnmount removes the CSS animation and native listeners with their elements."
+}

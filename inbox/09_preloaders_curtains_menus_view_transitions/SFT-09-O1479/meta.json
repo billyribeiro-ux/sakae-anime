@@ -1,0 +1,29 @@
+{
+  "id": "SFT-09-O1479",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "collection": "portholes",
+  "title": "Blue winter",
+  "brand": "Blue winter Studio",
+  "tier": "T2",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Create “Blue winter” in Svelte 5.61.0. Design a short film reveal for this supplied silent four-second loop. Snow settles around a cabin in a fir forest. Build a controllable aperture and an accessible play or pause button. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Frame a miniature film in a moving aperture. Use a cubic-bezier reveal with a fixed playback surface. Pause on visibility loss and respect reduced motion until the viewer presses Play. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion.",
+  "media": {
+    "file": "plate.ts",
+    "format": "video/webm",
+    "attribution": "Original procedural animation for this scene",
+    "frames": 96,
+    "fps": 24,
+    "size": [
+      576,
+      576
+    ],
+    "sha256": "5b5c8949fe5f682b606200b1a9a3ddc3d9bf1a2ac6f7d940024552aeb5960260"
+  }
+}

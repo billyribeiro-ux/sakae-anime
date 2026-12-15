@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O726",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "title": "Film Iris",
+  "collection": "workshops",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Film Iris Makers",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Invent a scroll assembly workshop on camera optics titled Film Iris. Use three named steps, Ring, Blades and Aperture. Twist both layers into alignment and add a button for direct progression. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Treat the camera optics drawing as a pair of transparent overlays. Close a 83 degree gap with the cubic smoothstep polynomial. The master and finishing pass oppose one another until registration. Keep each layer legible in the 390×844 sheet and reframe the studio for 1440×900."
+}

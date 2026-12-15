@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N001",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "35mm_cinema_noir",
+  "teacher_model": "gemini-neon",
+  "brand": "Cinematek Varda",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis"],
+  "prompt": "Build a 35mm archival restoration showcase for Cinematek Varda featuring scroll-scrubbed 3D card-flip cinema plates (scroll.card-flip) that rotate 180 degrees from silver-gelatin positive frames to laboratory photometric timing sheets. Enforce Svelte 5.61.0 runes + {@attach}, single-RAF Tempus + Lenis + GSAP ScrollTrigger sync, Vanilla OKLCH CSS, mobile-first responsive layout across 390x844, 768x1024, and 1440x900 with 0px overflow, >=44px tap targets, hover-capable pointer guards, and settled prefers-reduced-motion support.",
+  "think": "(a) Physical/Visual Metaphor: A 35mm archival film restoration vault where double-sided contact-print plates sit between sprocket rails, flipping 180 degrees like physical celluloid index cards to expose H&D densitometry timing sheets. (b) Kinematics & Math: A single Tempus RAF clock drives Lenis smooth scroll and gsap.updateRoot(t/1000) with lagSmoothing(0); ScrollTrigger scrubs rotateY from -18deg to 180deg across each reel card while a specular glare band translates from -120% to +140%, paired with a 24fps archival timecode counter. (c) Responsive 390->768->1440 + reduced-motion: Mobile-first single-column framing expands at 768px (4-column spec bar) and 1200px (asymmetric 2-column 100dvh hero vault + side-by-side reel plates); pointer tilt is gated to mouse input and hover-capable media, while prefers-reduced-motion disables 3D scrubbing and settles into flat inspectable cards. (d) Deterministic Teardown: {@attach} cleanup unsubscribes Tempus, calls Tempus.pause(), reverts gsap.context(), kills all ScrollTriggers, clears globalTimeline, sleeps gsap.ticker, destroys Lenis, and removes visibilitychange and matchMedia listeners."
+}

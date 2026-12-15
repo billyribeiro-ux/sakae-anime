@@ -1,0 +1,12 @@
+{
+  "id": "SFT-02-N016",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "gemini-neon",
+  "brand": "Klangkörper",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "lenis"],
+  "prompt": "Build an acoustic concert hall engineering monograph for Klangkörper featuring a scroll-scrubbed Canvas2D harmonic waveform oscilloscope (scroll.canvas-waveform-scrub) synchronized to Lenis scroll progress and hall RT60 reverberation profiles. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker + Lenis + ScrollTrigger sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: A cast-concrete and brushed-brass acoustic engineering console where three layered harmonic impulse waveforms breathe and tighten in frequency as you scroll across concert hall monographs. (b) Kinematics & Math: One gsap.ticker loop drives Lenis and a ResizeObserver-sized Canvas2D renderer plotting 3 Hanning-windowed sine harmonics whose spatial frequency and phase scrub directly with Lenis progress. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the header and oscilloscope with 44px controls; tablet unlocks a 3-column hall ledger; desktop frames a 100dvh 2-column spread; prefers-reduced-motion hides the animated canvas. (d) Deterministic Teardown: {@attach} cleanup disconnects ResizeObserver, removes gsap.ticker, reverts GSAP context, kills and disables ScrollTrigger with syncInterval disabled, destroys Lenis, and sleeps gsap.ticker."
+}

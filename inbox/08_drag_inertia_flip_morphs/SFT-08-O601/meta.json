@@ -1,0 +1,18 @@
+{
+  "id": "SFT-08-O601",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "River gate",
+  "brand": "River gate Outpost",
+  "collection": "habitats",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "d3"
+  ],
+  "prompt": "Design “River gate” for River gate Outpost. Illustrate a waterfall in basalt with a scrubber for local solar time, morning, noon and night presets, and a mist mode. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "River gate is an interactive natural history plate about a waterfall in basalt. Notch the canyon around pale water threads. Interpolate sky colors in Lab and sweep the sun along a sinusoidal arc. Ease in the illustration with a gentle cubic rise. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Leave transitions and animation lifetimes to the owning DOM elements."
+}

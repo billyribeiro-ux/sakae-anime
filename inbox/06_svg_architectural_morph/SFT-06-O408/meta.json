@@ -1,0 +1,18 @@
+{
+  "id": "SFT-06-O408",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "title": "Tendril",
+  "collection": "svg",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Tendril Folios",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces",
+    "gsap"
+  ],
+  "prompt": "Illustrate the central vein and ribs of a fern for Tendril Folios. Title the folio “Tendril” with a leaf section caption and an invert-print button. Draw genuine scalable paths. Draw the edges progressively, then lift alternate layers away from the drawing plane. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "The central vein and ribs of a fern sets the silhouette. Draw the edges progressively, then lift alternate layers away from the drawing plane. Fit a square viewBox between the text blocks on 390×844 and recompose the grid for 1440×900. The motion query leaves clean outlines at rest and reverting its context removes tweens and the listener."
+}

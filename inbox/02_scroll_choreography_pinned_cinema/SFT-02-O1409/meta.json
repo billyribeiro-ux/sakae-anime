@@ -1,0 +1,19 @@
+{
+  "id": "SFT-02-O1409",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "title": "Glass Portal",
+  "collection": "thresholds",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "brand": "Glass Portal Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque",
+    "gsap",
+    "gsap/ScrollTrigger"
+  ],
+  "prompt": "Illustrate a passage named Glass Portal. A bead of light splits in two. Use GSAP ScrollTrigger to move through the aperture over three short chapters, with a reading note and on-screen chapter navigation. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Reveal a private illustration by expanding an inverse mask around an off-center motif. The rear counterweight moves independently with translateY(-61px). Keep the portal clipped and its typography free in both 390×844 and 1440×900 layouts, and release motion when leaving."
+}

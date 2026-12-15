@@ -1,0 +1,17 @@
+{
+  "id": "SFT-03-O1032",
+  "department": "03_glsl_shaders_image_planes",
+  "collection": "materials",
+  "title": "Magma",
+  "brand": "Magma Studio",
+  "tier": "T3",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Create “Magma” in Svelte 5.61.0. Compose a cinematic interactive WebGL study. Liquid basalt inside a volcanic shell. Vary the spin with a live range input. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Carve a gyroid out of a dark sphere and illuminate its hollow core. Ray march the signed field and estimate a normal with three forward differences. Light the surface using the reflected camera ray and grazing-angle response. Normalize by the shorter canvas side. Advance the phase with capped delta time and release the context on exit. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

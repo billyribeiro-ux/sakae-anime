@@ -1,0 +1,25 @@
+# Folio II · 10,000 motion studies
+
+[Open the new gallery](http://127.0.0.1:4321/) · [Distinct set](http://127.0.0.1:4321/?edit=1) · [Measurements and individual comparisons](http://127.0.0.1:4321/evidence.html) · [First 10,000](http://127.0.0.1:4320/)
+
+## A guide to the edition
+
+Use the search field for scene IDs, collections, tags and library names. Click the player title to see the study notes and its file. Scroll or drag in the art, or use the controls in each scene. Stars save locally. The arrows move through the current selection. Escape returns to the gallery. Sound is optional and needs a click.
+
+There are 10,000 individually addressable JSON scene configurations in static/scenes. The files depend on the shared player. The four Svelte entry components render different kinds of scene data. The project uses 25 spatial collections, 25 motion and optical experiments, 25 interface collections and 20 print treatments over 25 subjects with five framings. All records have unique IDs, titles and parameter sets even when titles, tags, descriptions, IDs and the master random seed are excluded.
+
+Each group contributes 2,500 works. Designs deliberately recur within a collection. The quantitative diversity screen flags 8,763 of 10,000 desktop previews above 0.85 nearest-neighbor cosine similarity within the edition. The median nearest similarity is 0.921. The most similar pair is F17058 and F18358. A separate 3,358-work selection covers every collection with a maximum pairwise cosine of 0.84996 on the same desktop previews. It includes 1,408 prints, 1,001 light and sound studies, 782 spatial scenes and 167 interfaces. No quality rating follows from the threshold. The full set remains visible.
+
+## Evidence and limitations
+
+- 30,000 mounted layouts in Chromium at the three project viewport sizes and 0.4 device scale. See build/checks and build/film for per-ID measurements and visual strips. Scripts probe.cjs and review.py define the measurements. Captures were batched. Changed camera and material branches and all 100 reaction–diffusion works were retested. Final source formatting and gallery changes were checked separately.
+- The browser probe detected no remaining page or console errors, zero horizontal overflow in the tested host and document, no undersized measured targets and zero outstanding animation frames after teardown. The checks cover rendered controls matched by the selectors. They cannot establish keyboard accessibility or clipping of all later states. Each desktop start and forward-progress pair had nonzero pixel change. Ambient motion can contribute. Tablet and phone were checked as stills.
+- Troika and PixiJS can keep shared contexts alive. Of 8,400 layouts using WebGL, 128 first-use observations retained a context after the scene was removed. The separate Troika sequence showed one atlas across 20 visits. This is not a zero-context result. WebGPU is an optional compute path and was not required for these renders.
+- The evidence page uses DINOv2 Small quantized ONNX class embeddings on 224-square RGB previews. Scoring uses cosine within this new volume, desktop only. Similarity is directional. Each scene has one neighbor. The chart and card workflows use 1,500 settled gallery thumbnails in place of entrance frames. The per-scene raw test keeps the original capture hash. digest.json lists the final gallery preview hashes.
+- The previously absent 15 pinned packages appear in source or build paths. Direct examples include PixiJS sprites, Curtains.js planes, Troika text, BVH raycasting, gl-matrix camera math, Bits UI tabs, Runed sizing, both icon libraries, Valibot validation, Lightweight Charts, confetti on completion, Lottie seals, WAAPI easing and enhanced reference imagery. See build/tags.json for counts of labels. P5 and p5.brush produced textures offline. The player adds SvelteKit navigation transitions, native dialog styling and scroll interpolation. Existing Met Open Access plates and original procedural films are credited in the optical scores. Optional experiments remain, including hand-traced rotoscoping and dedicated datamoshing. No claim of complete coverage of every aesthetic term or every optional platform API.
+- No training data, models or production weights were changed. These gallery files are not approved training rows.
+
+## Local use
+
+In this workspace the ready-to-serve site is build. Run `vp preview --config preview.ts --host 127.0.0.1 --port 4321` if it is stopped. To serve a fresh build of the source archive, use `pnpm install --frozen-lockfile`, `pnpm exec svelte-kit sync`, `vp check src`, `pnpm exec tsc --noEmit`, `vp test run` and `vp build`. The static adapter outputs edition. Use `EDITION=edition vp preview --config preview.ts --host 127.0.0.1 --port 4321`. The link back to volume one requires that separate gallery. The source archive includes the delivered static captures and evidence. Regenerating the original art and QA files from scratch additionally uses the workspace media, local Chromium, model cache and Python tooling.
+

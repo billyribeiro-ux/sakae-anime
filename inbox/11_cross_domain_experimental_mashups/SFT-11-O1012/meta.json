@@ -1,0 +1,17 @@
+{
+  "id": "SFT-11-O1012",
+  "department": "11_cross_domain_experimental_mashups",
+  "title": "Unit Test",
+  "brand": "Unit Test Imaginary Works",
+  "collection": "impossible",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/inter"
+  ],
+  "prompt": "Build Unit Test for Beyond Reality. Design a editorial maze synthesizer with controls for phase and weight. Morph the form and reset the study. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Unit Test takes the form of a editorial maze exhibit. Quantize angular offsets on quarter-arc tiles. Use two independent normalized channels to modify its geometry. Enter via scaleY(.57) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1fr 1.6fr columns at 1440×900."
+}

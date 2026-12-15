@@ -1,0 +1,18 @@
+{
+  "id": "SFT-10-O1325",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Circuit",
+  "brand": "Circuit Insights",
+  "collection": "analysts",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "iridescent_chromatic_light",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/bricolage-grotesque",
+    "d3-scale"
+  ],
+  "prompt": "Build Circuit for the analysts collection. Assign a limited buffer of units for a node budgets workbook, then restore the original data. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Circuit takes the form of a node budgets exhibit. Map each measurement into a clamped D3 unit interval. Highlight the selected series and preserve a read-only baseline. Enter via scale(1.2) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1fr 1.6fr columns at 1440×900."
+}

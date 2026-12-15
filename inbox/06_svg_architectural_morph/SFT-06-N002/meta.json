@@ -1,0 +1,12 @@
+{
+  "id": "SFT-06-N002",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "gemini-neon",
+  "brand": "Satzwerk Basel",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build a Swiss editorial print modular grid proportion morpher for Satzwerk Basel. Use GSAP MorphSVGPlugin to morph classical editorial page canons (Villard 9-Part, DIN A4 √2, Golden Section φ, and Zurich 12-Module) with DrawSVGPlugin diagonal construction lines and MotionPathPlugin harmonic registration markers. Enforce Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, zero CLS across 390x844, 768x1024, and 1440x900, >=44px tap targets, hover-capable pointer guards, settled prefers-reduced-motion support, and deterministic RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Basel typographic drafting sheet printed on warm newsprint stock in carbon ink and Swiss vermilion, where page proportion canons morph between classical book-design diagonals and modernist modular grids. (b) Kinematics & Math: GSAP MorphSVGPlugin smoothly interpolates the primary text-block polygon, secondary marginalia frame, and harmonic spiral arc across four grid systems while DrawSVGPlugin drafts the Van de Graaf diagonals and MotionPathPlugin orbits a vermilion registration crosshair along the harmonic proportion curve. (c) Responsive 390->768->1440 + reduced-motion: Sticky 60px header with layout containment, mobile-first layout upgrading at 1024px to a 5:7 editorial split, fixed 4:3 SVG drafting plate aspect-ratio for zero CLS, and instant settled SVG attributes under prefers-reduced-motion. (d) Deterministic Teardown: {@attach} cleanup removes event listeners, reverts gsap.context(), clears gsap.globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker synchronously and in queueMicrotask."
+}

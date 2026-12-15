@@ -1,0 +1,18 @@
+{
+  "id": "SFT-01-O404",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "RUSH",
+  "collection": "type",
+  "teacher_model": "openai",
+  "visual_world": "kinetic_brutalism",
+  "brand": "RUSH Club",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/unbounded",
+    "gsap"
+  ],
+  "prompt": "Create a kinetic specimen for RUSH Club with “RUSH” as the hero and “Louder than thought” as its caption. An accordion of paper slats folds the same line of type into a three-dimensional wave. Cut one word into coloured horizontal bands. Keep the bright paper visible when the strips separate. Give it a replay action and retain readable copy when motion is reduced. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "An accordion of paper slats folds the same line of type into a three-dimensional wave. Divide the glyphs into fourteen clips and sample a sine offset at 0.39 radians per strip. Scale the word to the narrower limit of width and height from 390×844 to 1440×900. Keep a static composition for reduced motion and revert the scoped context on replay and removal."
+}

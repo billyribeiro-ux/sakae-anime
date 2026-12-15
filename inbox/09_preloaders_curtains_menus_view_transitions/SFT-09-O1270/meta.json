@@ -1,0 +1,17 @@
+{
+  "id": "SFT-09-O1270",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "collection": "collages",
+  "title": "Lap pool",
+  "brand": "Lap pool Studio",
+  "tier": "T2",
+  "visual_world": "japanese_wabi_sabi",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Create “Lap pool” in Svelte 5.61.0. Design a moving art edition. A diver slips under the last lane rope. A button must open and close the print. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "A diver slips under the last lane rope. Place an original vector image behind two apertures. Animate the clipping path with an asymmetric cubic curve, then extend the typed radial mask to expose the corners. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion."
+}

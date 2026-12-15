@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O523",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Red Atlas",
+  "collection": "posters",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "brand": "Red Atlas Bureau",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader"
+  ],
+  "prompt": "Compose a kinetic two-word festival identity for Red Atlas, museum nights at Museo Este on 11 Aug. Illustrate a sun crossing a stepped stone relief. Give visitors a keyboard-accessible running order. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "The print treats a sun crossing a stepped stone relief as movable type. Offset alternate ease-in-out cycles across the marks and letters, leaving the endpoints legible. Recompose the 390×844 stack as a 1440×900 broadside with independently sized SVG type. Keep the venue and programme outside the animated area."
+}

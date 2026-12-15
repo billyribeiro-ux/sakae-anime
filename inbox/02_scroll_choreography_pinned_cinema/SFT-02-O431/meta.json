@@ -1,0 +1,17 @@
+{
+  "id": "SFT-02-O431",
+  "department": "02_scroll_choreography_pinned_cinema",
+  "tier": "T2",
+  "title": "Midnight",
+  "collection": "scroll",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Midnight Journal",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "prompt": "Build a sticky scroll story for Midnight Journal about a lone figure under the warm glow of a street lamp. Sequence “Closing time”, “Footsteps” and “Almost dawn” with native scroll timelines. Include a progress line and a button that advances chapters or returns to the opening. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Layer a lone figure under the warm glow of a street lamp. Use CSS scroll-driven keyframes with independent starting ranges on the near, middle and far planes. Preserve a static plate and legible chapters for reduced motion. Stack the title and drawing at 390×844, allowing a wider stage at 1440×900. Browser timelines end with the SVG. Remove viewport listeners."
+}

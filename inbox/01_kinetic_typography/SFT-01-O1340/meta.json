@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O1340",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Bird Call",
+  "collection": "cadence",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Bird Call Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Choreograph moving type for Bird Call with the refrain “a little wren”. Set the beat at 82 bpm and the type on a physical curve. Add a dub mix that changes both the graphic treatment and lyric. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "A curved score conducts the words, each beat taking 60/82 seconds. Pulse the counterpoint on every third beat and reverse the refrain over twenty-one. Fit the groove into a portrait 390×844 cover or wide 1440×900 insert and pause both clocks on reduced motion."
+}

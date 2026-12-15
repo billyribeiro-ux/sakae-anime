@@ -1,0 +1,257 @@
+{
+ "src/lib/Cinema.svelte": {
+  "sig": "f8c2bcdf9c882412275786fb2916909820043ce7a43b146348f7fb4a269ba9ab",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "The usage of `bind:this` can often be replaced with an easier to read `action` or even better an `attachment`. Consider using the latter if possible."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/Space.svelte": {
+  "sig": "dd710bc7276043f8b615973475e7367a4b5e3a263703ef578befba0eb96075a7",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "src/lib/Race.svelte": {
+  "sig": "fe9e7b53b36c563f6173f8eba001ef8b4a89fb51a86f287dedcddf659a335cb2",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"flip\", \"inset\" on the `section` element, e.g. `class={['stage track', { flip: s.style%2===1, inset: s.style===1||s.style===4 }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/Rooms.svelte": {
+  "sig": "726f2ef0a10c41acfc64600f04118339871660dafb62ed439c1c08937472e10a",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"expanded\" on the `div` element, e.g. `class={['track', { expanded }]}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"outside\" on the `button` element, e.g. `class={{ outside: Math.abs(distance(k))>3 }}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/Audio.svelte": {
+  "sig": "23701d0eb318aed8eddb86d41f04efb001527f7907969d4eb4e3cd55f8f8572e",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"muted\" on the `canvas` element, e.g. `class={{ muted: !enabled }}`.",
+    "The usage of `bind:this` can often be replaced with an easier to read `action` or even better an `attachment`. Consider using the latter if possible."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/Garden.svelte": {
+  "sig": "7098d86198a72468f6796e44e73b935b1e8ce61c32810e5620809aae5acf08e1",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "src/lib/Type.svelte": {
+  "sig": "fc86a9ccf41e95487d625c79056b967a40aa19b73d7c7c7ace04ff8c492bbf6c",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"reverse\" on the `section` element, e.g. `class={['stage theater', { reverse }]}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"joined\" on the `h1` element, e.g. `class={{ joined }}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/Gallery.svelte": {
+  "sig": "55fbbbd48c71d58b0320e5d2895eaddd814ba92d250529f913db3e6d40ed98f4",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "src/lib/Feature.svelte": {
+  "sig": "e9a490d0e08a9cd214ba91cf1676d956219be74f097384a8d894ed2f585c17cd",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "The usage of `bind:this` can often be replaced with an easier to read `action` or even better an `attachment`. Consider using the latter if possible."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/Shop.svelte": {
+  "sig": "e54593ac96c80c9d479c4f608f91e32e5443d9277dca90ad61d038c692a5da56",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"large\" on the `div` element, e.g. `class={['box', { large }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/routes/+page.svelte": {
+  "sig": "3a7c774ca495e1b50706ac4e734350dc9c9f0a6b28bdd4d110aa56544287669d",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"open\" on the `div` element, e.g. `class={['switcher', { open }]}`.",
+    "The usage of `bind:this` can often be replaced with an easier to read `action` or even better an `attachment`. Consider using the latter if possible."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/Press.svelte": {
+  "sig": "976e68ef183be5c52228694bf8caf9206e9bb8c982695d4c47527b69b4dd7f99",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"swap\", \"night\" on the `section` element, e.g. `class={['stage workshop', { swap: s.style%2===1, night: s.style===3||s.style===2 }]}`.",
+    "The usage of `bind:this` can often be replaced with an easier to read `action` or even better an `attachment`. Consider using the latter if possible."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/Survey.svelte": {
+  "sig": "224bcbbad383ebf0c67bae251b1499d74227c4f975fc1820907f2d895aa5fdf3",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"round\" on the `section` element, e.g. `class={['stage survey', { round: s.style===2||s.style===5 }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/expansion/Physics.svelte": {
+  "sig": "dbbb88d3a0447bf5f654d24c9edecb9f7bc9b1e71cb1a34725ce35abc96d16c4",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"inverted\" on the `section` element, e.g. `class={['forces', { inverted: s.style%2===1 }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/expansion/Editorial.svelte": {
+  "sig": "0941fabd4043b52844d15c078a0cd3756e8f279d26c821fb6edd05916697fb74",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"lit\" on the `b` element, e.g. `class={{ lit: part>=i }}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/expansion/Rig.svelte": {
+  "sig": "8361c9c1a72779d762a7c4a921e01fc84336df183ea36f0babe2dcdcdd37b659",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"reverse\" on the `section` element, e.g. `class={['mechanism', { reverse: s.style%2===1 }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/expansion/Flight.svelte": {
+  "sig": "d19f7377b20f0656a68ba22ea015c4ad26c9d44d5fd06ebc5fe6e0272d3e6e38",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "The usage of `bind:this` can often be replaced with an easier to read `action` or even better an `attachment`. Consider using the latter if possible."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/expansion/Geometry.svelte": {
+  "sig": "d808a4192a9744baa79eaa265f72c561bb3812c4bd22fd4c4d2ee76a533d2439",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"spatial\", \"failed\" on the `section` element, e.g. `class={['meshStage', { spatial, failed }]}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"visible\" on the `button` element, e.g. `class={['spot', { visible: !spatial&&parts.length>0&&!failed }]}`.",
+    "The usage of `bind:this` can often be replaced with an easier to read `action` or even better an `attachment`. Consider using the latter if possible."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/expansion/Document.svelte": {
+  "sig": "d2f8ada6da967244729f91537a5cf1eaad6039e613f94180c23a177d65941b40",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"opened\" on the `section` element, e.g. `class={['short', { opened }]}`.",
+    "The usage of `bind:this` can often be replaced with an easier to read `action` or even better an `attachment`. Consider using the latter if possible."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/expansion/Athlete.svelte": {
+  "sig": "82fdeb83cc3bd31da33592e36c9fdfeb9030ed9f4008a012ee60d5c84f89427f",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"right\", \"framed\" on the `section` element, e.g. `class={['athlete', { right: s.style%2!==0, framed: s.style%3===1 }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/expansion/Portal.svelte": {
+  "sig": "572c50b1e3363101e39077a60a7d64c67a828d0077e98beec191796a8dc53447",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"glass\" on the `div` element, e.g. `class={['tiles', { glass: s.style===8 }]}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"prev\" on the `button` element, e.g. `class={['satellite', { prev: d<0 }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/expansion/Shopfront.svelte": {
+  "sig": "7ec8bfe0d185f09074b79e16034f7cdb6f2b8bff681bb5750a42094daf3e3e31",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"compact\" on the `h1` element, e.g. `class={{ compact: step!==0 }}`.",
+    "Found a mutable instance of the built-in Date class. Use SvelteDate instead. at line 35, column 13"
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "src/lib/After.svelte": {
+  "sig": "7f016a5c1d25b9eb6528dfb8c70671e6901665bd56bccdc2c8a1f35cab811458",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "src/folio/Index.svelte": {
+  "sig": "f043baa4f31b67731c1bf7c2d82d23c33be37f92f3ee99f2583adc483b606aa8",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "src/folio/Site.svelte": {
+  "sig": "0dcf823c8c45d2fc0b6f898efa8842febaf044063f1ebbd391556c151e08a1f2",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "The usage of `bind:this` can often be replaced with an easier to read `action` or even better an `attachment`. Consider using the latter if possible.",
+    "The usage of `bind:this` can often be replaced with an easier to read `action` or even better an `attachment`. Consider using the latter if possible.",
+    "The usage of `bind:this` can often be replaced with an easier to read `action` or even better an `attachment`. Consider using the latter if possible.",
+    "The usage of `bind:this` can often be replaced with an easier to read `action` or even better an `attachment`. Consider using the latter if possible.",
+    "The usage of `bind:this` can often be replaced with an easier to read `action` or even better an `attachment`. Consider using the latter if possible.",
+    "Found a mutable instance of the built-in Set class. Use SvelteSet instead. at line 67, column 17"
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ }
+}

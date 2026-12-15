@@ -1,0 +1,12 @@
+{
+  "id": "SFT-06-N012",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "visual_world": "swiss_editorial_print",
+  "teacher_model": "gemini-neon",
+  "brand": "Kurve Foundry",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build a Swiss editorial type-design specimen for Kurve Foundry featuring a Typographic Bezier Handle Morph. Use GSAP MorphSVGPlugin to interpolate a master lowercase glyph contour and its cubic Bezier tangent handles across Hairline Condensed, Text Regular, and Heavy Display masters, DrawSVGPlugin for ascender/x-height/baseline metric lines, and MotionPathPlugin to trace a vermilion bezier pen node continuously around the glyph outline. Enforce Svelte 5.61.0 runes + {@attach}, Vanilla OKLCH CSS, zero CLS across 390x844, 768x1024, and 1440x900, >=44px tap targets, hover-capable pointer guards, settled prefers-reduced-motion support, and deterministic RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Zurich type foundry variable-font master proof sheet printed on warm newsprint in carbon ink and vermilion, exposing on-curve anchor nodes, off-curve cubic Bezier tangent handles, and vertical font metrics. (b) Kinematics & Math: GSAP MorphSVGPlugin interpolates the outer glyph contour, inner counter aperture, and tangent-handle struts between Hairline (200), Regular (500), and Heavy (900) masters; MotionPathPlugin continuously sweeps a vermilion node indicator around the glyph perimeter for live ambient motion. (c) Responsive 390->768->1440 + reduced-motion: Fixed 60px topbar with layout containment, responsive 1-to-2 column split at 1024px, fixed 720/540 aspect-ratio SVG stage preventing CLS, and instant settled SVG attributes under prefers-reduced-motion. (d) Deterministic Teardown: {@attach} cleanup removes event listeners, reverts gsap.context(), clears gsap.globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker immediately and via queueMicrotask."
+}

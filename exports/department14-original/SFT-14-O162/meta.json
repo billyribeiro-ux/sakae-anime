@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O162",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "swiss_editorial_print",
+  "brand": "Raster Lab",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo"
+  ],
+  "repair_archetype": "strict_types",
+  "broken_snippet_summary": "TS2322: Type 'number' is not assignable to type 'string'.",
+  "prompt": "User — Repair Raster Lab’s Measure instrument. A bank of moving equalizer vanes should respond to gain changes. Start at 9 dB, adjust by 1, and provide a reset that disables at the initial value.\nAssistant — Can you isolate the fault from the drawing code?\nUser — This is the smallest case I have.\ntype Plate = { id: number; title: string };\nconst tone: Plate[] = [{ id: 0, title: \"A\" }, { id: 1, title: \"B\" }];\nconst selected: string = tone[0].id;\nTS2322: Type 'number' is not assignable to type 'string'.\nSupply a local Plate contract and key the controls by numeric id. No unsafe casts. Flip the artwork with a local control. Distinguish observed evidence from unrun checks. Use Svelte 5.60.2 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "think": "IDs are numeric. Keep the selection numeric through the click and comparison.\nEach bar combines two sine bands and a gain multiplier. Gain starts at 9 dB and drives a bank of moving equalizer vanes. A 3.5s cubic-bezier(.4,0,.6,1) cycle eases at each end.\nA flexible plot separates controls at 390×844. Align the title and view actions at 768×1024 and cap the plot width at 1440×900. Reduced motion holds the signal still. The diagnostic concerns the fragment only.\nUnmount removes the CSS animation and native listeners with their elements."
+}

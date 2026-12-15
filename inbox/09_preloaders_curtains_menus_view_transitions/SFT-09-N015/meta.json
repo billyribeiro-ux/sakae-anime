@@ -1,0 +1,12 @@
+{
+  "id": "SFT-09-N015",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "gemini-neon",
+  "brand": "Argento Lab",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap", "ogl"],
+  "prompt": "Build a liquid-metal optical lab showcase for Argento Lab featuring an OGL smooth-min SDF liquid-mercury melt curtain transition (transition.mercury-melt) where coalescing chrome droplets pour down the viewport with Fresnel iridescence. Use Svelte 5.61.0 runes + {@attach}, single-RAF gsap.ticker sync, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, static fallback, and full WebGL + RAF teardown.",
+  "think": "(a) Physical/Visual Metaphor: A Turin liquid-metal optics lab where switching alloys pours a coalescing curtain of gallium-mercury droplets down the viewport. (b) Kinematics & Math: One gsap.ticker loop drives a ResizeObserver-sized OGL 2D SDF shader combining six smin liquid drops with an overhead pool while GSAP timelines sweep uPour from 0.28 to 1.05 and back. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the header and mercury vessel with 44px controls; desktop frames a 100dvh 2-column spread; prefers-reduced-motion hides WebGL for instant cuts. (d) Deterministic Teardown: {@attach} cleanup disconnects ResizeObserver, removes gsap.ticker, disposes OGL program and geometry, invokes WEBGL_lose_context, reverts GSAP context, clears globalTimeline, and sleeps gsap.ticker."
+}

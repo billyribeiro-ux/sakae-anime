@@ -1,0 +1,19 @@
+{
+  "id": "SFT-14-N074",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "visual_world": "aerospace_telemetry_hud",
+  "teacher_model": "gemini-neon",
+  "brand": "Sonde System",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans",
+    "@fontsource-variable/jetbrains-mono",
+    "gsap"
+  ],
+  "repair_archetype": "mobile_390_overflow_and_cls",
+  "broken_snippet_summary": "Fixed 1080px grid width, 28px filter buttons, and unguarded hover shifts in Sonde System failed 390×844 horizontalOverflowPx=0 and smallTapTargets checks.",
+  "prompt": "User — Sonde System (aerospace_telemetry_hud) failed Playwright mobile verification:\n```css\n.grid { width: 1080px; }\n.tab { height: 28px; }\n.tab:hover { transform: translateY(-4px); }\n```\nAssistant — Paste the exact verifier gates.\nUser — `390x844 horizontalOverflowPx=690 (> 0)`, `mobile tap targets < 44x44px`, and `CLS=0.11`. Repair Sonde System mobile-first from 390×844 → 768×1024 → 1440×900 with `0px` overflow, `CLS <= 0.05`, `>= 44×44px` tap targets, `@media (hover: hover) and (pointer: fine)`, scoped OKLCH CSS, `{@attach}` GSAP motion, and Svelte 5.61.0 + Vite+ (`vp 1.10.0`).",
+  "think": "This aerospace telemetry hud (stage-leading) repair treats Sonde System as a caliper-scored architectural elevation sheet, letting Rethink Sans lettering breathe across dark low-glare OKLCH planes.\n(a) Exact root causes: In Sonde System, hard-coded pixel widths, unguarded horizontal grids, and unreserved hero geometry cause horizontal bleed at 390px and layout shift during font load.\n(b) Idiomatic Svelte 5.61.0 / Vite+ 1.10.0 / OKLCH repair: Rebuilt mobile-first with `minmax(0, 1fr)` grids, `overflow-x: clip`, `100dvh`, reserved header geometry, `>= 44×44px` tap targets, and pointer-guarded hover rules, styled in scoped OKLCH tokens for Vite+ (`vp 1.10.0`) and `pnpm`.\n(c) Responsive 390->768->1440 + reduced-motion + honesty boundaries: Built as a full-bleed mobile viewport at 390×844 scaling smoothly across 768×1024 tablet and 1440×900 desktop with 0px horizontal overflow, CLS <= 0.05, >= 44×44px tap targets, `@media (hover: hover) and (pointer: fine)` guards, and `prefers-reduced-motion: reduce` settling cleanly. Honesty boundary: fixtures shown are local offline data; no external storage, network service, or uninspected repository route is claimed verified.\n(d) Deterministic Teardown: Unmounting triggers `{@attach}` cleanup via `mm.revert()`, `ctx.revert()`, and `gsap.ticker.sleep()`, guaranteeing 0 lingering animation callbacks."
+}

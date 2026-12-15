@@ -1,0 +1,17 @@
+{
+  "id": "SFT-10-O1225",
+  "department": "10_enterprise_admin_ui_ux_workflows",
+  "title": "Lift Crew",
+  "brand": "Lift Crew Transit Co",
+  "collection": "dispatchui",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "architectural_concrete_brass",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/rethink-sans"
+  ],
+  "prompt": "Build Lift Crew for the dispatchui collection. Delay by five-minute increments in crane service. Select a local job and reset. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Lift Crew takes the form of a crane service exhibit. Keep four indexed records reactive and change only the selected entries. Preserve the initial array for full rollback. Enter via scaleY(.57) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.67fr minmax(318px,1fr) columns at 1440×900."
+}

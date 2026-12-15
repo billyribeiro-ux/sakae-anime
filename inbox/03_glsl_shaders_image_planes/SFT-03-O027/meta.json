@@ -1,0 +1,16 @@
+{
+  "id": "SFT-03-O027",
+  "department": "03_glsl_shaders_image_planes",
+  "tier": "T3",
+  "visual_world": "japanese_wabi_sabi",
+  "teacher_model": "openai",
+  "brand": "Ota Washi Mill",
+  "requires_webgl": true,
+  "libraries": [
+    "svelte",
+    "three",
+    "gsap"
+  ],
+  "prompt": "Build Washed Grain, the fibre inspection for Ota Washi Mill. A thin lens stretches the fibre silhouettes in the weak part of handmade paper. Use a liquid displacement field across a DOM-registered procedural print over fibres in a hand-laid sheet as the visual centerpiece. Make fibre swell adjustable with a keyboard-operable slider and include a separate hold/run control. Use 390×844 mobile-first, 768×1024 tablet and 1440×900 desktop checks, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px controls, 100dvh framing, clamp() typography and @media (hover: hover) and (pointer: fine) guards. Use one Three.js canvas, one GSAP ticker, scoped OKLCH CSS, procedural assets, DPR ≤ 2, a calm reduced-motion frame, accessible poster fallback, restoration and deterministic teardown.",
+  "think": "Optics: A thin lens stretches the fibre silhouettes in the weak part of handmade paper. Math: use a liquid displacement field across a DOM-registered procedural print over fibres in a hand-laid sheet. Use a vertical inscription layout at 768×1024 and 1440×900 after stacking at 390×844. Tween fibre swell with power3.out and retain a fixed optical state for reduced motion. Back the canvas with an accessible poster for context loss. Dispose the plane, shader and renderer, release the context, remove the GSAP ticker and tweens and disconnect both observers and all event listeners."
+}

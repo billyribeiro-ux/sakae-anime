@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O515",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Ice Nine",
+  "collection": "posters",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Ice Nine Bureau",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Compose a kinetic two-word festival identity for Ice Nine, cold sound festival at North Basin on 25 Feb. Illustrate ice crystals growing on a blue sheet. Give visitors a keyboard-accessible running order. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "The print treats ice crystals growing on a blue sheet as movable type. Offset alternate ease-in-out cycles across the marks and letters, leaving the endpoints legible. Recompose the 390×844 stack as a 1440×900 broadside with independently sized SVG type. Keep the venue and programme outside the animated area."
+}

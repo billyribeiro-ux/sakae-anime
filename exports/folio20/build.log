@@ -1,0 +1,91 @@
+note: You are running `vp build` as a Vite+ built-in command. If you meant to run the build npm script, use `vpr build` instead.
+transforming...
+2:55:09 PM [vite-plugin-svelte] src/routes/+page.svelte:9:115 `info` is updated, but is not declared with `$state(...)`. Changing its value will not correctly trigger updates
+https://svelte.dev/e/non_reactive_update
+ 7: const labels:Record<string,string>={press:'Print studio',depth:'Spatial works',lab:'Light & sound',workflow:'Interfaces'}
+ 8: let records=$state.raw<Entry[]>([]),status=$state(''),favorite=$state<string[]>([]),ready=$state(false)
+ 9: let score=$state.raw<any>(null),paused=$state(false),progress=$state(0),reduced=$state(false),hidden=$state(false),info:HTMLDialogElement
+                                                                                                                                             ^
+10: let group=$state(''),query=$state(''),collection=$state(''),shelf=$state(false),chunk=$state(0)
+11: const id=$derived(page.url.searchParams.get('scene')||''), proof=$derived(page.url.searchParams.has('proof'))
+✓ 867 modules transformed.
+rendering chunks...
+computing gzip size...
+.svelte-kit/output/server/.vite/manifest.json                           5.24 kB │ gzip:  0.78 kB
+.svelte-kit/output/server/_app/immutable/assets/_layout.BDhHXHsH.css    0.53 kB │ gzip:  0.31 kB
+.svelte-kit/output/server/_app/immutable/assets/Scene.DJW7AG-J.css      3.17 kB │ gzip:  1.10 kB
+.svelte-kit/output/server/_app/immutable/assets/_page.rY3BFdD2.css      4.64 kB │ gzip:  1.48 kB
+.svelte-kit/output/server/_app/immutable/assets/Scene.CiMz5F_W.css      8.38 kB │ gzip:  2.41 kB
+.svelte-kit/output/server/entries/pages/_layout.ts.js                   0.13 kB │ gzip:  0.12 kB │ map:   0.22 kB
+.svelte-kit/output/server/env.js                                        0.29 kB │ gzip:  0.18 kB │ map:   0.57 kB
+.svelte-kit/output/server/entries/fallbacks/error.svelte.js             0.59 kB │ gzip:  0.37 kB │ map:   0.62 kB
+.svelte-kit/output/server/entries/pages/_layout.svelte.js               0.65 kB │ gzip:  0.38 kB │ map:   1.38 kB
+.svelte-kit/output/server/chunks/navigation.js                          0.77 kB │ gzip:  0.38 kB │ map:   1.36 kB
+.svelte-kit/output/server/chunks/state.js                               1.20 kB │ gzip:  0.52 kB │ map:   3.94 kB
+.svelte-kit/output/server/chunks/Scene.js                               2.11 kB │ gzip:  1.00 kB │ map:  26.15 kB
+.svelte-kit/output/server/index.js                                      2.41 kB │ gzip:  1.00 kB │ map:   3.49 kB
+.svelte-kit/output/server/entries/pages/_page.svelte.js                 7.17 kB │ gzip:  2.30 kB │ map:  14.90 kB
+.svelte-kit/output/server/chunks/functions.js                          21.36 kB │ gzip:  4.17 kB │ map:  35.50 kB
+.svelte-kit/output/server/chunks/uneval.js                             22.43 kB │ gzip:  6.68 kB │ map:  45.42 kB
+.svelte-kit/output/server/remote-entry.js                              55.97 kB │ gzip: 12.12 kB │ map:  92.66 kB
+.svelte-kit/output/server/chunks/internal.js                          113.05 kB │ gzip: 29.86 kB │ map: 251.22 kB
+.svelte-kit/output/server/chunks/instance.js                          133.17 kB │ gzip: 35.57 kB │ map: 263.53 kB
+.svelte-kit/output/server/chunks/Scene2.js                            139.20 kB │ gzip: 35.16 kB │ map: 346.40 kB
+.svelte-kit/output/server/chunks/server.js                            168.17 kB │ gzip: 45.37 kB │ map: 490.66 kB
+
+✓ built in 918ms
+Analysing routes
+Building app
+transforming...
+2:55:10 PM [vite-plugin-svelte] src/routes/+page.svelte:9:115 `info` is updated, but is not declared with `$state(...)`. Changing its value will not correctly trigger updates
+https://svelte.dev/e/non_reactive_update
+ 7: const labels:Record<string,string>={press:'Print studio',depth:'Spatial works',lab:'Light & sound',workflow:'Interfaces'}
+ 8: let records=$state.raw<Entry[]>([]),status=$state(''),favorite=$state<string[]>([]),ready=$state(false)
+ 9: let score=$state.raw<any>(null),paused=$state(false),progress=$state(0),reduced=$state(false),hidden=$state(false),info:HTMLDialogElement
+                                                                                                                                             ^
+10: let group=$state(''),query=$state(''),collection=$state(''),shelf=$state(false),chunk=$state(0)
+11: const id=$derived(page.url.searchParams.get('scene')||''), proof=$derived(page.url.searchParams.has('proof'))
+✓ 1043 modules transformed.
+rendering chunks...
+computing gzip size...
+.svelte-kit/output/client/_app/version.json                             0.02 kB │ gzip:   0.04 kB
+.svelte-kit/output/client/.vite/manifest.json                           5.98 kB │ gzip:   0.87 kB
+.svelte-kit/output/client/_app/immutable/assets/0.BDhHXHsH.css          0.53 kB │ gzip:   0.31 kB
+.svelte-kit/output/client/_app/immutable/assets/Scene.DJW7AG-J.css      3.17 kB │ gzip:   1.10 kB
+.svelte-kit/output/client/_app/immutable/assets/2.rY3BFdD2.css          4.64 kB │ gzip:   1.48 kB
+.svelte-kit/output/client/_app/immutable/assets/Scene.CiMz5F_W.css      8.38 kB │ gzip:   2.41 kB
+.svelte-kit/output/client/_app/immutable/chunks/CA_iLa8q.js             0.02 kB │ gzip:   0.04 kB
+.svelte-kit/output/client/_app/immutable/chunks/DoRK4ppW.js             0.05 kB │ gzip:   0.06 kB
+.svelte-kit/output/client/_app/immutable/entry/payload.DSmR2FwN.js      0.06 kB │ gzip:   0.07 kB
+.svelte-kit/output/client/_app/immutable/nodes/1.Bhi-T8a5.js            0.32 kB │ gzip:   0.24 kB
+.svelte-kit/output/client/_app/immutable/nodes/0.BtY8vOQl.js            0.51 kB │ gzip:   0.34 kB
+.svelte-kit/output/client/_app/immutable/entry/start.DTj7pwuQ.js        0.52 kB │ gzip:   0.31 kB
+.svelte-kit/output/client/_app/immutable/chunks/BLXQ4ufn.js             0.77 kB │ gzip:   0.44 kB
+.svelte-kit/output/client/_app/immutable/entry/app.BQImxWAu.js          1.20 kB │ gzip:   0.59 kB
+.svelte-kit/output/client/_app/immutable/chunks/Beqi9dRN.js             1.32 kB │ gzip:   0.65 kB
+.svelte-kit/output/client/_app/immutable/chunks/DUTjbZNf.js             1.73 kB │ gzip:   0.88 kB
+.svelte-kit/output/client/_app/immutable/nodes/2.CoJGPSbE.js           10.90 kB │ gzip:   4.50 kB
+.svelte-kit/output/client/_app/immutable/chunks/B7ybx-5S.js            38.76 kB │ gzip:  14.39 kB
+.svelte-kit/output/client/_app/immutable/chunks/DiwwPITw.js            63.59 kB │ gzip:  24.57 kB
+.svelte-kit/output/client/_app/immutable/chunks/DTk1jl4y.js           480.30 kB │ gzip: 150.86 kB
+.svelte-kit/output/client/_app/immutable/chunks/sogNVIPy.js         1,008.74 kB │ gzip: 275.08 kB
+
+✓ built in 3.65s
+[PLUGIN_TIMINGS] JavaScript callbacks ran for 3.5s of the 3.6s build (97%).
+
+  total  %build  calls   avg   max  callback
+   2.7s     75%      1  2.7s  2.7s  plugin vite:prepare-out-dir · renderStart
+      -       -   4295     -     -  plugin vite-plugin-sveltekit-guard · resolveId
+
+A "-" means calls of that hook overlapped, so their times include other work.
+To see how much CPU time that hook uses, run the build with `node --cpu-prof`.
+
+Learn more at https://rolldown.rs/reference/InputOptions.checks#bundlertimings
+
+Prerendering
+
+Run npm run preview to preview your production build locally.
+
+> Using @sveltejs/adapter-static
+Wrote site to "build"
+✔ done

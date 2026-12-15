@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O343",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "brand": "Amber Museum",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader"
+  ],
+  "repair_archetype": "missing_asset_honesty",
+  "prompt": "User — “Vesselwork” broke in our time base at Amber Museum. Here is the isolated case.\n<img src=\"/beat-vesselwork.png\" alt=\"Vesselwork\">\nAssistant — Is that asset present in the harness static folder?\nUser — ENOENT — static/beat-vesselwork.png is missing from the harness\nShow an offline drawing and explicitly identify the missing file beat-vesselwork.png. Compose a carved sandstone relief in raking light. Let me jog phase forward or backward one eighth of a cycle with wraparound. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "ENOENT — static/beat-vesselwork.png is missing from the harness",
+  "think": "The request names an absent local asset. Display the filename and draw an offline interpretation. Original pixels cannot be recovered here.\nVesselwork pairs a carved sandstone relief in raking light with scoped OKLCH colors. Cut each nested rounded rectangle slightly deeper along an offset diagonal.\n390×844 leads with the print, 768×1024 opens the margins and 1440×900 uses a left panel. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

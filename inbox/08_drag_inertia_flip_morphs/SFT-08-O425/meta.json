@@ -1,0 +1,18 @@
+{
+  "id": "SFT-08-O425",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Leaves",
+  "brand": "Willow Days",
+  "collection": "transitions",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces",
+    "gsap"
+  ],
+  "prompt": "Design “Leaves” for Willow Days. Arrange pressed botanical studies with six plates. Let a visitor move any plate to the front and expand its share of the display, then restore the original sequence. Use GSAP Flip. Use Svelte 5.61.0 in SvelteKit 3.5.2, vp and pnpm with scoped OKLCH CSS. Build mobile-first from 390×844 to 768×1024 to 1440×900, 0px horizontal overflow, CLS ≤ 0.05, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh, clamp() type and prefers-reduced-motion: reduce. Keep everything local.",
+  "think": "Treat Leaves as a physical index of shuffling plates. Compare boxes around a single rendering tick with a 0.92 second power2.out interpolation. At 390×844 keep controls in reach, give the composition breathing room at 768×1024 and use the full 1440×900 frame. Respect reduced motion. Restore the scoped GSAP context and sleep an empty ticker on detach."
+}

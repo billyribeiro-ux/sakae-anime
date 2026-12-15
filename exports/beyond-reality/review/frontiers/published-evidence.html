@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Catalog balance · New Frontiers</title>
+<style>
+@font-face{font-family:Sakae;src:url(../beyond.woff2);font-weight:100 900}
+@font-face{font-family:Books;src:url(../fair-i.woff2)}
+*{box-sizing:border-box}
+html{background:#f5f4ef;color:#14141a;font:500 16px/1.43 Sakae,system-ui;--hot:#af350e;--rule:#c9c8c0;scroll-padding-top:1rem}
+body{margin:0 auto;padding:0 4vw 8rem;max-width:1720px;min-height:100dvh}
+header,nav,section,.row,.actions,footer,.title{display:flex;align-items:center;justify-content:space-between;flex-wrap:wrap;gap:.5rem 1.4rem}
+header{padding:.7rem 0;border-bottom:1px solid var(--rule)}
+header strong{font-size:1.35rem;letter-spacing:-.055em;display:flex;gap:.66rem;align-items:center}
+header strong:before{content:"";width:34px;height:29px;border-radius:50%;background:repeating-linear-gradient(110deg,#ee5725 0 4px,transparent 4px 6.5px)}
+a,button,select,input{min-height:46px;min-width:0;color:inherit;font:inherit;cursor:pointer}
+a{text-decoration:none;display:inline-flex;align-items:center;gap:.45rem}
+h1,h2{margin:0;font-weight:590;letter-spacing:-.065em;line-height:1.04}
+h1{font-size:clamp(3.6rem,8.5vw,10rem)}
+h2{font-size:clamp(2.45rem,5vw,5.4rem)}
+i{font:1.08em Books,serif;letter-spacing:-.034em}
+h3{margin:0 0 .31em;letter-spacing:-.04em;font-size:clamp(1.3rem,2vw,2.35rem)}
+.title{align-items:end;margin:3.8vw 0 2.4rem}
+.title p{max-width:33ch;padding-bottom:.3em}
+p{margin:0;max-width:65ch;text-wrap:pretty}
+.kicker,small,.summary span{font:500 .77rem/1.25 ui-monospace,monospace;letter-spacing:.064em;text-transform:uppercase}
+.kicker{display:flex;align-items:center;gap:.7rem;color:var(--hot);margin-bottom:.5rem}
+.kicker:before{content:"";width:2rem;height:1px;background:currentColor}
+section{border-top:1px solid var(--rule);padding-top:2.2rem;margin:4.7rem 0 1.2rem}
+.actions{gap:3px;font-size:.96rem;border-radius:.58rem;background:#e6e5df;padding:4px}
+button,select,input{border-radius:.44rem;border:0;background:transparent;padding:0 1.2rem}
+input{cursor:text}
+select,input{border:1px solid var(--rule);background:#fff}
+button[aria-pressed=true]{background:#1b1b22;color:white}
+#deck{margin:1rem 0;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:8px}
+#deck a{background:#1c1b23;color:#fff;border-radius:8px;padding:1.2rem;display:grid;gap:1.4rem}
+#deck a:first-child{background:#ff6732;color:#1b1717}
+#deck b{font-size:clamp(2rem,4.3vw,5rem);line-height:1;letter-spacing:-.07em;font-weight:610}
+#matrix{margin:1.2rem 0 1rem;font-variant-numeric:tabular-nums;display:grid;gap:4px}
+#matrix>div{display:grid;grid-template-columns:minmax(195px,1.5fr) repeat(10,minmax(0,1fr)) minmax(54px,.8fr);gap:4px}
+#matrix a,#matrix b{display:grid;place-items:center;border-radius:4px;min-height:46px;font-size:1rem;line-height:1.13}
+#matrix a:first-child,#matrix b:first-child{display:flex;justify-content:start;text-align:left;letter-spacing:-.026em;gap:.5rem}
+#matrix .cell{background:var(--tone);font-weight:630}
+#matrix .axis{font-size:.75rem;font-weight:580;text-align:center;overflow-wrap:anywhere}
+#matrix .total{border-top:1px solid var(--rule)}
+#matrix .sum{font-weight:670}
+#matrix .zero{opacity:.43}
+#mobiledep{display:none}
+.hint{font-size:.94rem;color:#4b4a53;margin:.72rem 0}
+#techlist{font-variant-numeric:tabular-nums}
+#techlist .entry,#techlist .legend{display:grid;grid-template-columns:minmax(15rem,1.3fr) minmax(8rem,2fr) repeat(3,minmax(5rem,.6fr));align-items:center;border-bottom:1px solid var(--rule);gap:.62rem;min-height:49px}
+#techlist .legend{font:13px monospace;text-transform:uppercase;position:sticky;top:0;background:#f5f4ef}
+.entry a:first-child{letter-spacing:-.026em;font-weight:600;overflow-wrap:anywhere}
+.entry a:not(:first-child),.entry>span:not(.bar),.legend span:not(:first-child){justify-content:end;text-align:right}
+.entry a:nth-child(4){color:var(--hot)}
+.bar{display:flex;height:12px;background:#e6e4dd}
+.bar span:first-child{background:#302e39}
+.bar span:last-child{background:#fd652e}
+.proof{display:grid;grid-template-columns:1fr 1fr;gap:2rem 6vw}
+.proof>div{border-top:1px solid var(--rule);padding-top:1rem}
+.proof a,footer a{text-decoration:underline;text-underline-offset:.25em}
+.proof nav{justify-content:start;gap:0 1rem}
+footer{border-top:1px solid var(--rule);margin-top:3rem;padding-top:1.4rem}
+:focus-visible{outline:3px solid #1261bd;outline-offset:2px}
+@media(hover:hover) and (pointer:fine){
+a:hover{color:var(--hot)}
+#matrix a:hover,#deck a:hover{color:white;background:#a93610}
+button:hover{box-shadow:0 0 0 1px #555}
+}
+@media(max-width:1120px){
+#matrix>div{grid-template-columns:168px repeat(10,minmax(0,1fr)) 45px}
+#matrix a:first-child{font-size:.89rem}
+#matrix .axis{font-size:.68rem}
+}
+@media(max-width:950px){
+#matrix>div{display:none}
+#matrix>div.active{display:grid;grid-template-columns:1fr}
+#matrix>div.active a,#matrix>div.active b{display:flex;justify-content:space-between;padding:0 .9rem}
+#matrix>div.active .cell:before{content:attr(data-world);text-align:left;font-weight:510}
+#mobiledep{display:block;width:100%;margin-top:1rem}
+#techlist .entry,#techlist .legend{grid-template-columns:minmax(0,1fr) repeat(3,minmax(3.6rem,.37fr));gap:.32rem}
+.bar,.legend span:nth-child(2){display:none}
+}
+@media(max-width:660px){
+header{gap:0}header strong{font-size:1.13rem}header nav{width:100%;font-size:.86rem;gap:.8rem}
+.title{margin:1.7rem 0 1.4rem;gap:1.1rem}
+h1{font-size:clamp(2.5rem,11.4vw,4.4rem)}
+#deck,.proof{grid-template-columns:1fr 1fr;gap:6px}
+.proof{grid-template-columns:1fr;gap:1.5rem}
+#deck a{padding:.87rem;gap:.92rem}
+#deck b{font-size:2.22rem}
+#deck small{font-size:.7rem;letter-spacing:0}
+section{margin:2.8rem 0 .91rem;padding-top:1.55rem;gap:1rem}
+input,.actions,#techdept{width:100%}
+button{flex:1;padding:0 .33rem}
+#techlist,.hint{font-size:.88rem}
+#techlist .legend{font-size:.68rem}
+.entry a:first-child{padding:.42em 0}
+}
+</style></head>
+<body>
+<header><strong>Sakae Anime</strong><nav><a href="/">All 4,800</a><a href="/?volume=14">Latest 1,600</a><a href="#techniques">Techniques ↓</a></nav></header>
+<div class="title"><div><div class="kicker">X — XIII　 /　 New Frontiers</div><h1>Catalog <i>balance</i></h1></div><p>Each of the 12 populated departments now has 40 scenes in each of the 10 visual worlds.</p></div>
+<div id="deck"><a href="/?volume=14"><b>1,600</b><small>New scenes ↗</small></a><a href="collections.html"><b>64</b><small>New collections ↗</small></a><a href="/?volume=15"><b>3,200</b><small>Original scenes ↗</small></a><a href="/"><b>4,800</b><small>Full library ↗</small></a></div>
+<section><h2>Scene <i>counts</i></h2><div class="actions" aria-label="Catalog phase">
+<button data-phase="before">Original</button><button data-phase="new">Added</button><button data-phase="after" aria-pressed="true">Final</button></div></section>
+<p>Choose a count to open those scenes. The grid uses the department and visual world assigned to each scene.</p>
+<select id="mobiledep" aria-label="Select department"></select>
+<div id="matrix"></div>
+<p class="hint">The 12 departments are the ones with playable scenes in the original gallery. Departments 12 and 13 are separate training formats for visual critique pairs and application shells.</p>
+<section id="techniques"><h2>Technique <i>index</i></h2><select id="techdept" aria-label="Techniques by department"><option value="">All departments</option></select><input type="search" placeholder="Find a technique" aria-label="Search techniques"></section>
+<p>Each count represents files matching a source pattern. The bars show the share from the original library in black and the new share in orange. Choose a department to see its rarest additions first. A scene can use multiple techniques.</p>
+<div id="techlist"></div>
+<section><h2>Build <i>evidence</i></h2></section>
+<div class="proof">
+<div><h3>Source audit</h3><p>Each ID and source tree was checked against its recorded verification hash. New IDs follow a plan that fills the gap in each department and world. The original 3,200 scenes keep their existing verification records.</p><nav><a href="plan.json">Allocation</a><a href="legacy.json">Original hashes</a><a href="coverage.json">Patterns and counts</a><a href="balance.json">Matrix</a></nav></div>
+<div><h3>Browser checks</h3><p id="browser"></p><nav><a href="verification.json">Verification</a><a href="product.json">Workflows</a><a href="typography.json">Typography</a><a href="spatial.json">3D scenes</a><a href="studio.json">Studio controls</a></nav></div>
+<div><h3>Motion and playback</h3><p id="movement"></p><nav><a href="trajectories.json">Phone filmstrips</a><a href="motion.json">Desktop changes</a><a href="scroll-proof.json">Grid Noise scroll test</a><a href="scroll-0.png">Start</a><a href="scroll-900.png">Middle</a><a href="scroll-1800.png">End</a><a href="preview.html">Contact sheets</a><a href="preview.html?format=motion">Browse filmstrips</a></nav></div>
+<div><h3>Live gallery</h3><p>Chromium opened all 4,800 scenes on the local server with reduced motion enabled. Each mounted a nonempty component. We checked 491 filter results against expected counts and compared the served thumbnails and compiled chunks with local files.</p><nav><a href="mounted.json">Scene playback</a><a href="filter-results.json">Filter counts</a></nav></div>
+<div><h3>Frame timing</h3><p>One scene from every new collection was sampled over 40 animation intervals in desktop Chromium. The timing log shows the renderer, browser version, frame intervals and heap readings. Short samples on one computer cannot predict performance on other devices.</p><nav><a href="live-performance.json">64 timing samples</a></nav></div>
+<div><h3>Visual similarity</h3><p id="similar"></p><nav><a href="similarity.json">Similarity data</a><a href="collections.html">Explore 64 collections</a></nav></div>
+</div>
+<footer><a href="/">Back to the library ↗</a><a href="../evidence.html">Volume IX evidence ↗</a></footer>
+<script>
+
+const $=s=>document.querySelector(s)
+const a=(text,url,cl='')=>{
+ const e=document.createElement(url?'a':'b')
+ if(url)e.href=url
+ e.textContent=text
+ e.className=cl
+ return e
+}
+const fmt=n=>n.toLocaleString('en-US')
+async function boot(){
+ const {table,worlds,methods,checks,by_department}=await fetch('balance.json').then(r=>r.json())
+ const heads=['35mm noir','Swiss print','Alabaster','Brutalism','Chrome','Concrete','Wabi sabi','Botanical','Aerospace','Iridescent']
+ const select=$('#mobiledep')
+ for(const d of table)select.add(new Option(d.id+'　'+d.name,d.id))
+ select.value='03'
+ let phase='after'
+ const sum=arr=>arr.reduce((x,y)=>x+y,0)
+ function matrix(){
+   const m=$('#matrix'),scope={before:15,after:0,new:14}[phase]
+   m.replaceChildren()
+   for(const e of document.querySelectorAll('[data-phase]'))e.setAttribute('aria-pressed',String(e.dataset.phase===phase))
+   const head=document.createElement('div')
+   head.append(a('Department',null,'axis'))
+   m.append(head)
+   heads.forEach((h,i)=>head.append(a(h,'/?volume='+scope+'&style='+(i+1),'axis')))
+   head.append(a('Total',null,'axis'))
+   const total=Array(10).fill(0)
+   for(const row of table){
+      const el=document.createElement('div'),base='/?volume='+scope+'&dept='+row.id
+      if(select.value===row.id)el.className='active'
+      const n=row.f.map((v,i)=>phase==='after'?v:phase==='new'?v-row.b[i]:row.b[i])
+      el.append(a(row.id+'　'+row.name,sum(n)?base:null))
+      n.forEach((v,i)=>{
+         const cell=a(v,v?base+'&style='+(i+1):null,'cell'+(v?'':' zero'))
+         cell.dataset.world=worlds[i]
+         cell.title=row.name+' / '+worlds[i]+' · '+v
+         cell.setAttribute('aria-label',cell.title)
+         cell.style.setProperty('--tone',phase==='after'?'#d3e3cc':'color-mix(in srgb,'+(phase==='new'?'#ff7849':'#7c9fde')+' '+Math.round(v*(phase==='new'?3.5:2.1))+'%,#f5f4ef)')
+         el.append(cell)
+         total[i]+=v
+      })
+      el.append(a(sum(n),sum(n)?base:null,'sum'))
+      m.append(el)
+   }
+   const footer=document.createElement('div')
+   footer.className='total'
+   footer.append(a('All departments',null))
+   total.forEach((v,i)=>footer.append(a(v,'/?volume='+scope+'&style='+(i+1),'sum')))
+   footer.append(a(fmt(sum(total)),'/?volume='+scope,'sum'))
+   m.append(footer)
+ }
+ select.onchange=matrix
+ for(const e of document.querySelectorAll('[data-phase]'))e.onclick=()=>{phase=e.dataset.phase;matrix()}
+ matrix()
+ const department=$('#techdept')
+ for(const d of table)department.add(new Option(d.id+' · '+d.name,d.id))
+ department.onchange=techniques
+ function techniques(){
+    const list=$('#techlist')
+    list.innerHTML='<div class="legend"><span>Technique</span><span></span><span>Original</span><span>Added</span><span>Final</span></div>'
+    for(const [name,b,n,f] of (by_department[department.value]??methods)){
+       if(!name.toLowerCase().includes($('input').value.trim().toLowerCase()))continue
+       const line=document.createElement('div')
+       line.className='entry'
+       const path='/?tech='+encodeURIComponent(name)+(department.value?'&dept='+department.value:'')
+       const bar=document.createElement('div')
+       bar.className='bar'
+       for(const count of [b,n]){
+          const part=document.createElement('span')
+          part.style.width=count*100/f+'%'
+          bar.append(part)
+       }
+       line.append(a(name,path),bar)
+       for(const [count,vol] of [[b,15],[n,14],[f,0]]){
+         const link=a(fmt(count),count?path+'&volume='+vol:null)
+         link.setAttribute('aria-label',name+' '+count+' scenes')
+         if(!count)link.style.textAlign='right'
+         line.append(link)
+       }
+       list.append(line)
+    }
+    if(list.children.length===1)list.append(a("No matches. Try another department or search term."))
+ }
+ $('input').oninput=techniques
+ techniques()
+ if(checks.max_cls!==undefined){
+ $('#browser').textContent='Each of the 1,600 new scenes passed the project verifier at 390×844, 768×1024 and 1440×900, with an additional reduced-motion run. Peak layout shift was '+checks.max_cls+'. There were no horizontal overflows or recorded console, page or WebGL errors.'
+ $('#movement').textContent='Six frames per scene were captured around an interaction in touch-enabled Chromium. '+fmt(checks.mobile_changes)+' scenes had more than one distinct phone frame. Desktop captures compare the opening frame with the 1.5 second mark. These checks measure pixel changes, including UI responses. Grid Noise had identical desktop frames at the two recorded times. A separate scroll test captured five distinct frames.'
+ $('#similar').textContent='DINOv2 small compared one phone and one desktop frame for each new scene against the original library and the other additions. Across 12,798,400 comparisons, peak cosine similarity was '+checks.gl_max+' within the additions and '+checks.old_max+' against the originals. The 0.85 review threshold helps find visual overlap. It cannot establish artistic quality or originality.'
+ }
+}
+boot()
+</script></body></html>

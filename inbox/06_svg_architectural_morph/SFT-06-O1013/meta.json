@@ -1,0 +1,17 @@
+{
+  "id": "SFT-06-O1013",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "title": "Helix Garden",
+  "collection": "ecosystems",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Helix Garden Novalith",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Illustrate a responsive living system called Helix Garden. A pair of climbing vines shares one spine. Animate the individual units of a procedural SVG and add a uncurl control. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Treat the specimen as repeated living units. Phase their movement toward rotate(-43deg) over 3.16s and bring the structure into rotate(68deg) scale(1.19) when activated. Scale a central study at 390×844 and open the frame across 1440×900. No timers, CSS media gating for reduced motion."
+}

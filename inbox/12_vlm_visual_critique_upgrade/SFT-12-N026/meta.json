@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N026",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "architectural_concrete_brass",
+  "teacher_model": "gemini-neon",
+  "brand": "Atelier Werkbund",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Muddy low-contrast dark charcoal palette (2.7:1 Kelvin and lumen specifications failing WCAG AA)",
+    "Faint 5% opacity hairline grid rules vanishing across photometric specification cells",
+    "Weak active luminaire tab state with missing focus-visible outlines"
+  ],
+  "prompt": "Audit the rendered screenshot of Atelier Werkbund's Stuttgart architectural luminaire catalog. Diagnose the muddy 2.7:1 charcoal contrast, vanishing hairline dividers, and weak active tab state. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH cast-basalt and warm-brass styling (14.2:1 text contrast), Bricolage Grotesque + JetBrains Mono tabular photometry, live Kelvin halo chamber, 54px touch tabs, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, GSAP glow motion, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: The prior lighting catalog drops to 2.7:1 grey-on-charcoal contrast, hides grid dividers, and blurs active tab selection. (b) Metaphor & OKLCH/Typography Upgrade: Re-architect the catalog as a Stuttgart photometric darkroom on deep cast basalt (oklch(0.14 0.008 82)) with crisp warm cream ink (oklch(0.96 0.01 86)) and brushed brass accents (oklch(0.79 0.13 82)), pairing Bricolage Grotesque with tabular Kelvin/CRI/lumen cells. (c) Responsive & Reduced-Motion Architecture: Mobile-first 54px lamp tabs and 3-column photometric strip hold 0px overflow at 390x844 and split 2-column at 1200px+; prefers-reduced-motion locks the Kelvin halo statically. (d) Deterministic Teardown: Attachment cleanup reverts GSAP and sleeps gsap.ticker with zero leaked RAFs."
+}

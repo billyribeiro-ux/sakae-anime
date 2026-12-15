@@ -1,0 +1,18 @@
+{
+  "id": "SFT-08-O1239",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Tidal cut",
+  "brand": "Tidalcut Earth Archive",
+  "collection": "terrains",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "kinetic_brutalism",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/syne",
+    "three"
+  ],
+  "prompt": "Imagine a stepped geological staircase cut into a delta for the terrains collection. Title it “Tidal cut” and caption it “Basalt terraces”. Let visitors adjust “Survey” with a slider and see the result as a percentage. Support captured drag rotation and decaying inertia. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Round a slanted erosion field into a set of perfectly level terraces and outline the rims. Displace a horizontal grid, recompute its vertex normals and orbit a hard grazing key light. Stack the controls and stage within 390×844 and use a split between typography and art at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

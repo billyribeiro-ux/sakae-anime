@@ -1,0 +1,23 @@
+{
+  "id": "SFT-03-O419",
+  "department": "03_glsl_shaders_image_planes",
+  "collection": "media",
+  "title": "Bouquet",
+  "brand": "Bouquet Editions",
+  "tier": "T2",
+  "visual_world": "museum_warm_alabaster",
+  "teacher_model": "openai",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Create “Bouquet” in Svelte 5.61.0. Turn a reproduction into a print conservation loupe. Follow touch or pointer, offer keyboard detail stepping and optical zoom. Use plate.ts and credit Edgar Degas. Use scoped vanilla OKLCH CSS, mobile-first 390×844 → 768×1024 → 1440×900, 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type, and reduced motion. Keep it offline and release resources on unmount.",
+  "think": "Anchor the enlarged plate to normalized pointer coordinates and clip a circular aperture over a softened backing. Ease the mounting scale and let the browser remove the handlers. Fit a 390×844 touch composition before expanding the stage at 768×1024 and 1440×900. Preserve the subject at rest with reduced motion.",
+  "media": {
+    "source": "https://www.metmuseum.org/art/collection/search/436121",
+    "credit": "Edgar Degas",
+    "title": "A Woman Seated beside a Vase of Flowers (Madame Paul Valpinçon?)",
+    "access": "The Met Open Access, CC0"
+  }
+}

@@ -1,0 +1,18 @@
+{
+  "id": "SFT-01-O405",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Foil",
+  "collection": "type",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Foil Letterworks",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk",
+    "gsap"
+  ],
+  "prompt": "Create a kinetic specimen for Foil Letterworks with “FOIL” as the hero and “A silver current” as its caption. A relay decodes the masthead from a bank of narrow character signals. Run a cool diagonal signal across the word and vary its stroke weight under the metallic stripes. Give it a replay action and retain readable copy when motion is reduced. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "A relay decodes the masthead from a bank of narrow character signals. Decode the title over 1.04 seconds while an independent outward stagger draws the signal. Scale the word to the narrower limit of width and height from 390×844 to 1440×900. Keep a static composition for reduced motion and revert the scoped context on replay and removal."
+}

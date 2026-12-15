@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N004",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T2",
+  "visual_world": "kinetic_brutalism",
+  "teacher_model": "gemini-neon",
+  "brand": "Stahlwerk Press",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "visual_defects_diagnosed": [
+    "Dead static hero fold with 48% empty vertical void above the fold on 1440x900 desktop",
+    "Abrupt un-choreographed headline load with zero entrance hierarchy or kinetic registration feedback",
+    "Static poster preview lacking pointer-responsive registration shift and interactive drum-plate switching"
+  ],
+  "prompt": "Critique the rendered screenshot of Stahlwerk Press's Berlin risograph foundry page. Diagnose the 48% empty void above the fold, abrupt static load without motion choreography, and lifeless poster preview lacking kinetic registration feedback. Rebuild it in Svelte 5.61.0 with vanilla scoped OKLCH kinetic brutalism styling, Unbounded + JetBrains Mono industrial typography, interactive drum-plate proof sheet with pointer registration shift, continuous GSAP ticker band and stamp-block entrance, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44x44px tap targets, and settled prefers-reduced-motion behavior.",
+  "think": "(a) Visual Diagnosis: Nearly half of the 1440x900 hero fold is dead empty concrete, headlines snap in flatly without rhythm, and the poster proof provides no tactile registration response. (b) Metaphor & OKLCH/Typography Upgrade: Reframe the layout as a live Berlin risograph drum proof bed on raw concrete (oklch(0.91 0.01 92)), pitch black 2px rules (oklch(0.11 0.005 260)), and high-voltage acid yellow (oklch(0.87 0.21 104)), pairing Unbounded Variable brutalist display type with a dual-layer overprint ghost offset that responds to pointer movement. (c) Responsive & Reduced-Motion Architecture: Mobile-first stacked proof and drum tiles at 390x844 expand into a 2-column grid at 768px and a zero-void asymmetric press deck at 1200px+ with >=44px tiles and pointer-fine hover guards; prefers-reduced-motion halts the ticker and pointer shift. (d) Deterministic Teardown: Attachment cleanup removes matchMedia and pointermove listeners and reverts the GSAP context with zero leaked RAFs."
+}

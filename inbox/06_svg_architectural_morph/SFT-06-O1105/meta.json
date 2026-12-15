@@ -1,0 +1,17 @@
+{
+  "id": "SFT-06-O1105",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "title": "Lost Lens",
+  "collection": "masks",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "brand": "Lost Lens Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/space-grotesk"
+  ],
+  "prompt": "Illustrate Lost Lens as a moving world inside a shaped SVG mask. A prism bends the horizon into ribbons. Let the reader enlarge and restore the cutout. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Cut a window over a moving plate. Send its interior toward scale(1.3), keeping the rim independent so it opens smoothly. Stack the illustration and text at 390×844, spread them at 1440×900. CSS pauses for reduced motion and detaches with the SVG."
+}

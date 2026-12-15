@@ -1,0 +1,26 @@
+{
+  "id": "SFT-12-U061",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T1",
+  "visual_world": "obsidian_laser_lab",
+  "brand": "Kurogane Photonics",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte@5.61.0",
+    "gsap@3.15.1",
+    "lenis@1.3.30",
+    "tempus@1.0.0",
+    "runed@0.38.0",
+    "mode-watcher@1.1.0",
+    "svelte-sonner@1.2.3",
+    "@sveltejs/enhanced-img@1.0.1",
+    "phosphor-svelte@3.1.1",
+    "@iconify/svelte@5.2.5"
+  ],
+  "visual_defects_diagnosed": [
+    "WebGL hero canvas clipping above-the-fold CTA copy on 390x844 mobile viewport",
+    "Missing prefers-reduced-motion media query causing continuous motion for reduced-motion users",
+    "Low-contrast oklch surface/ink pairing below WCAG AA 4.5:1 threshold"
+  ],
+  "prompt": "VLM visual critique & upgrade for Kurogane Photonics (optical lithography telemetry): diagnose WebGL hero canvas clipping above-the-fold CTA copy on 390x844 mobile viewport; Missing prefers-reduced-motion media query causing continuous motion for reduced-motion users; Low-contrast oklch surface/ink pairing below WCAG AA 4.5:1 threshold and ship a verified Svelte 5.61.0 upgrade with Tempus + Lenis + GSAP cleanup, Runed Debounced, Mode-Watcher, Svelte-Sonner, Phosphor/Iconify icons, @sveltejs/enhanced-img, oklch(), @property, @starting-style, container queries, 44x44px tap targets, and prefers-reduced-motion."
+}

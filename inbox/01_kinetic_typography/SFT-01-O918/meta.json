@@ -1,0 +1,17 @@
+{
+  "id": "SFT-01-O918",
+  "department": "01_kinetic_typography",
+  "tier": "T2",
+  "title": "Honey Hop",
+  "collection": "marquee",
+  "teacher_model": "openai",
+  "visual_world": "organic_botanical_fluid",
+  "brand": "Honey Hop at Nightfall",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/fraunces"
+  ],
+  "prompt": "Create an animated illuminated sign for Honey Hop, playing at Clover Field at 18:10. A spring floor bounces to the rhythm of a swing quartet. Draw the lettering in SVG with a distinct silhouette and open a playbill from a button. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Treat Clover Field like a street theatre with chasing bulbs. Oscillate a feature toward rotate(-11deg) translateY(-60px) while the sign lettering travels toward skewX(12deg). Center 390×844, spread the lettering at 1440×900. Native popovers, no script listeners. Disable loops for reduced motion."
+}

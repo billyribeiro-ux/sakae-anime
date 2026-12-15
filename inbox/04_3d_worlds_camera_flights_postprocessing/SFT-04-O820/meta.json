@@ -1,0 +1,18 @@
+{
+  "id": "SFT-04-O820",
+  "department": "04_3d_worlds_camera_flights_postprocessing",
+  "title": "Voxel drum",
+  "brand": "Voxeldrum Vector Signal",
+  "collection": "robotics",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "iridescent_chromatic_light",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/unbounded",
+    "three"
+  ],
+  "prompt": "Build an interactive plate named “Voxel drum”. Our subject is a cylindrical display of illuminated rising columns. Give the viewer a continuous “Tilt view” slider. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Sample four independent time waves around the circumference. Scale the columns about their lower edge. At 390×844, place the subject and control within one viewport. At 1440×900, use a framed composition. Approach the selected state with 1 − exp(−7Δt) and settle immediately for reduced motion. Cancel the frame, disconnect both observers, abort listeners and release the WebGL resources."
+}

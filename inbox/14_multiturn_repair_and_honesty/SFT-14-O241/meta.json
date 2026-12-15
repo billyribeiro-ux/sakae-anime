@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O241",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "35mm_cinema_noir",
+  "brand": "Mire Cinema",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "repair_archetype": "strict_types",
+  "prompt": "User — I reduced the problem in “Tunnel” at Mire Cinema to this fragment.\nexport interface Cue8 { readonly id: number; readonly label: string; readonly amount: number }\nconst rows: Cue8[] = [{id:1,label:\"Transport\",amount:0}];\nimport type { Speed } from \"./speeds.js\";\nAssistant — Which error does strict type checking report first?\nUser — TS2307: Cannot find module './speeds.js' or its corresponding type declarations.\nDefine a strict cue contract in a companion module and key the visible list by ID. Compose a midnight railway viewed through a moving carriage. Let me step through three speed gears and suspend playback. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "TS2307: Cannot find module './speeds.js' or its corresponding type declarations.",
+  "think": "The speed type import points to a missing file. Export Cue8 in the companion file and key the display by id.\nTunnel pairs a midnight railway viewed through a moving carriage with scoped OKLCH colors. Wrap the window posts at a higher speed than the distant lamps.\n390×844 overlays the caption, 768×1024 opens the margins and 1440×900 uses a lower right title. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

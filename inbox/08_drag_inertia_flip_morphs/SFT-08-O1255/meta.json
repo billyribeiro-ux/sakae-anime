@@ -1,0 +1,18 @@
+{
+  "id": "SFT-08-O1255",
+  "department": "08_drag_inertia_flip_morphs",
+  "title": "Sun shard",
+  "brand": "Sunshard Earth Archive",
+  "collection": "terrains",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "swiss_editorial_print",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/archivo",
+    "three"
+  ],
+  "prompt": "Imagine a long sharply pointed crystal cut with deep blue seams for the terrains collection. Title it “Sun shard” and caption it “Gold seam”. Let visitors adjust “Section” with a slider and see the result as a percentage. Support captured drag rotation and decaying inertia. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Stretch an irregular eight-sided crystal toward its top pole and cleave thin seams along its length. Resolve surface light from neighboring fragment derivatives and retain the mineral grain in object space. Stack the controls and stage within 390×844 and use a split between typography and art at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

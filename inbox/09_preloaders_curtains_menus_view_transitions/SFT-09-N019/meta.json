@@ -1,0 +1,12 @@
+{
+  "id": "SFT-09-N019",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "visual_world": "aerospace_telemetry_hud",
+  "teacher_model": "gemini-neon",
+  "brand": "Apogee Flight",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build an aerospace telemetry command palette showcase for Apogee Flight featuring a keyboard-accessible ⌘K orbital navigation modal (menu.orbital-command-palette) with @starting-style entry and a live ground-track radar sweep. Use Svelte 5.61.0 runes + {@attach}, GSAP azimuth sweep, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and zero leaked RAFs.",
+  "think": "(a) Physical/Visual Metaphor: A Swedish orbital flight deck pairing a ⌘K command-palette telemetry router with a live 360-degree ground-track radar scope. (b) Kinematics & Math: Keyboard listener binds Meta/Ctrl+K and Escape to toggle an @starting-style modal while GSAP continuously sweeps the radar azimuth proxy 0->360deg. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the header and radar scope with 44px controls; desktop frames a 100dvh 2-column spread; prefers-reduced-motion locks the radar needle static. (d) Deterministic Teardown: {@attach} cleanup removes keydown/matchMedia listeners, reverts GSAP context, clears globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker."
+}

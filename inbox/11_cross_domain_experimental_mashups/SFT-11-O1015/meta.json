@@ -1,0 +1,17 @@
+{
+  "id": "SFT-11-O1015",
+  "department": "11_cross_domain_experimental_mashups",
+  "title": "Filament",
+  "brand": "Filament Imaginary Works",
+  "collection": "impossible",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "liquid_chrome_optics",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/plus-jakarta-sans"
+  ],
+  "prompt": "Build Filament for Beyond Reality. Design a plasma ribbons synthesizer with controls for phase and tension. Morph the form and reset the study. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Filament takes the form of a plasma ribbons exhibit. Cross complementary edge samples with displaced cubic controls. Use two independent normalized channels to modify its geometry. Enter via translateY(-55px) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.6fr 1fr columns at 1440×900."
+}

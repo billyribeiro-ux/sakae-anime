@@ -1,0 +1,203 @@
+{
+ "qa.svelte": {
+  "sig": "fb53b5bbffba88370b3436cd7bbaff4e5e22ce85f46647e0c0cacbe79ec48b7b",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "studio/app/src/routes/+layout.svelte": {
+  "sig": "169f317039a2bfba57658d759c93a5a7c2f502703b3ae030dd035d38fdda5eeb",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "studio/src/Scene.svelte": {
+  "sig": "88793ea70f6d521f67ba8ad5c21e3f9586fd411cb042683cf4e256f91ff3cf3c",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "type/src/Scene.svelte": {
+  "sig": "0d4e52671adb436f922d296ca885891829e2abee480b76e3b570a73c2d98a40a",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"travelling\" on the `section` element, e.g. `class={{ travelling: work.scroll }}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "spatial/src/Scene.svelte": {
+  "sig": "9e9fc108150bf8b894a67d47a1e836037ea7ca04c1596e88c125d69bb71fcd39",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"scroll\" on the `div` element, e.g. `class={['folio', { scroll: work.scroll }]}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"stacked\", \"giant\", \"metal\", \"reversed\", \"below\", \"ledger\", \"modern\", \"shadow\", \"clipped\" on the `section` element, e.g. `class={['studio', { stacked, giant, metal: [0,4,8,9].includes(work.world), reversed: [2,3,6,11].includes(work.layout), below: [5,6,9,11,12].includes(work.layout), ledger: work.seed%3===0, modern: display>1, shadow: work.kind===0&&work.seed%4!==2, clipped: work.variant===1 }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "product/src/Scene.svelte": {
+  "sig": "4887ea580103edde0c38b3b532a64c6537646b0cfa41966b59b32d608e449e25",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"journey\" on the `div` element, e.g. `class={['folio-press', { journey: work.scroll }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "product/src/Toy.svelte": {
+  "sig": "43da58e82bd7b1fcb90d6ee5e8f55e84e171d8bb95ee4ce6a1ef3fa921f4f1a3",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"upright\" on the `div` element, e.g. `class={['film', { upright: vertical }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "product/src/Art.svelte": {
+  "sig": "bd33c9dda9f440e640b08c2515fdf48d6d375a01b78a16d1f819de999b138ffb",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "product/src/Desk.svelte": {
+  "sig": "cbfdff64cfa2b2cff8585ad47deebf1c95d1910ac94f2acd8cdc634044233471",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"custom\" on the `div` element, e.g. `class={['visual', { custom: kind===11 }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "player.svelte": {
+  "sig": "e8734a7a533f94da1738b91ae2f12cb10da67a4a29fdedb962fd30e8a986e5f9",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "product/src/Index.svelte": {
+  "sig": "e84b444f216cfb637b1a75ee500fbd89b97579d36265427139057872bfa7e1cc",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"large\" on the `div` element, e.g. `class={['issue', { large }]}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"deck\", \"projector\", \"roundel\", \"arches\" on the `div` element, e.g. `class={['stage', { deck, projector: k===9, roundel: k===1||k===10, arches: k===4||k===6 }]}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"bleed\" on the `div` element, e.g. `class={['print', { bleed: layout===1||layout===4 }]}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"bands\", \"miniatures\" on the `nav` element, e.g. `class={{ bands: k===0||k===5||k===10||k===11, miniatures: k===2||k===3||k===8||k===9||k===13 }}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "type/reissue/src/Scene.svelte": {
+  "sig": "0d4e52671adb436f922d296ca885891829e2abee480b76e3b570a73c2d98a40a",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"travelling\" on the `section` element, e.g. `class={{ travelling: work.scroll }}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "type/atlas/src/Scene.svelte": {
+  "sig": "0d4e52671adb436f922d296ca885891829e2abee480b76e3b570a73c2d98a40a",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"travelling\" on the `section` element, e.g. `class={{ travelling: work.scroll }}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "spatial/folio/src/Scene.svelte": {
+  "sig": "5ba581d846d6d9fbf2821c4aebf7aff6f712bf13343de78c39ddbbe75148b757",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "studioB/src/Scene.svelte": {
+  "sig": "88793ea70f6d521f67ba8ad5c21e3f9586fd411cb042683cf4e256f91ff3cf3c",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "product/remix/src/Scene.svelte": {
+  "sig": "0eadcfd7f9d3f16f8f05a6d0aba198c5b885df3ed6a964ef897ca95b9e412e3d",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"journey\" on the `div` element, e.g. `class={['folio-impression', { journey: work.scroll }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "product/remix/src/Index.svelte": {
+  "sig": "66cf2d993f688c6fdfad893bfe4a26e3ef7ba57612744887079bb4007ddaea3a",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"large\" on the `div` element, e.g. `class={['issue', { large }]}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"deck\", \"projector\", \"roundel\", \"arches\" on the `div` element, e.g. `class={['stage', { deck, projector: k===9, roundel: k===1||k===10, arches: k===4||k===6 }]}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"bleed\" on the `div` element, e.g. `class={['print', { bleed: layout===1||layout===4 }]}`.",
+    "Consider using the `class` attribute instead of the `class:` directive for \"bands\", \"miniatures\" on the `nav` element, e.g. `class={{ bands: k===0||k===5||k===10||k===11, miniatures: k===2||k===3||k===8||k===9||k===13 }}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "product/remix/src/Toy.svelte": {
+  "sig": "43da58e82bd7b1fcb90d6ee5e8f55e84e171d8bb95ee4ce6a1ef3fa921f4f1a3",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"upright\" on the `div` element, e.g. `class={['film', { upright: vertical }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "product/remix/src/Art.svelte": {
+  "sig": "bd33c9dda9f440e640b08c2515fdf48d6d375a01b78a16d1f819de999b138ffb",
+  "result": {
+   "issues": [],
+   "suggestions": [],
+   "require_another_tool_call_after_fixing": false
+  }
+ },
+ "product/remix/src/Desk.svelte": {
+  "sig": "6236c896d37e2f4e9af505234fa451a174108340f2d2a577a9a34d22816c4569",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"custom\", \"captioned\" on the `div` element, e.g. `class={['visual', { custom: kind===11, captioned: kind===12||kind===2||layout===1||layout===4 }]}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ },
+ "type/miniature/src/Scene.svelte": {
+  "sig": "0d4e52671adb436f922d296ca885891829e2abee480b76e3b570a73c2d98a40a",
+  "result": {
+   "issues": [],
+   "suggestions": [
+    "Consider using the `class` attribute instead of the `class:` directive for \"travelling\" on the `section` element, e.g. `class={{ travelling: work.scroll }}`."
+   ],
+   "require_another_tool_call_after_fixing": true
+  }
+ }
+}

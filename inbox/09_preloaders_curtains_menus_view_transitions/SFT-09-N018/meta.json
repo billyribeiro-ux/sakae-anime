@@ -1,0 +1,12 @@
+{
+  "id": "SFT-09-N018",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "tier": "T2",
+  "visual_world": "organic_botanical_fluid",
+  "teacher_model": "gemini-neon",
+  "brand": "Skog Botanik",
+  "requires_webgl": false,
+  "libraries": ["svelte", "gsap"],
+  "prompt": "Build a Nordic botanical conservatory preloader for Skog Botanik featuring an 8-petal radial iris unfold animation (preloader.organic-petal-open) with interactive replay and organic OKLCH tones. Use Svelte 5.61.0 runes + {@attach}, GSAP radial transform proxy, Vanilla OKLCH CSS, mobile-first 390x844 -> 768x1024 -> 1440x900 with 0px overflow, >=44px tap targets, hover-capable guards, and settled prefers-reduced-motion.",
+  "think": "(a) Physical/Visual Metaphor: An Oslo boreal conservatory entry screen where eight overlapping sage sepals rotate and bloom outward around an amber spore core. (b) Kinematics & Math: GSAP tweens bloomPct (0->96%) driving both rotational offset (+0.45deg/%) and radial translation (-22 to -84 SVG units) across eight symmetric petal groups. (c) Responsive 390->768->1440 + reduced-motion: Mobile stacks the header and circular SVG stage with a 44px replay button; desktop frames a 100dvh 2-column spread; prefers-reduced-motion settles fully bloomed at 100%. (d) Deterministic Teardown: {@attach} cleanup reverts GSAP context, clears globalTimeline, removes gsap.updateRoot, and sleeps gsap.ticker."
+}

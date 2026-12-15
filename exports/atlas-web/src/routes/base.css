@@ -1,0 +1,236 @@
+@font-face {
+  font-family: Archivo;
+  src: url("/type/archivo.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Bricolage;
+  src: url("/type/bricolage-grotesque.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Instrument;
+  src: url("/type/instrument.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Fraunces;
+  src: url("/type/fraunces.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Unbounded;
+  src: url("/type/unbounded.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Mono;
+  src: url("/type/jetbrains-mono.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+@font-face {
+  font-family: Newsreader;
+  src: url("/type/newsreader.woff2") format("woff2");
+  font-style: normal;
+  font-weight: 100 900;
+  font-display: swap;
+}
+* {
+  box-sizing: border-box;
+}
+html {
+  background: #f6f5f0;
+  color: #1a1918;
+  font-family: Archivo, Arial, sans-serif;
+  -webkit-font-smoothing: antialiased;
+}
+body,
+h1,
+h2,
+h3,
+p,
+figure {
+  margin: 0;
+}
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+button {
+  cursor: pointer;
+}
+a {
+  color: inherit;
+  text-decoration: none;
+}
+:focus-visible {
+  outline: 3px solid #1382ff;
+  outline-offset: 4px;
+}
+.project {
+  background: var(--light);
+  min-height: 100dvh;
+}
+.project [data-gl] {
+  display: block;
+}
+.project [data-film] {
+  pointer-events: auto;
+}
+.switcher {
+  position: fixed;
+  right: 12px;
+  top: 12px;
+  z-index: 10000;
+  color: white;
+}
+.switcher button {
+  display: grid;
+  place-items: center;
+  background: #141414;
+  border: 1px solid #ffffff80;
+  color: white;
+  border-radius: 100%;
+  width: 50px;
+  height: 50px;
+  position: absolute;
+  right: 0;
+  top: 0;
+  z-index: 1;
+  padding: 0;
+}
+.switcher canvas {
+  width: 26px;
+  height: 26px;
+}
+.switcher span {
+  font-size: 20px;
+}
+.switcher button span {
+  position: absolute;
+}
+.switcher canvas[data-rive]:not([data-rive="fallback"]) + span {
+  display: none;
+}
+html:has(.switcher.open) {
+  overflow: hidden;
+}
+.switcher nav {
+  padding: 18px 24px 24px;
+  width: min(400px, 100vw - 24px);
+  max-height: calc(100dvh - 24px);
+  overflow: auto;
+  background: #141414;
+  box-shadow: 0 20px 90px #0005;
+  border-radius: 25px;
+  animation: menu-in 0.48s cubic-bezier(0.22, 0.9, 0.16, 1);
+}
+.switcher small {
+  display: block;
+  margin: 0 35px 36px 0;
+  font: 12px Mono;
+  text-transform: uppercase;
+}
+.switcher nav a {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 0.6em 0;
+  gap: 12px;
+  font-size: clamp(21px, 5vw, 29px);
+  letter-spacing: -0.04em;
+  border-top: 1px solid #ffffff35;
+}
+.switcher a span {
+  font: 16px Mono;
+  color: var(--accent);
+}
+@media (hover: hover) and (pointer: fine) {
+  .switcher a:hover {
+    color: #c3c3bf;
+  }
+  .switcher button:hover {
+    background: #383838;
+  }
+}
+@keyframes menu-in {
+  from {
+    opacity: 0;
+    clip-path: inset(0 0 92% 90% round 22px);
+  }
+  to {
+    opacity: 1;
+    clip-path: inset(0 0 0 0 round 22px);
+  }
+}
+@supports (animation-timeline: scroll()) {
+  @media (prefers-reduced-motion: no-preference) {
+    .progress {
+      position: fixed;
+      top: 0;
+      left: 0;
+      z-index: 500;
+      width: 100%;
+      height: 3px;
+      transform-origin: left;
+      background: var(--accent);
+      animation: read-progress linear both;
+      animation-timeline: scroll(root block);
+    }
+  }
+}
+@keyframes read-progress {
+  from {
+    transform: scaleX(0);
+  }
+  to {
+    transform: scaleX(1);
+  }
+}
+@keyframes depart {
+  to {
+    opacity: 0.32;
+    transform: translateY(-5vh) scale(0.97);
+  }
+}
+@keyframes arrive {
+  from {
+    clip-path: inset(100% 0 0 0);
+    transform: translateY(7vh);
+  }
+  to {
+    clip-path: inset(0);
+    transform: none;
+  }
+}
+::view-transition-old(root) {
+  animation: depart 0.96s cubic-bezier(0.3, 0.1, 0.25, 1) both;
+  mix-blend-mode: normal;
+}
+::view-transition-new(root) {
+  animation: arrive 1s cubic-bezier(0.76, 0, 0.17, 1) both;
+  mix-blend-mode: normal;
+}
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation: none !important;
+    transition: none !important;
+    scroll-behavior: auto !important;
+  }
+}

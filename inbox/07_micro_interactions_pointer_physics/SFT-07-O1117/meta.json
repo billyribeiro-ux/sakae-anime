@@ -1,0 +1,18 @@
+{
+  "id": "SFT-07-O1117",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Cedar",
+  "brand": "Cedar Timbre",
+  "collection": "instruments",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif",
+    "motion"
+  ],
+  "prompt": "Build Cedar for the instruments collection. Create a four-key plucked bamboo instrument with audible synthesized notes, attack and gesture-driven Motion animation. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Cedar takes the form of a plucked bamboo exhibit. Tie the attack and exponential release of a Web Audio oscillator to a single mallet action. Replace any previous animation and close the context on destroy. Enter via translateX(45px) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.74fr 1fr columns at 1440×900."
+}

@@ -1,0 +1,19 @@
+{
+  "id": "SFT-06-O1305",
+  "department": "06_svg_architectural_morph",
+  "tier": "T2",
+  "title": "Colonnade",
+  "collection": "linework",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "brand": "Colonnade Zenith Fold",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader",
+    "gsap",
+    "gsap/DrawSVGPlugin"
+  ],
+  "prompt": "Build a plotter study named Colonnade. Thin arches close around a small courtyard. Stagger 15 strokes with GSAP DrawSVG. A carbon-copy control should offset the marks. Use Svelte 5.61.0 and scoped vanilla OKLCH CSS. Start mobile-first at 390×844, adapt through 768×1024 to 1440×900 with 0px horizontal overflow, ≥44×44px touch targets, @media (hover: hover) and (pointer: fine) guards, 100dvh framing, fluid clamp() type and reduced motion support.",
+  "think": "Animate actual path lengths with a 3.28s draw cycle and radial or linear repetition, so the visible free ends form a secondary pattern. Reflow a proofing sheet for 390×844 and 1440×900. Own the plugin animation with a media context."
+}

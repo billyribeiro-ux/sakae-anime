@@ -1,0 +1,17 @@
+{
+  "id": "SFT-07-O1021",
+  "department": "07_micro_interactions_pointer_physics",
+  "title": "Loft",
+  "brand": "Loft Private Editions",
+  "collection": "commerce",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "museum_warm_alabaster",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader"
+  ],
+  "prompt": "Build Loft for Beyond Reality. Configure a made-to-measure oak shelf. Set the width, compare materials and review a quote based on centimeters and finish. Use Svelte 5.61.0, SvelteKit 3.5.2, vp, pnpm and scoped OKLCH CSS. Make it mobile-first at 390×844, 768×1024 and 1440×900 with 100dvh, clamp() type, ≥44×44px targets, 0px horizontal overflow, @media (hover: hover) and (pointer: fine) guards and prefers-reduced-motion: reduce.",
+  "think": "Loft takes the form of a oak shelf exhibit. Render an orthographic preview with a dimension rule anchored to the object scale. Enter via translateX(-32px) scale(.85) with cubic-bezier(.19,.76,.22,1) and settle immediately in reduced motion. Stack from 390×844 to 768×1024 and split into 1.5fr 1fr columns at 1440×900."
+}

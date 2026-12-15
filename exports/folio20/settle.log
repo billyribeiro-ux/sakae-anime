@@ -1,0 +1,17 @@
+total 95 errors [] changing [
+  { id: 'F15504', collection: 'Signal atlas', stable: false },
+  { id: 'F18460', collection: 'Booking office', stable: false },
+  { id: 'F16588', collection: 'City lights', stable: false },
+  { id: 'F15215', collection: 'Mercury lake', stable: false },
+  { id: 'F11289', collection: 'Screen print', stable: false },
+  { id: 'F13444', collection: 'Freight yard', stable: false },
+  { id: 'F19900', collection: 'Orbit line', stable: false },
+  { id: 'F16212', collection: 'Wind rose', stable: false },
+  { id: 'F17501', collection: 'Linocut', stable: false },
+  { id: 'F18152', collection: 'Print room', stable: false },
+  { id: 'F16978', collection: 'Open water', stable: false },
+  { id: 'F13779', collection: 'Grain elevator', stable: false },
+  { id: 'F19707', collection: 'Night garden', stable: false },
+  { id: 'F19891', collection: 'Light table', stable: false },
+  { id: 'F12848', collection: 'Edit suite', stable: false }
+]

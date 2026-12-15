@@ -1,0 +1,17 @@
+{
+  "id": "SFT-14-O297",
+  "department": "14_multiturn_repair_and_honesty",
+  "tier": "T2",
+  "teacher_model": "openai",
+  "visual_world": "japanese_wabi_sabi",
+  "brand": "Sora Paper",
+  "requires_webgl": false,
+  "libraries": [
+    "svelte",
+    "@fontsource/instrument-serif"
+  ],
+  "repair_archetype": "accessible_widget",
+  "prompt": "User — Repair the Sora Paper color proof. The piece is called “Heron”.\n<div role=\"dialog\" aria-label=\"Color proof\"><span>Confirm</span></div>\nAssistant — Where does Tab land in the broken fragment?\nUser — chroma tab target=BODY, aria-hidden=null, visible label=\"Confirm\"\nRestore keyboard operation, visible focus and meaningful state announcements. Compose folded paper birds crossing a quiet sky. Let me change saturation and snap back to the source color. Keep evidence from this reproduction separate from anything you have not tested. Use Svelte 5.61.0 in SvelteKit 3.5.2 with pnpm and vp, scoped OKLCH CSS. Build mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, CLS ≤ 0.05, ≥ 44×44px touch targets, @media (hover: hover) and (pointer: fine), 100dvh framing, fluid clamp() type and prefers-reduced-motion: reduce.",
+  "broken_snippet_summary": "chroma tab target=BODY, aria-hidden=null, visible label=\"Confirm\"",
+  "think": "The improvised dialog offers no keyboard target. Use labeled native controls with a visible focus ring and expose changes to assistive technology.\nHeron pairs folded paper birds crossing a quiet sky with scoped OKLCH colors. Hinge two paper wings about a common spine and move them on shallow arcs.\n390×844 overlays the caption, 768×1024 opens the margins and 1440×900 uses a full-width image. Reduced motion holds the drawing. The supplied evidence covers the isolated failure only.\nCancel the frame, disconnect both observers and remove visibility and motion listeners."
+}

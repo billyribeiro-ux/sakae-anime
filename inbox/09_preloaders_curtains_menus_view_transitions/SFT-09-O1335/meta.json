@@ -1,0 +1,18 @@
+{
+  "id": "SFT-09-O1335",
+  "department": "09_preloaders_curtains_menus_view_transitions",
+  "title": "Rocker",
+  "brand": "Rocker Form Cabinet",
+  "collection": "cabinetry",
+  "tier": "T3",
+  "teacher_model": "openai",
+  "requires_webgl": true,
+  "visual_world": "japanese_wabi_sabi",
+  "libraries": [
+    "svelte",
+    "@fontsource-variable/newsreader",
+    "three"
+  ],
+  "prompt": "Compose “Rocker” for Rocker Form Cabinet as a study in cabinetry. Show a rocking chair with long curved wooden runners. Add a “Change view” switch. Animate entrance and alternate-view reveals, skipping the curtain for reduced motion. Use Svelte 5.61.0 with SvelteKit 3.5.2, pnpm, vp and scoped vanilla OKLCH styles. Compose mobile-first from 390×844 through 768×1024 to 1440×900 with 0px horizontal overflow, 100dvh safe framing, clamp() typography, ≥ 44×44px targets and @media (hover: hover) and (pointer: fine) guards. Respect prefers-reduced-motion: reduce. Include an offline poster and clean up the rendering resources.",
+  "think": "Carry the seat and backrest through a common rotation centered just above the runners. Stack the controls and stage within 390×844 and use a split between typography and art at 1440×900. Approach the input with 1 − exp(−7Δt) and settle immediately for reduced motion. Release the frame loop, observers, listeners and GPU objects on unmount."
+}

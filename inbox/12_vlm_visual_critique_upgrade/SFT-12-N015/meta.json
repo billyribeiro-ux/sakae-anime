@@ -1,0 +1,17 @@
+{
+  "id": "SFT-12-N015",
+  "department": "12_vlm_visual_critique_upgrade",
+  "tier": "T3",
+  "visual_world": "liquid_chrome_optics",
+  "teacher_model": "gemini-neon",
+  "brand": "Kaliber Horology",
+  "requires_webgl": true,
+  "libraries": ["svelte", "three", "gsap"],
+  "visual_defects_diagnosed": [
+    "Tiny 40% boxed Three.js tourbillon viewport failing the >=60% WebGL host ratio gate",
+    "Missing CSS metallic poster fallback and jarring unthrottled escapement spin under prefers-reduced-motion: reduce",
+    "Unscrimmed caliber specs colliding visually with specular metallic highlights"
+  ],
+  "prompt": "Audit the rendered screenshot of Kaliber Horology's Geneva tourbillon escapement lab. Diagnose the 40% tiny boxed Three.js viewport, missing poster fallback, unscrimmed caliber text over specular reflections, and unthrottled spin under prefers-reduced-motion. Rebuild it in Svelte 5.61.0 using Three.js with a full-field liquid-chrome coaxial tourbillon scene, ACES filmic lighting, high-contrast scrimmed OKLCH HUD, interactive caliber switcher, mobile-first 390x844 -> 768x1024 -> 1440x900 layout with 0px overflow, >=44x44px tap targets, single-frame reduced-motion lock, and full Three.js disposal.",
+  "think": "(a) Visual Diagnosis: The prior horology viewport restricts Three.js to a 40% corner box, lacks a poster fallback, lets white text collide with chrome glare, and spins continuously under reduced motion. (b) Metaphor & OKLCH/Typography Upgrade: Expand the Three.js scene into a full-aperture Geneva escapement bench with metallic TorusKnot and concentric gimbal rings under ACES Filmic lighting, paired with graphite-scrimmed OKLCH HUD readouts and Space Grotesk + JetBrains Mono typography. (c) Responsive & Reduced-Motion Architecture: Mobile-first single-column caliber picker at 390x844 scales to 3 columns at 768px and split HUD bar at 1200px+ with 0px overflow and >=82px touch height; prefers-reduced-motion renders one static escapement frame with zero active RAFs. (d) Deterministic Teardown: Attachment cleanup cancels RAF, disconnects ResizeObserver, disposes all Three.js geometries, materials, and WebGLRenderer, removes pointer listeners, and reverts GSAP."
+}

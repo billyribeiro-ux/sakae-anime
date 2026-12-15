@@ -1,0 +1,46 @@
+const {chromium}=require('playwright-core'), fs=require('fs'),assert=require('node:assert/strict')
+;(async()=>{
+const b=await chromium.launch()
+try{
+for(const [width,height] of [[390,844],[768,1024],[1440,900]]){
+ const p=await b.newPage({viewport:{width,height},deviceScaleFactor:.65})
+ let errors=[]
+ p.on('pageerror',e=>errors.push(e.message))
+ p.on('console',e=>{if(e.type()==='error')errors.push(e.text())})
+ await p.route('**/*',r=>{
+  const u=new URL(r.request().url())
+  const path='build'+(u.pathname==='/'?'/index.html':u.pathname)
+  if(!fs.existsSync(path))return r.abort()
+  return r.fulfill({path})
+ })
+ await p.goto('http://localhost:7555/')
+ await p.waitForFunction(()=>typeof window.go==='function',null,{timeout:7500})
+ const go=async i=>{await p.evaluate(i=>window.go(i),i);await p.waitForTimeout(50)}
+ const click=async s=>p.locator(s).first().click({timeout:5000})
+ await go(3);await click('[role=tab]:has-text("Half")')
+ assert.match(await p.locator('aside').innerText(),/32/)
+ await click('footer button:nth-child(2)')
+ assert.equal(await p.locator('footer button:nth-child(2)').getAttribute('aria-pressed'),'true')
+ await go(7);await click('[role=tab]:has-text("Quarter")')
+ assert.match(await p.locator('aside').innerText(),/30/)
+ await go(12);const cell=p.locator('tbody tr:first-child td:first-child button')
+ const before=await cell.innerText()
+ await cell.focus();await p.keyboard.press('Alt+ArrowDown')
+ assert.notEqual(await cell.innerText(),before)
+ await click('button.fill');assert.match(await p.locator('tbody').innerText(),/Done/)
+ await click('button:has-text("Reopen all")');assert.doesNotMatch(await p.locator('tbody').innerText(),/Done/)
+ await go(17);await p.fill('input','!!');await click('button.fill');assert.equal(await p.locator('[role=alert]').count(),1)
+ await p.fill('input','Papilio');await click('button.fill');await p.waitForTimeout(500);assert.equal(await p.locator('.seal svg').count(),1)
+ await click('button.fill');assert.equal(await p.locator('.seal svg').count(),0)
+ await go(23)
+ await click('.card:nth-child(3)')
+ assert.equal(await p.locator('.card:nth-child(3)').getAttribute('aria-pressed'),'true')
+ await click('button.fill');assert.equal(await p.locator('.card:first-child').getAttribute('aria-pressed'),'true')
+ await click('button[aria-label="Reset study"]')
+ assert.equal(await p.locator('.card:first-child').getAttribute('aria-pressed'),'false')
+ assert.deepEqual(errors,[])
+ console.log(width,'passed')
+ await p.close()
+}
+}finally{await b.close()}
+})()
