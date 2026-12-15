@@ -6,7 +6,11 @@ Each edition interprets a brief using a shared Svelte player, one of 20 visual d
 
 ## Using the sites
 
-Scroll normally or open the top right section menu. Change the selection, work with the editor and save at the bottom of the page. Reset removes the saved selection for that page. Save uses this browser's local storage. Download exports the current study in JSON, PNG, SVG or CSV depending on the tool. Use sample details only. Keyboard users can navigate with Tab, change a slider with the arrow keys and close the menu with Escape. Reduced motion disables continuous artwork animation and smooth jumps. The audio tool starts on request.
+Scroll down and back up to draw and reverse the opening illustration. Each of the three captions follows a choice in the page. Continue to the film to move through it using the scroll position. Using the video controls gives you manual playback until you choose Sync film to scroll. Open the top right menu to jump directly to a section.
+
+[Compare ten original and revised pages](http://127.0.0.1:4330/comparison/) at matching scroll distances. The review table links a mid-scroll frame for each site.
+
+Change the selection, work with the editor and save at the bottom of the page. Reset removes the saved selection for that page. Save uses this browser's local storage. Download exports the current study in JSON, PNG, SVG or CSV depending on the tool. Use sample details only. Keyboard users can navigate with Tab, change a slider with the arrow keys and close the menu with Escape. Reduced motion also skips pinned scenes, film scrubbing and smooth jumps. The audio tool starts on request.
 
 ## Preview
 
@@ -43,8 +47,12 @@ Start the workspace preview, point PLAYWRIGHT_BROWSERS_PATH at the local Chromiu
 python3 flagship/autofix.py
 node flagship/check.cjs all
 node flagship/transitions.cjs
+node flagship/compare.cjs after
+node flagship/interaction.cjs
+node flagship/frames.cjs
+python3 flagship/release.py --preview
 node flagship/gallery.cjs
 python3 flagship/release.py
 ```
 
-The page checks use reduced motion for stable preview captures. The separate movement run uses normal motion and checks both sides of every section boundary at three viewport sizes. Per-page logs record geometry and a small WebGL pixel sample. These checks do not assign visual scores or establish frame rate on every device.
+The page checks use reduced motion for stable preview captures. The movement run compares illustration pixels at three scroll positions and on reversal, measures pin drift, and checks caption order and video time in both directions at three viewport sizes. The boundary count describes geometry only. A separate desktop run samples 25 illustration positions and compares three decoded video frames on the first site in each industry. The wheel and manual playback test uses Night endurance. The before captures in site/comparison are archival. Preserve them when regenerating the revised captures. These checks do not assign visual scores or establish frame rate on every device.

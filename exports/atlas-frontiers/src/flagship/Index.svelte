@@ -22,8 +22,8 @@ onMount(()=>{
 })
 </script>
 <main class="library">
-<header class="mast"><a class="logo" href="/"><b class="stamp"></b>Motion Atlas</a><span class="micro">Independent web studies　 /　 Vol. 07</span><a class="under" href="/results.html">Review notes ↗</a></header>
-<div class="opener"><h1>Longform<span>.</span></h1><div><p>420 interactive websites across 21 industries. Follow a single choice through five to eight sections.</p><a class="under" href="/Flagships-420.xlsx" download>Creative plan ↓</a> <a class="under" href="/longform.zip" download>Full ZIP ↓</a></div></div>
+<header class="mast"><a class="logo" href="/"><b class="stamp"></b>Motion Atlas</a><span class="micro">Independent web studies　 /　 Vol. 07</span><a class="under" href="/comparison/">Scroll comparison ↗</a></header>
+<div class="opener"><h1>Longform<span>.</span></h1><div><p>420 interactive websites across 21 industries. Open a site and scroll to draw its story, then rewind the film by scrolling back.</p><a class="under" href="/Flagships-420.xlsx" download>Creative plan ↓</a> <a class="under" href="/results.html">Checks ↗</a> <a class="under" href="/longform.zip" download>Full ZIP ↓</a></div></div>
 <div class="filters">
 <label><span>Search</span><input type="search" placeholder="Title, ID or activity" bind:value={q} oninput={()=>queueMicrotask(()=>update())}/></label>
 <label><span>Industry</span><select bind:value={industry} onchange={()=>queueMicrotask(()=>update())}><option value="">All industries</option>{#each [...new Set(items.map(d=>d.industry))].sort() as x (x)}<option>{x}</option>{/each}</select></label>
@@ -36,7 +36,7 @@ onMount(()=>{
 <div class="shelf">{#each matches.slice((page-1)*take,page*take) as s (s.id)}
 <article>
 <a href={s.url} onclick={()=>{try{sessionStorage.setItem('shelf',location.hash||location.search)}catch{ /* storage optional */ }}}>
-<div class="cover"><img alt="" src={'/previews/'+s.id+'.jpg'} loading={s.i<4?'eager':'lazy'} onerror={e=>{if(!e.currentTarget.src.includes('/media/'))e.currentTarget.src=s.images[0].path}}/><span>↗</span></div>
+<div class="cover"><img alt="" src={'/previews/'+s.id+'.jpg'} loading={s.i<4?'eager':'lazy'} onerror={e=>{if(!e.currentTarget.src.includes('/media/'))e.currentTarget.src=s.images[0].path}}/>{#if report[s.id]==='Scroll checked'}<img class="scrub-cover" src={'/scrubs/'+s.id+'.jpg'} alt="" loading="lazy"/>{/if}<span>↗</span></div>
 <div class="caption"><h2>{s.name}</h2><small>{s.id}</small></div>
 <div class="sub">{s.industry} · {s.length} sections</div></a>
 <div class="links"><a href={'/pages/'+s.id+'.jpg'}>Full page ↗</a><span>{report[s.id]||'Review pending'}</span></div>

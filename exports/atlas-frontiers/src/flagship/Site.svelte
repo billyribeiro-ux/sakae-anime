@@ -1,5 +1,7 @@
 <script lang="ts">
 import {onMount,untrack} from 'svelte'
+import {score} from './scroll'
+import {ink} from './illustration'
 import {context,prompt} from './context'
 import {glyph,reduced} from '../lib/motion'
 import {theme,lens,pad,type Entry} from './art'
@@ -8,6 +10,7 @@ let {s}:{s:Entry}=$props()
 const data=untrack(()=>s), mode=data.mode, parts=flow(data),m=modules[mode],key='longform:'+data.id
 const extra=context(data), lead=data.number===1
 let replay=$state(0)
+let scope:HTMLElement
 const initial=()=>({sel:0,v:({cash:5,card:120,split:3,exchange:250,ledger:675,race:12,chart:10,audio:96,light:14,film:30,shade:42,poster:56}[mode]??50),color:0,note:'',date:'2027-04-16',hour:'10:00',word:data.name,order:[0,1,2],pos:[[8,10],[59,22],[26,61]],tiles:[2,0,3,1,2,0,3,1,2],mix:[40,35,25],beats:[[1,0,0,0,1,0,0,0],[0,0,1,0,0,0,1,0],[1,0,1,0,1,0,1,0]],mute:[false,false,false],pin:0,setting:0,competitor:18,elapsed:0})
 let state=$state(initial()),status=$state(''),current=$state(0),nav:HTMLDialogElement,mark:HTMLCanvasElement,film=$state<HTMLVideoElement>()!,home=$state('/'),tick=$state(-1),isOpen=$state(false)
 let icon:Awaited<ReturnType<typeof glyph>>|undefined
@@ -50,7 +53,7 @@ function select(i:number){
  if(mode==='film'){state.v=12+35*i;seek()}
  if(mode==='audio')state.mute=[0,1,2].map(n=>n!==i)
 }
-function seek(){if(film&&Number.isFinite(film.duration)){film.pause();film.currentTime=film.duration*state.v/100}}
+function seek(){scope?.dispatchEvent(new Event('manual-film'));if(film&&Number.isFinite(film.duration)){film.pause();film.currentTime=film.duration*state.v/100}}
 function move(i:number){const next=(i+1)%state.order.length;const a=state.order.slice();[a[i],a[next]]=[a[next],a[i]];state.order=a}
 function allot(n:number){
  const a=state.sel,b=(a+1)%3,c=(a+2)%3
@@ -120,15 +123,14 @@ onMount(()=>{
  let live=true
  glyph(mark,data.design).then(g=>{if(live){icon=g;if(isOpen)g.set(true)}else g.destroy()}).catch(()=>{mark.hidden=true})
  const nodes=[...document.querySelectorAll<HTMLElement>('.chapter')]
- const eye=new IntersectionObserver(entries=>entries.forEach(e=>{e.target.classList.toggle('seen',e.isIntersecting)}),{rootMargin:'8% 0px'})
- nodes.forEach(n=>eye.observe(n))
+ const dispose=score(scope,data)
  let raf=0
  function scan(){raf=0;const point=innerHeight*.42;current=nodes.reduce((acc,n,i)=>n.getBoundingClientRect().top<=point?i:acc,0);if(film&&Math.abs(film.getBoundingClientRect().top)>innerHeight*1.25)film.pause()}
  function request(){if(!raf)raf=requestAnimationFrame(scan)}
  scan();window.addEventListener('scroll',request,{passive:true})
  function inactive(){if(document.hidden){stop();film?.pause()}}
  document.addEventListener('visibilitychange',inactive)
- return ()=>{live=false;eye.disconnect();window.removeEventListener('scroll',request);document.removeEventListener('visibilitychange',inactive);cancelAnimationFrame(raf);icon?.destroy();stop()}
+ return ()=>{live=false;dispose();window.removeEventListener('scroll',request);document.removeEventListener('visibilitychange',inactive);cancelAnimationFrame(raf);icon?.destroy();stop()}
 })
 </script>
 {#snippet options()}
@@ -201,21 +203,36 @@ onMount(()=>{
 <output>{result}</output>
 </div>
 {/snippet}
-<main class={'piece d'+s.design+' v'+(s.design%5)+' set'+(Math.floor(s.design/5))} style={theme(s)} style:--chosen={swatch}>
+<main bind:this={scope} style:--signal={ink[s.code]} class={'piece d'+s.design+' v'+(s.design%5)+' set'+(Math.floor(s.design/5))} style={theme(s)} style:--chosen={swatch}>
 <header class="bar"><a href={home} aria-label="All websites"><b class="stamp"></b>Index</a><span>{s.name}</span><button aria-haspopup="dialog" onclick={()=>menu(true)}>{pad(current+1)} / {pad(parts.length)} <canvas bind:this={mark} width="96" height="96" aria-hidden="true"></canvas></button></header>
 <dialog bind:this={nav} onclose={()=>{isOpen=false;icon?.set(false)}}><div class="dialoghead"><span>{s.industry}</span><button onclick={()=>menu(false)}>Close ×</button></div>{#each parts as part,i (part.kind)}<button class="navlink" onclick={()=>jump(i)}><small>{pad(i+1)}</small>{part.title}</button>{/each}</dialog>
 {#each parts as part,i (part.kind)}
-<section id={'part-'+i} class={'chapter '+part.kind} aria-label={part.title} data-animate={part.kind}>
+<section id={'part-'+i} class={'chapter '+(i===0?'opening':part.kind)} aria-label={part.title} data-animate={part.kind}>
 {#if !i}
+<div class="hero">
 <div class="plate"><img src={s.images[0].path} alt={s.images[0].alt}/><canvas class="lens" aria-hidden="true" {@attach c=>lens(c,s)}></canvas>
 {#if [1,9,11,15,17].includes(s.design)}<div class="scope"><i></i><i></i><i></i></div>{/if}</div>
 {#if [2,4,8,12,14,16,19].includes(s.design)}<img class="inset" src={s.images[1].path} alt=""/>{/if}
 {#if s.design===0||s.design===6||s.design===10}
 <div class="graph" aria-hidden="true">{#each Array(36) as _,j (j)}<i style:height={18+Math.abs(Math.cos((s.i+4+j)*.16))*60+(j*5%20)+'%'} style:animation-delay={-j*.17+'s'}></i>{/each}</div>
 {/if}
-<div class="lede"><div class="eyebrow">{s.industry} <i></i> {s.id}</div><h1>{s.name}</h1><p>{s.task}.</p><button class="begin" onclick={()=>jump(1)}>{parts[1].title} <b>↓</b></button></div>
+<div class="lede"><div class="eyebrow">{s.industry} <i></i> {s.id}</div><h1>{#each s.name.split(' ') as word,j (j)}<span style:--ordinal={j}>{word}</span>{' '}{/each}</h1><p>{s.task}.</p><button class="begin" onclick={()=>jump(1)}>{parts[1].title} <b>↓</b></button></div>
+<div class="scroll-cue" aria-hidden="true"><i></i>Scroll to explore</div>
+<div class="reveal" aria-hidden="true">
+<img class="first-print" alt="" src={s.images[1].path}/>
+<img class="shutter" alt="" src={s.images[2].path}/>
+<div class="wash"></div>
+<div class="tempo"><i></i><i></i><i></i></div>
+<canvas class="engraving" width="1000" height="800"></canvas>
+<div class="legend">
+<div class="edition-line">{s.name} <i></i> {s.id}</div>
+<div class="cuewords">{#each s.options as label,j (j)}<strong class="cueword" style:--fit={Math.min(1,8/Math.max(...label.split(' ').map(w=>w.length)))}><em>{pad(j+1)} / 03</em>{label}</strong>{/each}</div>
+</div>
+<span class="next-part">{parts[1].title}　↓</span>
+</div>
+</div>
 {:else if part.kind==='end'}
-<div class="finish"><span class="eyebrow">{pad(i+1)}　 /　{choice}</span><h2>{part.title}</h2><p>{result}</p>
+<div class="finish"><span class="eyebrow">{pad(i+1)}　 /　{choice}</span><h2>{#each part.title.split(' ') as word,j (j)}<span style:--ordinal={j}>{word}</span>{' '}{/each}</h2><p>{result}</p>
 {#if lead&&mode!=='cash'}<p class="selection">{extra.title} · {extra.options[state.setting]}</p>{/if}
 {#if mode==='race'||mode==='audio'}
 <button class="secondary" onclick={activate}>{mode==='audio'?(tick===-1?'Play selection':'Stop loop'):'Replay finish →'}</button>
@@ -227,21 +244,25 @@ onMount(()=>{
 <div role="status">{status}</div></div>
 <img class="finalpic" src={image.path} alt={image.alt}/>
 {:else}
-<div class="copy"><span class="eyebrow">{pad(i+1)} <i></i> {part.kind==='pick'?s.industry:choice}</span><h2>{part.title}</h2>
+<div class="copy"><span class="eyebrow">{pad(i+1)} <i></i> {part.kind==='pick'?s.industry:choice}</span><h2>{#each part.title.split(' ') as word,j (j)}<span style:--ordinal={j}>{word}</span>{' '}{/each}</h2>
 {#if part.kind==='pick'}<p>{prompt(s)}</p>{@render options()}
 {:else if part.kind==='work'}<p>{mode==='race'&&!lead?'Compare the highlighted split with a second run. The dashed line follows the reference.':m[3]}</p><button class="under" onclick={()=>jump(parts.findIndex(x=>x.kind==='pick'))}>Change selection ↗</button>
 {:else if part.kind==='detail'}<p>{mode==='cash'?'Fixed outgoings for the studio month. Select a debit to inspect its effect on the projected balance.':lead?extra.lead:notes[s.code]}</p>
 {:else if part.kind==='edit'}<p>{mode==='cash'?'The original collection date stays fixed. Shift its arrival in the simulator to see when the studio is exposed.':'Keep a note about '+choice+'. It will travel with your selection.'}</p>
 {:else if part.kind==='proof'}<p>{result}</p><button class="under" onclick={()=>jump(parts.findIndex(x=>x.kind==='work'))}>Adjust settings ↑</button>
 {:else if part.kind==='film'}<p>{mode==='cash'?'The dashed line shows the original month. The solid line includes your revised payment date.':s.id==='MUS-01'?'Hear the rhythm one layer at a time in the pattern editor. This short reference film plays silently.':'A silent visual study for '+s.name+'.'}</p>
-{/if}</div>
+{/if}
+{#if part.kind==='film'&&mode==='cash'}<div class="film-chart">{@render chart()}<output>{result}</output></div>{/if}</div>
 <div class="visual">
 {#if part.kind==='pick'}
 {#key state.sel}<img class="portrait" src={image.path} alt={image.alt}/>{/key}
 {:else if part.kind==='work'}{@render bench()}
 {:else if part.kind==='film'}
-{#if mode==='cash'}{@render chart()}<output>{result}</output>{/if}
-<video bind:this={film} muted playsinline controls preload="metadata" poster={image.path} aria-label={s.name+' silent reference film'} src={s.film} onloadedmetadata={()=>{if(mode==='film')seek()}} onpause={()=>{if(mode==='film'&&film.duration)state.v=Math.round(film.currentTime/film.duration*100)}}></video>
+<div class="reel-title" aria-hidden="true"><b>{s.name}</b><span>{choice}</span></div>
+<div class="reel-window">
+<video bind:this={film} muted playsinline controls preload="metadata" poster={image.path} aria-label={s.name+' silent reference film'} src={s.film} onloadedmetadata={()=>{if(mode==='film'&&(reduced()||state.v!==30))seek()}} onpause={()=>{if(mode==='film'&&film.duration)state.v=Math.round(film.currentTime/film.duration*100)}}></video></div>
+<div class="reel-track" aria-hidden="true"><i></i></div>
+<button class="scroll-film under" onclick={()=>{film.pause();scope.dispatchEvent(new Event('auto-film'))}}>Sync film to scroll ↕</button>
 {:else if part.kind==='detail'}
 {#if mode==='cash'}
 {#each ['Rent · $1,400','Payroll · $950','Services · $500'] as costName,j (costName)}

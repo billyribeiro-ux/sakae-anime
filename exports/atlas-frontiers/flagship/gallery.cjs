@@ -25,7 +25,12 @@ const root = "audit/flagship",
     ]) {
       await p.setViewportSize({ width, height });
       await p.evaluate(async () => {
-        await Promise.all([...document.images].slice(0, 4).map((i) => i.decode()));
+        await Promise.all(
+          [...document.images]
+            .filter((i) => i.offsetWidth)
+            .slice(0, 4)
+            .map((i) => i.decode()),
+        );
       });
       await p.screenshot({ path: root + "/gallery-" + width + ".jpg", quality: 86 });
       screens.push(
@@ -67,6 +72,16 @@ const root = "audit/flagship",
     assert.equal(await p.locator("article").count(), 12);
     await p.locator(".pagination button").first().click();
     assert.equal(await p.locator("article").count(), 24);
+    await p.emulateMedia({ reducedMotion: "no-preference" });
+    const cover = p.locator(".scrub-cover").first();
+    await cover.waitFor({ state: "visible" });
+    await p.locator("article a").first().hover();
+    await cover.evaluate((img) => img.decode());
+    await p.waitForFunction(
+      () => getComputedStyle(document.querySelector(".scrub-cover")).clipPath === "inset(0px)",
+      null,
+      { timeout: 4500 },
+    );
     console.log(JSON.stringify({ errors, screens }));
     fs.writeFileSync(root + "/gallery.json", JSON.stringify({ errors, screens, filters: true }));
     assert(!errors.length && screens.every((x) => !x.overflow && !x.small.length));

@@ -1,0 +1,543 @@
+.piece .chapter.opening {
+  padding: 0;
+  display: block;
+  min-height: 0;
+  border: none;
+  isolation: isolate;
+}
+.reveal,
+.scroll-film,
+.scroll-cue {
+  display: none;
+}
+.piece :is(h1, h2) > span {
+  max-width: 100%;
+  display: inline-block;
+  vertical-align: top;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .piece .chapter.opening:after {
+    display: block;
+    height: 135svh;
+    content: "";
+  }
+  .opening .hero {
+    position: sticky;
+    top: 60px;
+    --p: 0;
+    --depart: 0;
+    --enter: 0;
+    --second: 0;
+  }
+  .hero .inset {
+    translate: calc(var(--depart) * 8vw) calc(var(--depart) * -23vh);
+    scale: calc(1 + var(--depart) * 0.33);
+  }
+  .hero .lede {
+    translate: 0 calc(-7vh * var(--depart));
+    opacity: calc(1 - var(--depart));
+  }
+  .hero h1 > span {
+    transform: translate3d(
+        calc(-8vw * var(--depart)),
+        calc(-7vh * var(--depart) * (var(--ordinal) + 1)),
+        0
+      )
+      rotate(calc(-3deg * var(--depart)));
+    transform-origin: left;
+  }
+  .hero .scope {
+    rotate: calc(var(--depart) * 64deg);
+    scale: calc(1 + var(--depart) * 0.75);
+  }
+  .scroll-cue {
+    position: absolute;
+    z-index: 3;
+    bottom: 14px;
+    right: 16px;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 8px 12px;
+    color: #fff;
+    background: #141619cb;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    font: 500 10px Mono;
+    pointer-events: none;
+  }
+  .scroll-cue i {
+    height: 18px;
+    width: 1px;
+    background:
+      linear-gradient(white, white) 0 0/100% 55% no-repeat,
+      #ffffff54;
+    animation: advance 1.8s ease-in-out infinite alternate;
+  }
+  .reveal {
+    position: absolute;
+    display: block;
+    inset: auto 0 0;
+    height: calc(100dvh - 60px);
+    background: #101217;
+    clip-path: inset(100% 0 0);
+    pointer-events: none;
+    isolation: isolate;
+    overflow: hidden;
+    z-index: 4;
+    color: #fff9eb;
+  }
+  .reveal > img,
+  .reveal .wash {
+    position: absolute;
+    width: 100%;
+    height: 100%;
+    inset: 0;
+  }
+  .reveal .first-print {
+    scale: calc(1.22 - var(--p) * 0.22);
+    translate: calc((1 - var(--p)) * -4%) 0;
+  }
+  .reveal .shutter {
+    scale: calc(1.24 - var(--second) * 0.24);
+    clip-path: inset(0 100% 0 0);
+  }
+  .reveal .wash {
+    background:
+      linear-gradient(0deg, #0a0b0ee0, #0a0b0e55 60%, #0a0b0e12),
+      linear-gradient(94deg, #070b12bd, #070b125c);
+  }
+  .reveal .engraving {
+    position: absolute;
+    top: 38%;
+    left: 50%;
+    translate: -50% -50%;
+    width: min(98%, 57svh);
+    aspect-ratio: 5/4;
+    opacity: var(--enter);
+    scale: calc(0.73 + var(--enter) * 0.27);
+    filter: drop-shadow(0 3px 8px #07080830);
+  }
+  .legend {
+    position: absolute;
+    top: 63%;
+    left: var(--g);
+    right: var(--g);
+    opacity: var(--enter);
+  }
+  .edition-line,
+  .next-part,
+  .cueword em {
+    font: 500 clamp(10px, 1vw, 17px)/1.25 Mono;
+    letter-spacing: 0.055em;
+    text-transform: uppercase;
+  }
+  .edition-line {
+    display: flex;
+    align-items: center;
+    gap: 16px;
+  }
+  .edition-line i {
+    display: inline-block;
+    width: 34px;
+    height: 1px;
+    background: currentColor;
+  }
+  .cuewords {
+    position: relative;
+    margin-top: 20px;
+  }
+  .cueword {
+    position: absolute;
+    display: block;
+    inset: 0 0 auto 0;
+    font: 500 calc(var(--fit) * clamp(38px, 12vw, 90px))/0.98 var(--display);
+    letter-spacing: -0.05em;
+    text-wrap: balance;
+    overflow-wrap: anywhere;
+  }
+  .cueword em {
+    color: var(--signal);
+    margin-bottom: 0.85em;
+    display: block;
+  }
+  .next-part {
+    position: absolute;
+    bottom: 3%;
+    left: var(--g);
+    opacity: var(--second);
+  }
+  .tempo {
+    position: absolute;
+    top: 5%;
+    display: flex;
+    gap: 8px;
+    left: var(--g);
+    right: var(--g);
+  }
+  .tempo i {
+    background: #fff5;
+    height: 2px;
+    flex: 1;
+  }
+  .tempo i:after {
+    display: block;
+    width: 100%;
+    height: 100%;
+    content: "";
+    background: var(--signal);
+    transform: scaleX(clamp(0, calc(3 * var(--p) - var(--step)), 1));
+    transform-origin: left;
+  }
+  .tempo i:first-child {
+    --step: 0;
+  }
+  .tempo i:nth-child(2) {
+    --step: 1;
+  }
+  .tempo i:last-child {
+    --step: 2;
+  }
+  .scroll-film {
+    display: inline-flex;
+  }
+  .motion .chapter:not(.opening) {
+    overflow: clip;
+    --rise: 0;
+    --fall: 0;
+    --travel: 0.5;
+    --sign: 1;
+    --read: 0;
+  }
+  .motion .chapter:not(.opening):focus-within {
+    --rise: 0 !important;
+    --fall: 0 !important;
+  }
+  .motion :is(.copy, .finish) .eyebrow i {
+    transform: scaleX(calc(0.3 + var(--read) * 1.65));
+    transform-origin: center;
+  }
+  .motion .chapter h2 > span {
+    translate: 0 calc(var(--rise) * 60% * (1 + var(--ordinal) * 0.45) - var(--fall) * 48%);
+    opacity: calc(1 - 0.72 * var(--rise) - 0.36 * var(--fall));
+  }
+  .motion :is(.copy, .finish) p {
+    translate: 0 calc(46px * var(--rise) - 28px * var(--fall));
+  }
+  .motion .choices button {
+    translate: calc(var(--rise) * var(--stagger, 1) * 9%) 0;
+  }
+  .motion .choices button:nth-child(2) {
+    --stagger: 2;
+  }
+  .motion .choices button:nth-child(3) {
+    --stagger: 3;
+  }
+  .motion .visual,
+  .motion .finalpic {
+    translate: 0 calc(var(--rise) * 7svh - var(--fall) * 4svh);
+  }
+  .motion :is(.portrait, .finalpic, .film video, .diptych img, .proofsheet) {
+    --opening: calc(1 - var(--rise));
+    clip-path: inset(calc(var(--rise) * 23%) calc(var(--rise) * 15%) calc(var(--fall) * 13%));
+    scale: calc(1 + var(--rise) * 0.1 + var(--fall) * 0.05);
+  }
+  .motion:is(.v1, .v3) :is(.portrait, .finalpic, .film video, .diptych img, .proofsheet) {
+    clip-path: polygon(
+      0 0,
+      calc(120% - var(--rise) * 91%) 0,
+      calc(100% - var(--rise) * 91%) 100%,
+      0 100%
+    );
+  }
+  .motion.v2 :is(.portrait, .finalpic, .diptych img) {
+    clip-path: inset(calc(26% * var(--rise)) 0 round calc(var(--rise) * 40%));
+  }
+  .motion.v4 :is(.portrait, .finalpic, .diptych img) {
+    clip-path: circle(calc(74% - var(--rise) * 50%) at 50% 50%);
+  }
+  .motion .diptych img:first-child {
+    transform: translateY(calc((0.5 - var(--travel)) * 42%));
+  }
+  .motion .diptych img + img {
+    transform: translateY(calc((var(--travel) - 0.5) * 46%));
+  }
+  .motion :is(.work, .edit) .visual {
+    transform-origin: center;
+    transform: perspective(1400px) rotateX(calc(16deg * var(--rise)))
+      scale(calc(1 - 0.06 * var(--rise)));
+  }
+  .motion .proof .triptych img {
+    translate: 0 calc(var(--rise) * 26%);
+  }
+  .motion .proof .triptych img:nth-child(2) {
+    translate: 0 calc(var(--rise) * -26%);
+  }
+  .motion .chapter .chart path[stroke-width="5"] {
+    stroke-dasharray: calc(var(--read) * 175%) 185%;
+  }
+  .motion .chapter.film video {
+    transition: none;
+  }
+  .motion .chapter .choices button:focus-visible,
+  .motion .chapter .visual:focus-within {
+    translate: none;
+    transform: none;
+  }
+
+  @supports (animation-timeline: view()) {
+    .shelf article {
+      animation: card-in linear both;
+      animation-timeline: view();
+      animation-range: entry 0% entry 45%;
+    }
+  }
+}
+@keyframes card-in {
+  from {
+    translate: 0 4vh;
+    opacity: 0.58;
+  }
+  to {
+    translate: none;
+    opacity: 1;
+  }
+}
+@keyframes advance {
+  to {
+    background-position: 0 100%;
+  }
+}
+@media (min-width: 680px) and (prefers-reduced-motion: no-preference) {
+  .opening .hero {
+    top: 66px;
+  }
+  .reveal {
+    height: calc(100dvh - 66px);
+  }
+  .scroll-cue {
+    right: var(--g);
+    bottom: 3.4vh;
+  }
+}
+@media (min-width: 940px) and (prefers-reduced-motion: no-preference),
+  (max-height: 570px) and (prefers-reduced-motion: no-preference) {
+  .reveal .engraving {
+    width: min(56vw, 106svh);
+    left: 69%;
+    top: 50%;
+  }
+  .legend {
+    left: var(--g);
+    right: auto;
+    width: 37%;
+    top: 33%;
+  }
+  .cuewords {
+    margin-top: 5vh;
+  }
+  .cueword {
+    font-size: calc(var(--fit) * min(6.4vw, 13vh));
+    font-weight: 500;
+  }
+  .cueword em {
+    margin-bottom: 1.6em;
+  }
+  .reveal .wash {
+    background: linear-gradient(95deg, #080d13e0, #080d139c 52%, #080d135e);
+  }
+  .next-part {
+    bottom: 7%;
+  }
+  .motion .chapter h2 > span {
+    transform: translateX(calc(var(--sign) * var(--rise) * 5vw))
+      rotate(calc(var(--sign) * var(--rise) * 3deg));
+  }
+  .motion.set1 .reveal .engraving,
+  .motion.set3 .reveal .engraving {
+    left: 31%;
+  }
+  .motion.set1 .legend,
+  .motion.set3 .legend {
+    left: 58%;
+  }
+  .motion.set1 .reveal .wash,
+  .motion.set3 .reveal .wash {
+    background: linear-gradient(265deg, #080d13e8, #080d138e 50%, #080d137a);
+  }
+  .motion:is(.v1, .v3) .cueword {
+    text-transform: uppercase;
+    font-size: calc(var(--fit) * min(5.6vw, 12vh));
+    font-weight: 680;
+  }
+}
+@media (max-width: 679px) and (prefers-reduced-motion: no-preference) {
+  .hero .lede {
+    padding-bottom: 62px;
+  }
+  .hero .scroll-cue {
+    bottom: 11px;
+  }
+  .legend {
+    top: 59%;
+  }
+  .reveal .engraving {
+    top: 32%;
+  }
+  .cueword {
+    font-size: calc(var(--fit) * min(12vw, 6.8svh));
+  }
+}
+.reel-title,
+.reel-track,
+.scrub-cover {
+  display: none;
+}
+.film-chart {
+  grid-column: 1/-1;
+}
+@media (prefers-reduced-motion: no-preference) {
+  .motion .chapter.film {
+    padding: 0;
+    display: block;
+    overflow: visible;
+    --wide: 0;
+    --reel: 0;
+  }
+  .motion .chapter.film:after {
+    content: "";
+    display: block;
+    height: 108vh;
+  }
+  .motion .chapter.film .copy {
+    padding: clamp(58px, 8vw, 126px) var(--g) clamp(36px, 5vw, 86px);
+  }
+  .motion .chapter.film .visual {
+    position: sticky;
+    top: 60px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: calc(100dvh - 60px);
+    background: #0d0e10;
+    color: #fbf9f3;
+    overflow: clip;
+    translate: none;
+    gap: clamp(6px, 1.8vh, 24px);
+  }
+  .motion .film .reel-window {
+    width: 100%;
+    height: min(63dvh, 60vw);
+    overflow: hidden;
+    position: relative;
+    scale: calc(0.81 + var(--wide) * 0.19);
+    transform-origin: center;
+    isolation: isolate;
+  }
+  .motion .film .visual video {
+    height: 100%;
+    max-height: none;
+    object-fit: contain;
+    scale: none;
+    clip-path: none;
+  }
+  .motion .film .reel-title {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 18px;
+    width: 100%;
+    padding: 0 var(--g);
+    text-transform: uppercase;
+    font: 500 clamp(10px, 1vw, 16px) Mono;
+    translate: calc((1 - var(--wide)) * -2vw) 0;
+  }
+  .reel-title span {
+    text-align: right;
+    color: var(--signal);
+  }
+  .reel-track {
+    display: block;
+    width: calc(100% - var(--g) * 2);
+    height: 19px;
+    position: relative;
+    background: repeating-linear-gradient(90deg, #fefefe66 0 1px, transparent 1px 2%) 0 50%/100% 9px
+      no-repeat;
+  }
+  .reel-track i {
+    position: absolute;
+    inset: 0 auto 0 0;
+    width: 100%;
+    transform: scaleX(var(--played, var(--reel)));
+    transform-origin: left;
+    background: var(--signal);
+    clip-path: polygon(0 43%, 99% 43%, 99% 0, 100% 0, 100% 100%, 99% 100%, 99% 57%, 0 57%);
+  }
+  .motion.v1 .reel-window {
+    transform: perspective(1200px) rotateY(calc(10deg - var(--wide) * 10deg));
+  }
+  .motion.v2 .reel-window {
+    border-radius: calc((1 - var(--wide)) * 20vh);
+  }
+  .motion.v3 .reel-window {
+    transform: perspective(1200px) rotateX(calc(12deg - var(--wide) * 12deg));
+  }
+  .motion.v4 .reel-window {
+    translate: calc((0.5 - var(--reel)) * 8vw) 0;
+  }
+  .scroll-film {
+    font: 500 12px Mono;
+  }
+  .shelf .cover .scrub-cover {
+    display: block;
+    position: absolute;
+    inset: 0;
+    clip-path: inset(0 100% 0 0);
+    transition: clip-path 0.84s cubic-bezier(0.18, 0.78, 0.26, 1);
+  }
+  .shelf article > a:focus-visible .scrub-cover {
+    clip-path: inset(0);
+  }
+  @media (hover: hover) and (pointer: fine) {
+    .shelf article > a:hover .scrub-cover {
+      clip-path: inset(0);
+    }
+  }
+  @media (hover: none) {
+    @supports (animation-timeline: view()) {
+      .shelf .cover .scrub-cover {
+        animation: preview-scene linear both;
+        animation-timeline: view();
+        animation-range: cover 22% cover 84%;
+      }
+    }
+  }
+  @media (min-width: 680px) {
+    .motion .chapter.film .visual {
+      top: 66px;
+      height: calc(100dvh - 66px);
+    }
+  }
+  @media (max-width: 679px) {
+    .motion .film .reel-window {
+      height: min(65dvh, 92vw);
+    }
+    .motion .film .visual video {
+      object-fit: cover;
+    }
+    .reel-title {
+      flex-wrap: wrap;
+    }
+  }
+}
+@keyframes preview-scene {
+  0%,
+  20% {
+    clip-path: inset(0 100% 0 0);
+  }
+  60%,
+  100% {
+    clip-path: inset(0);
+  }
+}

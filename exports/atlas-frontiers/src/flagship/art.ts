@@ -95,7 +95,7 @@ export function lens(canvas: HTMLCanvasElement, s: Entry) {
  void main(){
  vec2 c=uv-.5;
  vec2 q=c*fit*.91+.5+aim*.014;
- q.y+=.022*turn;
+ q=.5+(q-.5)*(1.-.16*turn); q.y+=.026*turn;
  float k=mod(style,5.);
  float d=length(c-aim*.22);
  if(k<.5){q.x+=.005*sin(t+uv.y*5.);q.y+=.005*cos(t);}
@@ -147,6 +147,9 @@ export function lens(canvas: HTMLCanvasElement, s: Entry) {
   function draw(now: number) {
     raf = 0;
     if (!live || !inView || document.hidden) return;
+    if (canvas.parentElement?.dataset.stage === "covered" && !quiet.matches) {
+      return;
+    }
     if (now - last > 31 || quiet.matches) {
       last = now;
       const box = canvas.getBoundingClientRect(),
@@ -186,6 +189,7 @@ export function lens(canvas: HTMLCanvasElement, s: Entry) {
     wake();
   });
   seen.observe(canvas);
+  window.addEventListener("scroll", wake, { passive: true });
   window.addEventListener("pointermove", follow);
   window.addEventListener("resize", wake);
   document.addEventListener("visibilitychange", wake);
@@ -194,6 +198,7 @@ export function lens(canvas: HTMLCanvasElement, s: Entry) {
     live = false;
     img.onload = null;
     seen.disconnect();
+    window.removeEventListener("scroll", wake);
     cancelAnimationFrame(raf);
     window.removeEventListener("resize", wake);
     window.removeEventListener("pointermove", follow);

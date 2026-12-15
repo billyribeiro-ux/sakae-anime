@@ -1,0 +1,236 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Scroll comparison · Longform</title>
+    <style>
+      @font-face {
+        font-family: Grotesk;
+        src: url(/type/bricolage-grotesque.woff2);
+      }
+      @font-face {
+        font-family: Mono;
+        src: url(/type/jetbrains-mono.woff2);
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: auto;
+        max-width: 1770px;
+        background: #f6f4ec;
+        color: #191914;
+        font:
+          17px/1.4 Grotesk,
+          Arial,
+          sans-serif;
+        padding: 0 clamp(16px, 4vw, 76px) 80px;
+      }
+      header,
+      nav,
+      .tool,
+      .steps,
+      figcaption {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        flex-wrap: wrap;
+      }
+      header {
+        padding: 14px 0;
+        border-bottom: 1px solid;
+      }
+      a,
+      button,
+      select {
+        color: inherit;
+        min-height: 44px;
+        min-width: 44px;
+        font: inherit;
+        display: inline-flex;
+        align-items: center;
+      }
+      button,
+      select {
+        background: none;
+        border: 1px solid #b8b6ae;
+        padding: 0 14px;
+        cursor: pointer;
+      }
+      a {
+        text-underline-offset: 4px;
+      }
+      header a:first-child {
+        font-size: 21px;
+        font-weight: 650;
+        text-decoration: none;
+        letter-spacing: -0.05em;
+      }
+      a:focus-visible,
+      button:focus-visible,
+      select:focus-visible {
+        outline: 3px solid #3875f3;
+      }
+      h1 {
+        font: 580 clamp(42px, 7.5vw, 134px)/0.94 Grotesk;
+        letter-spacing: -0.07em;
+        margin: 0.44em 0 0.22em;
+      }
+      h1 span {
+        color: #fa4c22;
+      }
+      p {
+        max-width: 66ch;
+        margin: 0 0 32px;
+      }
+      .pick {
+        display: flex;
+        gap: 20px;
+        align-items: center;
+        flex-wrap: wrap;
+      }
+      .steps {
+        gap: 3px;
+      }
+      button[aria-pressed="true"],
+      .go {
+        background: #191914;
+        color: #f6f4ec;
+        border-color: #191914;
+      }
+      .go {
+        justify-content: center;
+        text-decoration: none;
+        min-height: 48px;
+        padding: 0 25px;
+        border-radius: 90px;
+      }
+      figure {
+        margin: 0;
+        min-width: 0;
+      }
+      figcaption {
+        padding: 13px 0;
+        font: 500 12px Mono;
+        text-transform: uppercase;
+      }
+      .pair {
+        display: grid;
+        gap: 18px;
+        margin: 12px auto 32px;
+      }
+      img {
+        width: 100%;
+        display: block;
+        height: auto;
+        background: #e4dfd4;
+      }
+      .mobile {
+        max-width: 680px;
+        grid-template-columns: 1fr 1fr;
+        gap: 10px;
+      }
+      nav {
+        border-top: 1px solid;
+        padding: 16px 0;
+        margin: 28px auto;
+      }
+      @media (min-width: 760px) {
+        .pair {
+          grid-template-columns: 1fr 1fr;
+        }
+      }
+      @media (max-width: 440px) {
+        select {
+          width: 100%;
+        }
+        button {
+          padding: 0 10px;
+        }
+        .tool,
+        .pick {
+          display: grid;
+          grid-template-columns: 1fr;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header><a href="/">← Longform</a><a href="/results.html">All 420 checks ↗</a></header>
+    <h1>Same scroll<span>.</span></h1>
+    <p>
+      Compare the original and revised pages at the same scroll distance. Choose a site and a
+      position below. The frames are Chromium captures. Open the live page to control the motion
+      yourself.
+    </p>
+    <div class="tool">
+      <div class="pick">
+        <select id="title" aria-label="Choose a website"></select
+        ><a class="go" id="open" href="/sites/MOT-01.html">Open live site ↗</a>
+      </div>
+      <div class="steps" aria-label="Distance in screen heights">
+        <button>Start</button><button>28%</button><button>64%</button><button>102%</button>
+      </div>
+    </div>
+    <div class="pair">
+      <figure>
+        <figcaption>Before</figcaption>
+        <img id="old" alt="Original scroll position" />
+      </figure>
+      <figure>
+        <figcaption>After</figcaption>
+        <img id="new" alt="New scroll position" />
+      </figure>
+    </div>
+    <p id="measure" aria-live="polite"></p>
+    <nav>
+      <a href="/sites/FIN-01.html">Cash calendar ↗</a><a href="/sites/MUS-01.html">Drum room ↗</a
+      ><a href="/sites/ARC-01.html">Courtyard house ↗</a><a href="/">Explore the collection →</a>
+    </nav>
+    <script type="module">
+      const [sites, before, after] = await Promise.all(
+        ["/catalog.json", "before.json", "after.json"].map((url) =>
+          fetch(url).then((r) => r.json()),
+        ),
+      );
+      const select = document.getElementById("title");
+      const choices = Object.keys(before);
+      for (const id of choices) select.add(new Option(sites.find((s) => s.id === id).name, id));
+      if (choices.includes(location.hash.slice(1))) select.value = location.hash.slice(1);
+      const buttons = [...document.querySelectorAll("button")];
+      let step = 2;
+      function render() {
+        const id = select.value;
+        const d = [0, 0.28, 0.64, 1.02][step];
+        buttons.forEach((button, i) => button.setAttribute("aria-pressed", String(step === i)));
+        document.getElementById("open").href = "/sites/" + id + ".html";
+        document
+          .querySelector(".pair")
+          .classList.toggle("mobile", ["MUS-01", "FAS-01", "AER-01"].includes(id));
+        document.getElementById("old").src = "before-" + id + "-" + d + ".jpg";
+        document.getElementById("new").src = "after-" + id + "-" + d + ".jpg";
+        const distance = (rows) => Math.round(rows[id][0].top - rows[id][step].top);
+        document.getElementById("measure").textContent = step
+          ? "After " +
+            Math.round(after[id][step].y) +
+            " px of scrolling, the original opening moved " +
+            distance(before) +
+            " px up the page. The revised opening moved " +
+            distance(after) +
+            " px while the artwork advanced."
+          : "Both pages begin at the top. Choose a distance to see how the opening responds.";
+      }
+      buttons.forEach(
+        (button, i) =>
+          (button.onclick = () => {
+            step = i;
+            render();
+          }),
+      );
+      select.onchange = render;
+      render();
+    </script>
+  </body>
+</html>

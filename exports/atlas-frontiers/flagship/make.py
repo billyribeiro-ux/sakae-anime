@@ -24,6 +24,8 @@ packs={b[:3]:[line.split(' ',2) for line in b.splitlines()[1:]] for b in P('flag
 assert len(briefs)==420 and len(packs)==21 and all(len(i)==20 for i in packs.values())
 dist.mkdir(parents=True,exist_ok=True)
 (dist/'sites').mkdir(exist_ok=True)
+(dist/'comparison').mkdir(exist_ok=True)
+shutil.copyfile('flagship/compare.html',dist/'comparison'/'index.html')
 for f in P('build/type').iterdir():link(f,'type/'+f.name)
 for f in ['rive.wasm','rive_fallback.wasm','rive-LICENSE.txt']+[f'marks/{i}.riv' for i in range(20)]:link('build/'+f,f)
 counts=Counter()

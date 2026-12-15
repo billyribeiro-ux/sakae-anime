@@ -1386,15 +1386,6 @@ textarea {
   .graph i {
     animation: swell 2.8s ease-in-out infinite alternate;
   }
-  .chapter:not(.hero) :is(.copy, .visual, .finish, .finalpic) {
-    transition:
-      translate 0.88s cubic-bezier(0.2, 0.7, 0.16, 1),
-      opacity 0.74s ease;
-  }
-  .chapter:not(.seen, .hero) :is(.copy, .visual, .finish, .finalpic) {
-    opacity: 0.66;
-    translate: 0 22px;
-  }
   @supports (animation-timeline: scroll()) {
     .bar:after {
       animation: grow linear both;
