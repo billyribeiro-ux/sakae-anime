@@ -4,7 +4,7 @@
  * before porting them. Saves Keep/Skip decisions to AUDITED_PICKS.json.
  *
  * Usage:
- *   node /Users/billyribeiro/sakae-anime/scripts/ref_auditor.mjs --port 4599
+ *   node /Users/billyribeiro/model-data-bank/projects/sakae-anime/scripts/ref_auditor.mjs --port 4599
  */
 import http from 'node:http';
 import fs from 'node:fs';

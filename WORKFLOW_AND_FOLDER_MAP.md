@@ -2,6 +2,14 @@
 
 Follow this exact order from **Step 1 → Step 5**. Do not skip ahead or drop unverified files into `data/sft/`.
 
+## Working directory and model exports
+
+Open `~/model-data-bank/projects/sakae-anime` directly. Create scenes in the department folders under `inbox/`. The shared verifier dependencies live in `verifiers/harness/`, alongside `live_preview_harness/`, `live_preview_harness_user/` and `scene_preview/`.
+
+The bank reads the source datasets here. Its scene harvester checks the full verdict and source hash. The bank keeps record mappings, verification holds, near matches and the external Drive inventory under `../../reports/sakae-anime/`. Review the evidence again after source or Gold changes. The Drive inventory records metadata and the real storage path.
+
+Use the bank's `scripts/bank_export.py` with `recipes/sakae_anime.json` from the bank root to produce an on-demand split in a separate output directory. Check the export receipt before use. Keep generated model splits outside the source folders.
+
 ## Exact 5-Step Build Order
 
 1. **Step 1 — Freeze the 30-Prompt Benchmark (`benchmarks/`) & Run `$0` Baseline**

@@ -1,6 +1,6 @@
 from pathlib import Path
 import sys,subprocess,os,json,hashlib,shutil
-root=Path('/Users/billyribeiro/sakae-anime')
+root=Path('/Users/billyribeiro/model-data-bank/projects/sakae-anime')
 site=root/'exports/beyond-reality/site'
 base=Path(__file__).resolve().parent
 old=Path('/private/tmp/sakae8/workers/101/verifiers/harness')

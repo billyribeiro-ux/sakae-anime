@@ -1,6 +1,6 @@
 const fs=require('fs'),assert=require('node:assert/strict')
 const {chromium}=require('./show/app/node_modules/playwright-core')
-const stage=process.argv[2]==='stage',root='/Users/billyribeiro/sakae-anime/exports/beyond-reality/site'
+const stage=process.argv[2]==='stage',root='/Users/billyribeiro/model-data-bank/projects/sakae-anime/exports/beyond-reality/site'
 const url=stage?'http://stage.local/':'http://127.0.0.1:4320/'
 async function run(b,w,h){
  const page=await b.newPage({viewport:{width:w,height:h},hasTouch:w<900,reducedMotion:'reduce'})

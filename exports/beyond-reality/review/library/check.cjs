@@ -1,6 +1,6 @@
 const fs=require('node:fs'),assert=require('node:assert/strict')
 const rows=require('./records.json').map(([r])=>r)
-const root='/Users/billyribeiro/sakae-anime/exports/beyond-reality/site/'
+const root='/Users/billyribeiro/model-data-bank/projects/sakae-anime/exports/beyond-reality/site/'
 const files=rows.flatMap(r=>['','.webp'].map(s=>(r.volume===9?'':'archive/')+'thumbs/'+r.id+(s||'-m.webp')))
 const chunks=fs.readdirSync('./workers/100/verifiers/harness/build/_app/immutable/chunks/').map(f=>'_app/immutable/chunks/'+f)
 const queue=files.concat(chunks)

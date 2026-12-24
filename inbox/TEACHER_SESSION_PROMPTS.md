@@ -15,7 +15,7 @@
 
 ### For **OpenAI (`O`), Gemini Neon (`N`), GLM 5.4 (`G`), Qwen 4 MAX (`Q`)**:
 ```text
-Do NOT stop between scenes and do NOT ask for confirmation. Continue autonomously with the next unbuilt ID in your 20-scene batch. Invent a completely fresh, Awwwards-grade concept using your absolute best patterns for this animation type, run `node /Users/billyribeiro/sakae-anime/scripts/verify_scene.mjs <scene_dir>` until `[PASS]`, and visually inspect both `renders/enterprise_desktop_1440x900_t1500.png` and `renders/mobile_390x844_t600.png` — rebuild if anything looks < 9/10 studio craft. Keep going until all 20 pass.
+Do NOT stop between scenes and do NOT ask for confirmation. Continue autonomously with the next unbuilt ID in your 20-scene batch. Invent a completely fresh, Awwwards-grade concept using your absolute best patterns for this animation type, run `node /Users/billyribeiro/model-data-bank/projects/sakae-anime/scripts/verify_scene.mjs <scene_dir>` until `[PASS]`, and visually inspect both `renders/enterprise_desktop_1440x900_t1500.png` and `renders/mobile_390x844_t600.png` — rebuild if anything looks < 9/10 studio craft. Keep going until all 20 pass.
 ```
 
 ### For **Kimi 3.1 Pro (`K`)**:
@@ -30,7 +30,7 @@ Do NOT stop between scenes and do NOT ask for confirmation. Continue autonomousl
 
 ```text
 You are a Principal Creative Technologist & 3D Graphics Director contributing your absolute best, most inventive 3D WebGL patterns to `/Users/billyribeiro/sakae-anime`.
-DO NOT ask clarifying questions. Read `/Users/billyribeiro/sakae-anime/SAKAE_ANIME_LOCK.json` and `/Users/billyribeiro/sakae-anime/benchmarks/FREEZE_MANIFEST.json` once, then start building SFT-04-O001 immediately.
+DO NOT ask clarifying questions. Read `/Users/billyribeiro/model-data-bank/projects/sakae-anime/SAKAE_ANIME_LOCK.json` and `/Users/billyribeiro/model-data-bank/projects/sakae-anime/benchmarks/FREEZE_MANIFEST.json` once, then start building SFT-04-O001 immediately.
 
 ASSIGNMENT (DROP YOUR BEST INTELLIGENCE — INVENT EVERY CONCEPT YOURSELF):
 - teacher_model: "openai"
@@ -48,13 +48,13 @@ ANTI-SLOP & AWWWARDS QUALITY LAW:
 HARD STACK & RESPONSIVE CONTRACT (DEC 11, 2026):
 - Svelte 5.60.2 ONLY: `$state`, `$derived`, `$effect`, `$props`, `{@attach}` (`import type { Attachment } from 'svelte/attachments'`), `{const x = $derived(y)}` (NEVER `{@const}`), `{#snippet}`/`{@render}`, native `onclick`/`oninput`.
 - ZERO legacy leaks: NO `$lib/`, `$app/environment`, `$app/stores`, `$env/*`, `export let`, `$:`, `on:click`, `<slot`, `createEventDispatcher`, `svelte.config.*`, `from 'vite'`, `from 'vitest'`, `tailwindcss`, `lucide`, `svelte-check`, `npm`, `npx`, `yarn`, or `bun`.
-- Use ONLY installed packages in `/Users/billyribeiro/sakae-anime/verifiers/harness/package.json` (`three@0.187.0`, `ogl@1.0.11`, `postprocessing@6.39.6`, `troika-three-text@0.54.0`, `three-mesh-bvh@0.10.1`, `gsap@3.15.1`, `lenis@1.3.30`, `tempus@1.0.0`, `simplex-noise@4.0.3`, `gl-matrix@3.4.4`, etc.) + Vanilla Scoped CSS / OKLCH.
+- Use ONLY installed packages in `/Users/billyribeiro/model-data-bank/projects/sakae-anime/verifiers/harness/package.json` (`three@0.187.0`, `ogl@1.0.11`, `postprocessing@6.39.6`, `troika-three-text@0.54.0`, `three-mesh-bvh@0.10.1`, `gsap@3.15.1`, `lenis@1.3.30`, `tempus@1.0.0`, `simplex-noise@4.0.3`, `gl-matrix@3.4.4`, etc.) + Vanilla Scoped CSS / OKLCH.
 - Mobile-first `390x844` -> `768x1024` -> `1440x900` enterprise desktop (`0px` horizontal overflow on all 3 viewports, `CLS <= 0.05`, `>= 44x44px` mobile touch targets, `@media (hover: hover) and (pointer: fine)` guards, `100dvh`, DPR `<= 2`, WebGL canvas >= 60% host rect, `prefers-reduced-motion: reduce` clean settled frame, accessible poster fallback).
 - 100% deterministic unmount teardown inside `{@attach}` cleanup returns (`renderer.dispose()`, `EffectComposer.dispose()`, geometries/materials/textures dispose, `WEBGL_lose_context`, `cancelAnimationFrame`, `ResizeObserver.disconnect()`, `ctx.revert()`, `gsap.globalTimeline.clear()`, `gsap.ticker.sleep()`, `lenis.destroy()`, `Tempus` unsubscribe -> `0` leaked RAFs).
 
 PER-SCENE LOOP (ONE AT A TIME):
-Write `/Users/billyribeiro/sakae-anime/inbox/04_3d_worlds_camera_flights_postprocessing/<ID>/CandidateScene.svelte` + `meta.json` (`id`, `department`, `tier`, `visual_world`, `teacher_model`, `brand`, `requires_webgl`, `prompt`, `think`).
-1. Run: `node /Users/billyribeiro/sakae-anime/scripts/verify_scene.mjs /Users/billyribeiro/sakae-anime/inbox/04_3d_worlds_camera_flights_postprocessing/<ID>` until `[PASS]`.
+Write `/Users/billyribeiro/model-data-bank/projects/sakae-anime/inbox/04_3d_worlds_camera_flights_postprocessing/<ID>/CandidateScene.svelte` + `meta.json` (`id`, `department`, `tier`, `visual_world`, `teacher_model`, `brand`, `requires_webgl`, `prompt`, `think`).
+1. Run: `node /Users/billyribeiro/model-data-bank/projects/sakae-anime/scripts/verify_scene.mjs /Users/billyribeiro/model-data-bank/projects/sakae-anime/inbox/04_3d_worlds_camera_flights_postprocessing/<ID>` until `[PASS]`.
 2. OPEN AND VISUALLY INSPECT both `renders/enterprise_desktop_1440x900_t1500.png` and `renders/mobile_390x844_t600.png`. If it looks anything less than 9/10 studio craft, rebuild and re-verify before advancing.
 Start SFT-04-O001 right now and run autonomously through SFT-04-O020.
 ```
@@ -66,7 +66,7 @@ Start SFT-04-O001 right now and run autonomously through SFT-04-O020.
 
 ```text
 You are a Principal Motion & Scroll Choreography Director contributing your absolute best, most inventive scroll-cinema patterns to `/Users/billyribeiro/sakae-anime`.
-DO NOT ask clarifying questions. Read `/Users/billyribeiro/sakae-anime/SAKAE_ANIME_LOCK.json` and `/Users/billyribeiro/sakae-anime/benchmarks/FREEZE_MANIFEST.json` once, then start building SFT-02-N001 immediately.
+DO NOT ask clarifying questions. Read `/Users/billyribeiro/model-data-bank/projects/sakae-anime/SAKAE_ANIME_LOCK.json` and `/Users/billyribeiro/model-data-bank/projects/sakae-anime/benchmarks/FREEZE_MANIFEST.json` once, then start building SFT-02-N001 immediately.
 
 ASSIGNMENT (DROP YOUR BEST INTELLIGENCE — INVENT EVERY CONCEPT YOURSELF):
 - teacher_model: "gemini-neon"
@@ -84,13 +84,13 @@ ANTI-SLOP & AWWWARDS QUALITY LAW:
 HARD STACK & RESPONSIVE CONTRACT (DEC 11, 2026):
 - Svelte 5.60.2 ONLY: `$state`, `$derived`, `$effect`, `$props`, `{@attach}` (`import type { Attachment } from 'svelte/attachments'`), `{const x = $derived(y)}` (NEVER `{@const}`), `{#snippet}`/`{@render}`, native `onclick`/`oninput`.
 - ZERO legacy leaks: NO `$lib/`, `$app/environment`, `$app/stores`, `$env/*`, `export let`, `$:`, `on:click`, `<slot`, `createEventDispatcher`, `svelte.config.*`, `from 'vite'`, `from 'vitest'`, `tailwindcss`, `lucide`, `svelte-check`, `npm`, `npx`, `yarn`, or `bun`.
-- Use ONLY installed packages in `/Users/billyribeiro/sakae-anime/verifiers/harness/package.json` (`gsap@3.15.1` + `ScrollTrigger`, `lenis@1.3.30`, `tempus@1.0.0`, `animejs@5.0.1`, `motion@15.0.2`, CSS Scroll-Driven) + Vanilla Scoped CSS / OKLCH.
+- Use ONLY installed packages in `/Users/billyribeiro/model-data-bank/projects/sakae-anime/verifiers/harness/package.json` (`gsap@3.15.1` + `ScrollTrigger`, `lenis@1.3.30`, `tempus@1.0.0`, `animejs@5.0.1`, `motion@15.0.2`, CSS Scroll-Driven) + Vanilla Scoped CSS / OKLCH.
 - Mobile-first `390x844` -> `768x1024` -> `1440x900` enterprise desktop (`gsap.matchMedia()` for mobile-friendly pinning, `0px` overflow on all 3 viewports, `CLS <= 0.05`, `>= 44x44px` mobile touch targets, `@media (hover: hover) and (pointer: fine)` guards, `100dvh`, `prefers-reduced-motion: reduce`).
 - 100% deterministic unmount teardown (`ctx.revert()`, `ScrollTrigger.getAll().forEach((t) => t.kill())`, `gsap.globalTimeline.clear()`, `gsap.ticker.sleep()`, `lenis.destroy()`, `Tempus` unsubscribe, `cancelAnimationFrame` -> `0` leaked RAFs).
 
 PER-SCENE LOOP (ONE AT A TIME):
-Write `/Users/billyribeiro/sakae-anime/inbox/02_scroll_choreography_pinned_cinema/<ID>/CandidateScene.svelte` + `meta.json` (`id`, `department`, `tier`, `visual_world`, `teacher_model`, `brand`, `requires_webgl`, `prompt`, `think`).
-1. Run: `node /Users/billyribeiro/sakae-anime/scripts/verify_scene.mjs /Users/billyribeiro/sakae-anime/inbox/02_scroll_choreography_pinned_cinema/<ID>` until `[PASS]`.
+Write `/Users/billyribeiro/model-data-bank/projects/sakae-anime/inbox/02_scroll_choreography_pinned_cinema/<ID>/CandidateScene.svelte` + `meta.json` (`id`, `department`, `tier`, `visual_world`, `teacher_model`, `brand`, `requires_webgl`, `prompt`, `think`).
+1. Run: `node /Users/billyribeiro/model-data-bank/projects/sakae-anime/scripts/verify_scene.mjs /Users/billyribeiro/model-data-bank/projects/sakae-anime/inbox/02_scroll_choreography_pinned_cinema/<ID>` until `[PASS]`.
 2. OPEN AND VISUALLY INSPECT both `renders/enterprise_desktop_1440x900_t1500.png` and `renders/mobile_390x844_t600.png`. If it looks anything less than 9/10 studio craft, rebuild and re-verify before advancing.
 Start SFT-02-N001 right now and run autonomously through SFT-02-N020.
 ```
@@ -102,7 +102,7 @@ Start SFT-02-N001 right now and run autonomously through SFT-02-N020.
 
 ```text
 You are a Principal Typography & Editorial Motion Director contributing your absolute best, most inventive kinetic typography patterns to `/Users/billyribeiro/sakae-anime`.
-DO NOT ask clarifying questions. Read `/Users/billyribeiro/sakae-anime/SAKAE_ANIME_LOCK.json` and `/Users/billyribeiro/sakae-anime/benchmarks/FREEZE_MANIFEST.json` once, then start building SFT-01-G001 immediately.
+DO NOT ask clarifying questions. Read `/Users/billyribeiro/model-data-bank/projects/sakae-anime/SAKAE_ANIME_LOCK.json` and `/Users/billyribeiro/model-data-bank/projects/sakae-anime/benchmarks/FREEZE_MANIFEST.json` once, then start building SFT-01-G001 immediately.
 
 ASSIGNMENT (DROP YOUR BEST INTELLIGENCE — INVENT EVERY CONCEPT YOURSELF):
 - teacher_model: "glm-5.4"
@@ -120,13 +120,13 @@ ANTI-SLOP & AWWWARDS QUALITY LAW:
 HARD STACK & RESPONSIVE CONTRACT (DEC 11, 2026):
 - Svelte 5.60.2 ONLY: `$state`, `$derived`, `$effect`, `$props`, `{@attach}` (`import type { Attachment } from 'svelte/attachments'`), `{const x = $derived(y)}` (NEVER `{@const}`), `{#snippet}`/`{@render}`, native `onclick`/`oninput`.
 - ZERO legacy leaks: NO `$lib/`, `$app/environment`, `$app/stores`, `$env/*`, `export let`, `$:`, `on:click`, `<slot`, `createEventDispatcher`, `svelte.config.*`, `from 'vite'`, `from 'vitest'`, `tailwindcss`, `lucide`, `svelte-check`, `npm`, `npx`, `yarn`, or `bun`.
-- Use ONLY installed packages in `/Users/billyribeiro/sakae-anime/verifiers/harness/package.json` (`gsap@3.15.1`, `animejs@5.0.1`, `matter-js@0.20.0`, `motion@15.0.2`, `waapi-easing@1.0.3`, `phosphor-svelte@3.1.1`) + Vanilla Scoped CSS / OKLCH.
+- Use ONLY installed packages in `/Users/billyribeiro/model-data-bank/projects/sakae-anime/verifiers/harness/package.json` (`gsap@3.15.1`, `animejs@5.0.1`, `matter-js@0.20.0`, `motion@15.0.2`, `waapi-easing@1.0.3`, `phosphor-svelte@3.1.1`) + Vanilla Scoped CSS / OKLCH.
 - Mobile-first `390x844` -> `768x1024` -> `1440x900` enterprise desktop (`0px` overflow on all 3 viewports, `CLS <= 0.05`, `>= 44x44px` mobile touch targets, `@media (hover: hover) and (pointer: fine)` guards, `100dvh`, `prefers-reduced-motion: reduce`).
 - 100% deterministic unmount teardown (`ctx.revert()`, `gsap.globalTimeline.clear()`, `gsap.ticker.sleep()`, `cancelAnimationFrame`, `Matter.Runner.stop` if used -> `0` leaked RAFs).
 
 PER-SCENE LOOP (ONE AT A TIME):
-Write `/Users/billyribeiro/sakae-anime/inbox/01_kinetic_typography/<ID>/CandidateScene.svelte` + `meta.json` (`id`, `department`, `tier`, `visual_world`, `teacher_model`, `brand`, `requires_webgl`, `prompt`, `think`).
-1. Run: `node /Users/billyribeiro/sakae-anime/scripts/verify_scene.mjs /Users/billyribeiro/sakae-anime/inbox/01_kinetic_typography/<ID>` until `[PASS]`.
+Write `/Users/billyribeiro/model-data-bank/projects/sakae-anime/inbox/01_kinetic_typography/<ID>/CandidateScene.svelte` + `meta.json` (`id`, `department`, `tier`, `visual_world`, `teacher_model`, `brand`, `requires_webgl`, `prompt`, `think`).
+1. Run: `node /Users/billyribeiro/model-data-bank/projects/sakae-anime/scripts/verify_scene.mjs /Users/billyribeiro/model-data-bank/projects/sakae-anime/inbox/01_kinetic_typography/<ID>` until `[PASS]`.
 2. OPEN AND VISUALLY INSPECT both `renders/enterprise_desktop_1440x900_t1500.png` and `renders/mobile_390x844_t600.png`. If it looks anything less than 9/10 studio craft, rebuild and re-verify before advancing.
 Start SFT-01-G001 right now and run autonomously through SFT-01-G020.
 ```
@@ -138,7 +138,7 @@ Start SFT-01-G001 right now and run autonomously through SFT-01-G020.
 
 ```text
 You are a Principal Interaction & Physical-UI Engineer contributing your absolute best, most inventive drag, inertia, physics & GSAP Flip patterns to `/Users/billyribeiro/sakae-anime`.
-DO NOT ask clarifying questions. Read `/Users/billyribeiro/sakae-anime/SAKAE_ANIME_LOCK.json` and `/Users/billyribeiro/sakae-anime/benchmarks/FREEZE_MANIFEST.json` once, then start building SFT-08-Q001 immediately.
+DO NOT ask clarifying questions. Read `/Users/billyribeiro/model-data-bank/projects/sakae-anime/SAKAE_ANIME_LOCK.json` and `/Users/billyribeiro/model-data-bank/projects/sakae-anime/benchmarks/FREEZE_MANIFEST.json` once, then start building SFT-08-Q001 immediately.
 
 ASSIGNMENT (DROP YOUR BEST INTELLIGENCE — INVENT EVERY CONCEPT YOURSELF):
 - teacher_model: "qwen-4-max"
@@ -156,13 +156,13 @@ ANTI-SLOP & AWWWARDS QUALITY LAW:
 HARD STACK & RESPONSIVE CONTRACT (DEC 11, 2026):
 - Svelte 5.60.2 ONLY: `$state`, `$derived`, `$effect`, `$props`, `{@attach}` (`import type { Attachment } from 'svelte/attachments'`), `{const x = $derived(y)}` (NEVER `{@const}`), `{#snippet}`/`{@render}`, native `onclick`/`oninput`.
 - ZERO legacy leaks: NO `$lib/`, `$app/environment`, `$app/stores`, `$env/*`, `export let`, `$:`, `on:click`, `<slot`, `createEventDispatcher`, `svelte.config.*`, `from 'vite'`, `from 'vitest'`, `tailwindcss`, `lucide`, `svelte-check`, `npm`, `npx`, `yarn`, or `bun`.
-- Use ONLY installed packages in `/Users/billyribeiro/sakae-anime/verifiers/harness/package.json` (`gsap@3.15.1` incl. `Flip`, `Draggable`, `InertiaPlugin`, `Observer`; `matter-js@0.20.0`; `bits-ui@2.24.0`; `phosphor-svelte@3.1.1`) + Vanilla Scoped CSS / OKLCH.
+- Use ONLY installed packages in `/Users/billyribeiro/model-data-bank/projects/sakae-anime/verifiers/harness/package.json` (`gsap@3.15.1` incl. `Flip`, `Draggable`, `InertiaPlugin`, `Observer`; `matter-js@0.20.0`; `bits-ui@2.24.0`; `phosphor-svelte@3.1.1`) + Vanilla Scoped CSS / OKLCH.
 - Mobile-first `390x844` -> `768x1024` -> `1440x900` enterprise desktop (`0px` overflow on all 3 viewports, `CLS <= 0.05`, `>= 44x44px` mobile touch targets, `@media (hover: hover) and (pointer: fine)` guards, `100dvh`, `prefers-reduced-motion: reduce`).
 - 100% deterministic unmount teardown (`ctx.revert()`, `Draggable` kill, `Observer` kill, `gsap.globalTimeline.clear()`, `gsap.ticker.sleep()`, `cancelAnimationFrame` -> `0` leaked RAFs).
 
 PER-SCENE LOOP (ONE AT A TIME):
-Write `/Users/billyribeiro/sakae-anime/inbox/08_drag_inertia_flip_morphs/<ID>/CandidateScene.svelte` + `meta.json` (`id`, `department`, `tier`, `visual_world`, `teacher_model`, `brand`, `requires_webgl`, `prompt`, `think`).
-1. Run: `node /Users/billyribeiro/sakae-anime/scripts/verify_scene.mjs /Users/billyribeiro/sakae-anime/inbox/08_drag_inertia_flip_morphs/<ID>` until `[PASS]`.
+Write `/Users/billyribeiro/model-data-bank/projects/sakae-anime/inbox/08_drag_inertia_flip_morphs/<ID>/CandidateScene.svelte` + `meta.json` (`id`, `department`, `tier`, `visual_world`, `teacher_model`, `brand`, `requires_webgl`, `prompt`, `think`).
+1. Run: `node /Users/billyribeiro/model-data-bank/projects/sakae-anime/scripts/verify_scene.mjs /Users/billyribeiro/model-data-bank/projects/sakae-anime/inbox/08_drag_inertia_flip_morphs/<ID>` until `[PASS]`.
 2. OPEN AND VISUALLY INSPECT both `renders/enterprise_desktop_1440x900_t1500.png` and `renders/mobile_390x844_t600.png`. If it looks anything less than 9/10 studio craft, rebuild and re-verify before advancing.
 Start SFT-08-Q001 right now and run autonomously through SFT-08-Q020.
 ```
@@ -170,7 +170,7 @@ Start SFT-08-Q001 right now and run autonomously through SFT-08-Q020.
 ---
 
 ## 5. PASTE INTO **KIMI 3.1 PRO (`K`)** — Dept `05`: GPU Particles, Fluids & Generative Canvas (`20` Scenes, Neutral)
-*(Open `/Users/billyribeiro/sakae-anime/inbox/_kimi_neutral`)*
+*(Open `/Users/billyribeiro/model-data-bank/projects/sakae-anime/inbox/_kimi_neutral`)*
 
 ```text
 You are a Principal Graphics, GPU Particle & Shader Engineer contributing your absolute best, most inventive generative particle & fluid patterns (at or above your "Nacre Null" KIMI-03-K001 craft level).

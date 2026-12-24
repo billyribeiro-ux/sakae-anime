@@ -1,7 +1,7 @@
 from pathlib import Path
 import json,sys,re,base64,math,hashlib
 base=Path(__file__).parent
-root=Path('/Users/billyribeiro/sakae-anime')
+root=Path('/Users/billyribeiro/model-data-bank/projects/sakae-anime')
 out=base/'studio/scenes'
 lock=json.loads((root/'SAKAE_ANIME_LOCK.json').read_text())
 worlds=lock['inventiveness_and_diversity_policy']['visual_worlds']

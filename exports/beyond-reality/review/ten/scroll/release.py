@@ -3,7 +3,7 @@ import shutil,hashlib,json,statistics,tarfile,sys
 here=Path(__file__).resolve().parent
 app=here/'app'
 build=app/'build'
-root=Path('/Users/billyribeiro/sakae-anime/exports/beyond-reality')
+root=Path('/Users/billyribeiro/model-data-bank/projects/sakae-anime/exports/beyond-reality')
 review=root/'review/ten'
 dest=review/'scroll'
 dest.mkdir(exist_ok=True)

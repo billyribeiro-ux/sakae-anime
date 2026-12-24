@@ -1,6 +1,6 @@
 const assert=require('node:assert/strict')
 const fs=require('fs'), {chromium}=require('./workers/101/verifiers/harness/node_modules/playwright-core')
-const root='/Users/billyribeiro/sakae-anime/exports/beyond-reality/site'
+const root='/Users/billyribeiro/model-data-bank/projects/sakae-anime/exports/beyond-reality/site'
 const data=require('./balance.json')
 const live=process.argv.includes('live')
 const prefix=live?'http://127.0.0.1:4320/':'http://staging.local/'

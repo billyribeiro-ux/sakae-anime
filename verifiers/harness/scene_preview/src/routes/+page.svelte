@@ -4,24 +4,24 @@
   import type { Component } from 'svelte';
 
   type Scene = { id: string; brand: string; visual_world: string };
-  const sceneFiles = import.meta.glob<Component>('../../../SFT-03-O*/CandidateScene.svelte', { import: 'default' });
-  const metadata = import.meta.glob<Scene>('../../../SFT-03-O*/meta.json', {
+  const sceneFiles = import.meta.glob<Component>('../../../../../inbox/03_glsl_shaders_image_planes/SFT-03-O*/CandidateScene.svelte', { import: 'default' });
+  const metadata = import.meta.glob<Scene>('../../../../../inbox/03_glsl_shaders_image_planes/SFT-03-O*/meta.json', {
     eager: true, import: 'default',
   });
   const entries = Object.values(metadata)
     .sort((a, b) => a.id.localeCompare(b.id));
-  const verdicts = import.meta.glob<{ pass: boolean }>('../../../SFT-03-O*/verdict.json', {
+  const verdicts = import.meta.glob<{ pass: boolean }>('../../../../../inbox/03_glsl_shaders_image_planes/SFT-03-O*/verdict.json', {
     eager: true, import: 'default',
   });
   const passed = Object.values(verdicts).filter((verdict) => verdict.pass).length;
-  const frames = import.meta.glob<string>('../../../SFT-03-O*/renders/*_{t600,t1500}.png', {
+  const frames = import.meta.glob<string>('../../../../../inbox/03_glsl_shaders_image_planes/SFT-03-O*/renders/*_{t600,t1500}.png', {
     eager: true, import: 'default', query: '?url',
   });
   const describe = (world: string) => world.replaceAll('_', ' ');
   const route = (id: string, view?: string | null) => '?scene=' + encodeURIComponent(id) +
     (view ? '&view=' + encodeURIComponent(view) : '');
-  const desktop = (id: string) => frames['../../../' + id + '/renders/enterprise_desktop_1440x900_t1500.png'];
-  const mobile = (id: string) => frames['../../../' + id + '/renders/mobile_390x844_t600.png'];
+  const desktop = (id: string) => frames['../../../../../inbox/03_glsl_shaders_image_planes/' + id + '/renders/enterprise_desktop_1440x900_t1500.png'];
+  const mobile = (id: string) => frames['../../../../../inbox/03_glsl_shaders_image_planes/' + id + '/renders/mobile_390x844_t600.png'];
 
   let filter = $state('');
   const id = $derived(page.url.searchParams.get('scene'));
@@ -29,7 +29,7 @@
   const bare = $derived(page.url.searchParams.has('bare'));
   const view = $derived(page.url.searchParams.get('view'));
   const frame = $derived(view === 'phone' ? 'phone' : view === 'tablet' ? 'tablet' : null);
-  const loadScene = $derived(id && sceneFiles['../../../' + id + '/CandidateScene.svelte']);
+  const loadScene = $derived(id && sceneFiles['../../../../../inbox/03_glsl_shaders_image_planes/' + id + '/CandidateScene.svelte']);
   const filtered = $derived(entries.filter((scene) =>
     (scene.id + ' ' + scene.brand + ' ' + describe(scene.visual_world)).toLowerCase().includes(filter.trim().toLowerCase()),
   ));
@@ -78,7 +78,7 @@
         <li>
           <a href={route(scene.id)}>
             <img src={asset(`previews/${scene.id}.jpg`)} alt="" loading="lazy" width="512" height="320" />
-            <span>{scene.id} <small>{verdicts['../../../' + scene.id + '/verdict.json']?.pass ? 'Verifier passed' : 'Preview draft'}</small></span>
+            <span>{scene.id} <small>{verdicts['../../../../../inbox/03_glsl_shaders_image_planes/' + scene.id + '/verdict.json']?.pass ? 'Verifier passed' : 'Preview draft'}</small></span>
             <strong>{scene.brand}</strong>
             <span>{describe(scene.visual_world)}</span>
           </a>

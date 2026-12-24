@@ -1,5 +1,5 @@
 const fs=require('node:fs'), assert=require('node:assert/strict')
-const root='/Users/billyribeiro/sakae-anime/exports/beyond-reality/site/'
+const root='/Users/billyribeiro/model-data-bank/projects/sakae-anime/exports/beyond-reality/site/'
 const rows=require('./manifest.json')
 const prefix=r=>r.team?'ten/':r.volume>=10?'frontiers/':r.volume===9?'':'archive/'
 const files=rows.flatMap(r=>['.webp','-m.webp'].map(s=>prefix(r)+'thumbs/'+r.id+s))

@@ -1,7 +1,7 @@
 from pathlib import Path
 import re,sys
 base=Path('/private/tmp/sakae8/spatial')
-root=Path('/Users/billyribeiro/sakae-anime/verifiers/harness')
+root=Path('/Users/billyribeiro/model-data-bank/projects/sakae-anime/verifiers/harness')
 ts=base/'lint'
 ts.mkdir(exist_ok=True)
 mod=ts/'node_modules'

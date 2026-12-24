@@ -1,7 +1,7 @@
 const assert=require('node:assert/strict')
 const fs=require('fs'), {chromium}=require('./workers/101/verifiers/harness/node_modules/playwright-core')
 const build=__dirname+'/workers/101/verifiers/harness/build'
-const root='/Users/billyribeiro/sakae-anime/exports/beyond-reality/site'
+const root='/Users/billyribeiro/model-data-bank/projects/sakae-anime/exports/beyond-reality/site'
 const rows=require('./records.json').map(([r])=>r)
 const prefix='http://staging.local/'
 ;(async()=>{

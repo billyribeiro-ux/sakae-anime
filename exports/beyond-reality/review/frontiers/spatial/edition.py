@@ -1,6 +1,6 @@
 from pathlib import Path
 import math,re,json,sys
-root=Path('/Users/billyribeiro/sakae-anime')
+root=Path('/Users/billyribeiro/model-data-bank/projects/sakae-anime')
 lock=json.loads((root/'SAKAE_ANIME_LOCK.json').read_text())
 worlds=lock['inventiveness_and_diversity_policy']['visual_worlds']
 departments=list(lock['dataset_targets']['department_sft_quotas'])

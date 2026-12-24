@@ -1,7 +1,7 @@
 from pathlib import Path
 import re,json,math,random,sys
 base=Path(__file__).parent
-project=Path('/Users/billyribeiro/sakae-anime')
+project=Path('/Users/billyribeiro/model-data-bank/projects/sakae-anime')
 lock=json.loads((project/'SAKAE_ANIME_LOCK.json').read_text())
 worlds=lock['inventiveness_and_diversity_policy']['visual_worlds']
 depts={int(k[:2]):k for k in lock['dataset_targets']['department_sft_quotas']}

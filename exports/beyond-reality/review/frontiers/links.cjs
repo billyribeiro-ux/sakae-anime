@@ -1,6 +1,6 @@
 const fs=require('node:fs'),assert=require('node:assert/strict')
 const base='http://127.0.0.1:4320/'
-const root='/Users/billyribeiro/sakae-anime/exports/beyond-reality/site/'
+const root='/Users/billyribeiro/model-data-bank/projects/sakae-anime/exports/beyond-reality/site/'
 const references=['','gallery.html','frontiers/evidence.html','frontiers/collections.html','frontiers/progress.json','frontiers/preview.html','frontiers/scroll-proof.json']
 const html=fs.readFileSync(root+'frontiers/evidence.html','utf8')
 const files=[...new Set([...references,...Array.from(html.matchAll(/href="([^"]+)"/g),m=>new URL(m[1],base+'frontiers/evidence.html').pathname.slice(1))])]

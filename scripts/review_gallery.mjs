@@ -2,13 +2,13 @@
 /**
  * Sakae-Anime Live Interactive Visual Review Gallery
  *
- * Runs an isolated Vite+ dev server (`verifiers/live_preview_harness` on :4298) alongside the
+ * Runs an isolated Vite+ dev server (`verifiers/harness/live_preview_harness` on :4298) alongside the
  * Review Gallery UI (:4299) so you can PLAY EVERY SCENE LIVE (scroll, hover, click, drag, WebGL,
  * GSAP, Lenis) at 1440x900 Desktop, 768x1024 Tablet, and 390x844 Mobile — then Approve & Next or
  * Reject & Next in 1 click without ever colliding with background verify_scene.mjs runs.
  *
  * Usage:
- *   node /Users/billyribeiro/sakae-anime/scripts/review_gallery.mjs [--port 4299] [--live-port 4298]
+ *   node /Users/billyribeiro/model-data-bank/projects/sakae-anime/scripts/review_gallery.mjs [--port 4299] [--live-port 4298]
  */
 
 import { spawn } from 'node:child_process';
@@ -17,7 +17,7 @@ import http from 'node:http';
 import path from 'node:path';
 
 const CORPUS_ROOT = '/Users/billyribeiro/sakae-anime-corpus';
-const ANIME_ROOT = '/Users/billyribeiro/sakae-anime';
+const ANIME_ROOT = '/Users/billyribeiro/model-data-bank/projects/sakae-anime';
 const READY_DIR = path.join(CORPUS_ROOT, 'ready_for_review');
 const APPROVED_DIR = path.join(CORPUS_ROOT, 'approved');
 const REJECTED_DIR = path.join(CORPUS_ROOT, 'rejected');
@@ -27,7 +27,7 @@ const INBOX_DIR = path.join(ANIME_ROOT, 'inbox');
 const harnessIdx = process.argv.indexOf('--harness-dir');
 const LIVE_HARNESS_DIR = harnessIdx !== -1 && process.argv[harnessIdx + 1]
 	? path.resolve(process.argv[harnessIdx + 1])
-	: path.join(ANIME_ROOT, 'verifiers', 'live_preview_harness');
+	: path.join(ANIME_ROOT, 'verifiers', 'harness', 'live_preview_harness');
 const LIVE_CANDIDATE_DIR = path.join(LIVE_HARNESS_DIR, 'src', 'lib', 'candidate');
 const MIME_TYPES = {
 	'.html': 'text/html; charset=utf-8',

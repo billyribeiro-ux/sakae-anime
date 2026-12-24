@@ -1,7 +1,7 @@
 from pathlib import Path
 import subprocess,time,threading,concurrent.futures,os,sys,shutil,json,hashlib
 base=Path(__file__).parent
-root=Path('/Users/billyribeiro/sakae-anime')
+root=Path('/Users/billyribeiro/model-data-bank/projects/sakae-anime')
 os.environ.update(pnpm_config_verify_deps_before_run='false',RAYON_NUM_THREADS='2',GOMAXPROCS='2',UV_THREADPOOL_SIZE='3')
 def prepare(i):
  slot=base/'workers'/str(i)

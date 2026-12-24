@@ -2,7 +2,7 @@ const fs=require('node:fs'),assert=require('node:assert/strict')
 const {chromium}=require('./workers/101/verifiers/harness/node_modules/playwright-core')
 const live=process.argv.includes('live')
 const origin=live?'http://127.0.0.1:4320/':'http://draft.local/'
-const root='/Users/billyribeiro/sakae-anime/exports/beyond-reality/site/'
+const root='/Users/billyribeiro/model-data-bank/projects/sakae-anime/exports/beyond-reality/site/'
 const stats=require('./balance.json')
 const rows=require('./records.json').map(r=>r[0])
 const cats=Array.from(new Set(rows.slice(0,1600).map(r=>r.category)))
