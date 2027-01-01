@@ -4,12 +4,8 @@
 	import '@fontsource-variable/archivo';
 	import '@fontsource-variable/jetbrains-mono';
 	import gsap from 'gsap';
-	import { ScrollTrigger } from 'gsap/ScrollTrigger';
 	import Lenis from 'lenis';
 	import type { Attachment } from 'svelte/attachments';
-
-	gsap.registerPlugin(ScrollTrigger);
-	ScrollTrigger.config({ syncInterval: 999999999 });
 
 	interface ArchivalReel {
 		id: string;
@@ -164,6 +160,45 @@
 			};
 		}
 
+		// The plugin starts a persistent RAF on import, even without any triggers.
+		let detached = false;
+		let stop: (() => void) | undefined;
+		const { globals } = gsap.core as typeof gsap.core & { globals?: () => { ScrollTrigger?: unknown } };
+		const firstRegistration = globals && !globals().ScrollTrigger;
+		void import('gsap/ScrollTrigger').then(({ ScrollTrigger }) => {
+			const runtime = ScrollTrigger as typeof ScrollTrigger & { cinemaPaused?: boolean };
+			const owned = firstRegistration || runtime.cinemaPaused;
+			gsap.registerPlugin(ScrollTrigger);
+			if (runtime.cinemaPaused) {
+				ScrollTrigger.enable();
+				delete runtime.cinemaPaused;
+			}
+
+			const release = () => {
+				// A pre-existing plugin, another trigger or another ticker user belongs to the host.
+				if (!owned || ScrollTrigger.getAll().length) return;
+				const { _listeners } = gsap.ticker as gsap.Ticker & { _listeners?: unknown[] };
+				if (!_listeners?.every((fn) => fn === gsap.updateRoot)) return;
+				ScrollTrigger.disable(false, false);
+				runtime.cinemaPaused = true;
+				if (!gsap.globalTimeline.getChildren().some((item) => !item.paused())) gsap.ticker.sleep();
+			};
+			if (detached) return release();
+			const dispose = startMotion(node, ScrollTrigger);
+			stop = () => {
+				dispose();
+				release();
+			};
+		});
+
+		return () => {
+			detached = true;
+			mq.removeEventListener('change', handleMotionChange);
+			stop?.();
+		};
+	};
+
+	function startMotion(node: HTMLElement, ScrollTrigger: typeof import('gsap/ScrollTrigger').ScrollTrigger) {
 		const lenis = new Lenis({
 			duration: 1.15,
 			smoothWheel: true,
@@ -171,9 +206,7 @@
 		});
 		lenisInstance = lenis;
 
-		gsap.ticker.add(gsap.updateRoot);
 		lenis.on('scroll', ScrollTrigger.update);
-		gsap.ticker.lagSmoothing(0);
 		heroFlipCardEl = node.querySelector<HTMLElement>('[data-hero-flip]');
 
 		let mm: gsap.MatchMedia | null = null;
@@ -305,35 +338,17 @@
 		};
 		gsap.ticker.add(onTick);
 
-		const onVisibility = () => {
-			if (disposed) return;
-			if (document.hidden) {
-				gsap.ticker.sleep();
-			} else {
-				gsap.ticker.wake();
-			}
-		};
-		document.addEventListener('visibilitychange', onVisibility);
-
 		return () => {
 			disposed = true;
-			document.removeEventListener('visibilitychange', onVisibility);
-			mq.removeEventListener('change', handleMotionChange);
 			gsap.ticker.remove(onTick);
 			mm?.revert();
 			ctx.revert();
-			ScrollTrigger.killAll(false);
-			ScrollTrigger.disable(false, true);
-			gsap.globalTimeline.clear();
-			gsap.ticker.remove(gsap.updateRoot);
 			lenis.destroy();
 			lenisInstance = null;
 			heroFlipCardEl = null;
 			stageEl = null;
-			gsap.ticker.sleep();
-			queueMicrotask(() => gsap.ticker.sleep());
 		};
-	};
+	}
 </script>
 
 <div class="cinema-root" {@attach attachCinemaRig}>

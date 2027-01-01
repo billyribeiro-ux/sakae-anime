@@ -6,8 +6,8 @@
   "teacher_model": "gemini-neon",
   "requires_webgl": false,
   "pass": true,
-  "verified_at_utc": "2026-12-13T00:23:26.002Z",
-  "source_sha256": "85ef0ea0d26a761324a714ede114ece513ba029f9e6a0ace8c51945b3990db3f",
+  "verified_at_utc": "2027-01-01T22:39:22.644Z",
+  "source_sha256": "93f1258a212bd5b8d2a2a64187c3167f8d1b347ee73314b0059884f399a734ad",
   "source_files": [
     "CandidateScene.svelte"
   ],
@@ -32,7 +32,7 @@
     },
     "vpBuild": {
       "ok": true,
-      "stderr": "note: You are running `vp build` as a Vite+ built-in command. If you meant to run the build npm script, use `vpr build` instead.\n7:23:07 PM [vite-plugin-svelte] src/lib/scenes/SFT-07-Q013.svelte:252:2 Unused CSS selector \".trail\"\nhttps://svelte.dev/e/css_unused_selector\n250:   .lamp { position: absolute; right: 6%; top: 8%; width: 10px; height: 10px; border-radius: 50%; background: var(--brass); box-shadow: 0 0 12px var(--brass); }\n251:   .wall-hint { position: absolute; left: 6%; right: 6%; bottom: 4%; margin: 0; text-align: center; font: 400 0.52rem ui-monospace, monospace; letter-spacing: 0"
+      "stderr": "note: You are running `vp build` as a Vite+ built-in command. If you meant to run the build npm script, use `vpr build` instead.\n5:39:02 PM [vite-plugin-svelte] src/lib/scenes/SFT-07-Q013.svelte:252:2 Unused CSS selector \".trail\"\nhttps://svelte.dev/e/css_unused_selector\n250:   .lamp { position: absolute; right: 6%; top: 8%; width: 10px; height: 10px; border-radius: 50%; background: var(--brass); box-shadow: 0 0 12px var(--brass); }\n251:   .wall-hint { position: absolute; left: 6%; right: 6%; bottom: 4%; margin: 0; text-align: center; font: 400 0.52rem ui-monospace, monospace; letter-spacing: 0"
     },
     "chromium": [
       {
@@ -88,7 +88,7 @@
         "consoleErrors": [],
         "pageErrors": [],
         "overflowPx": 0,
-        "cls": 0.0009,
+        "cls": 0.0008,
         "webglContexts": 0,
         "webglErrors": [],
         "canvases": [
@@ -104,7 +104,7 @@
         "canvasPixelAudit": {
           "visibleInViewport": true,
           "nonFlat": true,
-          "stdDev": 24.67,
+          "stdDev": 27.12,
           "distinctBuckets": 24
         },
         "unmountLeakAudit": {

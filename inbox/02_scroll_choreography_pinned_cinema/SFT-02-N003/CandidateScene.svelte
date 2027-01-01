@@ -4,13 +4,9 @@
 	import '@fontsource-variable/plus-jakarta-sans';
 	import '@fontsource-variable/jetbrains-mono';
 	import gsap from 'gsap';
-	import { ScrollTrigger } from 'gsap/ScrollTrigger';
 	import Lenis from 'lenis';
 	import { Geometry, Mesh, Program, Renderer, Texture, Transform } from 'ogl';
 	import type { Attachment } from 'svelte/attachments';
-
-	gsap.registerPlugin(ScrollTrigger);
-	ScrollTrigger.config({ syncInterval: 999999999 });
 
 	interface SculpturePlate {
 		id: string;
@@ -251,6 +247,45 @@
 			};
 		}
 
+		// The plugin starts a persistent RAF on import, even without any triggers.
+		let detached = false;
+		let stop: (() => void) | undefined;
+		const { globals } = gsap.core as typeof gsap.core & { globals?: () => { ScrollTrigger?: unknown } };
+		const firstRegistration = globals && !globals().ScrollTrigger;
+		void import('gsap/ScrollTrigger').then(({ ScrollTrigger }) => {
+			const runtime = ScrollTrigger as typeof ScrollTrigger & { cinemaPaused?: boolean };
+			const owned = firstRegistration || runtime.cinemaPaused;
+			gsap.registerPlugin(ScrollTrigger);
+			if (runtime.cinemaPaused) {
+				ScrollTrigger.enable();
+				delete runtime.cinemaPaused;
+			}
+
+			const release = () => {
+				// A pre-existing plugin, another trigger or another ticker user belongs to the host.
+				if (!owned || ScrollTrigger.getAll().length) return;
+				const { _listeners } = gsap.ticker as gsap.Ticker & { _listeners?: unknown[] };
+				if (!_listeners?.every((fn) => fn === gsap.updateRoot)) return;
+				ScrollTrigger.disable(false, false);
+				runtime.cinemaPaused = true;
+				if (!gsap.globalTimeline.getChildren().some((item) => !item.paused())) gsap.ticker.sleep();
+			};
+			if (detached) return release();
+			const dispose = startMotion(node, ScrollTrigger);
+			stop = () => {
+				dispose();
+				release();
+			};
+		});
+
+		return () => {
+			detached = true;
+			mq.removeEventListener('change', onMotion);
+			stop?.();
+		};
+	};
+
+	function startMotion(node: HTMLElement, ScrollTrigger: typeof import('gsap/ScrollTrigger').ScrollTrigger) {
 		const lenis = new Lenis({
 			duration: 1.15,
 			smoothWheel: true,
@@ -258,7 +293,6 @@
 		});
 		lenisInstance = lenis;
 		lenis.on('scroll', ScrollTrigger.update);
-		gsap.ticker.lagSmoothing(0);
 
 		const canvas = node.querySelector<HTMLCanvasElement>('[data-shared-ogl]');
 		let renderer: Renderer | null = null;
@@ -421,17 +455,10 @@
 		};
 		gsap.ticker.add(onTick);
 
-		const onVis = () => {
-			if (document.hidden) gsap.ticker.sleep();
-			else gsap.ticker.wake();
-		};
-		document.addEventListener('visibilitychange', onVis);
-
 		return () => {
-			document.removeEventListener('visibilitychange', onVis);
 			window.removeEventListener('resize', resizeCanvas);
-			mq.removeEventListener('change', onMotion);
 			gsap.ticker.remove(onTick);
+			webglReady = false;
 			for (const entry of planeEntries) {
 				entry.el.removeEventListener('pointerenter', entry.onEnter);
 				entry.el.removeEventListener('pointerleave', entry.onLeave);
@@ -446,21 +473,17 @@
 				glCtx.getExtension('WEBGL_lose_context')?.loseContext();
 			}
 			ctx.revert();
-			ScrollTrigger.getAll().forEach((t) => t.kill());
-			ScrollTrigger.disable(false, true);
-			gsap.globalTimeline.clear();
 			lenis.destroy();
 			lenisInstance = null;
 			rootEl = null;
-			gsap.ticker.sleep();
-			queueMicrotask(() => gsap.ticker.sleep());
-			window.setTimeout(() => gsap.ticker.sleep(), 40);
 		};
-	};
+	}
 </script>
 
 <div class="alabaster-root" {@attach attachAlabasterRig}>
-	<canvas class="shared-ogl-canvas" data-shared-ogl aria-hidden="true"></canvas>
+	{#if !reducedMotion}
+		<canvas class="shared-ogl-canvas" data-shared-ogl aria-hidden="true"></canvas>
+	{/if}
 
 	<header class="museum-header">
 		<div class="museum-brand">

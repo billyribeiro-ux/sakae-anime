@@ -6,8 +6,8 @@
   "teacher_model": "gemini-neon",
   "requires_webgl": false,
   "pass": true,
-  "verified_at_utc": "2026-12-13T00:34:22.268Z",
-  "source_sha256": "83cc3d307555c1a9ee099dcae3a45312f64c5c7b8cef08b316ad32bd541aacf6",
+  "verified_at_utc": "2027-01-01T22:38:32.103Z",
+  "source_sha256": "0e6f8b4cea0c541f5b51d33f0b46c301e9cd33d4636ea900d2b48942a90c22c8",
   "source_files": [
     "CandidateScene.svelte"
   ],
@@ -32,7 +32,7 @@
     },
     "vpBuild": {
       "ok": true,
-      "stderr": "note: You are running `vp build` as a Vite+ built-in command. If you meant to run the build npm script, use `vpr build` instead.\n7:34:03 PM [vite-plugin-svelte] src/lib/scenes/SFT-07-Q013.svelte:252:2 Unused CSS selector \".trail\"\nhttps://svelte.dev/e/css_unused_selector\n250:   .lamp { position: absolute; right: 6%; top: 8%; width: 10px; height: 10px; border-radius: 50%; background: var(--brass); box-shadow: 0 0 12px var(--brass); }\n251:   .wall-hint { position: absolute; left: 6%; right: 6%; bottom: 4%; margin: 0; text-align: center; font: 400 0.52rem ui-monospace, monospace; letter-spacing: 0"
+      "stderr": "note: You are running `vp build` as a Vite+ built-in command. If you meant to run the build npm script, use `vpr build` instead.\n5:38:10 PM [vite-plugin-svelte] src/lib/scenes/SFT-07-Q013.svelte:252:2 Unused CSS selector \".trail\"\nhttps://svelte.dev/e/css_unused_selector\n250:   .lamp { position: absolute; right: 6%; top: 8%; width: 10px; height: 10px; border-radius: 50%; background: var(--brass); box-shadow: 0 0 12px var(--brass); }\n251:   .wall-hint { position: absolute; left: 6%; right: 6%; bottom: 4%; margin: 0; text-align: center; font: 400 0.52rem ui-monospace, monospace; letter-spacing: 0"
     },
     "chromium": [
       {
@@ -104,8 +104,8 @@
         "canvasPixelAudit": {
           "visibleInViewport": true,
           "nonFlat": true,
-          "stdDev": 41.41,
-          "distinctBuckets": 131
+          "stdDev": 41.54,
+          "distinctBuckets": 120
         },
         "unmountLeakAudit": {
           "rafTicksAfterUnmount": 0,
@@ -122,13 +122,7 @@
         "cls": 0,
         "webglContexts": 0,
         "webglErrors": [],
-        "canvases": [
-          {
-            "width": 0,
-            "height": 0,
-            "hostRatio": 0
-          }
-        ],
+        "canvases": [],
         "smallTapTargets": [],
         "bodyTextLen": 1164,
         "motionDeltaDetected": null,

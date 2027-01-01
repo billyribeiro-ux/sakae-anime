@@ -4,12 +4,8 @@
 	import '@fontsource-variable/plus-jakarta-sans';
 	import '@fontsource-variable/jetbrains-mono';
 	import gsap from 'gsap';
-	import { ScrollTrigger } from 'gsap/ScrollTrigger';
 	import Lenis from 'lenis';
 	import type { Attachment } from 'svelte/attachments';
-
-	gsap.registerPlugin(ScrollTrigger);
-	ScrollTrigger.config({ syncInterval: 999999999 });
 
 	interface CastPlate {
 		id: string;
@@ -87,15 +83,52 @@
 			};
 		}
 
+		// The plugin starts a persistent RAF on import, even without any triggers.
+		let detached = false;
+		let stop: (() => void) | undefined;
+		const { globals } = gsap.core as typeof gsap.core & { globals?: () => { ScrollTrigger?: unknown } };
+		const firstRegistration = globals && !globals().ScrollTrigger;
+		void import('gsap/ScrollTrigger').then(({ ScrollTrigger }) => {
+			const runtime = ScrollTrigger as typeof ScrollTrigger & { cinemaPaused?: boolean };
+			const owned = firstRegistration || runtime.cinemaPaused;
+			gsap.registerPlugin(ScrollTrigger);
+			if (runtime.cinemaPaused) {
+				ScrollTrigger.enable();
+				delete runtime.cinemaPaused;
+			}
+
+			const release = () => {
+				// A pre-existing plugin, another trigger or another ticker user belongs to the host.
+				if (!owned || ScrollTrigger.getAll().length) return;
+				const { _listeners } = gsap.ticker as gsap.Ticker & { _listeners?: unknown[] };
+				if (!_listeners?.every((fn) => fn === gsap.updateRoot)) return;
+				ScrollTrigger.disable(false, false);
+				runtime.cinemaPaused = true;
+				if (!gsap.globalTimeline.getChildren().some((item) => !item.paused())) gsap.ticker.sleep();
+			};
+			if (detached) return release();
+			const dispose = startMotion(node, ScrollTrigger);
+			stop = () => {
+				dispose();
+				release();
+			};
+		});
+
+		return () => {
+			detached = true;
+			mq.removeEventListener('change', onMotion);
+			stop?.();
+		};
+	};
+
+	function startMotion(node: HTMLElement, ScrollTrigger: typeof import('gsap/ScrollTrigger').ScrollTrigger) {
 		const lenis = new Lenis({
 			duration: 1.15,
 			smoothWheel: true,
 			wheelMultiplier: 0.95
 		});
 		lenisInstance = lenis;
-		gsap.ticker.add(gsap.updateRoot);
 		lenis.on('scroll', ScrollTrigger.update);
-		gsap.ticker.lagSmoothing(0);
 
 		const ctx = gsap.context(() => {
 			const bandProxy = { pct: 32 };
@@ -145,30 +178,15 @@
 		};
 		gsap.ticker.add(onTick);
 
-		const onVis = () => {
-			if (disposed) return;
-			if (document.hidden) gsap.ticker.sleep();
-			else gsap.ticker.wake();
-		};
-		document.addEventListener('visibilitychange', onVis);
-
 		return () => {
 			disposed = true;
-			document.removeEventListener('visibilitychange', onVis);
-			mq.removeEventListener('change', onMotion);
 			gsap.ticker.remove(onTick);
 			ctx.revert();
-			ScrollTrigger.killAll(false);
-			ScrollTrigger.disable(false, true);
-			gsap.globalTimeline.clear();
-			gsap.ticker.remove(gsap.updateRoot);
 			lenis.destroy();
 			lenisInstance = null;
 			rootEl = null;
-			gsap.ticker.sleep();
-			queueMicrotask(() => gsap.ticker.sleep());
 		};
-	};
+	}
 </script>
 
 <div class="gesso-root" {@attach attachTiltShift}>
@@ -414,7 +432,7 @@
 	.gesso-lead {
 		margin: 0;
 		max-width: 46ch;
-		min-height: 4.8em;
+		min-height: 6.2em;
 		line-height: 1.55;
 		color: var(--ink-muted);
 	}
@@ -506,7 +524,8 @@
 		top: 0;
 		left: 0;
 		right: 0;
-		height: max(0%, calc(var(--focus-y, 48%) - 18%));
+		height: 100%;
+		transform: translateY(calc(var(--focus-y, 48%) - 118%));
 		backdrop-filter: blur(5px);
 		background: oklch(94.5% 0.014 84 / 0.14);
 		pointer-events: none;
@@ -517,7 +536,8 @@
 		bottom: 0;
 		left: 0;
 		right: 0;
-		height: max(0%, calc(82% - var(--focus-y, 48%)));
+		height: 100%;
+		transform: translateY(calc(var(--focus-y, 48%) + 18%));
 		backdrop-filter: blur(5px);
 		background: oklch(94.5% 0.014 84 / 0.14);
 		pointer-events: none;
@@ -527,7 +547,9 @@
 		position: absolute;
 		left: 0;
 		right: 0;
-		top: var(--focus-y, 48%);
+		top: 0;
+		height: 100%;
+		transform: translateY(var(--focus-y, 48%));
 		border-top: 1px dashed var(--bronze);
 		padding: 0.25rem 0.65rem;
 		font-family: var(--font-mono);

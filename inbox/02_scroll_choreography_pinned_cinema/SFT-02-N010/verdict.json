@@ -6,8 +6,8 @@
   "teacher_model": "gemini-neon",
   "requires_webgl": false,
   "pass": true,
-  "verified_at_utc": "2026-12-13T00:20:28.727Z",
-  "source_sha256": "e893824a166b20fe24483299c96bea333572da588f44be2e6ca780e8be511341",
+  "verified_at_utc": "2027-01-01T22:38:08.609Z",
+  "source_sha256": "6403658d8f3dbc76e2f5e08ac2e31c6641d70ce52ae7fc267b67e73e1839f756",
   "source_files": [
     "CandidateScene.svelte"
   ],
@@ -32,7 +32,7 @@
     },
     "vpBuild": {
       "ok": true,
-      "stderr": "note: You are running `vp build` as a Vite+ built-in command. If you meant to run the build npm script, use `vpr build` instead.\n7:20:09 PM [vite-plugin-svelte] src/lib/scenes/SFT-07-Q013.svelte:252:2 Unused CSS selector \".trail\"\nhttps://svelte.dev/e/css_unused_selector\n250:   .lamp { position: absolute; right: 6%; top: 8%; width: 10px; height: 10px; border-radius: 50%; background: var(--brass); box-shadow: 0 0 12px var(--brass); }\n251:   .wall-hint { position: absolute; left: 6%; right: 6%; bottom: 4%; margin: 0; text-align: center; font: 400 0.52rem ui-monospace, monospace; letter-spacing: 0"
+      "stderr": "note: You are running `vp build` as a Vite+ built-in command. If you meant to run the build npm script, use `vpr build` instead.\n5:37:47 PM [vite-plugin-svelte] src/lib/scenes/SFT-07-Q013.svelte:252:2 Unused CSS selector \".trail\"\nhttps://svelte.dev/e/css_unused_selector\n250:   .lamp { position: absolute; right: 6%; top: 8%; width: 10px; height: 10px; border-radius: 50%; background: var(--brass); box-shadow: 0 0 12px var(--brass); }\n251:   .wall-hint { position: absolute; left: 6%; right: 6%; bottom: 4%; margin: 0; text-align: center; font: 400 0.52rem ui-monospace, monospace; letter-spacing: 0"
     },
     "chromium": [
       {
@@ -104,8 +104,8 @@
         "canvasPixelAudit": {
           "visibleInViewport": true,
           "nonFlat": true,
-          "stdDev": 21.95,
-          "distinctBuckets": 70
+          "stdDev": 21.75,
+          "distinctBuckets": 71
         },
         "unmountLeakAudit": {
           "rafTicksAfterUnmount": 0,
@@ -122,13 +122,7 @@
         "cls": 0.0001,
         "webglContexts": 0,
         "webglErrors": [],
-        "canvases": [
-          {
-            "width": 0,
-            "height": 0,
-            "hostRatio": 0
-          }
-        ],
+        "canvases": [],
         "smallTapTargets": [],
         "bodyTextLen": 1163,
         "motionDeltaDetected": null,

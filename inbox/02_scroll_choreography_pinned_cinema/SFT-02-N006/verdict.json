@@ -6,8 +6,8 @@
   "teacher_model": "gemini-neon",
   "requires_webgl": false,
   "pass": true,
-  "verified_at_utc": "2026-12-13T00:13:21.404Z",
-  "source_sha256": "f675e5dff7280485ab6b471f65bb0bbb42fb292d79f83acd61b9ae84da8ee4fa",
+  "verified_at_utc": "2027-01-01T22:38:56.746Z",
+  "source_sha256": "a26bbb3c41e03687e8c172d6ad4eed47ed758f1addfcdcfd7ed03fc87fadc95a",
   "source_files": [
     "CandidateScene.svelte"
   ],
@@ -32,7 +32,7 @@
     },
     "vpBuild": {
       "ok": true,
-      "stderr": "note: You are running `vp build` as a Vite+ built-in command. If you meant to run the build npm script, use `vpr build` instead.\n7:13:02 PM [vite-plugin-svelte] src/lib/scenes/SFT-07-Q013.svelte:252:2 Unused CSS selector \".trail\"\nhttps://svelte.dev/e/css_unused_selector\n250:   .lamp { position: absolute; right: 6%; top: 8%; width: 10px; height: 10px; border-radius: 50%; background: var(--brass); box-shadow: 0 0 12px var(--brass); }\n251:   .wall-hint { position: absolute; left: 6%; right: 6%; bottom: 4%; margin: 0; text-align: center; font: 400 0.52rem ui-monospace, monospace; letter-spacing: 0"
+      "stderr": "note: You are running `vp build` as a Vite+ built-in command. If you meant to run the build npm script, use `vpr build` instead.\n5:38:34 PM [vite-plugin-svelte] src/lib/scenes/SFT-10-Q002.svelte:206:33 This reference only captures the initial value of `i`. Did you mean to reference it inside a `$derived(...)` instead?\nhttps://svelte.dev/e/state_referenced_locally\n204:         {/each}\n205:         {#each locked as story, i (story.id)}\n206:           {const b = spreadBlock(i, story.words)}\n                                       ^\n207:           <g class=\"block\">\n208:             <rect x={b.x} y="
     },
     "chromium": [
       {
@@ -96,7 +96,7 @@
         "consoleErrors": [],
         "pageErrors": [],
         "overflowPx": 0,
-        "cls": 0.0052,
+        "cls": 0.0028,
         "webglContexts": 0,
         "webglErrors": [],
         "canvases": [],

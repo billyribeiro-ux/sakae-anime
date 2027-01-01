@@ -6,8 +6,8 @@
   "teacher_model": "gemini-neon",
   "requires_webgl": false,
   "pass": true,
-  "verified_at_utc": "2026-12-13T00:21:52.439Z",
-  "source_sha256": "2392ca7dc44fb3e48aa4699b3d45aef8513202762b610ec09ca5ad500ae020a1",
+  "verified_at_utc": "2027-01-01T22:39:20.329Z",
+  "source_sha256": "93f1d75cdd4aeca9f4127c8e22c7ce364e1da4b360203e40629781bec75cec14",
   "source_files": [
     "CandidateScene.svelte"
   ],
@@ -32,7 +32,7 @@
     },
     "vpBuild": {
       "ok": true,
-      "stderr": "note: You are running `vp build` as a Vite+ built-in command. If you meant to run the build npm script, use `vpr build` instead.\n7:21:34 PM [vite-plugin-svelte] src/lib/scenes/SFT-07-Q013.svelte:252:2 Unused CSS selector \".trail\"\nhttps://svelte.dev/e/css_unused_selector\n250:   .lamp { position: absolute; right: 6%; top: 8%; width: 10px; height: 10px; border-radius: 50%; background: var(--brass); box-shadow: 0 0 12px var(--brass); }\n251:   .wall-hint { position: absolute; left: 6%; right: 6%; bottom: 4%; margin: 0; text-align: center; font: 400 0.52rem ui-monospace, monospace; letter-spacing: 0"
+      "stderr": "note: You are running `vp build` as a Vite+ built-in command. If you meant to run the build npm script, use `vpr build` instead.\n5:38:59 PM [vite-plugin-svelte] src/lib/scenes/SFT-07-Q013.svelte:252:2 Unused CSS selector \".trail\"\nhttps://svelte.dev/e/css_unused_selector\n250:   .lamp { position: absolute; right: 6%; top: 8%; width: 10px; height: 10px; border-radius: 50%; background: var(--brass); box-shadow: 0 0 12px var(--brass); }\n251:   .wall-hint { position: absolute; left: 6%; right: 6%; bottom: 4%; margin: 0; text-align: center; font: 400 0.52rem ui-monospace, monospace; letter-spacing: 0"
     },
     "chromium": [
       {
@@ -59,7 +59,7 @@
         "consoleErrors": [],
         "pageErrors": [],
         "overflowPx": 0,
-        "cls": 0.0088,
+        "cls": 0.0049,
         "webglContexts": 0,
         "webglErrors": [],
         "canvases": [],
@@ -76,7 +76,7 @@
         "consoleErrors": [],
         "pageErrors": [],
         "overflowPx": 0,
-        "cls": 0.0072,
+        "cls": 0.0046,
         "webglContexts": 0,
         "webglErrors": [],
         "canvases": [],
